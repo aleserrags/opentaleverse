@@ -7,7 +7,7 @@
 - `studio/`: CLI Python/uv; `content-source/<id>/`: texto, storyboard, manifesto, prompts, originais e mídias editoriais.
 - Versione as mídias publicadas em `content-source/<id>/media/` (WebP, MP3 e registros JSON); originais e amostras de voz ficam fora do Git. Antes do commit, remova de `media/` os arquivos que nenhum registro referencia.
 - O código usa MIT (`LICENSE`); o conteúdo, CC BY 4.0 (`LICENSE-CONTENT.md`). Nunca versione credenciais.
-- Use `./run setup`, `./run dev`, `./run studio --help`, `./run check`, `./run build` e `./run down`. Execute as ferramentas no Compose. `.content/` guarda a exportação para desenvolvimento local; `dist/`, a do build. A publicação é manual e fica a cargo do responsável: a IA não publica.
+- Use `./run setup`, `./run dev`, `./run studio --help`, `./run check`, `./run build` e `./run down`. Execute as ferramentas no Compose. `.content/` guarda a exportação para desenvolvimento local; `dist/`, a do build. A IA só publica depois de perguntar ao responsável e receber a confirmação.
 - O ambiente local e o site publicado mostram o mesmo conteúdo. Não crie modos de prévia, rascunho ou aprovação à parte: o que é commitado em `content-source/` vai para o build.
 - Consulte `README.md` para operação, `docs/criar-conto-com-ia.md` para iniciar um novo conto e `docs/conteudo.md` para o contrato e as decisões editoriais. Mantenha o `README.md` curto: sem lista de histórias, contagens nem procedimentos de publicação; o catálogo é o site e a pasta `content-source/`.
 
@@ -34,4 +34,4 @@
 - Em cada história, cubra todo o texto clicável com significado contextual e áudio Kokoro por palavra ou expressão. Preserve unidades de sentido (`let me in`, `fall down`) e diferencie sentidos e pronúncias por ocorrência. Regenere o áudio das cenas alteradas e confirme a cobertura antes do commit.
 - Antes do commit de um conto, o responsável revisa texto, traduções, arte, áudio por escuta, direitos e adequação infantil. O commit publica o conto no próximo build; não faça commit de conto sem essa revisão.
 - Para preparar um parecer, use a skill `revisao-editorial` em `.agents/skills/` e execute `./run check`. O parecer deve distinguir o que foi verificado, o que precisa de correção e o que depende de confirmação humana.
-- Antes de publicar, revise privacidade e proteção infantil, incluindo LGPD e ECA Digital, e confirme o Workers Free. A publicação é manual, feita pelo responsável.
+- Antes de publicar, revise privacidade e proteção infantil, incluindo LGPD e ECA Digital, e confirme o Workers Free. Só publique depois de perguntar ao responsável.
