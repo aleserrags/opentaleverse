@@ -25,6 +25,7 @@
 - Publique **um WebP por ilustração**, com qualidade 80 e proporção preservada: capa 4:5 de até 640 px de largura e cena 4:3 de até 960 px. Preserve os originais e revise os detalhes importantes para o texto em celular e Full HD.
 - Mantenha o MP3 mono do Studio e reaproveite a narração por cena para **Ouvir frase**. Agrupe os clipes Kokoro em blocos de até 96 KiB, sem recompressão, reutilizando clipes idênticos e preservando pronúncias distintas. O leitor baixa o bloco por ação do usuário e extrai o trecho por bytes, sem HTTP Range. Use cache imutável para arquivos identificados por hash.
 - Verifique contagem e tamanho dos ativos ao incluir histórias, com teste de estante para **300 livros**. Preserve as margens de **18.000 arquivos e 20 MiB por arquivo** e confirme os limites vigentes do Workers Free antes de publicar.
+- A prévia da home e da privacidade usa o banner do site em `brand/` (JPEG 1200 × 630, até 250 KiB, importado com `./run studio import-banner`), sem personagens de nenhuma história; cada história mantém a própria capa. Veja `docs/conteudo.md#banner-do-site`.
 - Mantenha a página `/privacidade/` fiel ao que o leitor armazena e ao que a hospedagem processa; atualize-a quando um deles mudar.
 
 ## Revisão editorial e publicação

@@ -11,7 +11,7 @@ O código-fonte é licenciado separadamente sob [MIT](LICENSE).
 - prompts, storyboards e textos alternativos;
 - ilustrações, narração e clipes de vocabulário produzidos para o OpenTaleVerse, inclusive as cópias publicadas no site.
 
-As ilustrações e os áudios publicados estão em `content-source/<id>/media/`. Os PNGs originais não são distribuídos.
+As ilustrações e os áudios publicados estão em `content-source/<id>/media/`, e o banner do site, em `brand/media/`. Os PNGs originais não são distribuídos.
 
 ## Atribuição
 

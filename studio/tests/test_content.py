@@ -1,11 +1,15 @@
+import io
 import shutil
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from PIL import Image, ImageDraw
+
+from opentaleverse.banner import HEIGHT, MAX_BYTES, WIDTH, import_banner, load_banner
 from opentaleverse.content import SOURCE, InvalidContent, annotations, json_bytes, load_story, read_json, write
-from opentaleverse.export import export
+from opentaleverse.export import asset_url, export
 from opentaleverse.sound import pack_clips
 from opentaleverse.static import SITE, generated, scan
 
@@ -133,3 +137,128 @@ class EditorialTests(unittest.TestCase):
             write(output / "asset.js", b"-----BEGIN " + b"PRIVATE KEY-----")
             with self.assertRaisesRegex(InvalidContent, "credencial"):
                 scan(output)
+
+
+def png(width, height, color="#283fb5"):
+    image = Image.new("RGB", (width, height), color)
+    ImageDraw.Draw(image).ellipse((width // 3, height // 4, 2 * width // 3, 3 * height // 4), fill="#fff6db")
+    data = io.BytesIO()
+    image.save(data, "PNG")
+    return data.getvalue()
+
+
+class BannerTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.brand = Path(temporary.name)
+        for patcher in (patch("opentaleverse.banner.BRAND", self.brand), patch("opentaleverse.banner.print", create=True)):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def original(self, data):
+        write(self.brand / "originals" / "banner.png", data)
+
+    def test_import_crops_from_the_center_and_records_rights(self):
+        self.assertIsNone(load_banner())
+        self.original(png(1536, 1024))
+        import_banner("Crédito de teste", "CC BY 4.0")
+        data, info = load_banner()
+        with Image.open(io.BytesIO(data)) as picture:
+            self.assertEqual((picture.format, picture.size), ("JPEG", (WIDTH, HEIGHT)))
+            # O círculo central sobrevive ao recorte: o miolo é claro e a borda é azul.
+            self.assertGreater(sum(picture.getpixel((WIDTH // 2, HEIGHT // 2))), 600)
+            self.assertLess(sum(picture.getpixel((5, 5))), 400)
+        self.assertLessEqual(len(data), MAX_BYTES)
+        self.assertEqual((info["credit"], info["license"]), ("Crédito de teste", "CC BY 4.0"))
+        self.assertEqual([path.name for path in (self.brand / "media").glob("*.jpg")], [f"{info['sha256']}.jpg"])
+
+    def test_reimport_keeps_only_the_current_banner(self):
+        self.original(png(1536, 1024))
+        import_banner("Crédito", "CC BY 4.0")
+        first = load_banner()[1]["sha256"]
+        self.original(png(1536, 1024, "#c4d6ac"))
+        import_banner("Crédito", "CC BY 4.0")
+        second = load_banner()[1]["sha256"]
+        self.assertNotEqual(first, second)
+        self.assertEqual([path.name for path in (self.brand / "media").glob("*.jpg")], [f"{second}.jpg"])
+
+    def test_import_rejects_wrong_sizes_missing_rights_and_oversized_files(self):
+        cases = [
+            (png(1000, 600), "pelo menos"),
+            (png(1200, 1200), "proporção"),
+            (png(3000, 1000), "proporção"),
+        ]
+        for data, message in cases:
+            with self.subTest(message=message):
+                self.original(data)
+                with self.assertRaisesRegex(InvalidContent, message):
+                    import_banner("Crédito", "CC BY 4.0")
+        self.original(png(1536, 1024))
+        with self.assertRaisesRegex(InvalidContent, "Registre origem"):
+            import_banner(" ", "CC BY 4.0")
+        with patch("opentaleverse.banner.MAX_BYTES", 100):
+            with self.assertRaisesRegex(InvalidContent, "mesmo com qualidade"):
+                import_banner("Crédito", "CC BY 4.0")
+        self.assertIsNone(load_banner())
+        (self.brand / "originals" / "banner.png").write_bytes(b"nao e uma imagem")
+        with self.assertRaises(Exception):
+            import_banner("Crédito", "CC BY 4.0")
+
+    def test_load_rejects_a_changed_original_or_a_tampered_file(self):
+        self.original(png(1536, 1024))
+        import_banner("Crédito", "CC BY 4.0")
+        self.original(png(1536, 1024, "#c4d6ac"))
+        with self.assertRaisesRegex(InvalidContent, "Reimporte o banner alterado"):
+            load_banner()
+        (self.brand / "originals" / "banner.png").unlink()
+        info = read_json(self.brand / "media" / "banner.json")
+        (self.brand / "media" / f"{info['sha256']}.jpg").write_bytes(b"adulterado")
+        with self.assertRaisesRegex(InvalidContent, "Mídia alterada"):
+            load_banner()
+
+
+class SharePreviewTests(unittest.TestCase):
+    cover = {"url": "/media/cover.webp", "width": 640, "height": 800, "alt": "Capa de teste", "credit": "x", "license": "y"}
+
+    def pages(self, banner):
+        books = [
+            {"id": "with-cover", "title": "One", "titlePt": "Um", "level": "A1", "description": "Primeira.", "cover": self.cover},
+            {"id": "no-cover", "title": "Two", "titlePt": "Dois", "level": "A1", "description": "Segunda."},
+        ]
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary)
+            write(output / "index.html", b"<head><!-- page --><title>x</title><!-- /page --></head>")
+            write(output / "catalog.json", json_bytes({"schemaVersion": 1, "books": books}))
+            with patch("opentaleverse.static.load_banner", return_value=banner):
+                return generated(output)
+
+    def test_site_banner_is_used_by_home_and_privacy_but_stories_keep_their_covers(self):
+        origin = read_json(SITE)["origin"]
+        image = io.BytesIO()
+        Image.new("RGB", (WIDTH, HEIGHT), "#283fb5").save(image, "JPEG")
+        data = image.getvalue()
+        files = self.pages((data, {"width": WIDTH, "height": HEIGHT}))
+        url = asset_url("media", "", "jpg", data)
+        self.assertEqual(files[url[1:]], data)
+        banner = [
+            f'<meta property="og:image" content="{origin}{url}">',
+            f'<meta property="og:image:width" content="{WIDTH}">',
+            f'<meta name="twitter:image" content="{origin}{url}">',
+            '<meta name="twitter:card" content="summary_large_image">',
+        ]
+        for page in ("index.html", "privacidade/index.html", "historia/no-cover/index.html"):
+            for tag in banner:
+                self.assertIn(tag, files[page].decode(), page)
+        story = files["historia/with-cover/index.html"].decode()
+        self.assertIn(f'<meta property="og:image" content="{origin}/media/cover.webp">', story)
+        self.assertIn('<meta name="twitter:card" content="summary">', story)
+        self.assertNotIn(url, story)
+
+    def test_without_a_banner_the_first_cover_is_the_preview(self):
+        origin = read_json(SITE)["origin"]
+        files = self.pages(None)
+        cover = f'<meta property="og:image" content="{origin}/media/cover.webp">'
+        for page in ("index.html", "privacidade/index.html", "historia/with-cover/index.html", "historia/no-cover/index.html"):
+            self.assertIn(cover, files[page].decode(), page)
+        self.assertFalse([name for name in files if name.endswith(".jpg")])

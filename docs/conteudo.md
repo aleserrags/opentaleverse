@@ -31,6 +31,17 @@ O Git guarda texto, schema, prompts, manifesto e as mídias publicadas em `conte
 
 Ao reimportar uma imagem ou regerar um áudio, o arquivo anterior permanece na pasta. Antes do commit, remova de `media/` os arquivos que nenhum registro JSON referencia. Cada versão commitada continua no histórico do Git.
 
+## Banner do site
+
+A prévia da home e da página de privacidade (WhatsApp, redes sociais e buscadores) usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
+
+- `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. O responsável fornece o PNG em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
+- `./run studio import-banner --credit '…' --license '…'` publica um único JPEG de **1200 × 630 px** (1,91:1) em `brand/media/`, com no máximo **250 KiB** (limite prático dos apps de mensagem), e registra origem, licença e SHA-256 em `brand/media/banner.json`. Uma nova importação substitui o arquivo anterior.
+- O build publica o JPEG em `/media/` com nome por hash e cache imutável, de modo que trocar o banner troca a URL e os apps leem a imagem nova. `validate` e o build conferem o registro, as dimensões e o tamanho.
+- O texto alternativo fica em `image.alt` no [`site.json`](../apps/web/src/site.json). O `og:image` e o `twitter:image` apontam para o mesmo arquivo; o cartão do X é grande só para imagens largas, e as capas verticais usam o cartão pequeno.
+- Sem banner importado (por exemplo, em um fork), a home e a privacidade usam a primeira capa do catálogo.
+- O JPEG é exceção à regra de um WebP por ilustração, que continua valendo para as histórias: Facebook, X e LinkedIn não leem WebP de forma consistente.
+
 ## Revisão antes do commit
 
 O commit de um conto o inclui no próximo build. Antes dele, o responsável confirma o texto no nível declarado, as traduções, a adequação infantil, a continuidade e a composição da arte, a escuta do áudio e os direitos sobre as mídias.

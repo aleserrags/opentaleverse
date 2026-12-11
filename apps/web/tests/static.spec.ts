@@ -45,26 +45,38 @@ test.describe('sem JavaScript, como chega a um robô', () => {
   test('cada página tem título, descrição, URL canônica e prévia próprios', async ({ page, request }) => {
     const { catalog } = await firstStory(request)
     const pages = [
-      { path: '/', title: site.pages.library.title, cover: true },
-      ...catalog.books.map(book => ({ path: bookPath(book.id), title: storyTitle(book), cover: true })),
-      { path: site.privacy, title: site.pages.privacy.title, cover: false },
+      { path: '/', title: site.pages.library.title },
+      ...catalog.books.map(book => ({ path: bookPath(book.id), title: storyTitle(book) })),
+      { path: site.privacy, title: site.pages.privacy.title },
     ]
     const descriptions = new Set<string>()
-    for (const { path, title, cover } of pages) {
+    const previews = new Map<string, string>()
+    for (const { path, title } of pages) {
       await page.goto(path)
       await expect(page).toHaveTitle(pageTitle(title))
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', site.origin + path)
       await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', title)
       descriptions.add((await page.locator('meta[name="description"]').getAttribute('content'))!)
       const image = page.locator('meta[property="og:image"]')
-      await expect(image).toHaveCount(cover ? 1 : 0)
-      if (cover) {
-        const url = new URL((await image.getAttribute('content'))!)
-        expect(url.origin).toBe(site.origin)
-        expect((await request.get(url.pathname)).status()).toBe(200)
-      }
+      await expect(image).toHaveCount(1)
+      const url = new URL((await image.getAttribute('content'))!)
+      expect(url.origin).toBe(site.origin)
+      const file = await request.get(url.pathname)
+      expect(file.status()).toBe(200)
+      expect(file.headers()['content-type']).toMatch(/^image\//)
+      expect(file.headers()['cache-control']).toContain('immutable')
+      await expect(page.locator('meta[property="og:image:alt"]')).not.toHaveAttribute('content', '')
+      // O X recorta o cartão grande em 2:1: só imagens largas o usam, e os apps leem a mesma imagem.
+      const width = Number(await page.locator('meta[property="og:image:width"]').getAttribute('content'))
+      const height = Number(await page.locator('meta[property="og:image:height"]').getAttribute('content'))
+      await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute('content', url.href)
+      await expect(page.locator('meta[name="twitter:card"]'))
+        .toHaveAttribute('content', width >= 1.5 * height ? 'summary_large_image' : 'summary')
+      previews.set(path, url.pathname)
     }
     expect(descriptions.size).toBe(pages.length)
+    // A home e a privacidade compartilham a imagem do site.
+    expect(previews.get(site.privacy)).toBe(previews.get('/'))
   })
 })
 

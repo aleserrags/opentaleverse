@@ -6,8 +6,9 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+from .banner import load_banner
 from .content import ROOT, digest, json_bytes, read_json, require, write
-from .export import export, reject_secrets
+from .export import asset_url, export, reject_secrets
 
 WORK = ROOT / ".work"
 DIST = ROOT / "dist"
@@ -58,7 +59,7 @@ def scan(output):
         require(0 < size <= MAX_BYTES, f"Tamanho inválido: {name}: {size} bytes")
         total += size
         data = path.read_bytes()
-        if path.suffix not in (".bin", ".mp3", ".webp"):
+        if path.suffix not in (".bin", ".mp3", ".webp", ".jpg"):
             reject_secrets(data, name)
         files[name] = digest(data)
         require(len(files) <= MAX_FILES, f"Dist excede {MAX_FILES:,} arquivos")
@@ -72,10 +73,17 @@ def render(template, site, path, title, description, image=None):
         "og:type": "website", "og:locale": "pt_BR", "og:site_name": site["name"],
         "og:title": title, "og:description": description, "og:url": url,
     }
+    cards = {}
     if image:
+        picture = site["origin"] + image["url"]
         properties |= {
-            "og:image": site["origin"] + image["url"], "og:image:width": str(image["width"]),
+            "og:image": picture, "og:image:width": str(image["width"]),
             "og:image:height": str(image["height"]), "og:image:alt": image["alt"],
+        }
+        # O X recorta o cartão grande em 2:1; capas verticais usam o cartão pequeno.
+        cards = {
+            "twitter:card": "summary_large_image" if image["width"] >= 1.5 * image["height"] else "summary",
+            "twitter:image": picture, "twitter:image:alt": image["alt"],
         }
     block = "\n    ".join([
         "<!-- page -->",
@@ -83,6 +91,7 @@ def render(template, site, path, title, description, image=None):
         f'<meta name="description" content="{escape(description)}">',
         f'<link rel="canonical" href="{escape(url)}">',
         *(f'<meta property="{name}" content="{escape(value)}">' for name, value in properties.items()),
+        *(f'<meta name="{name}" content="{escape(value)}">' for name, value in cards.items()),
         "<!-- /page -->",
     ])
     html, count = HEAD.subn(lambda _: block, template)
@@ -96,14 +105,24 @@ def generated(output):
     books = read_json(output / "catalog.json")["books"]
     template = (output / "index.html").read_bytes().decode()
     texts = site["pages"]
-    # A estante usa a primeira capa disponível como imagem de prévia.
-    shelf_cover = next((book["cover"] for book in books if "cover" in book), None)
-    pages = [("/", texts["library"], shelf_cover)]
+    files = {}
+    if banner := load_banner():
+        data, info = banner
+        alt = site.get("image", {}).get("alt")
+        require(isinstance(alt, str) and alt.strip(), "site.json: informe o texto alternativo do banner em image.alt")
+        url = asset_url("media", "", "jpg", data)
+        files[url[1:]] = data
+        share = {"url": url, "width": info["width"], "height": info["height"], "alt": alt}
+    else:
+        # Sem banner, a estante usa a primeira capa disponível como imagem de prévia.
+        share = next((book["cover"] for book in books if "cover" in book), None)
+    # A home e a privacidade levam a imagem do site; cada história mantém a própria capa.
+    pages = [("/", texts["library"], share)]
     for book in books:
         story = {key: text.format(**book) for key, text in texts["story"].items()}
-        pages.append((f"/historia/{book['id']}/", story, book.get("cover")))
-    pages.append(("/privacidade/", texts["privacy"], None))
-    files = {
+        pages.append((f"/historia/{book['id']}/", story, book.get("cover") or share))
+    pages.append(("/privacidade/", texts["privacy"], share))
+    files |= {
         f"{path[1:]}index.html": render(template, site, path, image=image, **text)
         for path, text, image in pages
     }

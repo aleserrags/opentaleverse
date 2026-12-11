@@ -16,3 +16,5 @@
 /content-source/*/originals/*
 !/content-source/*/originals/.gitkeep
 /content-source/*/voice-samples/
+/brand/originals/*
+!/brand/originals/.gitkeep

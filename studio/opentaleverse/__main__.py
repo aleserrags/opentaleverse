@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 from . import static
+from .banner import import_banner, load_banner
 from .content import ID, ROOT, SOURCE, load_story, require
 from .export import export
 from .images import import_image
@@ -36,6 +37,9 @@ def arguments():
     image.add_argument("image")
     image.add_argument("--credit", required=True)
     image.add_argument("--license", required=True)
+    banner = sub.add_parser("import-banner", help="Recorta o banner do site (1200 × 630, JPEG) e registra os direitos")
+    banner.add_argument("--credit", required=True)
+    banner.add_argument("--license", required=True)
     return parser.parse_args()
 
 
@@ -45,6 +49,8 @@ def main():
     if cmd in ("validate", "export", "release"):
         output = ROOT / ".content" if cmd == "export" else work_path(args.output) if cmd == "release" else None
         catalog, files = export(strict=cmd != "export", output=output)
+        if cmd != "export":
+            load_banner()
         print(f"{len(catalog['books'])} história(s), {len(files)} arquivo(s) validados.")
     elif cmd == "verify":
         static.verify(work_path(args.snapshot) if args.snapshot else None)
@@ -60,6 +66,8 @@ def main():
     elif cmd == "test":
         tests = unittest.defaultTestLoader.discover(str(ROOT / "studio/tests"))
         return 0 if unittest.TextTestRunner(verbosity=2).run(tests).wasSuccessful() else 1
+    elif cmd == "import-banner":
+        import_banner(args.credit, args.license)
     else:
         require(ID.fullmatch(args.story), "ID da história inválido")
         folder = SOURCE / args.story

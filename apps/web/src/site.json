@@ -1,6 +1,9 @@
 {
   "name": "OpenTaleVerse",
   "origin": "https://opentaleverse.com",
+  "image": {
+    "alt": "OpenTaleVerse escrito num céu dourado de fim de tarde, sobre um livro de capa azul aberto em um vale com colinas verdes, um chalé, um moinho, uma ponte de pedra sobre um rio e uma torre de castelo."
+  },
   "pages": {
     "library": {
       "title": "Histórias em inglês para crianças, com tradução e áudio",
