@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Dois duendes pequenos fazem um par de botas sobre a bancada, à luz de vela, enquanto o sapateiro e a esposa espiam por trás de uma cortina verde."},
+  "last-leather": {"prompt": "prompts/02-last-leather.md", "original": "last-leather.png", "width": 1440, "height": 1080, "alt": "O sapateiro corta o último pedaço de couro na bancada, ao lado da esposa, com as prateleiras da lojinha quase vazias."},
+  "a-surprise": {"prompt": "prompts/03-a-surprise.md", "original": "a-surprise.png", "width": 1440, "height": 1080, "alt": "De manhã, o sapateiro mostra um par de sapatos vermelho-escuros prontos a uma mulher de casaco azul-petróleo, que sorri com uma moeda na mão."},
+  "more-shoes": {"prompt": "prompts/04-more-shoes.md", "original": "more-shoes.png", "width": 1440, "height": 1080, "alt": "O sapateiro e a esposa olham admirados para quatro pares de sapatos alinhados sobre a bancada."},
+  "who-is-helping": {"prompt": "prompts/05-who-is-helping.md", "original": "who-is-helping.png", "width": 1440, "height": 1080, "alt": "À meia-noite, o casal espia por trás da cortina dois duendes descalços, com roupas velhas, que martelam e costuram sapatos na bancada."},
+  "a-present": {"prompt": "prompts/06-a-present.md", "original": "a-present.png", "width": 1440, "height": 1080, "alt": "O sapateiro e a esposa arrumam na bancada duas camisas, dois casacos, duas calças e dois pares de sapatinhos vermelhos."},
+  "happy-elves": {"prompt": "prompts/07-happy-elves.md", "original": "happy-elves.png", "width": 1440, "height": 1080, "alt": "Vestidos com roupas novas e sapatos vermelhos, os dois duendes dançam em direção à porta aberta, enquanto o casal acena e neva lá fora."}
+}

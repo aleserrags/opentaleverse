@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-north-wind-and-the-sun",
+  "title": "The North Wind and the Sun",
+  "titlePt": "O Vento Norte e o Sol",
+  "level": "A1",
+  "description": "O Vento Norte sopra forte, e o Sol brilha. Quem vai fazer o viajante tirar o casaco?",
+  "sources": [
+    {
+      "title": "The North Wind and the Sun — The Æsop for Children (1919), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/19994/pg19994-images.html#THE_NORTH_WIND_AND_THE_SUN",
+      "license": "Fábula tradicional atribuída a Esopo, em domínio público. A edição histórica serviu de referência de enredo; o texto e a tradução são próprios desta adaptação, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-challenge",
+      "title": "The Challenge",
+      "titlePt": "O desafio",
+      "image": "the-challenge",
+      "sentences": [
+        {
+          "id": "im-stronger", "en": "“I'm stronger than you!” says the North Wind.", "pt": "“Sou mais forte que você!”, diz o Vento Norte.",
+          "words": [
+            {"id": "im", "match": "I'm", "meaning": "eu sou"},
+            {"id": "stronger-than", "match": "stronger than", "meaning": "mais forte que"},
+            {"id": "you", "match": "you", "meaning": "você (o Sol)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-north-wind", "match": "the North Wind", "meaning": "o Vento Norte"}
+          ]
+        },
+        {
+          "id": "the-traveler", "en": "A traveler walks down the path.", "pt": "Um viajante caminha pela trilha.",
+          "words": [
+            {"id": "a-traveler", "match": "A traveler", "meaning": "um viajante (alguém que está viajando)"},
+            {"id": "walks-down", "match": "walks down", "meaning": "caminha por; segue a pé por"},
+            {"id": "the-path", "match": "the path", "meaning": "a trilha; o caminho"}
+          ]
+        },
+        {
+          "id": "the-red-coat", "en": "He wears a red coat.", "pt": "Ele está de casaco vermelho.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o viajante)"},
+            {"id": "wears", "match": "wears", "meaning": "usa; está vestindo"},
+            {"id": "a-red-coat", "match": "a red coat", "meaning": "um casaco vermelho"}
+          ]
+        },
+        {
+          "id": "lets-see", "en": "“Let's see,” says the Sun.", "pt": "“Vamos ver”, diz o Sol.",
+          "words": [
+            {"id": "lets-see", "match": "Let's see", "meaning": "vamos ver (quem é mais forte)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-sun", "match": "the Sun", "meaning": "o Sol"}
+          ]
+        },
+        {
+          "id": "the-rule", "en": "“Make him take off his coat, and you win.”", "pt": "“Faça o viajante tirar o casaco e você ganha.”",
+          "words": [
+            {"id": "make-him", "match": "Make him", "meaning": "faça com que ele (o viajante)"},
+            {"id": "take-off", "match": "take off", "meaning": "tire (uma peça de roupa)"},
+            {"id": "his-coat", "match": "his coat", "meaning": "o casaco dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "you-win", "match": "you win", "meaning": "você ganha (o desafio)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-cold-wind",
+      "title": "A Cold Wind",
+      "titlePt": "Um vento frio",
+      "image": "a-cold-wind",
+      "sentences": [
+        {
+          "id": "ill-go-first", "en": "“I'll go first!” says the North Wind.", "pt": "“Eu vou primeiro!”, diz o Vento Norte.",
+          "words": [
+            {"id": "ill", "match": "I'll", "meaning": "eu vou"},
+            {"id": "go-first", "match": "go first", "meaning": "ir primeiro; ser o primeiro a tentar"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-north-wind", "match": "the North Wind", "meaning": "o Vento Norte"}
+          ]
+        },
+        {
+          "id": "the-first-gust", "en": "The North Wind blows.", "pt": "O Vento Norte sopra.",
+          "words": [
+            {"id": "the-north-wind", "match": "The North Wind", "meaning": "o Vento Norte"},
+            {"id": "blows", "match": "blows", "meaning": "sopra"}
+          ]
+        },
+        {
+          "id": "the-coat-lifts", "en": "The bottom of the coat lifts in the wind.", "pt": "A barra do casaco se levanta com o vento.",
+          "words": [
+            {"id": "the-bottom-of", "match": "The bottom of", "meaning": "a parte de baixo de (a barra)"},
+            {"id": "the-coat", "match": "the coat", "meaning": "o casaco"},
+            {"id": "lifts", "match": "lifts", "meaning": "se levanta"},
+            {"id": "in-the-wind", "match": "in the wind", "meaning": "com o vento"}
+          ]
+        },
+        {
+          "id": "its-cold", "en": "“It's cold!” says the traveler.", "pt": "“Está frio!”, diz o viajante.",
+          "words": [
+            {"id": "its", "match": "It's", "meaning": "está (falando do clima)"},
+            {"id": "cold", "match": "cold", "meaning": "frio"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-traveler", "match": "the traveler", "meaning": "o viajante"}
+          ]
+        },
+        {
+          "id": "one-hand", "en": "He holds his coat with one hand.", "pt": "Ele segura o casaco com uma mão.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o viajante)"},
+            {"id": "holds", "match": "holds", "meaning": "segura"},
+            {"id": "his-coat", "match": "his coat", "meaning": "o casaco dele"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "one-hand", "match": "one hand", "meaning": "uma mão"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-stronger-wind",
+      "title": "A Stronger Wind",
+      "titlePt": "Um vento mais forte",
+      "image": "a-stronger-wind",
+      "sentences": [
+        {
+          "id": "blows-harder", "en": "The North Wind blows harder.", "pt": "O Vento Norte sopra mais forte.",
+          "words": [
+            {"id": "the-north-wind", "match": "The North Wind", "meaning": "o Vento Norte"},
+            {"id": "blows", "match": "blows", "meaning": "sopra"},
+            {"id": "harder", "match": "harder", "meaning": "mais forte; com mais força"}
+          ]
+        },
+        {
+          "id": "leaves-fly-by", "en": "Leaves fly by.", "pt": "Folhas passam voando.",
+          "words": [
+            {"id": "leaves", "match": "Leaves", "meaning": "folhas (de plantas ou árvores)"},
+            {"id": "fly-by", "match": "fly by", "meaning": "passam voando"}
+          ]
+        },
+        {
+          "id": "both-hands", "en": "The traveler pulls his coat close with both hands.", "pt": "O viajante puxa o casaco para junto do corpo com as duas mãos.",
+          "words": [
+            {"id": "the-traveler", "match": "The traveler", "meaning": "o viajante"},
+            {"id": "pulls-his-coat-close", "match": "pulls his coat close", "meaning": "puxa o casaco para junto do corpo"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "both-hands", "match": "both hands", "meaning": "as duas mãos"}
+          ]
+        },
+        {
+          "id": "hold-on-tight", "en": "“Hold on tight!” he tells himself.", "pt": "“Segure firme!”, diz ele a si mesmo.",
+          "words": [
+            {"id": "hold-on-tight", "match": "Hold on tight", "meaning": "segure firme (sem soltar o casaco)"},
+            {"id": "he", "match": "he", "meaning": "ele (o viajante)"},
+            {"id": "tells-himself", "match": "tells himself", "meaning": "diz a si mesmo"}
+          ]
+        },
+        {
+          "id": "the-coat-stays-on", "en": "The coat stays on.", "pt": "O viajante continua com o casaco.",
+          "words": [
+            {"id": "the-coat", "match": "The coat", "meaning": "o casaco"},
+            {"id": "stays-on", "match": "stays on", "meaning": "continua no corpo; não sai"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warm-sunshine",
+      "title": "Warm Sunshine",
+      "titlePt": "O calor do sol",
+      "image": "warm-sunshine",
+      "sentences": [
+        {
+          "id": "the-wind-stops", "en": "The North Wind stops blowing.", "pt": "O Vento Norte para de soprar.",
+          "words": [
+            {"id": "the-north-wind", "match": "The North Wind", "meaning": "o Vento Norte"},
+            {"id": "stops-blowing", "match": "stops blowing", "meaning": "para de soprar"}
+          ]
+        },
+        {
+          "id": "my-turn", "en": "“My turn,” says the Sun.", "pt": "“Minha vez”, diz o Sol.",
+          "words": [
+            {"id": "my-turn", "match": "My turn", "meaning": "minha vez (de tentar)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-sun", "match": "the Sun", "meaning": "o Sol"}
+          ]
+        },
+        {
+          "id": "begins-to-shine", "en": "The Sun begins to shine.", "pt": "O Sol começa a brilhar.",
+          "words": [
+            {"id": "the-sun", "match": "The Sun", "meaning": "o Sol"},
+            {"id": "begins-to", "match": "begins to", "meaning": "começa a"},
+            {"id": "shine", "match": "shine", "meaning": "brilhar"}
+          ]
+        },
+        {
+          "id": "now-its-warm", "en": "“Now it's warm,” says the traveler.", "pt": "“Agora está quentinho”, diz o viajante.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "its", "match": "it's", "meaning": "está (falando da temperatura)"},
+            {"id": "warm", "match": "warm", "meaning": "quentinho; agradavelmente quente"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-traveler", "match": "the traveler", "meaning": "o viajante"}
+          ]
+        },
+        {
+          "id": "opens-his-coat", "en": "He opens his coat.", "pt": "Ele abre o casaco.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o viajante)"},
+            {"id": "opens", "match": "opens", "meaning": "abre"},
+            {"id": "his-coat", "match": "his coat", "meaning": "o casaco dele"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-the-shade",
+      "title": "In the Shade",
+      "titlePt": "Na sombra",
+      "image": "in-the-shade",
+      "sentences": [
+        {
+          "id": "getting-hot", "en": "The traveler is getting hot.", "pt": "O viajante começa a sentir calor.",
+          "words": [
+            {"id": "the-traveler", "match": "The traveler", "meaning": "o viajante"},
+            {"id": "is-getting-hot", "match": "is getting hot", "meaning": "está começando a sentir calor"}
+          ]
+        },
+        {
+          "id": "takes-off", "en": "He takes off his coat.", "pt": "Ele tira o casaco.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o viajante)"},
+            {"id": "takes-off", "match": "takes off", "meaning": "tira (uma peça de roupa)"},
+            {"id": "his-coat", "match": "his coat", "meaning": "o casaco dele"}
+          ]
+        },
+        {
+          "id": "under-a-tree", "en": "He sits in the shade under a tree.", "pt": "Ele se senta à sombra de uma árvore.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o viajante)"},
+            {"id": "sits", "match": "sits", "meaning": "se senta"},
+            {"id": "in-the-shade", "match": "in the shade", "meaning": "à sombra"},
+            {"id": "under-a-tree", "match": "under a tree", "meaning": "debaixo de uma árvore"}
+          ]
+        },
+        {
+          "id": "you-win", "en": "“You win,” says the North Wind.", "pt": "“Você ganhou”, diz o Vento Norte.",
+          "words": [
+            {"id": "you-win", "match": "You win", "meaning": "você ganhou (o Vento fala com o Sol)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-north-wind", "match": "the North Wind", "meaning": "o Vento Norte"}
+          ]
+        },
+        {
+          "id": "being-gentle", "en": "Being gentle can work better than using force.", "pt": "A gentileza pode funcionar melhor do que usar a força.",
+          "speech": "Being gentle [can](/kən/) work better than using force.",
+          "words": [
+            {"id": "being-gentle", "match": "Being gentle", "meaning": "ser gentil; agir com gentileza"},
+            {"id": "can", "match": "can", "meaning": "pode", "phonemes": "kən"},
+            {"id": "work-better-than", "match": "work better than", "meaning": "funcionar melhor do que"},
+            {"id": "using-force", "match": "using force", "meaning": "usar a força"}
+          ]
+        }
+      ]
+    }
+  ]
+}

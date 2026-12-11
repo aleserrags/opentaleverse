@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Uma menina de cachos dourados se esconde atrás de uma árvore, com o dedo nos lábios, enquanto três ursos de tamanhos diferentes caminham pela trilha diante de uma casinha no bosque."},
+  "three-bears": {"prompt": "prompts/02-three-bears.md", "original": "three-bears.png", "width": 1440, "height": 1080, "alt": "Três ursos, um grande, um médio e um pequeno, estão na cozinha diante de três tigelas de mingau soltando fumaça."},
+  "at-the-door": {"prompt": "prompts/03-at-the-door.md", "original": "at-the-door.png", "width": 1440, "height": 1080, "alt": "Cachinhos Dourados abre a porta da casinha e espia para dentro, enquanto os três ursos se afastam pela trilha."},
+  "three-bowls": {"prompt": "prompts/04-three-bowls.md", "original": "three-bowls.png", "width": 1440, "height": 1080, "alt": "Cachinhos Dourados come o mingau da tigelinha vermelha, ao lado de uma tigela grande fumegante e de uma tigela média."},
+  "three-chairs": {"prompt": "prompts/05-three-chairs.md", "original": "three-chairs.png", "width": 1440, "height": 1080, "alt": "A cadeirinha vermelha quebra, e Cachinhos Dourados cai sentada no tapete, surpresa, ao lado das duas cadeiras maiores."},
+  "three-beds": {"prompt": "prompts/06-three-beds.md", "original": "three-beds.png", "width": 1440, "height": 1080, "alt": "No quarto com três camas, Cachinhos Dourados dorme na caminha de colcha vermelha."},
+  "home-again": {"prompt": "prompts/07-home-again.md", "original": "home-again.png", "width": 1440, "height": 1080, "alt": "O Ursinho aponta para a própria cama, os três ursos olham surpresos e Cachinhos Dourados acorda assustada."}
+}

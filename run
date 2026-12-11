@@ -1,0 +1,98 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+export OTV_UID="$(id -u)" OTV_GID="$(id -g)"
+
+compose=(docker compose)
+web() { "${compose[@]}" run --rm --no-deps -T web "$@"; }
+studio() { "${compose[@]}" run --rm --no-deps -T studio uv run --locked --no-sync python -m opentaleverse "$@"; }
+
+usage() {
+    cat <<'EOF'
+Uso: ./run <comando>
+  setup               Prepara imagens e dependências do clone
+  dev [--lan [IPv4]]  Sobe o app local (OTV_PORT); --lan libera também na rede
+  studio <comando>    Executa a CLI editorial (use studio --help)
+  check               Valida o conteúdo e roda lint, tipos e testes
+  build               Gera e verifica dist/ com todos os contos
+  down                Encerra o app local e preserva os volumes
+EOF
+}
+
+case "${1:-help}" in
+    setup)
+        "${compose[@]}" build web studio
+        "${compose[@]}" run --rm --no-deps -T --user 0 web \
+            chown "$OTV_UID:$OTV_GID" /cache /project/apps/web/node_modules
+        "${compose[@]}" run --rm --no-deps -T --user 0 studio \
+            chown "$OTV_UID:$OTV_GID" /cache /venv /models
+        web pnpm install --frozen-lockfile --store-dir /cache/pnpm
+        "${compose[@]}" run --rm --no-deps -T studio uv sync --locked --group audio
+        web pnpm types:content
+        ;;
+    dev)
+        lan_ip=
+        if [[ "${2:-}" == --lan && $# -le 3 ]]; then
+            lan_ip="${3:-}"
+            if [[ -z "$lan_ip" ]]; then
+                lan_ip="$(ip -o -4 route get 192.0.2.1 2>/dev/null |
+                    awk '{for (i = 1; i < NF; i++) if ($i == "src") {print $(i+1); exit}}')" || true
+            fi
+            if [[ ! "$lan_ip" =~ ^([0-9]{1,3}\.){3}[0-9]{1,3}$ ||
+                -z "$(ip -o -4 addr show up to "$lan_ip/32" scope global 2>/dev/null)" ]]; then
+                printf '%s\n' 'Informe um IPv4 ativo do notebook: ./run dev --lan <IPv4>' >&2
+                exit 2
+            fi
+        elif [[ $# -ne 1 ]]; then
+            printf '%s\n' 'Uso: ./run dev [--lan [IPv4]]' >&2
+            exit 2
+        fi
+        studio export
+        if [[ -n "$lan_ip" ]]; then
+            OTV_LAN_IP="$lan_ip" "${compose[@]}" -f compose.yml -f compose.lan.yml up -d --wait web
+            printf 'Na rede: http://%s:%s/\n' "$lan_ip" "${OTV_PORT:-5173}"
+        else
+            "${compose[@]}" up -d --wait web
+        fi
+        printf 'Local: http://127.0.0.1:%s/\n' "${OTV_PORT:-5173}"
+        ;;
+    studio)
+        shift
+        studio "$@"
+        ;;
+    check)
+        mkdir -p .work
+        work="$(mktemp -d .work/check.XXXXXXXX)"
+        trap 'studio clean-build "/project/$work"' EXIT
+        studio validate
+        studio test
+        web pnpm types:content
+        web pnpm lint
+        web pnpm typecheck
+        studio fixture "/project/$work/fixture"
+        web env OTV_PUBLIC_DIR="/project/$work/fixture" OTV_OUT_DIR="/project/$work/output" pnpm build
+        studio assemble "/project/$work/output"
+        web env OTV_SITE="/project/$work/output" OTV_CHECK_DIR="/project/$work" OTV_FIXTURE=yes pnpm test
+        ;;
+    build)
+        mkdir -p .work
+        work="$(mktemp -d .work/build.XXXXXXXX)"
+        trap 'studio clean-build "/project/$work"' EXIT
+        studio release "/project/$work/public"
+        web pnpm types:content
+        web env OTV_PUBLIC_DIR="/project/$work/public" OTV_OUT_DIR="/project/$work/output" pnpm build
+        studio assemble "/project/$work/output"
+        web env OTV_SITE="/project/$work/output" OTV_CHECK_DIR="/project/$work" pnpm test
+        studio finish "/project/$work"
+        ;;
+    down)
+        "${compose[@]}" down
+        ;;
+    help|-h|--help)
+        usage
+        ;;
+    *)
+        usage >&2
+        exit 2
+        ;;
+esac

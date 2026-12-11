@@ -1,0 +1,5 @@
+# 02 · No campo
+
+```text
+Generate ONE original illustration, just the image, for scene 01 In the Country, The Town Mouse and the Country Mouse. Use cover.png, the first generated image in this chat, as the exact character and style reference (attach it if starting in a different chat). Landscape 4:3, target 1440 × 1080 pixels, destination in-the-country.png. At mouse eye level, beside a wheat field and a hedgerow in soft morning light, the short round warm-brown Country Mouse in moss-green knitted vest and cream neckerchief welcomes his taller slim gray friend in indigo waistcoat and ocher bow tie. Both sit on a low flat stone. The brown mouse offers clearly visible wheat grains, a few wheat stalks and small edible roots on a plain leaf; the gray mouse smiles at his host. A little round burrow opening under the roots of an old tree is visible near the hedgerow. Draw one tail per mouse. Warm gouache and colored pencil on textured paper; clean silhouettes, age 5–9, no text, no border, no watermark.
+```

@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-lion-and-the-mouse",
+  "title": "The Lion and the Mouse",
+  "titlePt": "O Leão e o Rato",
+  "level": "A1",
+  "description": "Um leão grande solta um ratinho. Será que um amigo tão pequeno vai poder ajudar?",
+  "sources": [
+    {
+      "title": "The Lion & the Mouse — The Æsop for Children (1919), Biblioteca do Congresso dos EUA",
+      "url": "https://read.gov/aesop/007.html",
+      "license": "Fábula tradicional atribuída a Esopo, em domínio público. Edição histórica consultada como referência de enredo; texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-sleeping-lion",
+      "title": "The Sleeping Lion",
+      "titlePt": "O leão adormecido",
+      "image": "the-sleeping-lion",
+      "sentences": [
+        {
+          "id": "under-the-tree", "en": "A big lion sleeps under a tree.", "pt": "Um leão grande dorme debaixo de uma árvore.",
+          "words": [
+            {"id": "a", "match": "A", "meaning": "um, em «um leão»", "phonemes": "ɐ"},
+            {"id": "big", "match": "big", "meaning": "grande"},
+            {"id": "lion", "match": "lion", "meaning": "leão"},
+            {"id": "sleeps", "match": "sleeps", "meaning": "dorme"},
+            {"id": "under-a-tree", "match": "under a tree", "meaning": "debaixo de uma árvore"}
+          ]
+        },
+        {
+          "id": "on-his-paws", "en": "His head rests on his paws.", "pt": "A cabeça dele descansa sobre as patas.",
+          "words": [
+            {"id": "his-head", "match": "His head", "meaning": "a cabeça dele"},
+            {"id": "rests", "match": "rests", "meaning": "descansa"},
+            {"id": "on", "match": "on", "meaning": "sobre; em cima de"},
+            {"id": "his-paws", "match": "his paws", "meaning": "as patas dele"}
+          ]
+        },
+        {
+          "id": "runs-by", "en": "A little mouse runs by.", "pt": "Um ratinho passa correndo.",
+          "words": [
+            {"id": "a-little-mouse", "match": "A little mouse", "meaning": "um ratinho"},
+            {"id": "runs-by", "match": "runs by", "meaning": "passa correndo"}
+          ]
+        },
+        {
+          "id": "over-his-nose", "en": "He runs over the lion's nose.", "pt": "Ele passa correndo por cima do focinho do leão.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o ratinho)"},
+            {"id": "runs-over", "match": "runs over", "meaning": "passa correndo por cima de"},
+            {"id": "the-lions-nose", "match": "the lion's nose", "meaning": "o focinho do leão"}
+          ]
+        },
+        {
+          "id": "wakes-up", "en": "The lion wakes up!", "pt": "O leão acorda!",
+          "words": [
+            {"id": "the-lion", "match": "The lion", "meaning": "o leão"},
+            {"id": "wakes-up", "match": "wakes up", "meaning": "acorda"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "let-me-go",
+      "title": "Please Let Me Go!",
+      "titlePt": "Por favor, me solte!",
+      "image": "let-me-go",
+      "sentences": [
+        {
+          "id": "catches", "en": "The lion catches the mouse with his paw.", "pt": "O leão pega o ratinho com a pata.",
+          "words": [
+            {"id": "the-lion", "match": "The lion", "meaning": "o leão"},
+            {"id": "catches", "match": "catches", "meaning": "pega; apanha"},
+            {"id": "the-mouse", "match": "the mouse", "meaning": "o ratinho"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "his-paw", "match": "his paw", "meaning": "a pata dele"}
+          ]
+        },
+        {
+          "id": "please", "en": "“Please let me go,” says the mouse.", "pt": "“Por favor, me solte”, diz o ratinho.",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "let-me-go", "match": "let me go", "meaning": "me solte; me deixe ir"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-mouse", "match": "the mouse", "meaning": "o ratinho"}
+          ]
+        },
+        {
+          "id": "one-day", "en": "“One day I can help you.”", "pt": "“Um dia eu posso ajudar você.”",
+          "speech": "“One day I [can](/kən/) help you.”",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia (no futuro)"},
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "can", "match": "can", "meaning": "posso", "phonemes": "kən"},
+            {"id": "help", "match": "help", "meaning": "ajudar"},
+            {"id": "you", "match": "you", "meaning": "você (o leão)"}
+          ]
+        },
+        {
+          "id": "laughs", "en": "The lion laughs.", "pt": "O leão ri.",
+          "words": [
+            {"id": "the-lion", "match": "The lion", "meaning": "o leão"},
+            {"id": "laughs", "match": "laughs", "meaning": "ri; dá risada"}
+          ]
+        },
+        {
+          "id": "so-small", "en": "“You are so small!” he says.", "pt": "“Você é tão pequeno!”, diz ele.",
+          "words": [
+            {"id": "you", "match": "You", "meaning": "você (o ratinho)"},
+            {"id": "are", "match": "are", "meaning": "é"},
+            {"id": "so-small", "match": "so small", "meaning": "tão pequeno"},
+            {"id": "he", "match": "he", "meaning": "ele (o leão)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "lets-the-mouse-go", "en": "But he lets the mouse go.", "pt": "Mas ele solta o ratinho.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "he", "match": "he", "meaning": "ele (o leão)"},
+            {"id": "lets-the-mouse-go", "match": "lets the mouse go", "meaning": "solta o ratinho; deixa o ratinho ir"}
+          ]
+        },
+        {
+          "id": "thanks", "en": "“Thank you!” says the mouse.", "pt": "“Obrigado!”, diz o ratinho.",
+          "words": [
+            {"id": "thank-you", "match": "Thank you", "meaning": "obrigado"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-mouse", "match": "the mouse", "meaning": "o ratinho"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-net",
+      "title": "The Net",
+      "titlePt": "A rede",
+      "image": "the-net",
+      "sentences": [
+        {
+          "id": "falls", "en": "One day, a big net falls on the lion.", "pt": "Um dia, uma rede grande cai sobre o leão.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia (certa vez)"},
+            {"id": "a-big-net", "match": "a big net", "meaning": "uma rede grande"},
+            {"id": "falls-on", "match": "falls on", "meaning": "cai sobre"},
+            {"id": "the-lion", "match": "the lion", "meaning": "o leão"}
+          ]
+        },
+        {
+          "id": "pulls", "en": "He pulls and pulls.", "pt": "Ele puxa e puxa.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o leão)"},
+            {"id": "pulls", "match": "pulls", "occurrence": 1, "meaning": "puxa"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "pulls-again", "match": "pulls", "occurrence": 2, "meaning": "puxa (de novo, sem parar)"}
+          ]
+        },
+        {
+          "id": "cannot-get-out", "en": "He can't get out.", "pt": "Ele não consegue sair.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o leão)"},
+            {"id": "cant", "match": "can't", "meaning": "não consegue"},
+            {"id": "get-out", "match": "get out", "meaning": "sair"}
+          ]
+        },
+        {
+          "id": "help", "en": "“Help!” roars the lion.", "pt": "“Socorro!”, ruge o leão.",
+          "words": [
+            {"id": "help", "match": "Help", "meaning": "socorro!"},
+            {"id": "roars", "match": "roars", "meaning": "ruge (o som forte do leão)"},
+            {"id": "the-lion", "match": "the lion", "meaning": "o leão"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-teeth",
+      "title": "Small Teeth",
+      "titlePt": "Dentes pequenos",
+      "image": "small-teeth",
+      "sentences": [
+        {
+          "id": "hears", "en": "The mouse hears the lion.", "pt": "O ratinho ouve o leão.",
+          "words": [
+            {"id": "the-mouse", "match": "The mouse", "meaning": "o ratinho"},
+            {"id": "hears", "match": "hears", "meaning": "ouve"},
+            {"id": "the-lion", "match": "the lion", "meaning": "o leão"}
+          ]
+        },
+        {
+          "id": "to-the-net", "en": "He runs to the net.", "pt": "Ele corre até a rede.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o ratinho)"},
+            {"id": "runs", "match": "runs", "meaning": "corre"},
+            {"id": "to", "match": "to", "meaning": "até"},
+            {"id": "the-net", "match": "the net", "meaning": "a rede"}
+          ]
+        },
+        {
+          "id": "can-help", "en": "“I can help you,” says the mouse.", "pt": "“Eu posso ajudar você”, diz o ratinho.",
+          "speech": "“I [can](/kən/) help you,” says the mouse.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "can", "match": "can", "meaning": "posso", "phonemes": "kən"},
+            {"id": "help", "match": "help", "meaning": "ajudar"},
+            {"id": "you", "match": "you", "meaning": "você (o leão)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-mouse", "match": "the mouse", "meaning": "o ratinho"}
+          ]
+        },
+        {
+          "id": "chews-the-rope", "en": "He chews the rope with his small teeth.", "pt": "Ele rói a corda com os dentes pequenos.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o ratinho)"},
+            {"id": "chews", "match": "chews", "meaning": "rói; mastiga"},
+            {"id": "the-rope", "match": "the rope", "meaning": "a corda"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "his", "match": "his", "meaning": "dele; os próprios"},
+            {"id": "small", "match": "small", "meaning": "pequenos"},
+            {"id": "teeth", "match": "teeth", "meaning": "dentes"}
+          ]
+        },
+        {
+          "id": "chews-and-chews", "en": "He chews and chews.", "pt": "Ele rói e rói.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o ratinho)"},
+            {"id": "chews", "match": "chews", "occurrence": 1, "meaning": "rói"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "chews-again", "match": "chews", "occurrence": 2, "meaning": "rói (de novo, sem parar)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-big-help",
+      "title": "A Big Help",
+      "titlePt": "Uma grande ajuda",
+      "image": "a-big-help",
+      "sentences": [
+        {
+          "id": "snap", "en": "Snap!", "pt": "Plec!",
+          "words": [
+            {"id": "snap", "match": "Snap", "meaning": "plec! (barulho de algo que arrebenta)"}
+          ]
+        },
+        {
+          "id": "rope-breaks", "en": "The rope breaks.", "pt": "A corda arrebenta.",
+          "words": [
+            {"id": "the-rope", "match": "The rope", "meaning": "a corda"},
+            {"id": "breaks", "match": "breaks", "meaning": "arrebenta; se parte"}
+          ]
+        },
+        {
+          "id": "free", "en": "The lion is free.", "pt": "O leão está livre.",
+          "words": [
+            {"id": "the-lion", "match": "The lion", "meaning": "o leão"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "free", "match": "free", "meaning": "livre; solto"}
+          ]
+        },
+        {
+          "id": "little-friend", "en": "“Thank you, little friend,” says the lion.", "pt": "“Obrigado, amiguinho”, diz o leão.",
+          "words": [
+            {"id": "thank-you", "match": "Thank you", "meaning": "obrigado"},
+            {"id": "little-friend", "match": "little friend", "meaning": "amiguinho"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-lion", "match": "the lion", "meaning": "o leão"}
+          ]
+        },
+        {
+          "id": "small-friends", "en": "“Small friends can help, too,” says the mouse.", "pt": "“Amigos pequenos também podem ajudar”, diz o ratinho.",
+          "speech": "“Small friends [can](/kən/) help, too,” says the mouse.",
+          "words": [
+            {"id": "small-friends", "match": "Small friends", "meaning": "amigos pequenos"},
+            {"id": "can", "match": "can", "meaning": "podem", "phonemes": "kən"},
+            {"id": "help", "match": "help", "meaning": "ajudar"},
+            {"id": "too", "match": "too", "meaning": "também"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-mouse", "match": "the mouse", "meaning": "o ratinho"}
+          ]
+        },
+        {
+          "id": "they-smile", "en": "They smile.", "pt": "Os dois sorriem.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (o leão e o ratinho)"},
+            {"id": "smile", "match": "smile", "meaning": "sorriem"}
+          ]
+        }
+      ]
+    }
+  ]
+}

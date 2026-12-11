@@ -1,0 +1,178 @@
+import fcntl
+import re
+import shutil
+from contextlib import contextmanager
+from datetime import date
+from html import escape
+from pathlib import Path
+
+from .content import ROOT, digest, json_bytes, read_json, require, write
+from .export import export, reject_secrets
+
+WORK = ROOT / ".work"
+DIST = ROOT / "dist"
+RECEIPT = WORK / "dist-receipt.json"
+MAX_FILES = 18_000
+MAX_BYTES = 20 * 1024**2
+BUNDLE = re.compile(r"assets/(?:index)-[a-f0-9]{16}\.(?:js|css)")
+SITE = ROOT / "apps/web/src/site.json"
+HEAD = re.compile(r"<!-- page -->.*?<!-- /page -->", re.S)
+STATIC = {
+    "_headers": "apps/web/static/_headers",
+    "404.html": "apps/web/static/404.html",
+    "favicon.svg": "apps/web/favicon.svg",
+}
+
+
+def validate_config():
+    wrangler = read_json(ROOT / "wrangler.jsonc")
+    require(wrangler == {
+        "name": wrangler.get("name"),
+        "compatibility_date": wrangler.get("compatibility_date"),
+        "workers_dev": False,
+        "preview_urls": False,
+        "assets": {
+            "directory": "./dist", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page",
+        },
+    }, "wrangler.jsonc: configuração divergente de Static Assets (workers.dev desativado)")
+    name = wrangler["name"]
+    compatibility = wrangler["compatibility_date"]
+    require(isinstance(name, str) and re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", name),
+            "wrangler.jsonc: nome de Worker inválido")
+    require(isinstance(compatibility, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", compatibility)
+            and date.fromisoformat(compatibility) <= date.today(),
+            "wrangler.jsonc: data de compatibilidade inválida")
+
+
+def scan(output):
+    require(output.is_dir() and not output.is_symlink(), f"Saída ausente: {output}")
+    files = {}
+    total = 0
+    for path in sorted(output.rglob("*")):
+        name = path.relative_to(output).as_posix()
+        require(not path.is_symlink() and not any(part.startswith(".") for part in Path(name).parts), f"Arquivo privado: {name}")
+        if path.is_dir():
+            continue
+        require(path.is_file(), f"Recurso especial em dist: {name}")
+        size = path.stat().st_size
+        require(0 < size <= MAX_BYTES, f"Tamanho inválido: {name}: {size} bytes")
+        total += size
+        data = path.read_bytes()
+        if path.suffix not in (".bin", ".mp3", ".webp"):
+            reject_secrets(data, name)
+        files[name] = digest(data)
+        require(len(files) <= MAX_FILES, f"Dist excede {MAX_FILES:,} arquivos")
+    return files, total
+
+
+def render(template, site, path, title, description, image=None):
+    """Troca o bloco marcado do HTML pelos metadados da rota; repetir a troca não muda o resultado."""
+    url = site["origin"] + path
+    properties = {
+        "og:type": "website", "og:locale": "pt_BR", "og:site_name": site["name"],
+        "og:title": title, "og:description": description, "og:url": url,
+    }
+    if image:
+        properties |= {
+            "og:image": site["origin"] + image["url"], "og:image:width": str(image["width"]),
+            "og:image:height": str(image["height"]), "og:image:alt": image["alt"],
+        }
+    block = "\n    ".join([
+        "<!-- page -->",
+        f"<title>{escape(title)} · {escape(site['name'])}</title>",
+        f'<meta name="description" content="{escape(description)}">',
+        f'<link rel="canonical" href="{escape(url)}">',
+        *(f'<meta property="{name}" content="{escape(value)}">' for name, value in properties.items()),
+        "<!-- /page -->",
+    ])
+    html, count = HEAD.subn(lambda _: block, template)
+    require(count == 1, "index.html: bloco de metadados ausente ou repetido")
+    return html.encode()
+
+
+def generated(output):
+    """Arquivos derivados do leitor compilado e do catálogo: páginas, sitemap, robots.txt e fixos."""
+    site = read_json(SITE)
+    books = read_json(output / "catalog.json")["books"]
+    template = (output / "index.html").read_bytes().decode()
+    texts = site["pages"]
+    # A estante usa a primeira capa disponível como imagem de prévia.
+    shelf_cover = next((book["cover"] for book in books if "cover" in book), None)
+    pages = [("/", texts["library"], shelf_cover)]
+    for book in books:
+        story = {key: text.format(**book) for key, text in texts["story"].items()}
+        pages.append((f"/historia/{book['id']}/", story, book.get("cover")))
+    pages.append(("/privacidade/", texts["privacy"], None))
+    files = {
+        f"{path[1:]}index.html": render(template, site, path, image=image, **text)
+        for path, text, image in pages
+    }
+    locations = "".join(f"  <url><loc>{escape(site['origin'] + path)}</loc></url>\n" for path, _, _ in pages)
+    files["sitemap.xml"] = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}</urlset>\n'
+    ).encode()
+    files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {site['origin']}/sitemap.xml\n".encode()
+    for name, source in STATIC.items():
+        files[name] = (ROOT / source).read_bytes()
+    return files
+
+
+def assemble(output):
+    for name, data in generated(output).items():
+        write(output / name, data)
+
+
+def verify_output(output):
+    validate_config()
+    catalog, expected = export(strict=True)
+    files, total = scan(output)
+    require("index.html" in files, "Leitor não compilado")
+    expected.update({name: digest(data) for name, data in generated(output).items()})
+    bundles = {name: value for name, value in files.items() if BUNDLE.fullmatch(name)}
+    require({Path(name).suffix for name in bundles} == {".js", ".css"} and len(bundles) == 2, "Bundle Vite incompleto")
+    index_html = (output / "index.html").read_text()
+    require(set(re.findall(r'(?:src|href)="/(assets/[^"]+)"', index_html)) == bundles.keys(), "HTML e bundle divergentes")
+    expected.update(bundles)
+    unexpected = files.keys() - expected.keys()
+    require(not unexpected, f"Arquivos inesperados em dist: {', '.join(sorted(unexpected))}")
+    require(files == expected, "Dist incompleto ou desatualizado em relação ao conteúdo")
+    print(f"Static Assets: {len(files):,} arquivos; {total:,} bytes; {len(catalog['books'])} história(s)")
+    return files
+
+
+@contextmanager
+def lock_dist():
+    WORK.mkdir(exist_ok=True)
+    with (WORK / "dist.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def finish(work):
+    output = work / "output"
+    with lock_dist():
+        files = verify_output(output)
+        previous = work / "previous-dist"
+        if DIST.exists():
+            require(DIST.is_dir() and not DIST.is_symlink(), "dist/ precisa ser um diretório")
+            DIST.rename(previous)
+        try:
+            output.rename(DIST)
+            write(RECEIPT, json_bytes(files))
+        except OSError:
+            if DIST.exists():
+                DIST.rename(output)
+            if previous.exists():
+                previous.rename(DIST)
+            raise
+
+
+def verify(snapshot=None):
+    with lock_dist():
+        files = verify_output(DIST)
+        require(files == read_json(RECEIPT), "Dist alterado após o build; execute ./run build novamente")
+        if snapshot:
+            shutil.copytree(DIST, snapshot)
+            copied, _ = scan(snapshot)
+            require(copied == files, "Dist mudou durante a cópia; execute ./run build novamente")

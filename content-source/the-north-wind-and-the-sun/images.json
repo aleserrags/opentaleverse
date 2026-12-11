@@ -1,0 +1,8 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Um viajante de casaco vermelho caminha entre o Vento Norte, um rosto feito de nuvens, e o Sol, redondo e dourado."},
+  "the-challenge": {"prompt": "prompts/02-the-challenge.md", "original": "the-challenge.png", "width": 1440, "height": 1080, "alt": "O Vento Norte e o Sol se encaram acima da trilha enquanto um viajante de casaco vermelho passa."},
+  "a-cold-wind": {"prompt": "prompts/03-a-cold-wind.md", "original": "a-cold-wind.png", "width": 1440, "height": 1080, "alt": "O Vento Norte sopra sobre a trilha. A barra do casaco do viajante se levanta, e ele segura o casaco com uma das mãos."},
+  "a-stronger-wind": {"prompt": "prompts/04-a-stronger-wind.md", "original": "a-stronger-wind.png", "width": 1440, "height": 1080, "alt": "Folhas passam voando pelo viajante, que aperta o casaco contra o peito com as duas mãos."},
+  "warm-sunshine": {"prompt": "prompts/05-warm-sunshine.md", "original": "warm-sunshine.png", "width": 1440, "height": 1080, "alt": "Sob a luz dourada do Sol, o viajante abre o casaco vermelho. A árvore projeta uma sombra ao lado da trilha."},
+  "in-the-shade": {"prompt": "prompts/06-in-the-shade.md", "original": "in-the-shade.png", "width": 1440, "height": 1080, "alt": "O viajante sorri, sentado à sombra da árvore, com o casaco vermelho dobrado no colo."}
+}

@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "goldilocks-and-the-three-bears",
+  "title": "Goldilocks and the Three Bears",
+  "titlePt": "Cachinhos Dourados e os Três Ursos",
+  "level": "A1",
+  "description": "Os três ursos saem para passear, e uma menina entra na casa deles sem pedir. O que eles vão encontrar na volta?",
+  "sources": [
+    {
+      "title": "The Story of the Three Bears — English Fairy Tales (1918), Flora Annie Steel, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17034",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "three-bears",
+      "title": "Three Bears",
+      "titlePt": "Três ursos",
+      "image": "three-bears",
+      "sentences": [
+        {
+          "id": "live-in-the-woods", "en": "Three bears live in a house in the woods.", "pt": "Três ursos moram em uma casa no bosque.",
+          "words": [
+            {"id": "three-bears", "match": "Three bears", "meaning": "três ursos"},
+            {"id": "live", "match": "live", "meaning": "moram", "phonemes": "lˈɪv"},
+            {"id": "in-a-house", "match": "in a house", "meaning": "em uma casa"},
+            {"id": "in-the-woods", "match": "in the woods", "meaning": "no bosque"}
+          ]
+        },
+        {
+          "id": "three-sizes", "en": "There is a Big Bear, a Middle Bear, and a Little Bear.", "pt": "Há um Urso Grande, um Urso Médio e um Ursinho.",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "há; existe"},
+            {"id": "a-big-bear", "match": "a Big Bear", "meaning": "um Urso Grande"},
+            {"id": "a-middle-bear", "match": "a Middle Bear", "meaning": "um Urso Médio (o do meio, no tamanho)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-little-bear", "match": "a Little Bear", "meaning": "um Ursinho"}
+          ]
+        },
+        {
+          "id": "make-porridge", "en": "They make porridge for breakfast.", "pt": "Eles fazem mingau para o café da manhã.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os três ursos)"},
+            {"id": "make", "match": "make", "meaning": "fazem; preparam"},
+            {"id": "porridge", "match": "porridge", "meaning": "mingau"},
+            {"id": "for-breakfast", "match": "for breakfast", "meaning": "para o café da manhã"}
+          ]
+        },
+        {
+          "id": "too-hot-to-eat", "en": "“It's too hot!” says Big Bear.", "pt": "“Está quente demais!”, diz o Urso Grande.",
+          "words": [
+            {"id": "its", "match": "It's", "meaning": "está (falando do mingau)"},
+            {"id": "too-hot", "match": "too hot", "meaning": "quente demais"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "big-bear", "match": "Big Bear", "meaning": "o Urso Grande"}
+          ]
+        },
+        {
+          "id": "take-a-walk", "en": "“Let's take a walk,” says Middle Bear.", "pt": "“Vamos dar um passeio”, diz o Urso Médio.",
+          "words": [
+            {"id": "lets", "match": "Let's", "meaning": "vamos (convite)"},
+            {"id": "take-a-walk", "match": "take a walk", "meaning": "dar um passeio a pé"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "middle-bear", "match": "Middle Bear", "meaning": "o Urso Médio", "phonemes": "mˈɪdᵊl bˈɛɹ."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-the-door",
+      "title": "At the Door",
+      "titlePt": "Na porta",
+      "image": "at-the-door",
+      "sentences": [
+        {
+          "id": "walks-by", "en": "A girl named Goldilocks walks by.", "pt": "Uma menina chamada Cachinhos Dourados passa por ali.",
+          "words": [
+            {"id": "a-girl", "match": "A girl", "meaning": "uma menina"},
+            {"id": "named", "match": "named", "meaning": "chamada"},
+            {"id": "goldilocks", "match": "Goldilocks", "meaning": "Cachinhos Dourados (nome da menina)"},
+            {"id": "walks-by", "match": "walks by", "meaning": "passa por ali (andando)"}
+          ]
+        },
+        {
+          "id": "looks-in", "en": "She looks in the window.", "pt": "Ela espia pela janela.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "looks-in", "match": "looks in", "meaning": "olha para dentro; espia"},
+            {"id": "the-window", "match": "the window", "meaning": "a janela"}
+          ]
+        },
+        {
+          "id": "nobody-is-home", "en": "Nobody is home.", "pt": "Não tem ninguém em casa.",
+          "words": [
+            {"id": "nobody", "match": "Nobody", "meaning": "ninguém"},
+            {"id": "is-home", "match": "is home", "meaning": "está em casa"}
+          ]
+        },
+        {
+          "id": "does-not-knock", "en": "She does not knock.", "pt": "Ela não bate na porta.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "does-not-knock", "match": "does not knock", "meaning": "não bate (na porta)"}
+          ]
+        },
+        {
+          "id": "walks-in", "en": "She opens the door and walks in without asking.", "pt": "Ela abre a porta e entra sem pedir.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "opens", "match": "opens", "meaning": "abre"},
+            {"id": "the-door", "match": "the door", "meaning": "a porta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "walks-in", "match": "walks in", "meaning": "entra (andando)"},
+            {"id": "without-asking", "match": "without asking", "meaning": "sem pedir permissão"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-bowls",
+      "title": "Three Bowls",
+      "titlePt": "Três tigelas",
+      "image": "three-bowls",
+      "sentences": [
+        {
+          "id": "sees-bowls", "en": "On the table, she sees three bowls.", "pt": "Na mesa, ela vê três tigelas.",
+          "words": [
+            {"id": "on-the-table", "match": "On the table", "meaning": "na mesa; em cima da mesa"},
+            {"id": "she", "match": "she", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "three-bowls", "match": "three bowls", "meaning": "três tigelas"}
+          ]
+        },
+        {
+          "id": "tastes-porridge", "en": "She tastes the porridge.", "pt": "Ela prova o mingau.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "tastes", "match": "tastes", "meaning": "prova (comida)"},
+            {"id": "the-porridge", "match": "the porridge", "meaning": "o mingau"}
+          ]
+        },
+        {
+          "id": "big-bowl", "en": "The big bowl is too hot.", "pt": "A tigela grande está quente demais.",
+          "words": [
+            {"id": "the-big-bowl", "match": "The big bowl", "meaning": "a tigela grande"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "too-hot", "match": "too hot", "meaning": "quente demais"}
+          ]
+        },
+        {
+          "id": "middle-bowl", "en": "The middle bowl is too cold.", "pt": "A tigela do meio está fria demais.",
+          "words": [
+            {"id": "the-middle-bowl", "match": "The middle bowl", "meaning": "a tigela do meio (a de tamanho médio)"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "too-cold", "match": "too cold", "meaning": "fria demais"}
+          ]
+        },
+        {
+          "id": "little-bowl", "en": "The little bowl is just right.", "pt": "A tigelinha está no ponto certo.",
+          "words": [
+            {"id": "the-little-bowl", "match": "The little bowl", "meaning": "a tigelinha"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "just-right", "match": "just right", "meaning": "no ponto certo; do jeito ideal"}
+          ]
+        },
+        {
+          "id": "eats-it-all", "en": "She eats it all up!", "pt": "Ela come tudo!",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "eats-it-all-up", "match": "eats it all up", "meaning": "come tudo, até acabar"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-chairs",
+      "title": "Three Chairs",
+      "titlePt": "Três cadeiras",
+      "image": "three-chairs",
+      "sentences": [
+        {
+          "id": "sees-chairs", "en": "Next, she sees three chairs.", "pt": "Depois, ela vê três cadeiras.",
+          "words": [
+            {"id": "next", "match": "Next", "meaning": "depois; em seguida"},
+            {"id": "she", "match": "she", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "three-chairs", "match": "three chairs", "meaning": "três cadeiras"}
+          ]
+        },
+        {
+          "id": "sits-down", "en": "She sits down.", "pt": "Ela se senta.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "sits-down", "match": "sits down", "meaning": "se senta"}
+          ]
+        },
+        {
+          "id": "big-chair", "en": "The big chair is too hard.", "pt": "A cadeira grande é dura demais.",
+          "words": [
+            {"id": "the-big-chair", "match": "The big chair", "meaning": "a cadeira grande"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "too-hard", "match": "too hard", "meaning": "dura demais"}
+          ]
+        },
+        {
+          "id": "middle-chair", "en": "The middle chair is too soft.", "pt": "A cadeira do meio é macia demais.",
+          "words": [
+            {"id": "the-middle-chair", "match": "The middle chair", "meaning": "a cadeira do meio (a de tamanho médio)"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "too-soft", "match": "too soft", "meaning": "macia demais"}
+          ]
+        },
+        {
+          "id": "little-chair", "en": "The little chair is just right.", "pt": "A cadeirinha é do jeito certo.",
+          "words": [
+            {"id": "the-little-chair", "match": "The little chair", "meaning": "a cadeirinha"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "just-right", "match": "just right", "meaning": "no ponto certo; do jeito ideal"}
+          ]
+        },
+        {
+          "id": "chair-breaks", "en": "Then, crack! The little chair breaks.", "pt": "Aí, crec! A cadeirinha quebra.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "aí; então"},
+            {"id": "crack", "match": "crack", "meaning": "crec (barulho de madeira quebrando)"},
+            {"id": "the-little-chair", "match": "The little chair", "meaning": "a cadeirinha"},
+            {"id": "breaks", "match": "breaks", "meaning": "quebra"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-beds",
+      "title": "Three Beds",
+      "titlePt": "Três camas",
+      "image": "three-beds",
+      "sentences": [
+        {
+          "id": "is-sleepy", "en": "Now Goldilocks is sleepy.", "pt": "Agora Cachinhos Dourados está com sono.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "goldilocks", "match": "Goldilocks", "meaning": "Cachinhos Dourados"},
+            {"id": "is-sleepy", "match": "is sleepy", "meaning": "está com sono"}
+          ]
+        },
+        {
+          "id": "goes-upstairs", "en": "She goes upstairs and sees three beds.", "pt": "Ela sobe a escada e vê três camas.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "goes-upstairs", "match": "goes upstairs", "meaning": "sobe a escada; vai para o andar de cima"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "three-beds", "match": "three beds", "meaning": "três camas"}
+          ]
+        },
+        {
+          "id": "lies-down", "en": "She lies down.", "pt": "Ela se deita.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "lies-down", "match": "lies down", "meaning": "se deita"}
+          ]
+        },
+        {
+          "id": "big-bed", "en": "The big bed is too hard.", "pt": "A cama grande é dura demais.",
+          "words": [
+            {"id": "the-big-bed", "match": "The big bed", "meaning": "a cama grande"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "too-hard", "match": "too hard", "meaning": "dura demais"}
+          ]
+        },
+        {
+          "id": "middle-bed", "en": "The middle bed is too soft.", "pt": "A cama do meio é macia demais.",
+          "words": [
+            {"id": "the-middle-bed", "match": "The middle bed", "meaning": "a cama do meio (a de tamanho médio)"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "too-soft", "match": "too soft", "meaning": "macia demais"}
+          ]
+        },
+        {
+          "id": "little-bed", "en": "The little bed is just right.", "pt": "A caminha é do jeito certo.",
+          "words": [
+            {"id": "the-little-bed", "match": "The little bed", "meaning": "a caminha"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "just-right", "match": "just right", "meaning": "no ponto certo; do jeito ideal"}
+          ]
+        },
+        {
+          "id": "fast-asleep", "en": "Soon she is fast asleep.", "pt": "Logo ela está num sono profundo.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo; em pouco tempo"},
+            {"id": "she", "match": "she", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "is-fast-asleep", "match": "is fast asleep", "meaning": "está dormindo profundamente"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-again",
+      "title": "Home Again",
+      "titlePt": "De volta em casa",
+      "image": "home-again",
+      "sentences": [
+        {
+          "id": "bears-come-home", "en": "The three bears come home.", "pt": "Os três ursos voltam para casa.",
+          "words": [
+            {"id": "the-three-bears", "match": "The three bears", "meaning": "os três ursos"},
+            {"id": "come-home", "match": "come home", "meaning": "voltam para casa"}
+          ]
+        },
+        {
+          "id": "tasted-porridge", "en": "“Someone tasted my porridge!” says Big Bear.", "pt": "“Alguém provou o meu mingau!”, diz o Urso Grande.",
+          "words": [
+            {"id": "someone", "match": "Someone", "meaning": "alguém"},
+            {"id": "tasted", "match": "tasted", "meaning": "provou (comida)"},
+            {"id": "my-porridge", "match": "my porridge", "meaning": "o meu mingau"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "big-bear", "match": "Big Bear", "meaning": "o Urso Grande"}
+          ]
+        },
+        {
+          "id": "sat-in-chair", "en": "“Someone sat in my chair!” says Middle Bear.", "pt": "“Alguém sentou na minha cadeira!”, diz o Urso Médio.",
+          "words": [
+            {"id": "someone", "match": "Someone", "meaning": "alguém"},
+            {"id": "sat-in", "match": "sat in", "meaning": "sentou em"},
+            {"id": "my-chair", "match": "my chair", "meaning": "a minha cadeira"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "middle-bear", "match": "Middle Bear", "meaning": "o Urso Médio", "phonemes": "mˈɪdᵊl bˈɛɹ."}
+          ]
+        },
+        {
+          "id": "gone-and-broken", "en": "“My porridge is gone, and my chair is broken!” says Little Bear.", "pt": "“Meu mingau acabou, e minha cadeira está quebrada!”, diz o Ursinho.",
+          "words": [
+            {"id": "my-porridge", "match": "My porridge", "meaning": "o meu mingau"},
+            {"id": "is-gone", "match": "is gone", "meaning": "acabou; sumiu"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "my-chair", "match": "my chair", "meaning": "a minha cadeira"},
+            {"id": "is-broken", "match": "is broken", "meaning": "está quebrada"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "little-bear", "match": "Little Bear", "meaning": "o Ursinho"}
+          ]
+        },
+        {
+          "id": "someone-in-my-bed", "en": "Upstairs, he shouts, “Someone is in my bed!”", "pt": "No andar de cima, ele grita: “Tem alguém na minha cama!”",
+          "words": [
+            {"id": "upstairs", "match": "Upstairs", "meaning": "no andar de cima"},
+            {"id": "he", "match": "he", "meaning": "ele (o Ursinho)"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "someone", "match": "Someone", "meaning": "alguém"},
+            {"id": "is-in", "match": "is in", "meaning": "está em"},
+            {"id": "my-bed", "match": "my bed", "meaning": "a minha cama"}
+          ]
+        },
+        {
+          "id": "wakes-up", "en": "Goldilocks wakes up and sees the bears.", "pt": "Cachinhos Dourados acorda e vê os ursos.",
+          "words": [
+            {"id": "goldilocks", "match": "Goldilocks", "meaning": "Cachinhos Dourados"},
+            {"id": "wakes-up", "match": "wakes up", "meaning": "acorda"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-bears", "match": "the bears", "meaning": "os ursos"}
+          ]
+        },
+        {
+          "id": "runs-home", "en": "She jumps up and runs all the way home!", "pt": "Ela se levanta num pulo e corre até chegar em casa!",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cachinhos Dourados)"},
+            {"id": "jumps-up", "match": "jumps up", "meaning": "se levanta num pulo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "runs", "match": "runs", "meaning": "corre"},
+            {"id": "all-the-way-home", "match": "all the way home", "meaning": "o caminho todo até em casa"}
+          ]
+        }
+      ]
+    }
+  ]
+}

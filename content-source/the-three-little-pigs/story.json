@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.2",
+  "id": "the-three-little-pigs",
+  "title": "The Three Little Pigs",
+  "titlePt": "Os Três Porquinhos",
+  "level": "A1",
+  "description": "Três irmãos vão construir suas casas. Qual delas vai resistir ao sopro do lobo?",
+  "sources": [
+    {
+      "title": "The Story of the Three Little Pigs — English Fairy Tales (1890), Joseph Jacobs",
+      "url": "https://www.gutenberg.org/ebooks/7439",
+      "license": "Conto tradicional; edição histórica consultada. Texto e diálogos desta adaptação são próprios."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "new-homes",
+      "title": "New Homes",
+      "titlePt": "Casas novas",
+      "image": "new-homes",
+      "sentences": [
+        {
+          "id": "three-pigs", "en": "Three little pigs live near a big tree.", "pt": "Três porquinhos moram perto de uma árvore grande.",
+          "words": [
+            {"id": "little-pigs", "match": "Three little pigs", "meaning": "três porquinhos"},
+            {"id": "live", "match": "live", "meaning": "moram", "phonemes": "lˈɪv"},
+            {"id": "near", "match": "near", "meaning": "perto de"},
+            {"id": "big-tree", "match": "a big tree", "meaning": "uma árvore grande"}
+          ]
+        },
+        {
+          "id": "own-home", "en": "Each pig wants a home.", "pt": "Cada porquinho quer ter uma casa.",
+          "words": [
+            {"id": "each", "match": "Each", "meaning": "cada"},
+            {"id": "pig", "match": "pig", "meaning": "porquinho"},
+            {"id": "wants", "match": "wants", "meaning": "quer"},
+            {"id": "a-home", "match": "a home", "meaning": "uma casa; um lar"}
+          ]
+        },
+        {
+          "id": "can-build", "en": "“I can build a house,” says Pip.", "pt": "“Eu sei construir uma casa”, diz Pip.",
+          "speech": "“I [can](/kən/) build a house,” says Pip.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "can-verb", "match": "can", "meaning": "sei; consigo", "phonemes": "kən"},
+            {"id": "build-a-house", "match": "build a house", "meaning": "construir uma casa"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"}
+          ]
+        },
+        {
+          "id": "paint", "en": "Pop has a can of paint.", "pt": "Pop tem uma lata de tinta.",
+          "speech": "Pop has a [can](/kˈæn/) of paint.",
+          "words": [
+            {"id": "pop", "match": "Pop", "meaning": "nome de um dos porquinhos"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "a", "match": "a", "meaning": "uma, em «uma lata»", "phonemes": "ɐ"},
+            {"id": "can-noun", "match": "can", "meaning": "lata (a embalagem da tinta)", "phonemes": "kˈæn"},
+            {"id": "of", "match": "of", "meaning": "de, em «de tinta»"},
+            {"id": "paint", "match": "paint", "meaning": "tinta"}
+          ]
+        },
+        {
+          "id": "ready", "en": "Pep says, “Let's go!”", "pt": "Pep diz: “Vamos!”",
+          "words": [
+            {"id": "pep", "match": "Pep", "meaning": "nome de um dos porquinhos"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "lets-go", "match": "Let's go", "meaning": "vamos!"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "straw-house",
+      "title": "The Straw House",
+      "titlePt": "A casa de palha",
+      "image": "straw-house",
+      "sentences": [
+        {
+          "id": "straw", "en": "Pip makes a house with straw.", "pt": "Pip faz uma casa de palha.",
+          "words": [
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"},
+            {"id": "makes", "match": "makes", "meaning": "faz"},
+            {"id": "a-house", "match": "a house", "meaning": "uma casa"},
+            {"id": "with", "match": "with", "meaning": "com; aqui indica o material da casa"},
+            {"id": "straw", "match": "straw", "meaning": "palha"}
+          ]
+        },
+        {
+          "id": "small", "en": "It's small and yellow.", "pt": "Ela é pequena e amarela.",
+          "words": [
+            {"id": "its", "match": "It's", "meaning": "ela é (fala da casa)"},
+            {"id": "small", "match": "small", "meaning": "pequena"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "yellow", "match": "yellow", "meaning": "amarela"}
+          ]
+        },
+        {
+          "id": "knock", "en": "A wolf knocks on the door.", "pt": "Um lobo bate na porta.",
+          "words": [
+            {"id": "a", "match": "A", "meaning": "um, em «um lobo»", "phonemes": "ɐ"},
+            {"id": "wolf", "match": "wolf", "meaning": "lobo"},
+            {"id": "knocks", "match": "knocks on", "meaning": "bate (na porta)"},
+            {"id": "the-door", "match": "the door", "meaning": "a porta"}
+          ]
+        },
+        {
+          "id": "let-me-in", "en": "“Let me in, little pig!” says the wolf.", "pt": "“Me deixe entrar, porquinho!”, diz o lobo.",
+          "words": [
+            {"id": "let-me-in", "match": "Let me in", "meaning": "me deixe entrar"},
+            {"id": "little-pig", "match": "little pig", "meaning": "porquinho"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"}
+          ]
+        },
+        {
+          "id": "no", "en": "“No!” says Pip.", "pt": "“Não!”, diz Pip.",
+          "words": [
+            {"id": "no", "match": "No", "meaning": "não"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sticks-house",
+      "title": "The House of Sticks",
+      "titlePt": "A casa de gravetos",
+      "image": "sticks-house",
+      "sentences": [
+        {
+          "id": "blow-straw", "en": "The wolf blows, and the straw house falls down.", "pt": "O lobo sopra, e a casa de palha desaba.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "blows", "match": "blows", "meaning": "sopra"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "straw-house", "match": "the straw house", "meaning": "a casa de palha"},
+            {"id": "falls-down", "match": "falls down", "meaning": "cai; desaba"}
+          ]
+        },
+        {
+          "id": "run-to-pop", "en": "Pip runs to Pop's house.", "pt": "Pip corre até a casa de Pop.",
+          "words": [
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"},
+            {"id": "runs", "match": "runs", "meaning": "corre"},
+            {"id": "to", "match": "to", "meaning": "até; indica para onde Pip corre"},
+            {"id": "pop-house", "match": "Pop's house", "meaning": "casa de Pop"}
+          ]
+        },
+        {
+          "id": "sticks", "en": "Pop's house is made of sticks.", "pt": "A casa de Pop é feita de gravetos.",
+          "words": [
+            {"id": "pop-house", "match": "Pop's house", "meaning": "casa de Pop"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "made-of", "match": "made of", "meaning": "feita de"},
+            {"id": "sticks", "match": "sticks", "meaning": "gravetos; galhos finos"}
+          ]
+        },
+        {
+          "id": "green-door", "en": "It has a green door.", "pt": "Ela tem uma porta verde.",
+          "words": [
+            {"id": "it", "match": "It", "meaning": "ela (a casa de Pop)"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "a", "match": "a", "meaning": "uma, em «uma porta»", "phonemes": "ɐ"},
+            {"id": "green-door", "match": "green door", "meaning": "porta verde"}
+          ]
+        },
+        {
+          "id": "come-in", "en": "“Come in, Pip!” says Pop.", "pt": "“Entre, Pip!”, diz Pop.",
+          "words": [
+            {"id": "come-in", "match": "Come in", "meaning": "entre!"},
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "pop", "match": "Pop", "meaning": "nome de um dos porquinhos"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brick-house",
+      "title": "The Brick House",
+      "titlePt": "A casa de tijolos",
+      "image": "brick-house",
+      "sentences": [
+        {
+          "id": "again", "en": "The wolf blows again.", "pt": "O lobo sopra de novo.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "blows", "match": "blows", "meaning": "sopra"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "fall-sticks", "en": "The sticks fall down.", "pt": "Os gravetos caem.",
+          "words": [
+            {"id": "the-sticks", "match": "The sticks", "meaning": "os gravetos"},
+            {"id": "fall-down", "match": "fall down", "meaning": "caem"}
+          ]
+        },
+        {
+          "id": "run-to-pep", "en": "Pip and Pop run to Pep's house.", "pt": "Pip e Pop correm até a casa de Pep.",
+          "words": [
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "pop", "match": "Pop", "meaning": "nome de um dos porquinhos"},
+            {"id": "run", "match": "run", "meaning": "correm"},
+            {"id": "to", "match": "to", "meaning": "até; indica para onde Pip e Pop correm"},
+            {"id": "pep-house", "match": "Pep's house", "meaning": "casa de Pep"}
+          ]
+        },
+        {
+          "id": "bricks", "en": "Pep has a red brick house.", "pt": "Pep tem uma casa de tijolos vermelhos.",
+          "words": [
+            {"id": "pep", "match": "Pep", "meaning": "nome de um dos porquinhos"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "a", "match": "a", "meaning": "uma, em «uma casa»", "phonemes": "ɐ"},
+            {"id": "red", "match": "red", "meaning": "vermelho; aqui descreve a cor dos tijolos"},
+            {"id": "brick-house", "match": "brick house", "meaning": "casa de tijolos"}
+          ]
+        },
+        {
+          "id": "inside", "en": "“Quick! Get inside!” says Pep.", "pt": "“Rápido! Entrem!”, diz Pep.",
+          "words": [
+            {"id": "quick", "match": "Quick", "meaning": "rápido!"},
+            {"id": "get-inside", "match": "Get inside", "meaning": "entrem!"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "pep", "match": "Pep", "meaning": "nome de um dos porquinhos"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strong-house",
+      "title": "A Strong House",
+      "titlePt": "Uma casa forte",
+      "image": "strong-house",
+      "sentences": [
+        {
+          "id": "deep-breath", "en": "The wolf takes a big breath.", "pt": "O lobo respira fundo.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "big-breath", "match": "takes a big breath", "meaning": "respira fundo"}
+          ]
+        },
+        {
+          "id": "hard", "en": "He blows hard, but the brick house is strong.", "pt": "Ele sopra com força, mas a casa de tijolos é resistente.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o lobo)"},
+            {"id": "blows", "match": "blows", "meaning": "sopra"},
+            {"id": "hard", "match": "hard", "meaning": "com força"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-brick-house", "match": "the brick house", "meaning": "a casa de tijolos"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "strong", "match": "strong", "meaning": "resistente; forte"}
+          ]
+        },
+        {
+          "id": "doesnt-fall", "en": "It doesn't fall down.", "pt": "Ela não desaba.",
+          "words": [
+            {"id": "it", "match": "It", "meaning": "ela (a casa de tijolos)"},
+            {"id": "doesnt", "match": "doesn't", "meaning": "não; forma curta de «does not»"},
+            {"id": "fall-down", "match": "fall down", "meaning": "desabar; na frase, «não desaba»"}
+          ]
+        },
+        {
+          "id": "gone", "en": "The wolf sits down, then walks away.", "pt": "O lobo se senta e depois vai embora.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "sits-down", "match": "sits down", "meaning": "se senta"},
+            {"id": "then", "match": "then", "meaning": "depois"},
+            {"id": "walks-away", "match": "walks away", "meaning": "vai embora, andando"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "title": "A Home for All Three",
+      "titlePt": "Uma casa para os três",
+      "image": "together",
+      "sentences": [
+        {
+          "id": "safe", "en": "The three pigs are safe.", "pt": "Os três porquinhos estão a salvo.",
+          "words": [
+            {"id": "the-three-pigs", "match": "The three pigs", "meaning": "os três porquinhos"},
+            {"id": "are", "match": "are", "meaning": "estão"},
+            {"id": "safe", "match": "safe", "meaning": "a salvo; em segurança"}
+          ]
+        },
+        {
+          "id": "soup", "en": "They eat warm soup at Pep's house.", "pt": "Eles tomam sopa quentinha na casa de Pep.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os três porquinhos)"},
+            {"id": "eat", "match": "eat", "meaning": "comem; aqui, tomam (a sopa)"},
+            {"id": "warm-soup", "match": "warm soup", "meaning": "sopa quentinha"},
+            {"id": "at", "match": "at", "meaning": "em; aqui aparece como «na casa»"},
+            {"id": "pep-house", "match": "Pep's house", "meaning": "casa de Pep"}
+          ]
+        },
+        {
+          "id": "stay", "en": "“You can stay here,” says Pep.", "pt": "“Vocês podem ficar aqui”, diz Pep.",
+          "speech": "“You [can](/kən/) stay here,” says Pep.",
+          "words": [
+            {"id": "you", "match": "You", "meaning": "vocês (Pip e Pop)"},
+            {"id": "can-verb", "match": "can", "meaning": "podem; Pep dá permissão", "phonemes": "kən"},
+            {"id": "stay-here", "match": "stay here", "meaning": "ficar aqui"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "pep", "match": "Pep", "meaning": "nome de um dos porquinhos"}
+          ]
+        },
+        {
+          "id": "our-home", "en": "“Now it's our home!” say Pip and Pop.", "pt": "“Agora é a nossa casa!”, dizem Pip e Pop.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "its", "match": "it's", "meaning": "é; forma curta de «it is»"},
+            {"id": "our-home", "match": "our home", "meaning": "nossa casa; nosso lar"},
+            {"id": "say", "match": "say", "meaning": "dizem"},
+            {"id": "pip", "match": "Pip", "meaning": "nome de um dos porquinhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "pop", "match": "Pop", "meaning": "nome de um dos porquinhos"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Pip, Pop e Pep em um caminho que leva às casas de palha, gravetos e tijolos."},
+  "new-homes": {"prompt": "prompts/02-new-homes.md", "original": "new-homes.png", "width": 1440, "height": 1080, "alt": "Pip aponta para a clareira, Pop segura uma lata aberta com tinta verde e Pep acena junto a uma árvore grande."},
+  "straw-house": {"prompt": "prompts/03-straw-house.md", "original": "straw-house.png", "width": 1440, "height": 1080, "alt": "O lobo bate à porta da pequena casa amarela de palha. Pip olha pela janela."},
+  "sticks-house": {"prompt": "prompts/04-sticks-house.md", "original": "sticks-house.png", "width": 1440, "height": 1080, "alt": "Pip corre das sobras de palha até a casa de gravetos, onde Pop abriu a porta verde."},
+  "brick-house": {"prompt": "prompts/05-brick-house.md", "original": "brick-house.png", "width": 1440, "height": 1080, "alt": "Pip e Pop correm até a casa de tijolos vermelhos. Pep os chama à porta azul."},
+  "strong-house": {"prompt": "prompts/06-strong-house.md", "original": "strong-house.png", "width": 1440, "height": 1080, "alt": "O sopro do lobo mexe nas folhas. A casa de tijolos permanece firme, e os três porquinhos veem tudo pela janela."},
+  "together": {"prompt": "prompts/07-together.md", "original": "together.png", "width": 1440, "height": 1080, "alt": "Os três irmãos sorriem em volta de uma mesa com tigelas de sopa quente na casa de Pep."}
+}

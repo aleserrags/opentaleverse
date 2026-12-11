@@ -1,0 +1,230 @@
+<script setup lang="ts">
+import { computed, nextTick, ref, watch } from 'vue'
+import type { Sentence, Story, Word } from './content.generated'
+import Artwork from './Artwork.vue'
+import Icon from './Icon.vue'
+import ReadingHelp from './ReadingHelp.vue'
+import { useReaderAudio } from './reader-audio'
+import { readingParts } from './reading-parts'
+
+interface LookupTarget {
+  id: string
+  text: string
+  word?: Word
+  sentence?: Sentence
+  titlePt?: string
+}
+
+interface Lookup extends LookupTarget {
+  anchor: HTMLElement
+  fragment: number
+  keyboard: boolean
+}
+
+const props = defineProps<{ story: Story }>()
+const chapter = ref(0)
+const scene = computed(() => props.story.scenes[chapter.value])
+const scenePage = ref<HTMLElement>()
+const sceneHeading = ref<HTMLElement>()
+const lookup = ref<Lookup>()
+const focusWord = ref<string>()
+const audioHelpId = ref<string>()
+const { mode, playing, pending, position, spokenTime, message, play, pause, seek, reset } = useReaderAudio()
+
+const prose = computed(() => (scene.value?.sentences ?? []).map(sentence => ({ sentence, parts: readingParts(sentence) })))
+const wordKeys = computed(() => prose.value.flatMap(({ parts }) => parts.flatMap(part => part.lookup ? [part.lookup.id] : [])))
+const audioStatus = computed(() => pending.value ? 'Carregando áudio…' : message.value)
+const isLookupStatus = computed(() => Boolean(lookup.value && audioHelpId.value === lookup.value.id))
+const activeSentence = computed(() => {
+  const time = spokenTime.value
+  if (time === undefined) return undefined
+  return scene.value?.sentences.find(({ cue }) => cue && time * 1000 >= cue.startMs && time * 1000 < cue.endMs)?.id
+})
+
+watch(scene, () => {
+  reset()
+  lookup.value = undefined
+  audioHelpId.value = undefined
+  focusWord.value = wordKeys.value[0]
+}, { immediate: true })
+
+function openHelp(event: MouseEvent | KeyboardEvent, target: LookupTarget) {
+  if (!(event.currentTarget instanceof HTMLElement)) return
+  const keyboard = !(event instanceof MouseEvent) || event.detail === 0
+  if (!keyboard && window.getSelection()?.isCollapsed === false) return
+  if (lookup.value?.id === target.id) {
+    closeHelp(true)
+    return
+  }
+  const anchor = event.currentTarget
+  const fragment = event instanceof MouseEvent && !keyboard
+    ? Array.from(anchor.getClientRects()).findIndex(rect => event.clientY >= rect.top && event.clientY <= rect.bottom)
+    : 0
+  if (target.sentence) focusWord.value = target.id
+  lookup.value = { ...target, anchor, fragment: Math.max(0, fragment), keyboard }
+}
+
+function closeHelp(restoreFocus: boolean) {
+  const anchor = lookup.value?.anchor
+  lookup.value = undefined
+  if (restoreFocus) anchor?.focus({ preventScroll: true })
+}
+
+function navigateWords(event: KeyboardEvent, target: LookupTarget) {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault()
+    openHelp(event, target)
+    return
+  }
+  if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return
+  event.preventDefault()
+  const keys = wordKeys.value
+  const current = keys.indexOf(focusWord.value ?? '')
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? keys.length - 1 :
+    (current + (event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 1) + keys.length) % keys.length
+  focusWord.value = keys[next]
+  closeHelp(false)
+  document.getElementById(`word-${focusWord.value}`)?.focus()
+}
+
+async function move(index: number) {
+  if (!props.story.scenes[index] || index === chapter.value) return
+  chapter.value = index
+  await nextTick()
+  sceneHeading.value?.focus({ preventScroll: true })
+  scenePage.value?.scrollIntoView({ block: 'start' })
+}
+
+function toggleNarration() {
+  if (!scene.value?.narration) return
+  audioHelpId.value = undefined
+  if (playing.value && mode.value === 'narration') pause()
+  else void play(scene.value.narration.url, 'narration', position.value)
+}
+
+function pronounce() {
+  const current = lookup.value
+  if (!current?.word?.audio) return
+  audioHelpId.value = current.id
+  void play(current.word.audio, 'word')
+}
+
+function playSentence() {
+  const current = lookup.value
+  const cue = current?.sentence?.cue
+  if (!current || !cue || !scene.value?.narration) return
+  audioHelpId.value = current.id
+  void play(scene.value.narration.url, 'sentence', cue.startMs / 1000, cue.endMs / 1000)
+}
+
+function skip(event: Event) {
+  const narration = scene.value?.narration
+  if (narration && event.target instanceof HTMLInputElement) {
+    seek(event.target.valueAsNumber, narration.url, narration.durationMs / 1000)
+  }
+}
+
+function clock(seconds: number) {
+  return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`
+}
+</script>
+
+<template>
+  <article v-if="scene" class="reader">
+    <header class="story-heading">
+      <h1 lang="en-US">{{ story.title }}</h1>
+      <p class="story-subtitle">{{ story.titlePt }} <span class="level">Inglês · {{ story.level }}</span></p>
+    </header>
+    <section ref="scenePage" class="book-page" aria-labelledby="scene-title">
+      <figure class="scene-visual">
+        <Artwork :image="scene.image" />
+      </figure>
+      <div class="scene-text">
+        <div class="scene-intro">
+          <header class="scene-heading">
+            <p class="page-number">Página {{ chapter + 1 }} de {{ story.scenes.length }}</p>
+            <h2 id="scene-title" ref="sceneHeading" tabindex="-1">
+              <button
+                v-if="scene.titlePt"
+                class="scene-title-button"
+                type="button"
+                title="Ver tradução do título"
+                aria-haspopup="dialog"
+                :aria-expanded="lookup?.id === 'scene-title'"
+                :aria-controls="lookup?.id === 'scene-title' ? 'reading-help' : undefined"
+                @click="openHelp($event, { id: 'scene-title', text: scene.title, titlePt: scene.titlePt })"
+              ><span lang="en-US">{{ scene.title }}</span> <Icon name="translate" /></button>
+              <template v-else>{{ scene.title }}</template>
+            </h2>
+          </header>
+          <div v-if="scene.narration" class="narrator">
+            <button class="narrator-play" type="button" :disabled="pending" @click="toggleNarration"><span class="play-disc"><Icon :name="playing && mode === 'narration' ? 'pause' : 'play'" /></span>{{ playing && mode === 'narration' ? 'Pausar narração' : 'Ouvir página' }}</button>
+            <div class="narrator-timeline">
+              <input type="range" aria-label="Posição da narração" :aria-valuetext="`${clock(position)} de ${clock(scene.narration.durationMs / 1000)}`" min="0" :max="scene.narration.durationMs / 1000" step="0.01" :value="position" @input="skip">
+              <span aria-hidden="true">{{ clock(position) }} / {{ clock(scene.narration.durationMs / 1000) }}</span>
+            </div>
+          </div>
+          <p v-else class="reading-tip">Narração indisponível nesta cena.</p>
+        </div>
+        <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
+        <p id="word-help" :class="chapter === 0 ? 'reading-tip' : 'visually-hidden'">Toque numa palavra para ver a ajuda.<span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span></p>
+
+        <p class="english" lang="en-US">
+          <template v-for="({ sentence, parts }, index) in prose" :key="sentence.id">
+            <span class="reading-sentence" :class="{ 'is-spoken': activeSentence === sentence.id }" :data-sentence="sentence.id"><template v-for="(part, offset) in parts" :key="offset"><span
+              v-if="part.lookup"
+              :id="`word-${part.lookup.id}`"
+              class="word"
+              role="button"
+              :tabindex="focusWord === part.lookup.id ? 0 : -1"
+              aria-haspopup="dialog"
+              :aria-expanded="lookup?.id === part.lookup.id"
+              :aria-controls="lookup?.id === part.lookup.id ? 'reading-help' : undefined"
+              :aria-describedby="wordKeys[0] === part.lookup.id ? 'word-help' : undefined"
+              @focus="focusWord = part.lookup.id"
+              @keydown="navigateWords($event, { ...part.lookup, text: part.text, sentence })"
+              @click="openHelp($event, { ...part.lookup, text: part.text, sentence })"
+            >{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>{{ index + 1 < prose.length ? ' ' : '' }}
+          </template>
+        </p>
+        <ReadingHelp
+          v-if="lookup"
+          :key="lookup.id"
+          :anchor="lookup.anchor"
+          :fragment="lookup.fragment"
+          :keyboard="lookup.keyboard"
+          :text="lookup.text"
+          :meaning="lookup.word?.meaning ?? lookup.titlePt"
+          :pronunciation="Boolean(lookup.word?.audio)"
+          :sentence="lookup.sentence"
+          :sentence-audio="Boolean(lookup.sentence?.cue && scene.narration)"
+          :pending="pending"
+          :status="isLookupStatus ? audioStatus : ''"
+          @close="closeHelp"
+          @pronounce="pronounce"
+          @listen="playSentence"
+        />
+        <nav class="page-nav" aria-label="Páginas do livro">
+          <div class="page-turn">
+            <button type="button" class="button" aria-label="Página anterior" :disabled="chapter === 0" @click="move(chapter - 1)"><Icon name="left" /> Anterior</button>
+            <button v-if="chapter < story.scenes.length - 1" type="button" class="button button-primary" @click="move(chapter + 1)">Próxima página <Icon name="right" /></button>
+            <a v-else href="/" class="button button-primary">Voltar à estante <Icon name="book" /></a>
+          </div>
+          <ol class="scene-steps" aria-label="Escolher uma página">
+            <li v-for="(item, index) in story.scenes" :key="item.id">
+              <button type="button" :aria-label="`Página ${index + 1}: ${item.title}`" :aria-current="index === chapter ? 'step' : undefined" @click="move(index)">{{ index + 1 }}</button>
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+    <details class="credits">
+      <summary>Créditos da história</summary>
+      <p>Adaptação: {{ story.license }} · Versão {{ story.version }}</p>
+      <p v-for="source in story.sources" :key="source.url"><a :href="source.url" lang="en-US">{{ source.title }}</a> · {{ source.license }}</p>
+      <p v-if="scene.image">Ilustração da cena: {{ scene.image.credit }} · {{ scene.image.license }}</p>
+      <p v-if="story.cover">Ilustração da capa: {{ story.cover.credit }} · {{ story.cover.license }}</p>
+      <p v-if="scene.narration">Narração: Kokoro, {{ scene.narration.voice }} · inglês americano</p>
+    </details>
+  </article>
+</template>

@@ -1,0 +1,4 @@
+services:
+  web:
+    ports:
+      - "${OTV_LAN_IP:?Informe o IPv4 do notebook}:${OTV_PORT:-5173}:5173"

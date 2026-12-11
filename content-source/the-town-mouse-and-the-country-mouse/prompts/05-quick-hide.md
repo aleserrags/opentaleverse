@@ -1,0 +1,5 @@
+# 05 · Rápido! Escondam-se!
+
+```text
+Generate ONE original illustration, just the image, for scene 04 Quick! Hide!, The Town Mouse and the Country Mouse. Use cover.png for the exact characters and lots-of-food.png, the immediately preceding image, for the exact kitchen, layout, scale and lighting (attach both in a new chat). Landscape 4:3, target 1440 × 1080 pixels, destination quick-hide.png. Return to the same mouse-level kitchen: the red-brown door on the back left swings open and casts a swath of warm hall light on the kitchen floor. Only the edge of an ordinary adult shoe may show at the threshold for scale; no looming face. The short round brown Country Mouse in moss-green knitted vest and cream neckerchief and the slim gray Town Mouse in indigo waistcoat and ocher bow tie hurry together toward the round mouse hole on the right, under the muted blue cabinet. Keep bread, honey and cheese on the same low step in the background. Both mice are startled but unharmed; give each mouse one tail and a readable running pose. Gouache and colored pencil, child-friendly suspense, no lettering, border, or watermark.
+```

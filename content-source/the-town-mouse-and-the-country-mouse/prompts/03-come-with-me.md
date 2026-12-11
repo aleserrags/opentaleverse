@@ -1,0 +1,5 @@
+# 03 · Venha comigo
+
+```text
+Generate ONE original illustration, just the image, for scene 02 Come With Me, The Town Mouse and the Country Mouse. Use cover.png for the exact two mice, their clothing and the red-brick town; use in-the-country.png for the rural edge of the path and the light (these are the cover and the first landscape image; attach them in a new chat). Landscape 4:3, target 1440 × 1080 pixels, destination come-with-me.png. Mouse eye level. The tall slim gray Town Mouse in indigo waistcoat and ocher bow tie walks ahead and gestures toward a small group of red-brick houses at the end of the path. His short round brown friend in moss-green knitted vest and cream neckerchief follows beside him, curious and willing. Follow the same path from grassy wheat-country foreground into cobblestones in a single composition. Give each mouse two arms, two legs and one tail. Gouache and colored pencil on textured paper, clear silhouettes for readers 5–9. No lettering, border, logos or watermark.
+```

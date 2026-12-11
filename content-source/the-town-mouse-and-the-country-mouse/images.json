@@ -1,0 +1,8 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Um rato marrom de colete verde e um rato cinza de colete azul se encontram num caminho entre um campo de trigo e casas de tijolos."},
+  "in-the-country": {"prompt": "prompts/02-in-the-country.md", "original": "in-the-country.png", "width": 1440, "height": 1080, "alt": "À beira do campo, o rato de colete verde oferece trigo e raízes ao rato de colete azul."},
+  "come-with-me": {"prompt": "prompts/03-come-with-me.md", "original": "come-with-me.png", "width": 1440, "height": 1080, "alt": "O rato de colete azul aponta para a cidade de tijolos e segue pelo caminho com o amigo de colete verde."},
+  "lots-of-food": {"prompt": "prompts/04-lots-of-food.md", "original": "lots-of-food.png", "width": 1440, "height": 1080, "alt": "Numa cozinha grande, o rato de colete azul mostra pão, mel e queijo ao amigo de colete verde."},
+  "quick-hide": {"prompt": "prompts/05-quick-hide.md", "original": "quick-hide.png", "width": 1440, "height": 1080, "alt": "Os dois ratos correm para um buraco junto ao rodapé, enquanto a porta aberta deixa entrar luz na cozinha."},
+  "back-home": {"prompt": "prompts/06-back-home.md", "original": "back-home.png", "width": 1440, "height": 1080, "alt": "De volta ao campo, o rato de colete verde come trigo e raízes com calma perto da entrada da toca."}
+}

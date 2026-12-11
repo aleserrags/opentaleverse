@@ -1,0 +1,54 @@
+name: opentaleverse
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: docker/web.Dockerfile
+    user: "${OTV_UID:-1000}:${OTV_GID:-1000}"
+    working_dir: /project/apps/web
+    environment:
+      HOME: /cache
+      WRANGLER_SEND_METRICS: "false"
+    volumes:
+      - .:/project:z
+      - node_modules:/project/apps/web/node_modules
+      - node_cache:/cache
+    command: ["pnpm", "dev"]
+    init: true
+    ports:
+      - "127.0.0.1:${OTV_PORT:-5173}:5173"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5173/catalog.json').then(r => {if (!r.ok) process.exit(1)}).catch(() => process.exit(1))"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+
+  studio:
+    build:
+      context: .
+      dockerfile: docker/studio.Dockerfile
+    user: "${OTV_UID:-1000}:${OTV_GID:-1000}"
+    working_dir: /project/studio
+    environment:
+      HOME: /cache
+      UV_PROJECT_ENVIRONMENT: /venv
+      UV_CACHE_DIR: /cache/uv
+      UV_LINK_MODE: copy
+      HF_HOME: /models
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - .:/project:z
+      - python_env:/venv
+      - python_cache:/cache
+      - models:/models
+    profiles: [tools]
+
+volumes:
+  node_modules:
+  node_cache:
+  python_env:
+  python_cache:
+  models:

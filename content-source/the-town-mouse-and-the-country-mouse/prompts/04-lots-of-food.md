@@ -1,0 +1,5 @@
+# 04 · Muita comida
+
+```text
+Generate ONE original illustration, just the image, for scene 03 Lots of Food, The Town Mouse and the Country Mouse. Use cover.png, the first image in this chat, for the exact mice, costumes and gouache-and-colored-pencil style (attach it in a new chat). Landscape 4:3, target 1440 × 1080 pixels, destination lots-of-food.png. In a large human-sized town kitchen seen from mouse height, the taller slim gray Town Mouse in an indigo waistcoat and ocher bow tie offers a wedge of cheese to the short round brown Country Mouse in his moss-green knitted vest and cream neckerchief. Show their happy expressions. They stand on the floor beside a low wooden step by the table; clearly show crusty bread, a small shallow pot with a honey dipper, and the wedge, large in relation to the mice. The closed red-brown kitchen door is at the back left, and the small round mouse hole is on the right in the wooden baseboard under a muted blue cabinet. Warm lamplight and spacious composition. One tail per mouse, no people in this scene, no lettering, no border, no watermark.
+```

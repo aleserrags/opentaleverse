@@ -1,0 +1,416 @@
+import { expect, test } from '@playwright/test'
+import type { APIRequestContext } from '@playwright/test'
+import type { Catalog, Story } from '../src/content.generated'
+import { bookPath, pageTitle, site, storyTitle } from '../src/config'
+
+async function firstStory(request: APIRequestContext) {
+  const response = await request.get('/catalog.json')
+  expect(response.ok()).toBe(true)
+  const catalog: Catalog = await response.json()
+  const book = catalog.books[0]
+  if (!book) throw new Error('Estante sem livros')
+  const data = await request.get(book.story)
+  expect(data.ok()).toBe(true)
+  const story: Story = await data.json()
+  return { catalog, story, pagePath: bookPath(book.id) }
+}
+
+test('catálogo sob demanda, URLs diretas, cabeçalhos e 404', async ({ page, request }) => {
+  const { catalog, story, pagePath } = await firstStory(request)
+  const traffic: string[] = []
+  page.on('request', req => traffic.push(new URL(req.url()).pathname))
+  const response = await page.goto('/')
+  expect(response?.headers()['content-security-policy']).toContain("media-src 'self' blob:")
+  expect(response?.headers()['permissions-policy']).toContain('microphone=()')
+  expect(response?.headers()['x-content-type-options']).toBe('nosniff')
+  await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
+  expect(traffic.some(path => path.startsWith('/data/') || /\.(mp3|bin)$/.test(path))).toBe(false)
+  await expect(page.getByText('Ilustração em preparação')).toHaveCount(0)
+  await expect(page).toHaveTitle(pageTitle(site.pages.library.title))
+  await page.locator(`a[href="${pagePath}"]`).click()
+  await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
+  await expect(page).toHaveTitle(pageTitle(storyTitle(story)))
+  expect(traffic.filter(path => path.startsWith('/data/'))).toEqual([catalog.books[0]?.story])
+  expect(traffic.some(path => /\.(mp3|bin)$/.test(path))).toBe(false)
+  for (const book of catalog.books) expect((await request.get(bookPath(book.id))).status()).toBe(200)
+  expect((await request.get('/media/ausente.mp3')).status()).toBe(404)
+  expect((await request.get('/historia/ausente/')).status()).toBe(404)
+  expect((await request.get('/catalog.json')).headers()['cache-control']).toContain('no-cache')
+  expect((await request.get(catalog.books[0]!.story)).headers()['cache-control']).toContain('immutable')
+})
+
+test.describe('sem JavaScript, como chega a um robô', () => {
+  test.use({ javaScriptEnabled: false })
+
+  test('cada página tem título, descrição, URL canônica e prévia próprios', async ({ page, request }) => {
+    const { catalog } = await firstStory(request)
+    const pages = [
+      { path: '/', title: site.pages.library.title, cover: true },
+      ...catalog.books.map(book => ({ path: bookPath(book.id), title: storyTitle(book), cover: true })),
+      { path: site.privacy, title: site.pages.privacy.title, cover: false },
+    ]
+    const descriptions = new Set<string>()
+    for (const { path, title, cover } of pages) {
+      await page.goto(path)
+      await expect(page).toHaveTitle(pageTitle(title))
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', site.origin + path)
+      await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', title)
+      descriptions.add((await page.locator('meta[name="description"]').getAttribute('content'))!)
+      const image = page.locator('meta[property="og:image"]')
+      await expect(image).toHaveCount(cover ? 1 : 0)
+      if (cover) {
+        const url = new URL((await image.getAttribute('content'))!)
+        expect(url.origin).toBe(site.origin)
+        expect((await request.get(url.pathname)).status()).toBe(200)
+      }
+    }
+    expect(descriptions.size).toBe(pages.length)
+  })
+})
+
+test('sitemap, robots.txt e favicon acompanham o catálogo', async ({ page, request }) => {
+  const { catalog } = await firstStory(request)
+  const sitemap = await request.get('/sitemap.xml')
+  expect(sitemap.headers()['content-type']).toContain('xml')
+  const locations = Array.from((await sitemap.text()).matchAll(/<loc>(.*?)<\/loc>/g), match => match[1])
+  const paths = ['/', ...catalog.books.map(book => bookPath(book.id)), site.privacy]
+  expect(locations).toEqual(paths.map(path => site.origin + path))
+  const robots = await (await request.get('/robots.txt')).text()
+  expect(robots).toContain(`Sitemap: ${site.origin}/sitemap.xml`)
+  expect(robots).not.toContain('Disallow')
+  await page.goto('/')
+  const icon = await page.locator('link[rel="icon"]').getAttribute('href')
+  expect((await request.get(icon!)).headers()['content-type']).toContain('image/svg+xml')
+})
+
+test('página de privacidade abre por URL direta e pelo rodapé', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('contentinfo').getByRole('link', { name: 'Privacidade' }).click()
+  await expect(page).toHaveURL(/\/privacidade\/$/)
+  const traffic: string[] = []
+  page.on('request', req => traffic.push(new URL(req.url()).pathname))
+  const response = await page.reload()
+  expect(response?.status()).toBe(200)
+  await expect(page.getByRole('heading', { name: 'Privacidade', level: 1 })).toBeVisible()
+  await expect(page).toHaveTitle(/^Privacidade/)
+  expect(traffic).not.toContain('/catalog.json')
+})
+
+test('história lenta mostra o livro carregando e respeita movimento reduzido', async ({ page, request }) => {
+  const { catalog, story, pagePath } = await firstStory(request)
+  let finishRequest!: () => void
+  const pendingStory = new Promise<void>(resolve => { finishRequest = resolve })
+  await page.route(catalog.books[0]!.story, async route => {
+    await pendingStory
+    await route.continue()
+  })
+
+  const loading = page.getByRole('status').filter({ hasText: 'Abrindo história…' })
+  const animatedPage = loading.locator('.story-loading-page')
+  try {
+    await page.goto('/')
+    await page.locator(`a[href="${pagePath}"]`).click()
+    await expect(loading).toHaveCSS('opacity', '1')
+    await expect(animatedPage).toHaveCSS('animation-name', 'story-page-turn')
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await expect(animatedPage).toHaveCSS('animation-name', 'none')
+    await expect(loading).toHaveCSS('opacity', '1')
+  } finally {
+    finishRequest()
+  }
+
+  await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
+  await expect(loading).toHaveCount(0)
+})
+
+test('estante com 300 histórias carrega capas e cartões em etapas', async ({ page, request }) => {
+  const { catalog } = await firstStory(request)
+  const book = catalog.books[0]!
+  const cover = book.cover!
+  const image = await request.get(cover.url)
+  const body = await image.body()
+  const books = Array.from({ length: 300 }, (_, index) => ({
+    ...book,
+    id: `teste-${index + 1}`,
+    title: `Story ${index + 1}`,
+    cover: { ...cover, url: `/media/cover-test-${index + 1}.webp` },
+  }))
+  const loadedCovers: string[] = []
+  await page.route('**/catalog.json', route => route.fulfill({ json: { ...catalog, books } }))
+  await page.route('**/media/cover-test-*.webp', route => {
+    loadedCovers.push(route.request().url())
+    return route.fulfill({ body, contentType: 'image/webp' })
+  })
+  // On a phone the first batch spans many rows, so lazy covers must wait for scrolling.
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  const cards = page.locator('.book-card')
+  await expect(page.getByText('24 de 300 histórias', { exact: true })).toBeVisible()
+  await expect(cards).toHaveCount(24)
+  await expect(cards.first().getByRole('img')).toHaveAttribute('loading', 'lazy')
+  await expect.poll(() => loadedCovers.length).toBeGreaterThan(0)
+  expect(loadedCovers.length).toBeLessThan(24)
+  await page.getByRole('button', { name: 'Carregar mais livros' }).click()
+  await expect(cards).toHaveCount(48)
+  await expect(cards.nth(24)).toBeFocused()
+  await expect(cards.nth(24).getByRole('heading', { name: 'Story 25', exact: true })).toBeVisible()
+})
+
+test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL', async ({ page, request }) => {
+  const { catalog } = await firstStory(request)
+  const book = catalog.books[0]!
+  const books = Array.from({ length: 60 }, (_, index) => ({
+    ...book,
+    id: `teste-${index + 1}`,
+    title: index === 41 ? 'The Brave Little Hen' : `Story ${index + 1}`,
+    titlePt: index === 41 ? 'A Galinha Corajosa' : `História ${index + 1}`,
+    description: index === 41 ? 'Uma galinha esperta.' : 'Um conto de teste.',
+  }))
+  await page.route('**/catalog.json', route => route.fulfill({ json: { ...catalog, books } }))
+  await page.goto('/')
+  const search = page.getByRole('searchbox', { name: 'Buscar história' })
+  const cards = page.locator('.book-card')
+  await expect(cards).toHaveCount(24)
+
+  await search.fill('galinha CORAJOSA')
+  await expect(cards).toHaveCount(1)
+  await expect(page.getByText('1 resultado', { exact: true })).toBeVisible()
+  await expect(cards.first().getByRole('heading', { name: 'The Brave Little Hen', exact: true })).toBeVisible()
+  expect(new URL(page.url()).searchParams.get('q')).toBe('galinha CORAJOSA')
+
+  await search.fill('historia 5')
+  await expect(page.getByText('15 resultados', { exact: true })).toBeVisible()
+
+  await page.reload()
+  await expect(search).toHaveValue('historia 5')
+  await expect(cards).toHaveCount(15)
+
+  await search.fill('dragão')
+  await expect(cards).toHaveCount(0)
+  await expect(page.getByText('Nenhuma história encontrada para “dragão”.')).toBeVisible()
+  await page.getByRole('button', { name: 'Limpar busca' }).click()
+  await expect(search).toBeFocused()
+  await expect(cards).toHaveCount(24)
+  expect(new URL(page.url()).search).toBe('')
+})
+
+test('a primeira capa aparece sem rolar em celular e notebook', async ({ page }) => {
+  const cover = page.locator('.book-card').first().getByRole('img')
+  for (const [width, height, ratio] of [[320, 640, .3], [390, 844, 1], [1366, 768, .65]] as const) {
+    await page.setViewportSize({ width, height })
+    await page.goto('/')
+    await expect(page.getByRole('heading', { level: 1, name: 'Once upon a time…' })).toBeVisible()
+    await expect(cover).toBeInViewport({ ratio })
+    expect(await page.evaluate(() => window.scrollY)).toBe(0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+  }
+})
+
+test('tema acompanha o sistema e guarda a escolha entre biblioteca e leitor', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const theme = page.getByRole('combobox', { name: 'Tema' })
+  const root = page.locator('html')
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto('/')
+  await expect(theme).toHaveValue('system')
+  await expect(root).toHaveCSS('color-scheme', 'dark')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+
+  await theme.selectOption('light')
+  await expect(root).toHaveCSS('color-scheme', 'light')
+  await page.locator(`a[href="${pagePath}"]`).click()
+  await expect(theme).toHaveValue('light')
+  await expect(root).toHaveCSS('color-scheme', 'light')
+  const paper = page.locator('.book-page')
+  await expect(paper).toBeVisible()
+  const lightPaper = await paper.evaluate(element => getComputedStyle(element).backgroundColor)
+
+  await theme.selectOption('dark')
+  await expect(root).toHaveCSS('color-scheme', 'dark')
+  await expect(paper).not.toHaveCSS('background-color', lightPaper)
+  const sentence = story.scenes[0]!.sentences[0]!
+  await page.locator(`[data-sentence="${sentence.id}"] .word`).first().click()
+  const help = page.getByRole('dialog')
+  if (await help.getByRole('button', { name: 'Frase inteira' }).count()) {
+    await help.getByRole('button', { name: 'Frase inteira' }).click()
+  }
+  await expect(help.getByText(sentence.pt, { exact: true })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.reload()
+  await expect(theme).toHaveValue('dark')
+  await expect(root).toHaveCSS('color-scheme', 'dark')
+  await theme.selectOption('system')
+  await expect(root).toHaveCSS('color-scheme', 'light')
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await expect(root).toHaveCSS('color-scheme', 'dark')
+})
+
+test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const scene = story.scenes[0]!
+  const sentenceIndex = Math.max(0, scene.sentences.findIndex(sentence => sentence.words.length))
+  const sentence = scene.sentences[sentenceIndex]!
+  const word = sentence.words[0]
+  const wordUrl = typeof word?.audio === 'string' ? word.audio : word?.audio?.url
+  const audioRequests: string[] = []
+  await page.route(/\/media\/.*\.(mp3|bin)$/, async route => {
+    expect(route.request().headers()['range']).toBeUndefined()
+    audioRequests.push(new URL(route.request().url()).pathname)
+    const full = await route.fetch()
+    await route.fulfill({
+      status: 200,
+      body: await full.body(),
+      contentType: full.headers()['content-type'],
+      headers: { 'accept-ranges': 'none' },
+    })
+  })
+  await page.goto(pagePath)
+  const english = page.locator(`[data-sentence="${sentence.id}"]`)
+  await expect(english).toBeVisible()
+  expect(await english.textContent()).toBe(sentence.en)
+  await expect(page.getByRole('button', { name: 'Ouvir frase' })).toHaveCount(0)
+  const text = word ? Array.from(sentence.en).slice(word.start, word.end).join('') : undefined
+  const annotation = text ? english.getByRole('button', { name: text, exact: true }).first() : english.locator('.word').first()
+  const help = page.getByRole('dialog')
+  expect(await page.locator('.word[tabindex="0"]').count()).toBe(1)
+  await annotation.focus()
+  if (await page.locator('.word').count() > 1) {
+    await page.keyboard.press('ArrowRight')
+    await expect(annotation).not.toBeFocused()
+    await page.keyboard.press('ArrowLeft')
+    await expect(annotation).toBeFocused()
+  }
+  const initialScroll = await page.evaluate(() => window.scrollY)
+  await page.keyboard.press('Enter')
+  await expect(help).toBeFocused()
+  expect(audioRequests).toEqual([])
+  if (word) {
+    await expect(help.getByText(word.meaning, { exact: true })).toBeVisible()
+    await expect(help.getByText('Frase em inglês', { exact: true })).toHaveCount(0)
+    await help.getByRole('button', { name: 'Frase inteira' }).click()
+  }
+  await expect(help.getByText(sentence.en, { exact: true })).toHaveAttribute('lang', 'en-US')
+  await expect(help.getByText(sentence.en, { exact: true })).toBeVisible()
+  await expect(help.getByText(sentence.pt, { exact: true })).toBeVisible()
+  expect(await english.textContent()).toBe(sentence.en)
+  if (wordUrl) {
+    await help.getByRole('button', { name: 'Ouvir trecho' }).click()
+    await expect.poll(() => audioRequests).toEqual([wordUrl])
+  }
+  await page.keyboard.press('Escape')
+  await expect(help).toHaveCount(0)
+  await expect(annotation).toBeFocused()
+  expect(await page.evaluate(() => window.scrollY)).toBe(initialScroll)
+
+  await page.getByRole('button', { name: 'Ouvir página' }).click()
+  await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
+  await expect(page.locator('.is-spoken')).not.toHaveCount(0)
+  const target = scene.sentences.at(-1)!
+  await page.getByRole('slider').evaluate((control, time) => {
+    const slider = control as HTMLInputElement
+    slider.value = String(time)
+    slider.dispatchEvent(new Event('input', { bubbles: true }))
+  }, target.cue!.startMs / 1000 + 0.15)
+  await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', target.id)
+  await annotation.click()
+  await expect(help).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
+  if (word) await help.getByRole('button', { name: 'Frase inteira' }).click()
+  await help.getByRole('button', { name: 'Ouvir frase' }).click()
+  await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', sentence.id)
+  await expect(page.getByRole('button', { name: 'Ouvir página' })).toBeVisible()
+  const expectedAudio = wordUrl ? [wordUrl, scene.narration!.url] : [scene.narration!.url]
+  expect(audioRequests).toEqual(expectedAudio)
+  const nextScene = story.scenes[1]
+  if (nextScene) {
+    await page.getByRole('button', { name: 'Próxima página' }).click()
+    const heading = page.getByRole('heading', { name: nextScene.title, exact: true })
+    await expect(heading).toBeFocused()
+    await expect(heading.getByRole('button')).toHaveCount(nextScene.titlePt ? 1 : 0)
+    expect(audioRequests).toEqual(expectedAudio)
+  }
+})
+
+test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  await page.route('**/media/*', route => route.fulfill({ status: 404, body: 'Ausente' }))
+  await page.goto(pagePath)
+  await expect(page.getByText('Imagem indisponível')).toBeVisible()
+  await page.getByRole('button', { name: 'Ouvir página' }).click()
+  await expect(page.getByText('O áudio está indisponível. Tente novamente.')).toBeVisible()
+  await expect(page.getByText(story.scenes[0]!.sentences[0]!.en, { exact: true })).toBeVisible()
+})
+
+test('balão contextual sem reflow em celular, tablet e desktop', async ({ page }) => {
+  test.skip(process.env.OTV_FIXTURE !== 'yes', 'Usa texto da fixture editorial')
+  for (const width of [320, 768, 1280]) {
+    await page.setViewportSize({ width, height: 850 })
+    await page.goto(bookPath('yellow-door'))
+    const english = page.locator('[data-sentence="ability"]')
+    await expect(english).toBeVisible()
+    const illustration = await page.getByRole('img', { name: 'Círculo de teste' }).boundingBox()
+    const heading = page.getByRole('heading', { name: 'A Yellow Door', exact: true })
+    const headingBox = await heading.boundingBox()
+    expect(illustration!.y + illustration!.height).toBeLessThan(headingBox!.y)
+    const help = page.getByRole('dialog')
+    const title = heading.getByRole('button', { name: 'A Yellow Door', exact: true })
+    await expect(title).toHaveAttribute('aria-expanded', 'false')
+    await expect(page.getByText('Uma porta amarela', { exact: true })).toHaveCount(0)
+    await title.focus()
+    await page.keyboard.press('Enter')
+    await expect(help).toBeFocused()
+    await expect(help.getByText('Uma porta amarela', { exact: true })).toBeVisible()
+    await expect(help.getByRole('button', { name: 'Frase inteira' })).toHaveCount(0)
+    await page.keyboard.press('Escape')
+    await expect(help).toHaveCount(0)
+    await expect(title).toBeFocused()
+    const lineCount = await english.evaluate((element) => {
+      const range = document.createRange()
+      range.selectNodeContents(element)
+      return new Set(Array.from(range.getClientRects(), rect => Math.round(rect.top))).size
+    })
+    if (width === 320) expect(lineCount).toBeGreaterThan(1)
+    const before = await english.boundingBox()
+    await english.getByRole('button', { name: 'can', exact: true }).click()
+    await expect(help.getByText('consigo', { exact: true })).toBeVisible()
+    const after = await english.boundingBox()
+    expect(after?.height).toBe(before?.height)
+    expect(after?.width).toBe(before?.width)
+    await help.getByRole('button', { name: 'Frase inteira' }).click()
+    await expect(help.getByText('“Eu sei construir uma casa”, diz Jo.', { exact: false })).toBeVisible()
+    const bubble = (await help.boundingBox())!
+    expect(bubble.x).toBeGreaterThanOrEqual(0)
+    expect(bubble.x + bubble.width).toBeLessThanOrEqual(width)
+    await page.locator('[data-sentence="object"]').getByRole('button', { name: 'can', exact: true }).click()
+    await expect(help.getByText('lata', { exact: true })).toBeVisible()
+    await expect(help.getByText('Jo tem uma lata de tinta.', { exact: true })).toHaveCount(0)
+    await help.getByRole('button', { name: 'Fechar ajuda' }).click()
+
+    const phrase = english.getByRole('button', { name: 'build a house', exact: true })
+    await phrase.scrollIntoViewIfNeeded()
+    const lastWord = await phrase.evaluate(element => {
+      const text = element.firstChild!
+      const range = document.createRange()
+      range.setStart(text, text.textContent!.indexOf('house'))
+      range.setEnd(text, text.textContent!.length)
+      const rect = range.getBoundingClientRect()
+      return { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 }
+    })
+    await page.mouse.click(lastWord.x, lastWord.y)
+    await expect(help).toHaveAccessibleName('build a house')
+    await expect(help.getByText('construir uma casa', { exact: true })).toBeVisible()
+    await page.getByText('Página 1 de 2', { exact: true }).click()
+    await expect(help).toHaveCount(0)
+
+    await english.getByRole('button', { name: "It's", exact: true }).click()
+    await expect(help).toHaveAccessibleName("It's")
+    await expect(help.getByText("It's next to a very big yellow door.", { exact: false })).toBeVisible()
+    await expect(help.getByText('“Eu sei construir uma casa”, diz Jo.', { exact: false })).toBeVisible()
+    await expect(help.getByRole('button', { name: 'Ouvir trecho' })).toHaveCount(0)
+    await expect(english).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+  }
+})

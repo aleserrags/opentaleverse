@@ -1,0 +1,18 @@
+{
+  "name": "OpenTaleVerse",
+  "origin": "https://opentaleverse.com",
+  "pages": {
+    "library": {
+      "title": "Histórias em inglês para crianças, com tradução e áudio",
+      "description": "Contos ilustrados para crianças lerem e ouvirem em inglês, com tradução para o português e o sentido de cada palavra. Grátis e sem cadastro."
+    },
+    "story": {
+      "title": "{titlePt} em inglês, com tradução e áudio",
+      "description": "{description} Leia e ouça “{title}” em inglês (nível {level}), com tradução para o português."
+    },
+    "privacy": {
+      "title": "Privacidade",
+      "description": "Informações para pais, mães e responsáveis: sem cadastro, publicidade ou rastreamento. Saiba o que fica no aparelho e o que a hospedagem processa."
+    }
+  }
+}

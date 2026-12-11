@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-elves-and-the-shoemaker",
+  "title": "The Elves and the Shoemaker",
+  "titlePt": "Os Duendes e o Sapateiro",
+  "level": "A1",
+  "description": "Um sapateiro pobre só tem couro para um par de sapatos. De manhã, eles aparecem prontos! Quem está ajudando?",
+  "sources": [
+    {
+      "title": "The Elves and the Shoemaker — Grimms' Fairy Tales, Jacob e Wilhelm Grimm, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "last-leather",
+      "title": "The Last Leather",
+      "titlePt": "O último couro",
+      "image": "last-leather",
+      "sentences": [
+        {
+          "id": "lives-in-a-shop", "en": "A shoemaker lives in a little shop with his wife.", "pt": "Um sapateiro mora em uma lojinha com a esposa.",
+          "words": [
+            {"id": "a-shoemaker", "match": "A shoemaker", "meaning": "um sapateiro"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "in-a-little-shop", "match": "in a little shop", "meaning": "em uma lojinha"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"}
+          ]
+        },
+        {
+          "id": "very-poor", "en": "He works hard, but he is very poor.", "pt": "Ele trabalha muito, mas é muito pobre.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o sapateiro)"},
+            {"id": "works-hard", "match": "works hard", "meaning": "trabalha muito, com esforço"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "he-again", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "is-very-poor", "match": "is very poor", "meaning": "é muito pobre"}
+          ]
+        },
+        {
+          "id": "only-one-pair", "en": "One day, he has leather for only one pair of shoes.", "pt": "Um dia, ele só tem couro para um par de sapatos.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "he", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "leather", "match": "leather", "meaning": "couro"},
+            {"id": "for", "match": "for", "meaning": "para (fazer)"},
+            {"id": "only-one-pair", "match": "only one pair", "meaning": "só um par"},
+            {"id": "of-shoes", "match": "of shoes", "meaning": "de sapatos"}
+          ]
+        },
+        {
+          "id": "last-one", "en": "“This is my last piece of leather,” he says.", "pt": "“Este é o meu último pedaço de couro”, diz ele.",
+          "words": [
+            {"id": "this-is", "match": "This is", "meaning": "este é"},
+            {"id": "my-last-piece-of-leather", "match": "my last piece of leather", "meaning": "o meu último pedaço de couro"},
+            {"id": "he", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "cuts-the-leather", "en": "He cuts the leather and puts it on the table.", "pt": "Ele corta o couro e o coloca em cima da mesa.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o sapateiro)"},
+            {"id": "cuts", "match": "cuts", "meaning": "corta"},
+            {"id": "the-leather", "match": "the leather", "meaning": "o couro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "puts-it", "match": "puts it", "meaning": "coloca-o (o couro)"},
+            {"id": "on-the-table", "match": "on the table", "meaning": "em cima da mesa"}
+          ]
+        },
+        {
+          "id": "goes-to-bed", "en": "Then he goes to bed.", "pt": "Depois, ele vai dormir.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "he", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "goes-to-bed", "match": "goes to bed", "meaning": "vai para a cama; vai dormir"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-surprise",
+      "title": "A Surprise",
+      "titlePt": "Uma surpresa",
+      "image": "a-surprise",
+      "sentences": [
+        {
+          "id": "looks-at-the-table", "en": "In the morning, the shoemaker looks at the table.", "pt": "De manhã, o sapateiro olha para a mesa.",
+          "words": [
+            {"id": "in-the-morning", "match": "In the morning", "meaning": "de manhã"},
+            {"id": "the-shoemaker", "match": "the shoemaker", "meaning": "o sapateiro"},
+            {"id": "looks-at", "match": "looks at", "meaning": "olha para"},
+            {"id": "the-table", "match": "the table", "meaning": "a mesa"}
+          ]
+        },
+        {
+          "id": "what-a-surprise", "en": "What a surprise!", "pt": "Que surpresa!",
+          "words": [
+            {"id": "what-a-surprise", "match": "What a surprise", "meaning": "que surpresa!"}
+          ]
+        },
+        {
+          "id": "shoes-are-ready", "en": "The shoes are ready!", "pt": "Os sapatos estão prontos!",
+          "words": [
+            {"id": "the-shoes", "match": "The shoes", "meaning": "os sapatos"},
+            {"id": "are-ready", "match": "are ready", "meaning": "estão prontos"}
+          ]
+        },
+        {
+          "id": "every-stitch", "en": "Every stitch is perfect.", "pt": "Cada ponto da costura está perfeito.",
+          "words": [
+            {"id": "every-stitch", "match": "Every stitch", "meaning": "cada ponto (da costura)"},
+            {"id": "is-perfect", "match": "is perfect", "meaning": "está perfeito"}
+          ]
+        },
+        {
+          "id": "a-woman-comes", "en": "A woman comes into the shop.", "pt": "Uma mulher entra na loja.",
+          "words": [
+            {"id": "a-woman", "match": "A woman", "meaning": "uma mulher"},
+            {"id": "comes-into", "match": "comes into", "meaning": "entra em"},
+            {"id": "the-shop", "match": "the shop", "meaning": "a loja"}
+          ]
+        },
+        {
+          "id": "loves-the-shoes", "en": "She loves the shoes and pays a lot for them.", "pt": "Ela adora os sapatos e paga muito por eles.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a mulher)"},
+            {"id": "loves", "match": "loves", "meaning": "adora"},
+            {"id": "the-shoes", "match": "the shoes", "meaning": "os sapatos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "pays-a-lot", "match": "pays a lot", "meaning": "paga muito dinheiro"},
+            {"id": "for-them", "match": "for them", "meaning": "por eles (os sapatos)"}
+          ]
+        },
+        {
+          "id": "can-buy-leather", "en": "Now he can buy leather for two pairs.", "pt": "Agora ele pode comprar couro para dois pares.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "he", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "can-buy", "match": "can buy", "meaning": "pode comprar"},
+            {"id": "leather", "match": "leather", "meaning": "couro"},
+            {"id": "for-two-pairs", "match": "for two pairs", "meaning": "para dois pares (de sapatos)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more-shoes",
+      "title": "More Shoes",
+      "titlePt": "Mais sapatos",
+      "image": "more-shoes",
+      "sentences": [
+        {
+          "id": "that-night", "en": "That night, he cuts the leather and goes to bed.", "pt": "Naquela noite, ele corta o couro e vai dormir.",
+          "words": [
+            {"id": "that-night", "match": "That night", "meaning": "naquela noite"},
+            {"id": "he", "match": "he", "meaning": "ele (o sapateiro)"},
+            {"id": "cuts", "match": "cuts", "meaning": "corta"},
+            {"id": "the-leather", "match": "the leather", "meaning": "o couro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "goes-to-bed", "match": "goes to bed", "meaning": "vai para a cama; vai dormir"}
+          ]
+        },
+        {
+          "id": "two-pairs", "en": "In the morning, two pairs of shoes are ready.", "pt": "De manhã, dois pares de sapatos estão prontos.",
+          "words": [
+            {"id": "in-the-morning", "match": "In the morning", "meaning": "de manhã"},
+            {"id": "two-pairs-of-shoes", "match": "two pairs of shoes", "meaning": "dois pares de sapatos"},
+            {"id": "are-ready", "match": "are ready", "meaning": "estão prontos"}
+          ]
+        },
+        {
+          "id": "sells-them", "en": "He sells them and buys more leather.", "pt": "Ele os vende e compra mais couro.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o sapateiro)"},
+            {"id": "sells-them", "match": "sells them", "meaning": "vende-os (os sapatos)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "buys", "match": "buys", "meaning": "compra"},
+            {"id": "more-leather", "match": "more leather", "meaning": "mais couro"}
+          ]
+        },
+        {
+          "id": "four-pairs", "en": "The next morning, there are four pairs!", "pt": "Na manhã seguinte, há quatro pares!",
+          "words": [
+            {"id": "the-next-morning", "match": "The next morning", "meaning": "na manhã seguinte"},
+            {"id": "there-are", "match": "there are", "meaning": "há; existem"},
+            {"id": "four-pairs", "match": "four pairs", "meaning": "quatro pares (de sapatos)"}
+          ]
+        },
+        {
+          "id": "night-after-night", "en": "This happens night after night.", "pt": "Isso acontece noite após noite.",
+          "words": [
+            {"id": "this", "match": "This", "meaning": "isso"},
+            {"id": "happens", "match": "happens", "meaning": "acontece"},
+            {"id": "night-after-night", "match": "night after night", "meaning": "noite após noite; todas as noites"}
+          ]
+        },
+        {
+          "id": "not-poor-anymore", "en": "Soon the shoemaker and his wife are not poor anymore.", "pt": "Logo, o sapateiro e a esposa não são mais pobres.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo; em pouco tempo"},
+            {"id": "the-shoemaker", "match": "the shoemaker", "meaning": "o sapateiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"},
+            {"id": "are-not-poor-anymore", "match": "are not poor anymore", "meaning": "não são mais pobres"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-is-helping",
+      "title": "Who Is Helping?",
+      "titlePt": "Quem está ajudando?",
+      "image": "who-is-helping",
+      "sentences": [
+        {
+          "id": "almost-christmas", "en": "It is almost Christmas.", "pt": "É quase Natal.",
+          "words": [
+            {"id": "it-is-almost", "match": "It is almost", "meaning": "é quase; está quase chegando"},
+            {"id": "christmas", "match": "Christmas", "meaning": "Natal"}
+          ]
+        },
+        {
+          "id": "who-is-helping-us", "en": "“Who is helping us?” asks his wife.", "pt": "“Quem está nos ajudando?”, pergunta a esposa.",
+          "words": [
+            {"id": "who", "match": "Who", "meaning": "quem"},
+            {"id": "is-helping", "match": "is helping", "meaning": "está ajudando"},
+            {"id": "us", "match": "us", "meaning": "a nós; nos"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"}
+          ]
+        },
+        {
+          "id": "stay-up-and-see", "en": "“Let's stay up and see,” says the shoemaker.", "pt": "“Vamos ficar acordados e ver”, diz o sapateiro.",
+          "words": [
+            {"id": "lets", "match": "Let's", "meaning": "vamos (convite)"},
+            {"id": "stay-up", "match": "stay up", "meaning": "ficar acordado, sem ir dormir"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "see", "match": "see", "meaning": "ver (o que acontece)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-shoemaker", "match": "the shoemaker", "meaning": "o sapateiro"}
+          ]
+        },
+        {
+          "id": "behind-a-curtain", "en": "They hide behind a curtain.", "pt": "Eles se escondem atrás de uma cortina.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (o sapateiro e a esposa)"},
+            {"id": "hide", "match": "hide", "meaning": "se escondem"},
+            {"id": "behind", "match": "behind", "meaning": "atrás de"},
+            {"id": "a-curtain", "match": "a curtain", "meaning": "uma cortina"}
+          ]
+        },
+        {
+          "id": "elves-come-in", "en": "At midnight, two little elves come in.", "pt": "À meia-noite, dois duendezinhos entram.",
+          "words": [
+            {"id": "at-midnight", "match": "At midnight", "meaning": "à meia-noite"},
+            {"id": "two-little-elves", "match": "two little elves", "meaning": "dois duendezinhos"},
+            {"id": "come-in", "match": "come in", "meaning": "entram"}
+          ]
+        },
+        {
+          "id": "tap-tap-tap", "en": "Tap, tap, tap! They make shoes very fast.", "pt": "Toc, toc, toc! Eles fazem sapatos muito depressa.",
+          "words": [
+            {"id": "tap-tap-tap", "match": "Tap, tap, tap", "meaning": "toc, toc, toc (batidinhas de martelo)"},
+            {"id": "they", "match": "They", "meaning": "eles (os duendes)"},
+            {"id": "make-shoes", "match": "make shoes", "meaning": "fazem sapatos"},
+            {"id": "very-fast", "match": "very fast", "meaning": "muito depressa"}
+          ]
+        },
+        {
+          "id": "old-and-thin", "en": "Their clothes are old and thin, and they have no shoes.", "pt": "As roupas deles são velhas e finas, e eles não têm sapatos.",
+          "words": [
+            {"id": "their-clothes", "match": "Their clothes", "meaning": "as roupas deles (dos duendes)"},
+            {"id": "are-old-and-thin", "match": "are old and thin", "meaning": "são velhas e finas (não protegem do frio)"},
+            {"id": "and", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "they", "match": "they", "phonemes": "ðˈA.", "meaning": "eles (os duendes)"},
+            {"id": "have-no-shoes", "match": "have no shoes", "meaning": "não têm sapatos"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-present",
+      "title": "A Present",
+      "titlePt": "Um presente",
+      "image": "a-present",
+      "sentences": [
+        {
+          "id": "elves-are-cold", "en": "“Those little elves are cold,” says his wife.", "pt": "“Esses duendezinhos estão com frio”, diz a esposa.",
+          "words": [
+            {"id": "those-little-elves", "match": "Those little elves", "meaning": "esses duendezinhos"},
+            {"id": "are-cold", "match": "are cold", "meaning": "estão com frio"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"}
+          ]
+        },
+        {
+          "id": "lets-help-them", "en": "“They help us, so let's help them!”", "pt": "“Eles nos ajudam, então vamos ajudá-los!”",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os duendes)"},
+            {"id": "help-us", "match": "help us", "meaning": "nos ajudam"},
+            {"id": "so", "match": "so", "meaning": "então; por isso"},
+            {"id": "lets-help-them", "match": "let's help them", "meaning": "vamos ajudá-los"}
+          ]
+        },
+        {
+          "id": "she-makes-clothes", "en": "She makes two shirts, two coats, and two pairs of pants.", "pt": "Ela faz duas camisas, dois casacos e duas calças.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a esposa)"},
+            {"id": "makes", "match": "makes", "meaning": "faz (costurando)"},
+            {"id": "two-shirts", "match": "two shirts", "meaning": "duas camisas"},
+            {"id": "two-coats", "match": "two coats", "meaning": "dois casacos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "two-pairs-of-pants", "match": "two pairs of pants", "meaning": "duas calças"}
+          ]
+        },
+        {
+          "id": "he-makes-shoes", "en": "He makes two pairs of tiny shoes.", "pt": "Ele faz dois pares de sapatinhos.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o sapateiro)"},
+            {"id": "makes", "match": "makes", "meaning": "faz"},
+            {"id": "two-pairs-of-tiny-shoes", "match": "two pairs of tiny shoes", "meaning": "dois pares de sapatos bem pequenos"}
+          ]
+        },
+        {
+          "id": "leave-the-presents", "en": "That night, they leave the presents on the table instead of leather.", "pt": "Naquela noite, eles deixam os presentes na mesa, em vez do couro.",
+          "words": [
+            {"id": "that-night", "match": "That night", "meaning": "naquela noite"},
+            {"id": "they", "match": "they", "phonemes": "ðˈA.", "meaning": "eles (o sapateiro e a esposa)"},
+            {"id": "leave", "match": "leave", "meaning": "deixam"},
+            {"id": "the-presents", "match": "the presents", "meaning": "os presentes"},
+            {"id": "on-the-table", "match": "on the table", "meaning": "em cima da mesa"},
+            {"id": "instead-of", "match": "instead of", "meaning": "em vez de"},
+            {"id": "leather", "match": "leather", "meaning": "couro"}
+          ]
+        },
+        {
+          "id": "hide-again", "en": "Then they hide again.", "pt": "Depois, eles se escondem de novo.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "they", "match": "they", "phonemes": "ðˈA.", "meaning": "eles (o sapateiro e a esposa)"},
+            {"id": "hide", "match": "hide", "meaning": "se escondem"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "happy-elves",
+      "title": "The Happy Elves",
+      "titlePt": "Os duendes felizes",
+      "image": "happy-elves",
+      "sentences": [
+        {
+          "id": "find-the-presents", "en": "At midnight, the elves find the presents.", "pt": "À meia-noite, os duendes encontram os presentes.",
+          "words": [
+            {"id": "at-midnight", "match": "At midnight", "meaning": "à meia-noite"},
+            {"id": "the-elves", "match": "the elves", "meaning": "os duendes"},
+            {"id": "find", "match": "find", "meaning": "encontram"},
+            {"id": "the-presents", "match": "the presents", "meaning": "os presentes"}
+          ]
+        },
+        {
+          "id": "put-on-clothes", "en": "They laugh and put on their new clothes.", "pt": "Eles riem e vestem as roupas novas.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os duendes)"},
+            {"id": "laugh", "match": "laugh", "meaning": "riem"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "put-on", "match": "put on", "meaning": "vestem"},
+            {"id": "their-new-clothes", "match": "their new clothes", "meaning": "as roupas novas deles"}
+          ]
+        },
+        {
+          "id": "dance-around", "en": "They dance around the room.", "pt": "Eles dançam pela sala.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os duendes)"},
+            {"id": "dance", "match": "dance", "meaning": "dançam"},
+            {"id": "around-the-room", "match": "around the room", "meaning": "por toda a sala"}
+          ]
+        },
+        {
+          "id": "dance-out", "en": "Then they dance out the door.", "pt": "Depois, saem dançando pela porta.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "they", "match": "they", "phonemes": "ðˈA.", "meaning": "eles (os duendes)"},
+            {"id": "dance-out", "match": "dance out", "meaning": "saem dançando"},
+            {"id": "the-door", "match": "the door", "meaning": "(pela) porta"}
+          ]
+        },
+        {
+          "id": "goodbye-friends", "en": "“Goodbye, little friends!” says his wife.", "pt": "“Adeus, amiguinhos!”, diz a esposa.",
+          "words": [
+            {"id": "goodbye", "match": "Goodbye", "meaning": "adeus; tchau"},
+            {"id": "little-friends", "match": "little friends", "meaning": "amiguinhos"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele (do sapateiro)"}
+          ]
+        },
+        {
+          "id": "never-come-back", "en": "The elves never come back.", "pt": "Os duendes nunca mais voltam.",
+          "words": [
+            {"id": "the-elves", "match": "The elves", "meaning": "os duendes"},
+            {"id": "never", "match": "never", "meaning": "nunca (mais)"},
+            {"id": "come-back", "match": "come back", "meaning": "voltam"}
+          ]
+        },
+        {
+          "id": "live-happily", "en": "But the shoemaker and his wife live happily for the rest of their lives.", "pt": "Mas o sapateiro e a esposa vivem felizes pelo resto da vida.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "the-shoemaker", "match": "the shoemaker", "meaning": "o sapateiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"},
+            {"id": "live-happily", "match": "live happily", "meaning": "vivem felizes"},
+            {"id": "for-the-rest-of-their-lives", "match": "for the rest of their lives", "meaning": "pelo resto da vida deles"}
+          ]
+        }
+      ]
+    }
+  ]
+}

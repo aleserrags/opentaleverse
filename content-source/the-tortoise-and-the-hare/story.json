@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-tortoise-and-the-hare",
+  "title": "The Tortoise and the Hare",
+  "titlePt": "A Lebre e a Tartaruga",
+  "level": "A1",
+  "description": "A lebre corre depressa. A tartaruga dá um passo de cada vez. Quem vai chegar primeiro à bandeira vermelha?",
+  "sources": [
+    {
+      "title": "The Hare & the Tortoise — The Æsop for Children (1919), Biblioteca do Congresso dos EUA",
+      "url": "https://read.gov/aesop/025.html",
+      "license": "Fábula tradicional atribuída a Esopo, em domínio público. Edição histórica consultada como referência de enredo; texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-challenge",
+      "title": "The Challenge",
+      "titlePt": "O desafio",
+      "image": "the-challenge",
+      "sentences": [
+        {
+          "id": "on-the-path", "en": "The hare and the tortoise stand on a path.", "pt": "A lebre e a tartaruga estão numa trilha.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"},
+            {"id": "stand", "match": "stand", "meaning": "estão de pé"},
+            {"id": "on-a-path", "match": "on a path", "meaning": "numa trilha"}
+          ]
+        },
+        {
+          "id": "can-run", "en": "“I can run fast,” says the hare.", "pt": "“Eu consigo correr depressa”, diz a lebre.",
+          "speech": "“I [can](/kən/) run fast,” says the hare.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "can", "match": "can", "meaning": "consigo", "phonemes": "kən"},
+            {"id": "run", "match": "run", "meaning": "correr"},
+            {"id": "fast", "match": "fast", "meaning": "depressa; rápido"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        },
+        {
+          "id": "i-am-slow", "en": "“I am slow,” says the tortoise.", "pt": "“Eu sou lenta”, diz a tartaruga.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "am", "match": "am", "meaning": "sou"},
+            {"id": "slow", "match": "slow", "meaning": "lenta; que anda devagar"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"}
+          ]
+        },
+        {
+          "id": "race-to-the-flag", "en": "“Let's race to the red flag,” says the hare.", "pt": "“Vamos apostar uma corrida até a bandeira vermelha”, diz a lebre.",
+          "words": [
+            {"id": "lets", "match": "Let's", "meaning": "vamos (convite para fazer algo juntas)"},
+            {"id": "race", "match": "race", "meaning": "apostar uma corrida"},
+            {"id": "to", "match": "to", "meaning": "até (indica onde a corrida termina)"},
+            {"id": "the-red-flag", "match": "the red flag", "meaning": "a bandeira vermelha"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        },
+        {
+          "id": "lets-go", "en": "“Let's go!” says the tortoise.", "pt": "“Vamos lá!”, diz a tartaruga.",
+          "words": [
+            {"id": "lets-go", "match": "Let's go", "meaning": "vamos lá!"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-start",
+      "title": "The Start",
+      "titlePt": "A largada",
+      "image": "the-start",
+      "sentences": [
+        {
+          "id": "blue-flag", "en": "The race starts at a blue flag.", "pt": "A corrida começa na bandeira azul.",
+          "words": [
+            {"id": "the-race", "match": "The race", "meaning": "a corrida"},
+            {"id": "starts", "match": "starts", "meaning": "começa"},
+            {"id": "at-a-blue-flag", "match": "at a blue flag", "meaning": "na altura de uma bandeira azul"}
+          ]
+        },
+        {
+          "id": "runs-fast", "en": "The hare runs fast.", "pt": "A lebre corre depressa.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "runs", "match": "runs", "meaning": "corre"},
+            {"id": "fast", "match": "fast", "meaning": "depressa; rápido"}
+          ]
+        },
+        {
+          "id": "small-steps", "en": "The tortoise takes small steps.", "pt": "A tartaruga dá passos curtos.",
+          "words": [
+            {"id": "the-tortoise", "match": "The tortoise", "meaning": "a tartaruga terrestre"},
+            {"id": "takes-small-steps", "match": "takes small steps", "meaning": "dá passos curtos"}
+          ]
+        },
+        {
+          "id": "far-ahead", "en": "Soon the hare is far ahead.", "pt": "Logo, a lebre está bem à frente.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo; em pouco tempo"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "far-ahead", "match": "far ahead", "meaning": "bem à frente"}
+          ]
+        },
+        {
+          "id": "sees-red-flag", "en": "“I can see the red flag!” says the hare.", "pt": "“Já consigo ver a bandeira vermelha!”, diz a lebre.",
+          "speech": "“I [can](/kən/) see the red flag!” says the hare.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "can", "match": "can", "meaning": "consigo", "phonemes": "kən"},
+            {"id": "see", "match": "see", "meaning": "ver"},
+            {"id": "the-red-flag", "match": "the red flag", "meaning": "a bandeira vermelha"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-nap",
+      "title": "The Nap",
+      "titlePt": "O cochilo",
+      "image": "the-nap",
+      "sentences": [
+        {
+          "id": "under-the-tree", "en": "The hare stops under a tree.", "pt": "A lebre para debaixo de uma árvore.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "stops", "match": "stops", "meaning": "para"},
+            {"id": "under-a-tree", "match": "under a tree", "meaning": "debaixo de uma árvore"}
+          ]
+        },
+        {
+          "id": "take-a-nap", "en": "“I'll take a nap,” says the hare.", "pt": "“Vou tirar um cochilo”, diz a lebre.",
+          "words": [
+            {"id": "ill", "match": "I'll", "meaning": "eu vou (forma curta de I will)"},
+            {"id": "take-a-nap", "match": "take a nap", "meaning": "tirar um cochilo"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        },
+        {
+          "id": "closes-her-eyes", "en": "The hare closes her eyes.", "pt": "A lebre fecha os olhos.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "closes-her-eyes", "match": "closes her eyes", "meaning": "fecha os próprios olhos"}
+          ]
+        },
+        {
+          "id": "past-the-tree", "en": "The tortoise walks past the tree.", "pt": "A tartaruga passa pela árvore.",
+          "words": [
+            {"id": "the-tortoise", "match": "The tortoise", "meaning": "a tartaruga terrestre"},
+            {"id": "walks-past", "match": "walks past", "meaning": "passa a pé por"},
+            {"id": "the-tree", "match": "the tree", "meaning": "a árvore (onde a lebre dorme)"}
+          ]
+        },
+        {
+          "id": "keeps-going", "en": "She keeps going.", "pt": "Ela continua andando.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a tartaruga)"},
+            {"id": "keeps-going", "match": "keeps going", "meaning": "continua andando; segue em frente"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-hare-wakes-up",
+      "title": "The Hare Wakes Up",
+      "titlePt": "A lebre acorda",
+      "image": "the-hare-wakes-up",
+      "sentences": [
+        {
+          "id": "opens-her-eyes", "en": "The hare opens her eyes.", "pt": "A lebre abre os olhos.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "opens-her-eyes", "match": "opens her eyes", "meaning": "abre os próprios olhos"}
+          ]
+        },
+        {
+          "id": "near-the-finish", "en": "She sees the tortoise near the finish line.", "pt": "Ela vê a tartaruga perto da linha de chegada.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a lebre)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"},
+            {"id": "near", "match": "near", "meaning": "perto de"},
+            {"id": "the-finish-line", "match": "the finish line", "meaning": "a linha de chegada"}
+          ]
+        },
+        {
+          "id": "oh-no", "en": "“Oh no!” says the hare.", "pt": "“Ah, não!”, diz a lebre.",
+          "words": [
+            {"id": "oh-no", "match": "Oh no", "meaning": "ah, não! (expressa surpresa ou preocupação)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        },
+        {
+          "id": "jumps-up", "en": "The hare jumps up and runs.", "pt": "A lebre levanta num pulo e sai correndo.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "jumps-up", "match": "jumps up", "meaning": "levanta num pulo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "runs", "match": "runs", "meaning": "corre; sai correndo"}
+          ]
+        },
+        {
+          "id": "almost-there", "en": "“I'm almost there,” says the tortoise.", "pt": "“Já estou quase chegando”, diz a tartaruga.",
+          "words": [
+            {"id": "im", "match": "I'm", "meaning": "eu estou (forma curta de I am)"},
+            {"id": "almost-there", "match": "almost there", "meaning": "quase lá; quase chegando"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tortoise-wins",
+      "title": "The Tortoise Wins",
+      "titlePt": "A tartaruga vence",
+      "image": "the-tortoise-wins",
+      "sentences": [
+        {
+          "id": "crosses-first", "en": "The tortoise crosses the finish line first.", "pt": "A tartaruga cruza a linha de chegada primeiro.",
+          "words": [
+            {"id": "the-tortoise", "match": "The tortoise", "meaning": "a tartaruga terrestre"},
+            {"id": "crosses", "match": "crosses", "meaning": "cruza; passa de um lado para o outro"},
+            {"id": "the-finish-line", "match": "the finish line", "meaning": "a linha de chegada"},
+            {"id": "first", "match": "first", "meaning": "primeiro; antes da lebre"}
+          ]
+        },
+        {
+          "id": "by-the-red-flag", "en": "The hare stops by the red flag.", "pt": "A lebre para junto à bandeira vermelha.",
+          "words": [
+            {"id": "the-hare", "match": "The hare", "meaning": "a lebre"},
+            {"id": "stops", "match": "stops", "meaning": "para"},
+            {"id": "by", "match": "by", "meaning": "junto a; ao lado de"},
+            {"id": "the-red-flag", "match": "the red flag", "meaning": "a bandeira vermelha"}
+          ]
+        },
+        {
+          "id": "you-win", "en": "“You win!” says the hare.", "pt": "“Você ganhou!”, diz a lebre.",
+          "words": [
+            {"id": "you", "match": "You", "meaning": "você (a tartaruga)"},
+            {"id": "win", "match": "win", "meaning": "ganhou (fala do resultado da corrida)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hare", "match": "the hare", "meaning": "a lebre"}
+          ]
+        },
+        {
+          "id": "one-step", "en": "“One step at a time,” says the tortoise.", "pt": "“Um passo de cada vez”, diz a tartaruga.",
+          "words": [
+            {"id": "one-step", "match": "One step", "meaning": "um passo"},
+            {"id": "at-a-time", "match": "at a time", "meaning": "de cada vez"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-tortoise", "match": "the tortoise", "meaning": "a tartaruga terrestre"}
+          ]
+        },
+        {
+          "id": "they-smile", "en": "They smile.", "pt": "As duas sorriem.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (a lebre e a tartaruga)"},
+            {"id": "smile", "match": "smile", "meaning": "sorriem"}
+          ]
+        }
+      ]
+    }
+  ]
+}

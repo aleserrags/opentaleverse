@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opentaleverse.example/schemas/content-v1.schema.json",
+  "title": "OpenTaleVerse v1",
+  "oneOf": [
+    {"$ref": "#/$defs/EditorialStory"},
+    {"$ref": "#/$defs/Story"},
+    {"$ref": "#/$defs/Catalog"}
+  ],
+  "$defs": {
+    "Text": {"type": "string", "pattern": "\\S", "maxLength": 2000},
+    "Id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 64},
+    "Version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "Level": {"enum": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+    "Source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["title", "url", "license"],
+      "properties": {
+        "title": {"$ref": "#/$defs/Text"},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "license": {"$ref": "#/$defs/Text"}
+      }
+    },
+    "EditorialWord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "match", "meaning"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "match": {"$ref": "#/$defs/Text"},
+        "meaning": {"$ref": "#/$defs/Text"},
+        "occurrence": {"type": "integer", "minimum": 1},
+        "phonemes": {"$ref": "#/$defs/Text"}
+      }
+    },
+    "EditorialSentence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "en", "pt", "words"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "en": {"$ref": "#/$defs/Text"},
+        "pt": {"$ref": "#/$defs/Text"},
+        "speech": {"$ref": "#/$defs/Text"},
+        "words": {"type": "array", "items": {"$ref": "#/$defs/EditorialWord"}}
+      }
+    },
+    "EditorialScene": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "image", "sentences"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "title": {"$ref": "#/$defs/Text"},
+        "titlePt": {"$ref": "#/$defs/Text"},
+        "image": {"$ref": "#/$defs/Id"},
+        "sentences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/EditorialSentence"}}
+      }
+    },
+    "EditorialStory": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "version", "id", "title", "titlePt", "level", "description", "sources", "license", "cover", "scenes"],
+      "properties": {
+        "schemaVersion": {"const": 1},
+        "version": {"$ref": "#/$defs/Version"},
+        "id": {"$ref": "#/$defs/Id"},
+        "title": {"$ref": "#/$defs/Text"},
+        "titlePt": {"$ref": "#/$defs/Text"},
+        "level": {"$ref": "#/$defs/Level"},
+        "description": {"$ref": "#/$defs/Text"},
+        "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Source"}},
+        "license": {"$ref": "#/$defs/Text"},
+        "cover": {"$ref": "#/$defs/Id"},
+        "scenes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/EditorialScene"}}
+      }
+    },
+    "Image": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "width", "height", "alt", "credit", "license"],
+      "properties": {
+        "url": {"type": "string", "pattern": "^/media/[a-f0-9]{32}\\.webp$"},
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1},
+        "alt": {"$ref": "#/$defs/Text"},
+        "credit": {"$ref": "#/$defs/Text"},
+        "license": {"$ref": "#/$defs/Text"}
+      }
+    },
+    "AudioUrl": {"type": "string", "pattern": "^/media/[a-f0-9]{32}\\.mp3$"},
+    "PackedAudio": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "startByte", "byteLength"],
+      "properties": {
+        "url": {"type": "string", "pattern": "^/media/[a-f0-9]{32}\\.bin$"},
+        "startByte": {"type": "integer", "minimum": 0},
+        "byteLength": {"type": "integer", "minimum": 1, "maximum": 98304}
+      }
+    },
+    "Word": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "start", "end", "meaning"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1},
+        "meaning": {"$ref": "#/$defs/Text"},
+        "audio": {"oneOf": [{"$ref": "#/$defs/AudioUrl"}, {"$ref": "#/$defs/PackedAudio"}]}
+      }
+    },
+    "Cue": {
+      "type": "object", "additionalProperties": false,
+      "required": ["startMs", "endMs"],
+      "properties": {
+        "startMs": {"type": "integer", "minimum": 0},
+        "endMs": {"type": "integer", "minimum": 1}
+      }
+    },
+    "Sentence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "en", "pt", "words"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "en": {"$ref": "#/$defs/Text"},
+        "pt": {"$ref": "#/$defs/Text"},
+        "words": {"type": "array", "items": {"$ref": "#/$defs/Word"}},
+        "cue": {"$ref": "#/$defs/Cue"}
+      }
+    },
+    "Narration": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "durationMs", "voice"],
+      "properties": {
+        "url": {"$ref": "#/$defs/AudioUrl"},
+        "durationMs": {"type": "integer", "minimum": 1},
+        "voice": {"$ref": "#/$defs/Text"}
+      }
+    },
+    "Scene": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "sentences"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "title": {"$ref": "#/$defs/Text"},
+        "titlePt": {"$ref": "#/$defs/Text"},
+        "image": {"$ref": "#/$defs/Image"},
+        "narration": {"$ref": "#/$defs/Narration"},
+        "sentences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Sentence"}}
+      }
+    },
+    "Story": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "version", "id", "title", "titlePt", "level", "description", "sources", "license", "scenes"],
+      "properties": {
+        "schemaVersion": {"const": 1},
+        "version": {"$ref": "#/$defs/Version"},
+        "id": {"$ref": "#/$defs/Id"},
+        "title": {"$ref": "#/$defs/Text"},
+        "titlePt": {"$ref": "#/$defs/Text"},
+        "level": {"$ref": "#/$defs/Level"},
+        "description": {"$ref": "#/$defs/Text"},
+        "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Source"}},
+        "license": {"$ref": "#/$defs/Text"},
+        "cover": {"$ref": "#/$defs/Image"},
+        "scenes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Scene"}}
+      }
+    },
+    "CatalogEntry": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "titlePt", "level", "description", "story"],
+      "properties": {
+        "id": {"$ref": "#/$defs/Id"},
+        "title": {"$ref": "#/$defs/Text"},
+        "titlePt": {"$ref": "#/$defs/Text"},
+        "level": {"$ref": "#/$defs/Level"},
+        "description": {"$ref": "#/$defs/Text"},
+        "story": {"type": "string", "pattern": "^/data/[a-z0-9-]+\\.[a-f0-9]{32}\\.json$"},
+        "cover": {"$ref": "#/$defs/Image"}
+      }
+    },
+    "Catalog": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "books"],
+      "properties": {
+        "schemaVersion": {"const": 1},
+        "books": {"type": "array", "items": {"$ref": "#/$defs/CatalogEntry"}}
+      }
+    }
+  }
+}

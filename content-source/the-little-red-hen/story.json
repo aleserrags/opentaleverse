@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-little-red-hen",
+  "title": "The Little Red Hen",
+  "titlePt": "A Galinha Ruiva",
+  "level": "A1",
+  "description": "A galinha ruiva quer fazer pão e pede ajuda aos vizinhos. Quem vai ajudar? E quem vai querer comer?",
+  "sources": [
+    {
+      "title": "The Little Red Hen: An Old English Folk Tale (1918), Florence White Williams",
+      "url": "https://www.gutenberg.org/ebooks/18735",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-seeds",
+      "title": "The Seeds",
+      "titlePt": "As sementes",
+      "image": "the-seeds",
+      "sentences": [
+        {
+          "id": "lives",
+          "en": "A little red hen lives on a farm.",
+          "pt": "Uma galinha ruiva mora em uma fazenda.",
+          "words": [
+            {
+              "id": "a-little-red-hen",
+              "match": "A little red hen",
+              "meaning": "uma galinha ruiva"
+            },
+            {
+              "id": "lives",
+              "match": "lives",
+              "meaning": "mora"
+            },
+            {
+              "id": "on-a-farm",
+              "match": "on a farm",
+              "meaning": "em uma fazenda"
+            }
+          ]
+        },
+        {
+          "id": "finds",
+          "en": "One day, she finds some wheat seeds.",
+          "pt": "Um dia, ela acha umas sementes de trigo.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia (certa vez)"
+            },
+            {
+              "id": "she",
+              "match": "she",
+              "meaning": "ela (a galinha)"
+            },
+            {
+              "id": "finds",
+              "match": "finds",
+              "meaning": "acha; encontra"
+            },
+            {
+              "id": "some",
+              "match": "some",
+              "meaning": "algumas; umas"
+            },
+            {
+              "id": "wheat-seeds",
+              "match": "wheat seeds",
+              "meaning": "sementes de trigo"
+            }
+          ]
+        },
+        {
+          "id": "who-plants",
+          "en": "“Who will help me plant them?” she asks.",
+          "pt": "“Quem vai me ajudar a plantar?”, pergunta ela.",
+          "words": [
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "will-help-me",
+              "match": "will help me",
+              "meaning": "vai me ajudar"
+            },
+            {
+              "id": "plant",
+              "match": "plant",
+              "meaning": "plantar"
+            },
+            {
+              "id": "them",
+              "match": "them",
+              "meaning": "as sementes"
+            },
+            {
+              "id": "she-asks",
+              "match": "she asks",
+              "meaning": "pergunta ela"
+            }
+          ]
+        },
+        {
+          "id": "not-i-pig",
+          "en": "“Not I,” says the pig.",
+          "pt": "“Eu não”, diz o porco.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-pig",
+              "match": "the pig",
+              "meaning": "o porco"
+            }
+          ]
+        },
+        {
+          "id": "not-i-cat",
+          "en": "“Not I,” says the cat.",
+          "pt": "“Eu não”, diz o gato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-cat",
+              "match": "the cat",
+              "meaning": "o gato"
+            }
+          ]
+        },
+        {
+          "id": "not-i-rat",
+          "en": "“Not I,” says the rat.",
+          "pt": "“Eu não”, diz o rato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-rat",
+              "match": "the rat",
+              "meaning": "o rato"
+            }
+          ]
+        },
+        {
+          "id": "then-i-will",
+          "en": "“Then I will do it,” says the hen.",
+          "pt": "“Então eu vou fazer”, diz a galinha.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "i-will-do-it",
+              "match": "I will do it",
+              "meaning": "eu vou fazer isso"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "she-does",
+          "en": "And she does.",
+          "pt": "E ela faz.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "she-does",
+              "match": "she does",
+              "meaning": "ela faz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tall-wheat",
+      "title": "The Tall Wheat",
+      "titlePt": "O trigo alto",
+      "image": "the-tall-wheat",
+      "sentences": [
+        {
+          "id": "sun-rain",
+          "en": "The sun shines. The rain falls.",
+          "pt": "O sol brilha. A chuva cai.",
+          "words": [
+            {
+              "id": "the-sun",
+              "match": "The sun",
+              "meaning": "o sol"
+            },
+            {
+              "id": "shines",
+              "match": "shines",
+              "meaning": "brilha"
+            },
+            {
+              "id": "the-rain",
+              "match": "The rain",
+              "meaning": "a chuva"
+            },
+            {
+              "id": "falls",
+              "match": "falls",
+              "meaning": "cai"
+            }
+          ]
+        },
+        {
+          "id": "grows",
+          "en": "The wheat grows tall and yellow.",
+          "pt": "O trigo cresce alto e amarelo.",
+          "words": [
+            {
+              "id": "the-wheat",
+              "match": "The wheat",
+              "meaning": "o trigo"
+            },
+            {
+              "id": "grows",
+              "match": "grows",
+              "meaning": "cresce"
+            },
+            {
+              "id": "tall",
+              "match": "tall",
+              "meaning": "alto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "yellow",
+              "match": "yellow",
+              "meaning": "amarelo"
+            }
+          ]
+        },
+        {
+          "id": "who-cuts",
+          "en": "“Who will help me cut the wheat?” asks the hen.",
+          "pt": "“Quem vai me ajudar a cortar o trigo?”, pergunta a galinha.",
+          "words": [
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "will-help-me",
+              "match": "will help me",
+              "meaning": "vai me ajudar"
+            },
+            {
+              "id": "cut",
+              "match": "cut",
+              "meaning": "cortar"
+            },
+            {
+              "id": "the-wheat",
+              "match": "the wheat",
+              "meaning": "o trigo"
+            },
+            {
+              "id": "asks",
+              "match": "asks",
+              "meaning": "pergunta"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "not-i-pig",
+          "en": "“Not I,” says the pig.",
+          "pt": "“Eu não”, diz o porco.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-pig",
+              "match": "the pig",
+              "meaning": "o porco"
+            }
+          ]
+        },
+        {
+          "id": "not-i-cat",
+          "en": "“Not I,” says the cat.",
+          "pt": "“Eu não”, diz o gato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-cat",
+              "match": "the cat",
+              "meaning": "o gato"
+            }
+          ]
+        },
+        {
+          "id": "not-i-rat",
+          "en": "“Not I,” says the rat.",
+          "pt": "“Eu não”, diz o rato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-rat",
+              "match": "the rat",
+              "meaning": "o rato"
+            }
+          ]
+        },
+        {
+          "id": "then-i-will",
+          "en": "“Then I will do it,” says the hen.",
+          "pt": "“Então eu vou fazer”, diz a galinha.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "i-will-do-it",
+              "match": "I will do it",
+              "meaning": "eu vou fazer isso"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "she-does",
+          "en": "And she does.",
+          "pt": "E ela faz.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "she-does",
+              "match": "she does",
+              "meaning": "ela faz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-the-mill",
+      "title": "To the Mill",
+      "titlePt": "A caminho do moinho",
+      "image": "to-the-mill",
+      "sentences": [
+        {
+          "id": "who-carries",
+          "en": "“Who will help me take the wheat to the mill?”",
+          "pt": "“Quem vai me ajudar a levar o trigo ao moinho?”",
+          "words": [
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "will-help-me",
+              "match": "will help me",
+              "meaning": "vai me ajudar"
+            },
+            {
+              "id": "take",
+              "match": "take",
+              "meaning": "levar"
+            },
+            {
+              "id": "the-wheat",
+              "match": "the wheat",
+              "meaning": "o trigo"
+            },
+            {
+              "id": "to-the-mill",
+              "match": "to the mill",
+              "meaning": "até o moinho"
+            }
+          ]
+        },
+        {
+          "id": "not-i-pig",
+          "en": "“Not I,” says the pig.",
+          "pt": "“Eu não”, diz o porco.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-pig",
+              "match": "the pig",
+              "meaning": "o porco"
+            }
+          ]
+        },
+        {
+          "id": "not-i-cat",
+          "en": "“Not I,” says the cat.",
+          "pt": "“Eu não”, diz o gato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-cat",
+              "match": "the cat",
+              "meaning": "o gato"
+            }
+          ]
+        },
+        {
+          "id": "not-i-rat",
+          "en": "“Not I,” says the rat.",
+          "pt": "“Eu não”, diz o rato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-rat",
+              "match": "the rat",
+              "meaning": "o rato"
+            }
+          ]
+        },
+        {
+          "id": "then-i-will",
+          "en": "“Then I will do it,” says the hen.",
+          "pt": "“Então eu vou fazer”, diz a galinha.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "i-will-do-it",
+              "match": "I will do it",
+              "meaning": "eu vou fazer isso"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "walks",
+          "en": "She walks to the mill with a big bag.",
+          "pt": "Ela caminha até o moinho com um saco grande.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela (a galinha)"
+            },
+            {
+              "id": "walks",
+              "match": "walks",
+              "meaning": "caminha; vai a pé"
+            },
+            {
+              "id": "to-the-mill",
+              "match": "to the mill",
+              "meaning": "até o moinho"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-big-bag",
+              "match": "a big bag",
+              "meaning": "um saco grande"
+            }
+          ]
+        },
+        {
+          "id": "flour",
+          "en": "At the mill, the wheat becomes flour.",
+          "pt": "No moinho, o trigo vira farinha.",
+          "words": [
+            {
+              "id": "at-the-mill",
+              "match": "At the mill",
+              "meaning": "no moinho"
+            },
+            {
+              "id": "the-wheat",
+              "match": "the wheat",
+              "meaning": "o trigo"
+            },
+            {
+              "id": "becomes",
+              "match": "becomes",
+              "meaning": "vira; se transforma em"
+            },
+            {
+              "id": "flour",
+              "match": "flour",
+              "meaning": "farinha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-bread",
+      "title": "Fresh Bread",
+      "titlePt": "Pão fresquinho",
+      "image": "fresh-bread",
+      "sentences": [
+        {
+          "id": "who-bakes",
+          "en": "“Who will help me make the bread?”",
+          "pt": "“Quem vai me ajudar a fazer o pão?”",
+          "words": [
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "will-help-me",
+              "match": "will help me",
+              "meaning": "vai me ajudar"
+            },
+            {
+              "id": "make",
+              "match": "make",
+              "meaning": "fazer; preparar"
+            },
+            {
+              "id": "the-bread",
+              "match": "the bread",
+              "meaning": "o pão"
+            }
+          ]
+        },
+        {
+          "id": "not-i-pig",
+          "en": "“Not I,” says the pig.",
+          "pt": "“Eu não”, diz o porco.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-pig",
+              "match": "the pig",
+              "meaning": "o porco"
+            }
+          ]
+        },
+        {
+          "id": "not-i-cat",
+          "en": "“Not I,” says the cat.",
+          "pt": "“Eu não”, diz o gato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-cat",
+              "match": "the cat",
+              "meaning": "o gato"
+            }
+          ]
+        },
+        {
+          "id": "not-i-rat",
+          "en": "“Not I,” says the rat.",
+          "pt": "“Eu não”, diz o rato.",
+          "words": [
+            {
+              "id": "not-i",
+              "match": "Not I",
+              "meaning": "eu não"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-rat",
+              "match": "the rat",
+              "meaning": "o rato"
+            }
+          ]
+        },
+        {
+          "id": "then-i-will",
+          "en": "“Then I will do it,” says the hen.",
+          "pt": "“Então eu vou fazer”, diz a galinha.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "i-will-do-it",
+              "match": "I will do it",
+              "meaning": "eu vou fazer isso"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "bakes",
+          "en": "She makes the dough and bakes the bread.",
+          "pt": "Ela prepara a massa e assa o pão.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela (a galinha)"
+            },
+            {
+              "id": "makes",
+              "match": "makes",
+              "meaning": "prepara; faz"
+            },
+            {
+              "id": "the-dough",
+              "match": "the dough",
+              "meaning": "a massa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "bakes",
+              "match": "bakes",
+              "meaning": "assa"
+            },
+            {
+              "id": "the-bread",
+              "match": "the bread",
+              "meaning": "o pão"
+            }
+          ]
+        },
+        {
+          "id": "smells",
+          "en": "The bread smells so good!",
+          "pt": "O pão está com um cheiro tão bom!",
+          "words": [
+            {
+              "id": "the-bread",
+              "match": "The bread",
+              "meaning": "o pão"
+            },
+            {
+              "id": "smells-so-good",
+              "match": "smells so good",
+              "meaning": "tem um cheiro tão bom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-will-eat",
+      "title": "Who Will Eat?",
+      "titlePt": "Quem vai comer?",
+      "image": "who-will-eat",
+      "sentences": [
+        {
+          "id": "who-eats",
+          "en": "“Who will help me eat the bread?” asks the hen.",
+          "pt": "“Quem vai me ajudar a comer o pão?”, pergunta a galinha.",
+          "words": [
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "will-help-me",
+              "match": "will help me",
+              "meaning": "vai me ajudar"
+            },
+            {
+              "id": "eat",
+              "match": "eat",
+              "meaning": "comer"
+            },
+            {
+              "id": "the-bread",
+              "match": "the bread",
+              "meaning": "o pão"
+            },
+            {
+              "id": "asks",
+              "match": "asks",
+              "meaning": "pergunta"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "i-will-pig",
+          "en": "“I will!” says the pig.",
+          "pt": "“Eu vou!”, diz o porco.",
+          "words": [
+            {
+              "id": "i-will",
+              "match": "I will",
+              "meaning": "eu vou"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-pig",
+              "match": "the pig",
+              "meaning": "o porco"
+            }
+          ]
+        },
+        {
+          "id": "i-will-cat",
+          "en": "“I will!” says the cat.",
+          "pt": "“Eu vou!”, diz o gato.",
+          "words": [
+            {
+              "id": "i-will",
+              "match": "I will",
+              "meaning": "eu vou"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-cat",
+              "match": "the cat",
+              "meaning": "o gato"
+            }
+          ]
+        },
+        {
+          "id": "i-will-rat",
+          "en": "“I will!” says the rat.",
+          "pt": "“Eu vou!”, diz o rato.",
+          "words": [
+            {
+              "id": "i-will",
+              "match": "I will",
+              "meaning": "eu vou"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-rat",
+              "match": "the rat",
+              "meaning": "o rato"
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "en": "“No, you will not,” says the hen.",
+          "pt": "“Não, vocês não vão”, diz a galinha.",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "you-will-not",
+              "match": "you will not",
+              "meaning": "vocês não vão"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-hen",
+              "match": "the hen",
+              "meaning": "a galinha"
+            }
+          ]
+        },
+        {
+          "id": "no-help",
+          "en": "“You did not help me.”",
+          "pt": "“Vocês não me ajudaram.”",
+          "words": [
+            {
+              "id": "you",
+              "match": "You",
+              "meaning": "vocês"
+            },
+            {
+              "id": "did-not-help-me",
+              "match": "did not help me",
+              "meaning": "não me ajudaram"
+            }
+          ]
+        },
+        {
+          "id": "chicks",
+          "en": "“My chicks and I will eat it.”",
+          "pt": "“Meus pintinhos e eu vamos comer.”",
+          "words": [
+            {
+              "id": "my-chicks",
+              "match": "My chicks",
+              "meaning": "meus pintinhos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i",
+              "match": "I",
+              "meaning": "eu"
+            },
+            {
+              "id": "will-eat",
+              "match": "will eat",
+              "meaning": "vamos comer"
+            },
+            {
+              "id": "it",
+              "match": "it",
+              "meaning": "o pão"
+            }
+          ]
+        },
+        {
+          "id": "they-do",
+          "en": "And they do.",
+          "pt": "E eles comem.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "they-do",
+              "match": "they do",
+              "meaning": "eles fazem isso (comem o pão)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

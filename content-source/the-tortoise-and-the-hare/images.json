@@ -1,0 +1,8 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Uma lebre de lenço amarelo e uma tartaruga de lenço azul seguem por uma trilha em direção a uma bandeira vermelha."},
+  "the-challenge": {"prompt": "prompts/02-the-challenge.md", "original": "the-challenge.png", "width": 1440, "height": 1080, "alt": "Na trilha, a lebre aponta para uma bandeira vermelha ao longe, e a tartaruga olha na mesma direção."},
+  "the-start": {"prompt": "prompts/03-the-start.md", "original": "the-start.png", "width": 1440, "height": 1080, "alt": "A tartaruga dá um passo curto perto da bandeira azul, enquanto a lebre já corre bem à frente."},
+  "the-nap": {"prompt": "prompts/04-the-nap.md", "original": "the-nap.png", "width": 1440, "height": 1080, "alt": "A lebre dorme à sombra de uma árvore enquanto a tartaruga passa pelo tronco e segue pela trilha."},
+  "the-hare-wakes-up": {"prompt": "prompts/05-the-hare-wakes-up.md", "original": "the-hare-wakes-up.png", "width": 1440, "height": 1080, "alt": "Surpresa, a lebre se levanta num pulo junto à árvore. A tartaruga já está perto da linha de chegada."},
+  "the-tortoise-wins": {"prompt": "prompts/06-the-tortoise-wins.md", "original": "the-tortoise-wins.png", "width": 1440, "height": 1080, "alt": "A tartaruga cruza primeiro a linha de chegada. A lebre para junto à bandeira vermelha, e as duas sorriem."}
+}

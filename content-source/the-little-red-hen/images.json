@@ -1,0 +1,8 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Uma galinha ruiva de avental azul segura um pão, com três pintinhos aos pés, diante de um celeiro."},
+  "the-seeds": {"prompt": "prompts/02-the-seeds.md", "original": "the-seeds.png", "width": 1440, "height": 1080, "alt": "A galinha mostra sementes de trigo na asa; o porco, o gato e o rato continuam descansando."},
+  "the-tall-wheat": {"prompt": "prompts/03-the-tall-wheat.md", "original": "the-tall-wheat.png", "width": 1440, "height": 1080, "alt": "A galinha corta o trigo alto e amarelo enquanto o porco, o gato e o rato descansam."},
+  "to-the-mill": {"prompt": "prompts/04-to-the-mill.md", "original": "to-the-mill.png", "width": 1440, "height": 1080, "alt": "A galinha leva um saco grande de trigo pela estrada até o moinho."},
+  "fresh-bread": {"prompt": "prompts/05-fresh-bread.md", "original": "fresh-bread.png", "width": 1440, "height": 1080, "alt": "A galinha tira um pão dourado do forno e o porco, o gato e o rato espiam pela janela."},
+  "who-will-eat": {"prompt": "prompts/06-who-will-eat.md", "original": "who-will-eat.png", "width": 1440, "height": 1080, "alt": "A galinha come o pão com os três pintinhos, enquanto o porco, o gato e o rato olham sem receber."}
+}

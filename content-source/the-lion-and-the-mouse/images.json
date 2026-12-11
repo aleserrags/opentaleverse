@@ -1,0 +1,8 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Um leão deitado na relva sorri para um ratinho de lenço azul, em pé sobre uma pedra à sua frente."},
+  "the-sleeping-lion": {"prompt": "prompts/02-the-sleeping-lion.md", "original": "the-sleeping-lion.png", "width": 1440, "height": 1080, "alt": "O leão dorme debaixo de uma árvore, com a cabeça sobre as patas, enquanto o ratinho corre por cima do focinho dele."},
+  "let-me-go": {"prompt": "prompts/03-let-me-go.md", "original": "let-me-go.png", "width": 1440, "height": 1080, "alt": "O leão prende com a pata o rabo do ratinho, que junta as mãos para pedir que o solte."},
+  "the-net": {"prompt": "prompts/04-the-net.md", "original": "the-net.png", "width": 1440, "height": 1080, "alt": "Preso debaixo de uma grande rede de cordas, o leão puxa e ruge pedindo ajuda."},
+  "small-teeth": {"prompt": "prompts/05-small-teeth.md", "original": "small-teeth.png", "width": 1440, "height": 1080, "alt": "O ratinho rói uma corda da rede com os dentes enquanto o leão olha com esperança."},
+  "a-big-help": {"prompt": "prompts/06-a-big-help.md", "original": "a-big-help.png", "width": 1440, "height": 1080, "alt": "Ao lado da rede arrebentada, o leão livre levanta o ratinho na pata, e os dois sorriem um para o outro."}
+}

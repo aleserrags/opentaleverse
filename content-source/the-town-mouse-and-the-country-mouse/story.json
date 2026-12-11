@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-town-mouse-and-the-country-mouse",
+  "title": "The Town Mouse and the Country Mouse",
+  "titlePt": "O Rato da Cidade e o Rato do Campo",
+  "level": "A1",
+  "description": "Dois ratos amigos trocam visitas. Na cidade tem pão, queijo e mel, mas será que dá para comer em paz?",
+  "sources": [
+    {
+      "title": "The Town Mouse and the Country Mouse — Three Hundred Aesop’s Fables, tradução de George Fyler Townsend, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "license": "Fábula atribuída a Esopo. Tradução histórica consultada como referência de enredo, em domínio público; Townsend morreu em 1900. Texto, diálogos e tradução desta adaptação são próprios."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "in-the-country",
+      "title": "In the Country",
+      "titlePt": "No campo",
+      "image": "in-the-country",
+      "sentences": [
+        {
+          "id": "two-friends", "en": "Town Mouse and Country Mouse are friends.", "pt": "O Rato da Cidade e o Rato do Campo são amigos.",
+          "words": [
+            {"id": "town-mouse", "match": "Town Mouse", "meaning": "o Rato da Cidade"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "country-mouse", "match": "Country Mouse", "meaning": "o Rato do Campo"},
+            {"id": "are-friends", "match": "are friends", "meaning": "são amigos"}
+          ]
+        },
+        {
+          "id": "comes-to-visit", "en": "One day, Town Mouse comes to visit.", "pt": "Um dia, o Rato da Cidade vem visitar o amigo.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "town-mouse", "match": "Town Mouse", "meaning": "o Rato da Cidade"},
+            {"id": "comes-to-visit", "match": "comes to visit", "meaning": "vem visitar o amigo"}
+          ]
+        },
+        {
+          "id": "field", "en": "They sit by a field.", "pt": "Eles se sentam à beira de um campo.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os dois ratos)"},
+            {"id": "sit", "match": "sit", "meaning": "se sentam"},
+            {"id": "by-a-field", "match": "by a field", "meaning": "à beira de um campo"}
+          ]
+        },
+        {
+          "id": "country-food", "en": "Country Mouse shares some wheat and roots.", "pt": "O Rato do Campo divide um pouco de trigo e algumas raízes com o amigo.",
+          "words": [
+            {"id": "country-mouse", "match": "Country Mouse", "meaning": "o Rato do Campo"},
+            {"id": "shares", "match": "shares", "meaning": "divide com o amigo"},
+            {"id": "some-wheat", "match": "some wheat", "meaning": "um pouco de trigo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "roots", "match": "roots", "meaning": "raízes comestíveis"}
+          ]
+        },
+        {
+          "id": "welcome", "en": "“Welcome to my home!” says Country Mouse.", "pt": "“Bem-vindo à minha casa!”, diz o Rato do Campo.",
+          "words": [
+            {"id": "welcome-to", "match": "Welcome to", "meaning": "bem-vindo a"},
+            {"id": "my-home", "match": "my home", "meaning": "minha casa"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "country-mouse", "match": "Country Mouse", "meaning": "o Rato do Campo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "come-with-me",
+      "title": "Come With Me",
+      "titlePt": "Venha comigo",
+      "image": "come-with-me",
+      "sentences": [
+        {
+          "id": "more-food", "en": "“I have lots of food at home,” says Town Mouse.", "pt": "“Eu tenho muita comida em casa”, diz o Rato da Cidade.",
+          "words": [
+            {"id": "i-have", "match": "I have", "meaning": "eu tenho"},
+            {"id": "lots-of-food", "match": "lots of food", "meaning": "muita comida"},
+            {"id": "at-home", "match": "at home", "meaning": "em casa"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "town-mouse", "match": "Town Mouse", "meaning": "o Rato da Cidade"}
+          ]
+        },
+        {
+          "id": "try-it", "en": "“Come with me and try it!”", "pt": "“Venha comigo e experimente!”",
+          "words": [
+            {"id": "come-with-me", "match": "Come with me", "meaning": "venha comigo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "try-it", "match": "try it", "meaning": "experimente a comida"}
+          ]
+        },
+        {
+          "id": "go-to-town", "en": "So the two friends go to town.", "pt": "Então os dois amigos vão para a cidade.",
+          "words": [
+            {"id": "so", "match": "So", "meaning": "então"},
+            {"id": "the-two-friends", "match": "the two friends", "meaning": "os dois amigos"},
+            {"id": "go-to-town", "match": "go to town", "meaning": "vão para a cidade"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lots-of-food",
+      "title": "Lots of Food",
+      "titlePt": "Muita comida",
+      "image": "lots-of-food",
+      "sentences": [
+        {
+          "id": "in-the-kitchen", "en": "In town, the mice go into a big kitchen.", "pt": "Na cidade, os ratos entram em uma cozinha grande.",
+          "words": [
+            {"id": "in-town", "match": "In town", "meaning": "na cidade"},
+            {"id": "the-mice", "match": "the mice", "meaning": "os ratos"},
+            {"id": "go-into", "match": "go into", "meaning": "entram em"},
+            {"id": "a-big-kitchen", "match": "a big kitchen", "meaning": "uma cozinha grande"}
+          ]
+        },
+        {
+          "id": "shares-bread", "en": "Town Mouse shares some bread and honey.", "pt": "O Rato da Cidade divide um pouco de pão e mel com o amigo.",
+          "words": [
+            {"id": "town-mouse", "match": "Town Mouse", "meaning": "o Rato da Cidade"},
+            {"id": "shares", "match": "shares", "meaning": "divide com o amigo"},
+            {"id": "some-bread", "match": "some bread", "meaning": "um pouco de pão"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "honey", "match": "honey", "meaning": "mel"}
+          ]
+        },
+        {
+          "id": "some-cheese", "en": "He brings some cheese, too.", "pt": "Ele também traz um pouco de queijo.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o Rato da Cidade)"},
+            {"id": "brings", "match": "brings", "meaning": "traz"},
+            {"id": "some-cheese", "match": "some cheese", "meaning": "um pouco de queijo"},
+            {"id": "too", "match": "too", "meaning": "também"}
+          ]
+        },
+        {
+          "id": "looks-good", "en": "“It all looks so good!” says Country Mouse.", "pt": "“Tudo parece tão gostoso!”, diz o Rato do Campo.",
+          "words": [
+            {"id": "it-all", "match": "It all", "meaning": "tudo (a comida toda)"},
+            {"id": "looks-so-good", "match": "looks so good", "meaning": "parece tão gostoso"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "country-mouse", "match": "Country Mouse", "meaning": "o Rato do Campo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-hide",
+      "title": "Quick! Hide!",
+      "titlePt": "Rápido! Escondam-se!",
+      "image": "quick-hide",
+      "sentences": [
+        {
+          "id": "door-opens", "en": "Just as they start to eat, someone opens the door.", "pt": "Bem na hora em que eles começam a comer, alguém abre a porta.",
+          "words": [
+            {"id": "just-as", "match": "Just as", "meaning": "bem na hora em que"},
+            {"id": "they", "match": "they", "meaning": "eles (os dois ratos)"},
+            {"id": "start-to-eat", "match": "start to eat", "meaning": "começam a comer"},
+            {"id": "someone", "match": "someone", "meaning": "alguém"},
+            {"id": "opens-the-door", "match": "opens the door", "meaning": "abre a porta"}
+          ]
+        },
+        {
+          "id": "small-hole", "en": "The mice run and hide in a small hole.", "pt": "Os ratos correm e se escondem em um buraco pequeno.",
+          "words": [
+            {"id": "the-mice", "match": "The mice", "meaning": "os ratos"},
+            {"id": "run", "match": "run", "meaning": "correm"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "hide", "match": "hide", "meaning": "se escondem"},
+            {"id": "in-a-small-hole", "match": "in a small hole", "meaning": "em um buraco pequeno"}
+          ]
+        },
+        {
+          "id": "try-again", "en": "When it is quiet, they come out and try again.", "pt": "Quando tudo fica quieto, eles saem do esconderijo e tentam de novo.",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "it-is-quiet", "match": "it is quiet", "meaning": "tudo fica quieto"},
+            {"id": "they", "match": "they", "meaning": "eles (os dois ratos)"},
+            {"id": "come-out", "match": "come out", "meaning": "saem do esconderijo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "try-again", "match": "try again", "meaning": "tentam de novo"}
+          ]
+        },
+        {
+          "id": "another-person", "en": "But another person comes in!", "pt": "Mas outra pessoa entra!",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "another-person", "match": "another person", "meaning": "outra pessoa"},
+            {"id": "comes-in", "match": "comes in", "meaning": "entra"}
+          ]
+        },
+        {
+          "id": "hide-again", "en": "The mice run back to the hole.", "pt": "Os ratos correm de volta para o buraco.",
+          "words": [
+            {"id": "the-mice", "match": "The mice", "meaning": "os ratos"},
+            {"id": "run-back", "match": "run back", "meaning": "correm de volta"},
+            {"id": "to-the-hole", "match": "to the hole", "meaning": "para o buraco"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back-home",
+      "title": "Back Home",
+      "titlePt": "De volta para casa",
+      "image": "back-home",
+      "sentences": [
+        {
+          "id": "nice-but-scared", "en": "“The food is good, but I am scared here,” says Country Mouse.", "pt": "“A comida é boa, mas aqui eu fico com medo”, diz o Rato do Campo.",
+          "words": [
+            {"id": "the-food", "match": "The food", "meaning": "a comida"},
+            {"id": "is-good", "match": "is good", "meaning": "é boa"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "i-am-scared", "match": "I am scared", "meaning": "eu fico com medo"},
+            {"id": "here", "match": "here", "meaning": "aqui (na cidade)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "country-mouse", "match": "Country Mouse", "meaning": "o Rato do Campo"}
+          ]
+        },
+        {
+          "id": "want-to-go-home", "en": "“I want to go home.”", "pt": "“Quero voltar para casa.”",
+          "words": [
+            {"id": "i-want-to", "match": "I want to", "meaning": "eu quero"},
+            {"id": "go-home", "match": "go home", "meaning": "voltar para casa"}
+          ]
+        },
+        {
+          "id": "says-goodbye", "en": "He says goodbye and goes back to the country.", "pt": "Ele se despede e volta para o campo.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o Rato do Campo)"},
+            {"id": "says-goodbye", "match": "says goodbye", "meaning": "se despede"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "goes-back", "match": "goes back", "meaning": "volta"},
+            {"id": "to-the-country", "match": "to the country", "meaning": "para o campo"}
+          ]
+        },
+        {
+          "id": "wheat-and-roots-again", "en": "At home, he sits by the field and eats wheat and roots.", "pt": "De volta em casa, ele se senta à beira do campo e come trigo e raízes.",
+          "words": [
+            {"id": "at-home", "match": "At home", "meaning": "em casa"},
+            {"id": "he", "match": "he", "meaning": "ele (o Rato do Campo)"},
+            {"id": "sits", "match": "sits", "meaning": "se senta"},
+            {"id": "by-the-field", "match": "by the field", "meaning": "à beira do campo"},
+            {"id": "and", "match": "and", "occurrence": 1, "meaning": "e"},
+            {"id": "eats", "match": "eats", "meaning": "come"},
+            {"id": "wheat", "match": "wheat", "meaning": "trigo"},
+            {"id": "and-again", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "roots", "match": "roots", "meaning": "raízes comestíveis"}
+          ]
+        },
+        {
+          "id": "safe-at-home", "en": "“I like my food here,” he says. “I can eat and feel safe.”", "pt": "“Eu gosto da minha comida aqui”, diz ele. “Posso comer e me sentir seguro.”",
+          "words": [
+            {"id": "i-like", "match": "I like", "meaning": "eu gosto de"},
+            {"id": "my-food", "match": "my food", "meaning": "minha comida"},
+            {"id": "here", "match": "here", "meaning": "aqui (no campo)"},
+            {"id": "he-says", "match": "he says", "meaning": "diz ele"},
+            {"id": "i-can-eat", "match": "I can eat", "meaning": "eu posso comer"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "feel-safe", "match": "feel safe", "meaning": "me sentir seguro"}
+          ]
+        }
+      ]
+    }
+  ]
+}
