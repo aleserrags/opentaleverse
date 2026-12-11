@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-crow-and-the-pitcher",
+  "title": "The Crow and the Pitcher",
+  "titlePt": "O Corvo e a Jarra",
+  "level": "A1",
+  "description": "Um corvo com sede encontra uma jarra. A água está no fundo, longe do bico. O que ele pode fazer com as pedrinhas do caminho?",
+  "sources": [
+    {
+      "title": "The Crow and the Pitcher — Three Hundred Aesop’s Fables, tradução de George Fyler Townsend, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "license": "Fábula atribuída a Esopo. Tradução histórica em domínio público, consultada como referência de enredo; Townsend morreu em 1900. O texto e a tradução em português são próprios desta adaptação."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-thirsty-crow",
+      "title": "A Thirsty Crow",
+      "titlePt": "Um corvo com sede",
+      "image": "a-thirsty-crow",
+      "sentences": [
+        {
+          "id": "dry-field", "en": "A crow flies over a dry field.", "pt": "Um corvo voa sobre um campo seco.",
+          "words": [
+            {"id": "a-crow", "match": "A crow", "meaning": "um corvo"},
+            {"id": "flies", "match": "flies", "meaning": "voa"},
+            {"id": "over", "match": "over", "meaning": "sobre; por cima de"},
+            {"id": "a-dry-field", "match": "a dry field", "meaning": "um campo seco"}
+          ]
+        },
+        {
+          "id": "very-thirsty", "en": "He is very thirsty.", "pt": "Ele está com muita sede.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o corvo)"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "very", "match": "very", "meaning": "muito; com muita (sede)"},
+            {"id": "thirsty", "match": "thirsty", "meaning": "com sede"}
+          ]
+        },
+        {
+          "id": "need-water", "en": "“I need water,” he says.", "pt": "“Preciso de água”, diz ele.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu (o corvo)"},
+            {"id": "need", "match": "need", "meaning": "preciso de"},
+            {"id": "water", "match": "water", "meaning": "água"},
+            {"id": "he", "match": "he", "meaning": "ele (o corvo)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "sees-a-pitcher", "en": "Then he sees a pitcher by the path.", "pt": "Então ele vê uma jarra à beira do caminho.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então; em seguida"},
+            {"id": "he", "match": "he", "meaning": "ele (o corvo)"},
+            {"id": "sees", "match": "sees", "meaning": "vê; avista"},
+            {"id": "a-pitcher", "match": "a pitcher", "meaning": "uma jarra"},
+            {"id": "by-the-path", "match": "by the path", "meaning": "à beira do caminho"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "too-low",
+      "title": "Too Low",
+      "titlePt": "Muito no fundo",
+      "image": "too-low",
+      "sentences": [
+        {
+          "id": "lands", "en": "The crow lands next to the pitcher.", "pt": "O corvo pousa ao lado da jarra.",
+          "words": [
+            {"id": "the-crow", "match": "The crow", "meaning": "o corvo"},
+            {"id": "lands", "match": "lands", "meaning": "pousa"},
+            {"id": "next-to", "match": "next to", "meaning": "ao lado de"},
+            {"id": "the-pitcher", "match": "the pitcher", "meaning": "a jarra"}
+          ]
+        },
+        {
+          "id": "a-little-water", "en": "There is a little water at the bottom.", "pt": "Há um pouco de água no fundo.",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "há; tem"},
+            {"id": "a-little-water", "match": "a little water", "meaning": "um pouco de água"},
+            {"id": "at-the-bottom", "match": "at the bottom", "meaning": "no fundo (da jarra)"}
+          ]
+        },
+        {
+          "id": "water-too-low", "en": "He puts his beak in, but the water is too low.", "pt": "Ele põe o bico na jarra, mas a água está muito no fundo.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o corvo)"},
+            {"id": "puts", "match": "puts", "meaning": "põe; coloca"},
+            {"id": "his-beak", "match": "his beak", "meaning": "o bico dele"},
+            {"id": "in", "match": "in", "meaning": "para dentro (da jarra)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-water", "match": "the water", "meaning": "a água"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "too-low", "match": "too low", "meaning": "muito no fundo para o corvo alcançar"}
+          ]
+        },
+        {
+          "id": "cant-drink", "en": "“I can't drink it!” he says.", "pt": "“Não consigo beber a água!”, diz ele.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu (o corvo)"},
+            {"id": "cant", "match": "can't", "meaning": "não consigo"},
+            {"id": "drink", "match": "drink", "meaning": "beber"},
+            {"id": "it", "match": "it", "meaning": "a água"},
+            {"id": "he", "match": "he", "meaning": "ele (o corvo)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-by-one",
+      "title": "One by One",
+      "titlePt": "Uma por uma",
+      "image": "one-by-one",
+      "sentences": [
+        {
+          "id": "sees-small-stones", "en": "The crow sees some small stones on the ground.", "pt": "O corvo vê algumas pedrinhas no chão.",
+          "words": [
+            {"id": "the-crow", "match": "The crow", "meaning": "o corvo"},
+            {"id": "sees", "match": "sees", "meaning": "vê; nota"},
+            {"id": "some", "match": "some", "meaning": "algumas"},
+            {"id": "small-stones", "match": "small stones", "meaning": "pedras pequenas; pedrinhas"},
+            {"id": "on-the-ground", "match": "on the ground", "meaning": "no chão"}
+          ]
+        },
+        {
+          "id": "drops-a-stone", "en": "He drops a stone into the pitcher.", "pt": "Ele solta uma pedrinha dentro da jarra.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o corvo)"},
+            {"id": "drops", "match": "drops", "meaning": "solta; deixa cair"},
+            {"id": "a-stone", "match": "a stone", "meaning": "uma pedra; uma pedrinha"},
+            {"id": "into-the-pitcher", "match": "into the pitcher", "meaning": "para dentro da jarra"}
+          ]
+        },
+        {
+          "id": "water-goes-up", "en": "The water goes up a little.", "pt": "A água sobe um pouquinho.",
+          "words": [
+            {"id": "the-water", "match": "The water", "meaning": "a água"},
+            {"id": "goes-up", "match": "goes up", "meaning": "sobe (o nível da água aumenta)"},
+            {"id": "a-little", "match": "a little", "meaning": "um pouco; um pouquinho"}
+          ]
+        },
+        {
+          "id": "more-stones", "en": "He drops in more stones, one by one.", "pt": "Ele solta mais pedrinhas na jarra, uma por uma.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o corvo)"},
+            {"id": "drops-in", "match": "drops in", "meaning": "solta dentro (da jarra)"},
+            {"id": "more-stones", "match": "more stones", "meaning": "mais pedras; mais pedrinhas"},
+            {"id": "one-by-one", "match": "one by one", "meaning": "uma por uma (as pedrinhas)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "now-i-can-drink",
+      "title": "Now I Can Drink!",
+      "titlePt": "Agora eu consigo beber!",
+      "image": "now-i-can-drink",
+      "sentences": [
+        {
+          "id": "near-the-top", "en": "Soon, the water is near the top.", "pt": "Logo, a água chega perto da borda.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo; pouco tempo depois"},
+            {"id": "the-water", "match": "the water", "meaning": "a água"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "near-the-top", "match": "near the top", "meaning": "perto da borda de cima (da jarra)"}
+          ]
+        },
+        {
+          "id": "can-drink", "en": "“Now I can drink!” says the crow.", "pt": "“Agora eu consigo beber!”, diz o corvo.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "i", "match": "I", "meaning": "eu (o corvo)"},
+            {"id": "can", "match": "can", "meaning": "consigo"},
+            {"id": "drink", "match": "drink", "meaning": "beber"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-crow", "match": "the crow", "meaning": "o corvo"}
+          ]
+        },
+        {
+          "id": "long-drink", "en": "He takes a long drink.", "pt": "Ele bebe por um bom tempo.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o corvo)"},
+            {"id": "takes-a-long-drink", "match": "takes a long drink", "meaning": "bebe por um bom tempo"}
+          ]
+        },
+        {
+          "id": "flies-away", "en": "Then he flies away.", "pt": "Depois ele sai voando.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois; em seguida"},
+            {"id": "he", "match": "he", "meaning": "ele (o corvo)"},
+            {"id": "flies-away", "match": "flies away", "meaning": "sai voando; vai embora voando"}
+          ]
+        }
+      ]
+    }
+  ]
+}

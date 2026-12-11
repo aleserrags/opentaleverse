@@ -1,0 +1,7 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Um corvo preto inclina a cabeça para olhar dentro de uma jarra de barro junto a um caminho seco."},
+  "a-thirsty-crow": {"prompt": "prompts/02-a-thirsty-crow.md", "original": "a-thirsty-crow.png", "width": 1440, "height": 1080, "alt": "O corvo voa baixo sobre um campo seco e olha para uma jarra de barro à beira do caminho."},
+  "too-low": {"prompt": "prompts/03-too-low.md", "original": "too-low.png", "width": 1440, "height": 1080, "alt": "O corvo põe a ponta do bico na jarra, mas a água está bem abaixo, lá no fundo."},
+  "one-by-one": {"prompt": "prompts/04-one-by-one.md", "original": "one-by-one.png", "width": 1440, "height": 1080, "alt": "O corvo solta uma pedrinha dentro da jarra. A água forma círculos sobre as pedras que já caíram."},
+  "now-i-can-drink": {"prompt": "prompts/05-now-i-can-drink.md", "original": "now-i-can-drink.png", "width": 1440, "height": 1080, "alt": "O corvo bebe com a ponta do bico na água, que agora está perto da borda da jarra."}
+}
