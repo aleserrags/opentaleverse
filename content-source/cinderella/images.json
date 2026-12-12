@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Ao anoitecer, Cinderela, de vestido dourado e sapatinho de vidro, sorri para a fada madrinha ao lado de uma carruagem em forma de abóbora."},
+  "an-invitation": {"prompt": "prompts/02-an-invitation.md", "original": "an-invitation.png", "width": 1440, "height": 1080, "alt": "Cinderela, de avental, segura uma escova enquanto as duas irmãs, em vestidos de festa, saem pela porta com um convite."},
+  "a-pumpkin-coach": {"prompt": "prompts/03-a-pumpkin-coach.md", "original": "a-pumpkin-coach.png", "width": 1440, "height": 1080, "alt": "Na horta, a fada aponta a varinha para uma abóbora que ganha rodas, enquanto Cinderela olha admirada."},
+  "the-first-ball": {"prompt": "prompts/04-the-first-ball.md", "original": "the-first-ball.png", "width": 1440, "height": 1080, "alt": "No salão iluminado, Cinderela, de vestido dourado, oferece laranjas às irmãs, que não a reconhecem."},
+  "at-midnight": {"prompt": "prompts/05-at-midnight.md", "original": "at-midnight.png", "width": 1440, "height": 1080, "alt": "O relógio do palácio marca meia-noite. Cinderela corre escada abaixo e deixa um sapatinho de vidro para trás."},
+  "the-shoe-fits": {"prompt": "prompts/06-the-shoe-fits.md", "original": "the-shoe-fits.png", "width": 1440, "height": 1080, "alt": "Sentada no banco, Cinderela usa um sapatinho de vidro em um pé e um sapato marrom no outro. Ela mostra o segundo sapatinho de vidro às irmãs e ao homem enviado pelo príncipe."},
+  "i-forgive-you": {"prompt": "prompts/07-i-forgive-you.md", "original": "i-forgive-you.png", "width": 1440, "height": 1080, "alt": "De vestido dourado, Cinderela abraça as duas irmãs sorridentes, com uma mão no ombro de cada uma. A fada madrinha sorri junto à lareira."}
+}

@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "cinderella",
+  "title": "Cinderella",
+  "titlePt": "Cinderela",
+  "level": "A1",
+  "description": "Com a ajuda da fada madrinha, Cinderela vai ao baile. Quando o relógio bate meia-noite, ela sai correndo e perde um sapatinho de vidro.",
+  "sources": [
+    {
+      "title": "Cendrillon, ou la petite pantoufle de verre — Charles Perrault, 1697",
+      "url": "https://fr.wikisource.org/wiki/Histoires_ou_Contes_du_temps_pass%C3%A9_(1697)/Original/Cendrillon",
+      "license": "Edição original em domínio público consultada como referência de enredo. Texto e traduções próprios; nenhuma ilustração da edição foi reutilizada."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "an-invitation",
+      "title": "An Invitation",
+      "titlePt": "Um convite",
+      "image": "an-invitation",
+      "sentences": [
+        {
+          "id": "her-family", "en": "Cinderella lives with her stepmother and two stepsisters.", "pt": "Cinderela mora com a madrasta e as duas filhas dela.",
+          "words": [
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "her-stepmother", "match": "her stepmother", "meaning": "a madrasta dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "two", "match": "two", "meaning": "duas"},
+            {"id": "stepsisters", "match": "stepsisters", "meaning": "irmãs por parte da madrasta, sem mãe ou pai em comum"}
+          ]
+        },
+        {
+          "id": "cleans-the-house", "en": "Her stepmother makes her clean the house every day.", "pt": "A madrasta obriga Cinderela a limpar a casa todos os dias.",
+          "words": [
+            {"id": "her-stepmother", "match": "Her stepmother", "meaning": "a madrasta de Cinderela"},
+            {"id": "makes-her-clean", "match": "makes her clean", "meaning": "obriga Cinderela a limpar"},
+            {"id": "the-house", "match": "the house", "meaning": "a casa"},
+            {"id": "every-day", "match": "every day", "meaning": "todos os dias"}
+          ]
+        },
+        {
+          "id": "by-the-fire", "en": "At night, Cinderella sits by the fire, in the ashes.", "pt": "À noite, Cinderela se senta junto à lareira, no meio das cinzas.",
+          "words": [
+            {"id": "at-night", "match": "At night", "meaning": "à noite"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "sits", "match": "sits", "meaning": "se senta"},
+            {"id": "by-the-fire", "match": "by the fire", "meaning": "junto à lareira"},
+            {"id": "in-the-ashes", "match": "in the ashes", "meaning": "no meio das cinzas"}
+          ]
+        },
+        {
+          "id": "invites-them", "en": "One day, the prince invites young women to a ball at the palace.", "pt": "Um dia, o príncipe convida as moças do reino para um baile no palácio.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "invites", "match": "invites", "meaning": "convida"},
+            {"id": "young-women", "match": "young women", "meaning": "moças; mulheres jovens"},
+            {"id": "to-a-ball", "match": "to a ball", "meaning": "para um baile (uma festa com dança)"},
+            {"id": "at-the-palace", "match": "at the palace", "meaning": "no palácio"}
+          ]
+        },
+        {
+          "id": "helps-with-hair", "en": "Cinderella helps her stepsisters with their hair.", "pt": "Cinderela ajuda as irmãs a arrumar o cabelo.",
+          "words": [
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "helps", "match": "helps", "meaning": "ajuda"},
+            {"id": "her-stepsisters", "match": "her stepsisters", "meaning": "as suas irmãs por parte da madrasta"},
+            {"id": "with-their-hair", "match": "with their hair", "meaning": "a arrumar o cabelo"}
+          ]
+        },
+        {
+          "id": "can-i-go-too", "en": "“Can I go, too?” she asks.", "pt": "“Posso ir também?”, ela pergunta.",
+          "words": [
+            {"id": "can-i-go", "match": "Can I go", "meaning": "posso ir?"},
+            {"id": "too", "match": "too", "meaning": "também"},
+            {"id": "she", "match": "she", "meaning": "ela (Cinderela)"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"}
+          ]
+        },
+        {
+          "id": "laugh-at-her", "en": "They laugh at her old dress and leave without her.", "pt": "Elas riem do vestido velho de Cinderela e vão embora sem ela.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (as irmãs)", "phonemes": "ðˈeɪ."},
+            {"id": "laugh-at", "match": "laugh at", "meaning": "riem de; zombam de"},
+            {"id": "her-old-dress", "match": "her old dress", "meaning": "o vestido velho dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "leave", "match": "leave", "meaning": "vão embora"},
+            {"id": "without-her", "match": "without her", "meaning": "sem ela"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-pumpkin-coach",
+      "title": "A Pumpkin Coach",
+      "titlePt": "Uma carruagem de abóbora",
+      "image": "a-pumpkin-coach",
+      "sentences": [
+        {
+          "id": "starts-to-cry", "en": "Cinderella starts to cry.", "pt": "Cinderela começa a chorar.",
+          "words": [
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "starts-to-cry", "match": "starts to cry", "meaning": "começa a chorar"}
+          ]
+        },
+        {
+          "id": "i-can-help", "en": "“I can help you,” says her fairy godmother.", "pt": "“Eu posso te ajudar”, diz a fada madrinha.",
+          "words": [
+            {"id": "i-can-help-you", "match": "I can help you", "meaning": "eu posso te ajudar"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "her-fairy-godmother", "match": "her fairy godmother", "meaning": "a fada madrinha dela"}
+          ]
+        },
+        {
+          "id": "bring-me-a-pumpkin", "en": "“Bring me a pumpkin from the garden.”", "pt": "“Traga uma abóbora da horta para mim.”",
+          "words": [
+            {"id": "bring-me", "match": "Bring me", "meaning": "traga para mim"},
+            {"id": "a-pumpkin", "match": "a pumpkin", "meaning": "uma abóbora"},
+            {"id": "from-the-garden", "match": "from the garden", "meaning": "da horta"}
+          ]
+        },
+        {
+          "id": "changes-the-pumpkin", "en": "With her wand, the fairy turns the pumpkin into a coach.", "pt": "Com a varinha, a fada transforma a abóbora em uma carruagem.",
+          "words": [
+            {"id": "with-her-wand", "match": "With her wand", "meaning": "com a varinha dela"},
+            {"id": "the-fairy", "match": "the fairy", "meaning": "a fada"},
+            {"id": "turns", "match": "turns", "meaning": "transforma"},
+            {"id": "the-pumpkin", "match": "the pumpkin", "meaning": "a abóbora"},
+            {"id": "into", "match": "into", "meaning": "em (resultado da transformação)"},
+            {"id": "a-coach", "match": "a coach", "meaning": "uma carruagem"}
+          ]
+        },
+        {
+          "id": "mice-into-horses", "en": "She turns six mice into horses.", "pt": "Ela transforma seis ratinhos em cavalos.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a fada madrinha)"},
+            {"id": "turns", "match": "turns", "meaning": "transforma"},
+            {"id": "six", "match": "six", "meaning": "seis"},
+            {"id": "mice", "match": "mice", "meaning": "ratinhos (plural de mouse)"},
+            {"id": "into", "match": "into", "meaning": "em (resultado da transformação)"},
+            {"id": "horses", "match": "horses", "meaning": "cavalos"}
+          ]
+        },
+        {
+          "id": "dress-and-shoes", "en": "She gives Cinderella a gold dress and glass shoes.", "pt": "Ela dá a Cinderela um vestido dourado e sapatinhos de vidro.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a fada madrinha)"},
+            {"id": "gives", "match": "gives", "meaning": "dá"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "a-gold-dress", "match": "a gold dress", "meaning": "um vestido dourado"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "glass-shoes", "match": "glass shoes", "meaning": "sapatinhos de vidro"}
+          ]
+        },
+        {
+          "id": "home-before-midnight", "en": "“Be home before midnight,” says the fairy.", "pt": "“Volte para casa antes da meia-noite”, diz a fada.",
+          "words": [
+            {"id": "be-home", "match": "Be home", "meaning": "volte para casa; esteja em casa"},
+            {"id": "before", "match": "before", "meaning": "antes de"},
+            {"id": "midnight", "match": "midnight", "meaning": "meia-noite"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-fairy", "match": "the fairy", "meaning": "a fada"}
+          ]
+        },
+        {
+          "id": "magic-ends", "en": "“At midnight, the magic ends.”", "pt": "“À meia-noite, a magia acaba.”",
+          "words": [
+            {"id": "at-midnight", "match": "At midnight", "meaning": "à meia-noite"},
+            {"id": "the-magic", "match": "the magic", "meaning": "a magia"},
+            {"id": "ends", "match": "ends", "meaning": "acaba"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-first-ball",
+      "title": "The First Ball",
+      "titlePt": "O primeiro baile",
+      "image": "the-first-ball",
+      "sentences": [
+        {
+          "id": "at-the-palace", "en": "Cinderella arrives at the palace.", "pt": "Cinderela chega ao palácio.",
+          "words": [
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "arrives", "match": "arrives", "meaning": "chega"},
+            {"id": "at-the-palace", "match": "at the palace", "meaning": "ao palácio"}
+          ]
+        },
+        {
+          "id": "dances-with-her", "en": "The prince smiles and dances with her.", "pt": "O príncipe sorri e dança com ela.",
+          "words": [
+            {"id": "the-prince", "match": "The prince", "meaning": "o príncipe"},
+            {"id": "smiles", "match": "smiles", "meaning": "sorri"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "dances", "match": "dances", "meaning": "dança"},
+            {"id": "with-her", "match": "with her", "meaning": "com ela (Cinderela)"}
+          ]
+        },
+        {
+          "id": "offers-them-oranges", "en": "She sees her stepsisters and gives them some oranges.", "pt": "Ela vê as irmãs e oferece algumas laranjas a elas.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cinderela)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "her-stepsisters", "match": "her stepsisters", "meaning": "as irmãs dela por parte da madrasta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gives-them", "match": "gives them", "meaning": "dá a elas (as irmãs)"},
+            {"id": "some-oranges", "match": "some oranges", "meaning": "algumas laranjas"}
+          ]
+        },
+        {
+          "id": "do-not-know", "en": "They don't know who she is.", "pt": "Elas não sabem quem ela é.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (as irmãs)", "phonemes": "ðˈeɪ."},
+            {"id": "dont-know", "match": "don't know", "meaning": "não sabem"},
+            {"id": "who-she-is", "match": "who she is", "meaning": "quem ela é"}
+          ]
+        },
+        {
+          "id": "almost-midnight", "en": "“It's almost midnight!” Cinderella says.", "pt": "“Já é quase meia-noite!”, diz Cinderela.",
+          "words": [
+            {"id": "its", "match": "It's", "meaning": "é (para dizer as horas)"},
+            {"id": "almost", "match": "almost", "meaning": "quase"},
+            {"id": "midnight", "match": "midnight", "meaning": "meia-noite"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "gets-home-in-time", "en": "She gets home before midnight and thanks the fairy.", "pt": "Ela chega em casa antes da meia-noite e agradece à fada.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cinderela)"},
+            {"id": "gets-home", "match": "gets home", "meaning": "chega em casa"},
+            {"id": "before", "match": "before", "meaning": "antes de"},
+            {"id": "midnight", "match": "midnight", "meaning": "meia-noite"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "thanks", "match": "thanks", "meaning": "agradece a"},
+            {"id": "the-fairy", "match": "the fairy", "meaning": "a fada"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-midnight",
+      "title": "At Midnight",
+      "titlePt": "À meia-noite",
+      "image": "at-midnight",
+      "sentences": [
+        {
+          "id": "the-next-night", "en": "The next night, the fairy helps Cinderella go to the ball again.", "pt": "Na noite seguinte, a fada ajuda Cinderela a ir ao baile de novo.",
+          "words": [
+            {"id": "the-next-night", "match": "The next night", "meaning": "na noite seguinte"},
+            {"id": "the-fairy", "match": "the fairy", "meaning": "a fada"},
+            {"id": "helps", "match": "helps", "meaning": "ajuda"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "go-to-the-ball", "match": "go to the ball", "meaning": "a ir ao baile"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "forgets-the-time", "en": "She has fun and forgets the time.", "pt": "Ela se diverte e perde a noção da hora.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cinderela)"},
+            {"id": "has-fun", "match": "has fun", "meaning": "se diverte"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "forgets-the-time", "match": "forgets the time", "meaning": "perde a noção da hora"}
+          ]
+        },
+        {
+          "id": "the-clock-strikes", "en": "Then the clock strikes midnight!", "pt": "Então o relógio bate meia-noite!",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "the-clock", "match": "the clock", "meaning": "o relógio"},
+            {"id": "strikes-midnight", "match": "strikes midnight", "meaning": "bate meia-noite"}
+          ]
+        },
+        {
+          "id": "drops-a-shoe", "en": "Cinderella runs down the stairs and drops one glass shoe.", "pt": "Cinderela desce a escada correndo e deixa cair um sapatinho de vidro.",
+          "words": [
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "runs-down-the-stairs", "match": "runs down the stairs", "meaning": "desce a escada correndo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "drops", "match": "drops", "meaning": "deixa cair"},
+            {"id": "one-glass-shoe", "match": "one glass shoe", "meaning": "um dos sapatinhos de vidro"}
+          ]
+        },
+        {
+          "id": "picks-it-up", "en": "The prince picks it up, but Cinderella is gone.", "pt": "O príncipe pega o sapatinho, mas Cinderela já foi embora.",
+          "words": [
+            {"id": "the-prince", "match": "The prince", "meaning": "o príncipe"},
+            {"id": "picks-it-up", "match": "picks it up", "meaning": "pega o sapatinho (do chão)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "is-gone", "match": "is gone", "meaning": "já foi embora"}
+          ]
+        },
+        {
+          "id": "only-the-other-shoe", "en": "The magic ends, but she still has the other glass shoe.", "pt": "A magia acaba, mas ela ainda está com o outro sapatinho de vidro.",
+          "words": [
+            {"id": "the-magic", "match": "The magic", "meaning": "a magia"},
+            {"id": "ends", "match": "ends", "meaning": "acaba"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "she", "match": "she", "meaning": "ela (Cinderela)"},
+            {"id": "still-has", "match": "still has", "meaning": "ainda está com"},
+            {"id": "the-other-glass-shoe", "match": "the other glass shoe", "meaning": "o outro sapatinho de vidro"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-shoe-fits",
+      "title": "The Shoe Fits",
+      "titlePt": "O sapatinho serve",
+      "image": "the-shoe-fits",
+      "sentences": [
+        {
+          "id": "wants-to-find-her", "en": "The prince wants to find the woman from the ball.", "pt": "O príncipe quer encontrar a moça do baile.",
+          "words": [
+            {"id": "the-prince", "match": "The prince", "meaning": "o príncipe"},
+            {"id": "wants-to-find", "match": "wants to find", "meaning": "quer encontrar"},
+            {"id": "the-woman", "match": "the woman", "meaning": "a moça"},
+            {"id": "from-the-ball", "match": "from the ball", "meaning": "do baile"}
+          ]
+        },
+        {
+          "id": "house-to-house", "en": "He sends a man from house to house with the glass shoe.", "pt": "Ele manda um homem de casa em casa com o sapatinho de vidro.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o príncipe)"},
+            {"id": "sends", "match": "sends", "meaning": "manda; envia"},
+            {"id": "a-man", "match": "a man", "meaning": "um homem"},
+            {"id": "from-house-to-house", "match": "from house to house", "meaning": "de casa em casa"},
+            {"id": "with-the-glass-shoe", "match": "with the glass shoe", "meaning": "com o sapatinho de vidro"}
+          ]
+        },
+        {
+          "id": "does-not-fit", "en": "Her stepsisters try it on, but the shoe doesn't fit.", "pt": "As irmãs de Cinderela experimentam o sapatinho, mas ele não serve.",
+          "words": [
+            {"id": "her-stepsisters", "match": "Her stepsisters", "meaning": "as irmãs de Cinderela por parte da madrasta"},
+            {"id": "try-it-on", "match": "try it on", "meaning": "experimentam o sapatinho"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-shoe", "match": "the shoe", "meaning": "o sapatinho"},
+            {"id": "doesnt-fit", "match": "doesn't fit", "meaning": "não serve; não fica do tamanho certo"}
+          ]
+        },
+        {
+          "id": "may-i-try-it-on", "en": "“Can I try it on?” asks Cinderella.", "pt": "“Posso experimentar?”, pergunta Cinderela.",
+          "words": [
+            {"id": "can-i", "match": "Can I", "meaning": "posso? (para pedir permissão)"},
+            {"id": "try-it-on", "match": "try it on", "meaning": "experimentar o sapatinho"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"}
+          ]
+        },
+        {
+          "id": "the-shoe-fits", "en": "She puts it on, and it fits!", "pt": "Ela calça o sapatinho, e ele serve!",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cinderela)"},
+            {"id": "puts-it-on", "match": "puts it on", "meaning": "calça o sapatinho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "it-fits", "match": "it fits", "meaning": "ele serve (o sapatinho fica do tamanho certo)"}
+          ]
+        },
+        {
+          "id": "shows-the-other-shoe", "en": "Then she takes the other glass shoe out of her pocket.", "pt": "Então ela tira o outro sapatinho de vidro do bolso.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "she", "match": "she", "meaning": "ela (Cinderela)"},
+            {"id": "takes", "match": "takes", "meaning": "tira (junto com out of)"},
+            {"id": "the-other-glass-shoe", "match": "the other glass shoe", "meaning": "o outro sapatinho de vidro"},
+            {"id": "out-of-her-pocket", "match": "out of her pocket", "meaning": "do bolso dela"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-forgive-you",
+      "title": "I Forgive You",
+      "titlePt": "Eu perdoo vocês",
+      "image": "i-forgive-you",
+      "sentences": [
+        {
+          "id": "gold-dress-again", "en": "The fairy comes back and gives Cinderella a gold dress again.", "pt": "A fada volta e dá a Cinderela um vestido dourado outra vez.",
+          "words": [
+            {"id": "the-fairy", "match": "The fairy", "meaning": "a fada"},
+            {"id": "comes-back", "match": "comes back", "meaning": "volta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gives", "match": "gives", "meaning": "dá"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "a-gold-dress", "match": "a gold dress", "meaning": "um vestido dourado"},
+            {"id": "again", "match": "again", "meaning": "outra vez"}
+          ]
+        },
+        {
+          "id": "it-was-you", "en": "“It was you at the ball!” say her stepsisters.", "pt": "“Era você no baile!”, exclamam as irmãs.",
+          "words": [
+            {"id": "it-was-you", "match": "It was you", "meaning": "era você"},
+            {"id": "at-the-ball", "match": "at the ball", "meaning": "no baile"},
+            {"id": "say", "match": "say", "meaning": "dizem; exclamam"},
+            {"id": "her-stepsisters", "match": "her stepsisters", "meaning": "as irmãs de Cinderela por parte da madrasta"}
+          ]
+        },
+        {
+          "id": "we-are-sorry", "en": "“We're sorry we were mean to you.”", "pt": "“Desculpe por termos tratado você mal.”",
+          "words": [
+            {"id": "were-sorry", "match": "We're sorry", "meaning": "pedimos desculpas"},
+            {"id": "we-were-mean-to-you", "match": "we were mean to you", "meaning": "nós tratamos você mal"}
+          ]
+        },
+        {
+          "id": "i-forgive-you", "en": "“I forgive you,” says Cinderella, and gives them a hug.", "pt": "“Eu perdoo vocês”, diz Cinderela, e dá um abraço nas duas.",
+          "words": [
+            {"id": "i-forgive-you", "match": "I forgive you", "meaning": "eu perdoo vocês"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gives-them-a-hug", "match": "gives them a hug", "meaning": "dá um abraço nas duas"}
+          ]
+        },
+        {
+          "id": "get-married", "en": "A few days later, Cinderella and the prince get married.", "pt": "Alguns dias depois, Cinderela e o príncipe se casam.",
+          "words": [
+            {"id": "a-few-days-later", "match": "A few days later", "meaning": "alguns dias depois"},
+            {"id": "cinderella", "match": "Cinderella", "meaning": "Cinderela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "get-married", "match": "get married", "meaning": "se casam"}
+          ]
+        },
+        {
+          "id": "come-live-at-the-palace", "en": "She invites her stepsisters to live at the palace with her.", "pt": "Ela convida as irmãs para morarem com ela no palácio.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Cinderela)"},
+            {"id": "invites", "match": "invites", "meaning": "convida"},
+            {"id": "her-stepsisters", "match": "her stepsisters", "meaning": "as irmãs dela por parte da madrasta"},
+            {"id": "to-live", "match": "to live", "meaning": "para morar", "phonemes": "tə lˈɪv"},
+            {"id": "at-the-palace", "match": "at the palace", "meaning": "no palácio"},
+            {"id": "with-her", "match": "with her", "meaning": "com ela (Cinderela)"}
+          ]
+        }
+      ]
+    }
+  ]
+}
