@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "little-red-riding-hood",
+  "title": "Little Red Riding Hood",
+  "titlePt": "Chapeuzinho Vermelho",
+  "level": "A1",
+  "description": "Chapeuzinho Vermelho leva uma cesta para a vovó doente e promete ficar no caminho. Mas tem um lobo na floresta, e as flores são lindas. O que vai acontecer?",
+  "sources": [
+    {
+      "title": "Little Red-Cap [Little Red Riding Hood] — Grimms' Fairy Tales, Jacob e Wilhelm Grimm, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-basket-for-grandma",
+      "title": "A Basket for Grandma",
+      "titlePt": "Uma cesta para a vovó",
+      "image": "a-basket-for-grandma",
+      "sentences": [
+        {
+          "id": "her-home", "en": "Little Red Riding Hood lives with her mother near a big forest.", "pt": "Chapeuzinho Vermelho mora com a mãe perto de uma floresta grande.",
+          "words": [
+            {"id": "little-red-riding-hood", "match": "Little Red Riding Hood", "meaning": "Chapeuzinho Vermelho (o nome da menina)"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "her-mother", "match": "her mother", "meaning": "a mãe dela"},
+            {"id": "near", "match": "near", "meaning": "perto de"},
+            {"id": "a-big-forest", "match": "a big forest", "meaning": "uma floresta grande"}
+          ]
+        },
+        {
+          "id": "red-hood", "en": "She wears a red hood every day, so her friends call her Red.", "pt": "Ela usa um capuz vermelho todos os dias, por isso os amigos a chamam de Red.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Chapeuzinho Vermelho)"},
+            {"id": "wears", "match": "wears", "meaning": "usa; veste"},
+            {"id": "a-red-hood", "match": "a red hood", "meaning": "um capuz vermelho"},
+            {"id": "every-day", "match": "every day", "meaning": "todos os dias"},
+            {"id": "so", "match": "so", "meaning": "por isso"},
+            {"id": "her-friends", "match": "her friends", "meaning": "os amigos dela"},
+            {"id": "call-her", "match": "call her", "meaning": "a chamam de"},
+            {"id": "red", "match": "Red", "meaning": "Red (apelido de Chapeuzinho Vermelho)"}
+          ]
+        },
+        {
+          "id": "sick-grandma", "en": "Her grandma lives in the forest, and she is sick.", "pt": "A vovó dela mora na floresta e está doente.",
+          "words": [
+            {"id": "her-grandma", "match": "Her grandma", "meaning": "a vovó dela"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "in-the-forest", "match": "in the forest", "meaning": "na floresta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (a vovó)"},
+            {"id": "is-sick", "match": "is sick", "meaning": "está doente"}
+          ]
+        },
+        {
+          "id": "take-this-basket", "en": "“Please take this basket to Grandma,” says her mother.", "pt": "“Por favor, leve esta cesta para a vovó”, diz a mãe.",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "take", "match": "take", "meaning": "leve; leve consigo"},
+            {"id": "this-basket", "match": "this basket", "meaning": "esta cesta"},
+            {"id": "to-grandma", "match": "to Grandma", "meaning": "para a vovó"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "her-mother", "match": "her mother", "meaning": "a mãe dela"}
+          ]
+        },
+        {
+          "id": "cake-and-juice", "en": "There is a cake and some apple juice in the basket.", "pt": "Na cesta tem um bolo e um pouco de suco de maçã.",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "tem; há"},
+            {"id": "a-cake", "match": "a cake", "meaning": "um bolo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "some-apple-juice", "match": "some apple juice", "meaning": "um pouco de suco de maçã"},
+            {"id": "in-the-basket", "match": "in the basket", "meaning": "na cesta"}
+          ]
+        },
+        {
+          "id": "stay-on-the-path", "en": "“Stay on the path,” says her mother.", "pt": "“Fique no caminho”, diz a mãe.",
+          "words": [
+            {"id": "stay-on-the-path", "match": "Stay on the path", "meaning": "fique no caminho; não saia do caminho"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "her-mother", "match": "her mother", "meaning": "a mãe dela"}
+          ]
+        },
+        {
+          "id": "i-will", "en": "“I will, Mom!” says Red, and she walks into the forest.", "pt": "“Eu fico, mamãe!”, diz Red, e entra caminhando na floresta.",
+          "words": [
+            {"id": "i-will", "match": "I will", "meaning": "eu vou; eu faço (ficar no caminho)"},
+            {"id": "mom", "match": "Mom", "meaning": "mamãe"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (Red)"},
+            {"id": "walks-into", "match": "walks into", "meaning": "entra caminhando em"},
+            {"id": "the-forest", "match": "the forest", "meaning": "a floresta"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-wolf-in-the-forest",
+      "title": "The Wolf in the Forest",
+      "titlePt": "O lobo na floresta",
+      "image": "the-wolf-in-the-forest",
+      "sentences": [
+        {
+          "id": "along-the-path", "en": "Red walks along the path in the forest.", "pt": "Red caminha pelo caminho na floresta.",
+          "words": [
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "walks-along", "match": "walks along", "meaning": "caminha por; segue caminhando por"},
+            {"id": "the-path", "match": "the path", "meaning": "o caminho"},
+            {"id": "in-the-forest", "match": "in the forest", "meaning": "na floresta"}
+          ]
+        },
+        {
+          "id": "meets-a-wolf", "en": "Then she meets a wolf.", "pt": "Então ela encontra um lobo.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "she", "match": "she", "meaning": "ela (Red)"},
+            {"id": "meets", "match": "meets", "meaning": "encontra"},
+            {"id": "a-wolf", "match": "a wolf", "meaning": "um lobo"}
+          ]
+        },
+        {
+          "id": "hello-red", "en": "“Hello, Red!” says the wolf with a big smile.", "pt": "“Olá, Red!”, diz o lobo com um sorriso grande.",
+          "words": [
+            {"id": "hello", "match": "Hello", "meaning": "olá"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"},
+            {"id": "with-a-big-smile", "match": "with a big smile", "meaning": "com um sorriso grande"}
+          ]
+        },
+        {
+          "id": "where-are-you-going", "en": "“Where are you going?” he asks.", "pt": "“Aonde você vai?”, ele pergunta.",
+          "words": [
+            {"id": "where-are-you-going", "match": "Where are you going", "meaning": "aonde você vai?"},
+            {"id": "he", "match": "he", "meaning": "ele (o lobo)"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"}
+          ]
+        },
+        {
+          "id": "does-not-know", "en": "Red does not know that the wolf is bad.", "pt": "Red não sabe que o lobo é mau.",
+          "words": [
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "does-not-know", "match": "does not know", "meaning": "não sabe"},
+            {"id": "that", "match": "that", "meaning": "que"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"},
+            {"id": "is-bad", "match": "is bad", "meaning": "é mau"}
+          ]
+        },
+        {
+          "id": "to-grandmas-house", "en": "“I'm going to Grandma's house under the three big trees,” she says.", "pt": "“Estou indo para a casa da vovó, embaixo das três árvores grandes”, ela diz.",
+          "words": [
+            {"id": "im-going-to", "match": "I'm going to", "meaning": "estou indo para"},
+            {"id": "grandmas-house", "match": "Grandma's house", "meaning": "a casa da vovó"},
+            {"id": "under", "match": "under", "meaning": "embaixo de"},
+            {"id": "the-three-big-trees", "match": "the three big trees", "meaning": "as três árvores grandes"},
+            {"id": "she", "match": "she", "meaning": "ela (Red)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "a-bad-plan", "en": "The wolf smiles, and he has a bad plan.", "pt": "O lobo sorri, e ele tem um plano mau.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "smiles", "match": "smiles", "meaning": "sorri"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele (o lobo)"},
+            {"id": "has-a-bad-plan", "match": "has a bad plan", "meaning": "tem um plano mau"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pretty-flowers",
+      "title": "Pretty Flowers",
+      "titlePt": "Flores bonitas",
+      "image": "pretty-flowers",
+      "sentences": [
+        {
+          "id": "look-at-the-flowers", "en": "“Look at the pretty flowers!” says the wolf.", "pt": "“Olhe as flores bonitas!”, diz o lobo.",
+          "words": [
+            {"id": "look-at", "match": "Look at", "meaning": "olhe para; olhe"},
+            {"id": "the-pretty-flowers", "match": "the pretty flowers", "meaning": "as flores bonitas"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"}
+          ]
+        },
+        {
+          "id": "take-some", "en": "“Take some to Grandma!” he says.", "pt": "“Leve algumas para a vovó!”, ele diz.",
+          "words": [
+            {"id": "take", "match": "Take", "meaning": "leve"},
+            {"id": "some", "match": "some", "meaning": "algumas (flores)"},
+            {"id": "to-grandma", "match": "to Grandma", "meaning": "para a vovó"},
+            {"id": "he", "match": "he", "meaning": "ele (o lobo)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "leaves-the-path", "en": "Red leaves the path and picks some flowers.", "pt": "Red sai do caminho e colhe algumas flores.",
+          "words": [
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "leaves-the-path", "match": "leaves the path", "meaning": "sai do caminho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "picks", "match": "picks", "meaning": "colhe; apanha"},
+            {"id": "some-flowers", "match": "some flowers", "meaning": "algumas flores"}
+          ]
+        },
+        {
+          "id": "more-and-more", "en": "She sees more pretty flowers, and more, and more.", "pt": "Ela vê mais flores bonitas, e mais, e mais.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Red)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "more-pretty-flowers", "match": "more pretty flowers", "meaning": "mais flores bonitas"},
+            {"id": "and-first", "match": "and", "occurrence": 1, "meaning": "e"},
+            {"id": "more-second", "match": "more", "occurrence": 2, "meaning": "mais"},
+            {"id": "and-second", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "more-third", "match": "more", "occurrence": 3, "meaning": "mais"}
+          ]
+        },
+        {
+          "id": "forgets", "en": "She forgets to stay on the path.", "pt": "Ela esquece de ficar no caminho.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Red)"},
+            {"id": "forgets", "match": "forgets", "meaning": "esquece"},
+            {"id": "to-stay-on-the-path", "match": "to stay on the path", "meaning": "de ficar no caminho"}
+          ]
+        },
+        {
+          "id": "runs-to-grandmas", "en": "The wolf runs fast along the path to Grandma's house.", "pt": "O lobo corre depressa pelo caminho até a casa da vovó.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "runs", "match": "runs", "meaning": "corre"},
+            {"id": "fast", "match": "fast", "meaning": "depressa; rápido"},
+            {"id": "along-the-path", "match": "along the path", "meaning": "pelo caminho"},
+            {"id": "to-grandmas-house", "match": "to Grandma's house", "meaning": "até a casa da vovó"}
+          ]
+        },
+        {
+          "id": "gets-there-first", "en": "He gets there first!", "pt": "Ele chega lá primeiro!",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o lobo)"},
+            {"id": "gets-there", "match": "gets there", "meaning": "chega lá"},
+            {"id": "first", "match": "first", "meaning": "primeiro"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-big-eyes",
+      "title": "What Big Eyes!",
+      "titlePt": "Que olhos grandes!",
+      "image": "what-big-eyes",
+      "sentences": [
+        {
+          "id": "swallows-grandma", "en": "The wolf goes into Grandma's house and swallows her!", "pt": "O lobo entra na casa da vovó e a engole!",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "goes-into", "match": "goes into", "meaning": "entra em"},
+            {"id": "grandmas-house", "match": "Grandma's house", "meaning": "a casa da vovó"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "swallows", "match": "swallows", "meaning": "engole"},
+            {"id": "her", "match": "her", "meaning": "ela (a vovó)"}
+          ]
+        },
+        {
+          "id": "puts-on-the-cap", "en": "Then he puts on her cap and gets in her bed.", "pt": "Depois ele coloca a touca dela e se deita na cama dela.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "he", "match": "he", "meaning": "ele (o lobo)"},
+            {"id": "puts-on", "match": "puts on", "meaning": "coloca; veste"},
+            {"id": "her-cap", "match": "her cap", "meaning": "a touca dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gets-in", "match": "gets in", "meaning": "se deita em; entra em"},
+            {"id": "her-bed", "match": "her bed", "meaning": "a cama dela"}
+          ]
+        },
+        {
+          "id": "looks-strange", "en": "Red comes in, and her grandma looks very strange.", "pt": "Red entra, e a vovó parece muito estranha.",
+          "words": [
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "comes-in", "match": "comes in", "meaning": "entra"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "her-grandma", "match": "her grandma", "meaning": "a vovó dela"},
+            {"id": "looks", "match": "looks", "meaning": "parece"},
+            {"id": "very-strange", "match": "very strange", "meaning": "muito estranha"}
+          ]
+        },
+        {
+          "id": "big-ears", "en": "“What big ears you have!” says Red.", "pt": "“Que orelhas grandes você tem!”, diz Red.",
+          "words": [
+            {"id": "what-big", "match": "What big", "meaning": "que ... grandes (exclamação)"},
+            {"id": "ears", "match": "ears", "meaning": "orelhas"},
+            {"id": "you-have", "match": "you have", "meaning": "você tem"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"}
+          ]
+        },
+        {
+          "id": "to-hear", "en": "“To hear you better,” says the wolf.", "pt": "“Para ouvir você melhor”, diz o lobo.",
+          "words": [
+            {"id": "to-hear-you", "match": "To hear you", "meaning": "para ouvir você"},
+            {"id": "better", "match": "better", "meaning": "melhor"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"}
+          ]
+        },
+        {
+          "id": "big-eyes", "en": "“What big eyes you have!” she says.", "pt": "“Que olhos grandes você tem!”, ela diz.",
+          "words": [
+            {"id": "what-big", "match": "What big", "meaning": "que ... grandes (exclamação)"},
+            {"id": "eyes", "match": "eyes", "meaning": "olhos"},
+            {"id": "you-have", "match": "you have", "meaning": "você tem"},
+            {"id": "she", "match": "she", "meaning": "ela (Red)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "to-see", "en": "“To see you better,” says the wolf.", "pt": "“Para ver você melhor”, diz o lobo.",
+          "words": [
+            {"id": "to-see-you", "match": "To see you", "meaning": "para ver você"},
+            {"id": "better", "match": "better", "meaning": "melhor"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"}
+          ]
+        },
+        {
+          "id": "big-mouth", "en": "“What a big mouth you have!” says Red.", "pt": "“Que boca grande você tem!”, diz Red.",
+          "words": [
+            {"id": "what-a-big", "match": "What a big", "meaning": "que ... grande (exclamação)"},
+            {"id": "mouth", "match": "mouth", "meaning": "boca"},
+            {"id": "you-have", "match": "you have", "meaning": "você tem"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"}
+          ]
+        },
+        {
+          "id": "to-eat-you-up", "en": "“To eat you up!” says the wolf.", "pt": "“Para comer você inteirinha!”, diz o lobo.",
+          "words": [
+            {"id": "to-eat-you-up", "match": "To eat you up", "meaning": "para comer você inteirinha"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-hunter",
+      "title": "The Hunter",
+      "titlePt": "O caçador",
+      "image": "the-hunter",
+      "sentences": [
+        {
+          "id": "swallows-red", "en": "The wolf swallows Red, too, and goes to sleep.", "pt": "O lobo engole Red também e vai dormir.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "swallows", "match": "swallows", "meaning": "engole"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "too", "match": "too", "meaning": "também"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "goes-to-sleep", "match": "goes to sleep", "meaning": "vai dormir"}
+          ]
+        },
+        {
+          "id": "snores", "en": "He snores very loudly.", "pt": "Ele ronca muito alto.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o lobo)"},
+            {"id": "snores", "match": "snores", "meaning": "ronca"},
+            {"id": "very-loudly", "match": "very loudly", "meaning": "muito alto; bem forte"}
+          ]
+        },
+        {
+          "id": "a-hunter", "en": "A hunter walks by Grandma's house.", "pt": "Um caçador passa pela casa da vovó.",
+          "words": [
+            {"id": "a-hunter", "match": "A hunter", "meaning": "um caçador"},
+            {"id": "walks-by", "match": "walks by", "meaning": "passa por (caminhando)"},
+            {"id": "grandmas-house", "match": "Grandma's house", "meaning": "a casa da vovó"}
+          ]
+        },
+        {
+          "id": "loud-snore", "en": "“That is a very loud snore!” he says.", "pt": "“Isso é um ronco muito alto!”, ele diz.",
+          "words": [
+            {"id": "that-is", "match": "That is", "meaning": "isso é"},
+            {"id": "a-very-loud-snore", "match": "a very loud snore", "meaning": "um ronco muito alto"},
+            {"id": "he", "match": "he", "meaning": "ele (o caçador)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "sees-the-wolf", "en": "He goes in and sees the wolf in Grandma's bed.", "pt": "Ele entra e vê o lobo na cama da vovó.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o caçador)"},
+            {"id": "goes-in", "match": "goes in", "meaning": "entra"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"},
+            {"id": "in-grandmas-bed", "match": "in Grandma's bed", "meaning": "na cama da vovó"}
+          ]
+        },
+        {
+          "id": "wake-up", "en": "“Wake up, wolf!” shouts the hunter.", "pt": "“Acorde, lobo!”, grita o caçador.",
+          "words": [
+            {"id": "wake-up", "match": "Wake up", "meaning": "acorde"},
+            {"id": "wolf", "match": "wolf", "meaning": "lobo"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "the-hunter", "match": "the hunter", "meaning": "o caçador"}
+          ]
+        },
+        {
+          "id": "coughs", "en": "The wolf coughs, and Grandma and Red come out.", "pt": "O lobo tosse, e a vovó e Red saem.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "coughs", "match": "coughs", "meaning": "tosse"},
+            {"id": "and-first", "match": "and", "occurrence": 1, "meaning": "e"},
+            {"id": "grandma", "match": "Grandma", "meaning": "a vovó"},
+            {"id": "and-second", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "come-out", "match": "come out", "meaning": "saem (de dentro do lobo)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safe-at-last",
+      "title": "Safe at Last",
+      "titlePt": "A salvo, enfim",
+      "image": "safe-at-last",
+      "sentences": [
+        {
+          "id": "go-away", "en": "“Go away, wolf, and never come back!” says the hunter.", "pt": "“Vá embora, lobo, e nunca mais volte!”, diz o caçador.",
+          "words": [
+            {"id": "go-away", "match": "Go away", "meaning": "vá embora"},
+            {"id": "wolf", "match": "wolf", "meaning": "lobo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never-come-back", "match": "never come back", "meaning": "nunca mais volte"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-hunter", "match": "the hunter", "meaning": "o caçador"}
+          ]
+        },
+        {
+          "id": "runs-away", "en": "The wolf runs far away and never comes back.", "pt": "O lobo foge para bem longe e nunca mais volta.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "runs-far-away", "match": "runs far away", "meaning": "foge para bem longe"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never-comes-back", "match": "never comes back", "meaning": "nunca mais volta"}
+          ]
+        },
+        {
+          "id": "they-are-safe", "en": "Grandma and Red are safe.", "pt": "A vovó e Red estão a salvo.",
+          "words": [
+            {"id": "grandma", "match": "Grandma", "meaning": "a vovó"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"},
+            {"id": "are-safe", "match": "are safe", "meaning": "estão a salvo; estão seguras"}
+          ]
+        },
+        {
+          "id": "im-sorry", "en": "“I'm sorry, Grandma,” says Red.", "pt": "“Desculpe, vovó”, diz Red.",
+          "words": [
+            {"id": "im-sorry", "match": "I'm sorry", "meaning": "desculpe; sinto muito"},
+            {"id": "grandma", "match": "Grandma", "meaning": "vovó"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "red", "match": "Red", "meaning": "Red (Chapeuzinho Vermelho)"}
+          ]
+        },
+        {
+          "id": "never-again", "en": "“I will never leave the path again,” she says.", "pt": "“Eu nunca mais vou sair do caminho”, ela diz.",
+          "words": [
+            {"id": "i-will-never", "match": "I will never", "meaning": "eu nunca vou"},
+            {"id": "leave-the-path", "match": "leave the path", "meaning": "sair do caminho"},
+            {"id": "again", "match": "again", "meaning": "de novo; outra vez"},
+            {"id": "she", "match": "she", "meaning": "ela (Red)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "cake-and-juice", "en": "Then they all eat cake and drink apple juice.", "pt": "Depois todos comem bolo e bebem suco de maçã.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "they-all", "match": "they all", "meaning": "todos eles"},
+            {"id": "eat-cake", "match": "eat cake", "meaning": "comem bolo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "drink-apple-juice", "match": "drink apple juice", "meaning": "bebem suco de maçã"}
+          ]
+        }
+      ]
+    }
+  ]
+}

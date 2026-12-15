@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1200, "height": 1500, "alt": "Chapeuzinho Vermelho, de capuz vermelho, segura uma cesta numa trilha da floresta, enquanto um lobo cinzento a observa por trás de um tronco."},
+  "a-basket-for-grandma": {"prompt": "prompts/02-a-basket-for-grandma.md", "original": "a-basket-for-grandma.png", "width": 1440, "height": 1080, "alt": "À porta de casa, a mãe entrega uma cesta com bolo e suco de maçã a Chapeuzinho Vermelho e aponta, com o braço estendido, na direção da trilha da floresta."},
+  "the-wolf-in-the-forest": {"prompt": "prompts/03-the-wolf-in-the-forest.md", "original": "the-wolf-in-the-forest.png", "width": 1440, "height": 1080, "alt": "Na trilha da floresta, um lobo sorridente conversa com Chapeuzinho Vermelho, que aponta para três grandes árvores ao longe."},
+  "pretty-flowers": {"prompt": "prompts/04-pretty-flowers.md", "original": "pretty-flowers.png", "width": 1440, "height": 1080, "alt": "Chapeuzinho Vermelho colhe flores num prado fora do caminho. Ao longe, na trilha, o lobo corre em direção à casa da vovó."},
+  "what-big-eyes": {"prompt": "prompts/05-what-big-eyes.md", "original": "what-big-eyes.png", "width": 1440, "height": 1080, "alt": "Na casa da vovó, o lobo está deitado na cama, de touca branca. Chapeuzinho Vermelho olha para ele de perto, surpresa com seus olhos, orelhas e boca grandes."},
+  "the-hunter": {"prompt": "prompts/06-the-hunter.md", "original": "the-hunter.png", "width": 1440, "height": 1080, "alt": "O lobo ronca na cama da vovó, de touca torta, com ondinhas de ar saindo do focinho. Pela janela, um caçador olha para dentro, surpreso."},
+  "safe-at-last": {"prompt": "prompts/07-safe-at-last.md", "original": "safe-at-last.png", "width": 1440, "height": 1080, "alt": "A vovó, Chapeuzinho Vermelho e o caçador comem bolo e tomam suco de maçã à mesa. Pela janela, o lobo foge pela trilha."}
+}
