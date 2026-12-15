@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { Sentence, Story, Word } from './content.generated'
 import Artwork from './Artwork.vue'
 import Icon from './Icon.vue'
@@ -29,6 +29,12 @@ const sceneHeading = ref<HTMLElement>()
 const lookup = ref<Lookup>()
 const focusWord = ref<string>()
 const audioHelpId = ref<string>()
+const tip = ref<HTMLElement>()
+// A dica vale para esta abertura do livro: nada é guardado no aparelho.
+const tipOpen = ref(true)
+const tipVisible = computed(() => tipOpen.value && chapter.value === 0)
+const verb = matchMedia('(pointer: coarse)').matches ? 'Toque' : 'Clique'
+let tipObserver: ResizeObserver | undefined
 const { mode, playing, pending, position, spokenTime, message, play, pause, seek, reset } = useReaderAudio()
 
 const prose = computed(() => (scene.value?.sentences ?? []).map(sentence => ({ sentence, parts: readingParts(sentence) })))
@@ -48,10 +54,39 @@ watch(scene, () => {
   focusWord.value = wordKeys.value[0]
 }, { immediate: true })
 
+/** Aponta a seta do balão para o centro da primeira palavra, que fica na primeira linha do texto. */
+function placeTip() {
+  const balloon = tip.value
+  const word = scenePage.value?.querySelector<HTMLElement>('.english .word')
+  if (!balloon || !word) return
+  const box = balloon.getBoundingClientRect()
+  const target = word.getClientRects()[0] ?? word.getBoundingClientRect()
+  const x = target.left + target.width / 2 - box.left
+  balloon.style.setProperty('--tip-x', `${Math.min(Math.max(x, 20), Math.max(20, box.width - 20))}px`)
+}
+
+function dismissTip(restoreFocus = false) {
+  if (!tipOpen.value) return
+  tipOpen.value = false
+  if (restoreFocus) {
+    void nextTick(() => document.getElementById(`word-${focusWord.value}`)?.focus({ preventScroll: true }))
+  }
+}
+
+onMounted(() => {
+  placeTip()
+  if (!scenePage.value) return
+  tipObserver = new ResizeObserver(placeTip)
+  tipObserver.observe(scenePage.value)
+})
+
+onBeforeUnmount(() => tipObserver?.disconnect())
+
 function openHelp(event: MouseEvent | KeyboardEvent, target: LookupTarget) {
   if (!(event.currentTarget instanceof HTMLElement)) return
   const keyboard = !(event instanceof MouseEvent) || event.detail === 0
   if (!keyboard && window.getSelection()?.isCollapsed === false) return
+  dismissTip()
   if (lookup.value?.id === target.id) {
     closeHelp(true)
     return
@@ -89,6 +124,7 @@ function navigateWords(event: KeyboardEvent, target: LookupTarget) {
 
 async function move(index: number) {
   if (!props.story.scenes[index] || index === chapter.value) return
+  dismissTip()
   chapter.value = index
   await nextTick()
   sceneHeading.value?.focus({ preventScroll: true })
@@ -97,6 +133,7 @@ async function move(index: number) {
 
 function toggleNarration() {
   if (!scene.value?.narration) return
+  dismissTip()
   audioHelpId.value = undefined
   if (playing.value && mode.value === 'narration') pause()
   else void play(scene.value.narration.url, 'narration', position.value)
@@ -167,7 +204,14 @@ function clock(seconds: number) {
           <p v-else class="reading-tip">Narração indisponível nesta cena.</p>
         </div>
         <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
-        <p id="word-help" :class="chapter === 0 ? 'reading-tip' : 'visually-hidden'">Toque numa palavra para ver a ajuda.<span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span></p>
+        <div class="word-tip-slot">
+          <p id="word-help" :class="chapter === 0 ? ['reading-tip', { 'is-covered': tipVisible }] : 'visually-hidden'">{{ verb }} numa palavra para ver a ajuda.<span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span></p>
+          <div v-if="chapter === 0" ref="tip" class="word-tip" :class="{ 'is-gone': !tipVisible }" role="note">
+            <Icon name="translate" />
+            <p>{{ verb }} numa palavra para traduzir</p>
+            <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
+          </div>
+        </div>
 
         <p class="english" lang="en-US">
           <template v-for="({ sentence, parts }, index) in prose" :key="sentence.id">
@@ -175,6 +219,7 @@ function clock(seconds: number) {
               v-if="part.lookup"
               :id="`word-${part.lookup.id}`"
               class="word"
+              :class="{ 'is-pointed': tipVisible && wordKeys[0] === part.lookup.id }"
               role="button"
               :tabindex="focusWord === part.lookup.id ? 0 : -1"
               aria-haspopup="dialog"

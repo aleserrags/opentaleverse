@@ -10,6 +10,8 @@
   --muted: #555b6c;
   --accent: #283fb5;
   --accent-soft: #eef0fc;
+  --wash: color-mix(in srgb, var(--accent) 12%, transparent);
+  --wash-strong: color-mix(in srgb, var(--accent) 24%, transparent);
   --action: var(--accent);
   --action-text: #fff;
   --action-hover: #20338f;
@@ -274,18 +276,84 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .audio-status { color: var(--accent); font-size: .9rem; }
 .audio-status:not(:empty) { margin-top: .6rem; }
 .english { margin-top: 1.15rem; font: clamp(1.3rem, 3vw, 1.65rem)/1.75 var(--serif); white-space: pre-wrap; overflow-wrap: anywhere; }
+/* Dica de toque: o balão ocupa o lugar da nota, então mostrá-lo ou escondê-lo não mexe no texto. */
+.word-tip-slot { display: grid; align-items: end; }
+.word-tip-slot > .reading-tip, .word-tip-slot > .word-tip { grid-area: 1 / 1; }
+.reading-tip.is-covered { opacity: 0; }
+.word-tip {
+  --tip-x: 1.6rem;
+  position: relative;
+  z-index: 1;
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  max-inline-size: 100%;
+  margin-top: .8rem;
+  padding: 0 .15rem 0 .85rem;
+  border-radius: .8rem;
+  color: var(--action-text);
+  background: var(--action);
+  box-shadow: 0 10px 20px -12px var(--shadow);
+  font-size: .92rem;
+  font-weight: 720;
+  line-height: 1.3;
+  animation: word-tip-in .4s ease-out;
+  transition: opacity .2s ease, visibility 0s;
+}
+.word-tip::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - .4rem);
+  left: calc(var(--tip-x) - .4rem);
+  inline-size: .8rem;
+  block-size: .8rem;
+  border-radius: 0 0 .2rem 0;
+  background: inherit;
+  transform: rotate(45deg);
+}
+.word-tip.is-gone { visibility: hidden; opacity: 0; transition: opacity .2s ease, visibility 0s .2s; }
+.word-tip svg { inline-size: 1.2em; block-size: 1.2em; }
+.word-tip p { min-inline-size: 0; padding-block: .4rem; }
+.word-tip-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: inherit;
+  background: transparent;
+}
+.word-tip-close:hover { background: color-mix(in srgb, currentColor 18%, transparent); }
+.word-tip-close:focus-visible { outline: 3px solid currentColor; outline-offset: -4px; }
+@keyframes word-tip-in {
+  from { opacity: 0; transform: translateY(.4rem) scale(.96); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .word-tip { animation: none; }
+  .word-tip, .word-tip.is-gone { transition: none; }
+}
 .reading-sentence.is-spoken { border-radius: .18rem; background: var(--gold); box-decoration-break: clone; }
+/* O realce cresce além do texto com box-shadow, que não altera a quebra de linha. */
 .word {
   cursor: pointer;
-  border-radius: .18rem;
+  border-radius: .4em;
   box-decoration-break: clone;
   user-select: text;
+  transition: background-color .12s ease, box-shadow .12s ease;
 }
+.word:active, .word.is-pointed, .word[aria-expanded="true"] { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
 .word[aria-expanded="true"] { text-decoration: underline .1em var(--accent); text-underline-offset: .18em; }
 @media (hover: hover) {
-  .word:hover { background: var(--accent-soft); }
+  .word:hover { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
 }
-.word:focus-visible { outline-offset: 1px; }
+@media (prefers-reduced-motion: reduce) {
+  .word { transition: none; }
+}
+.word:focus-visible { outline-offset: 2px; }
 .reading-help {
   position: fixed;
   z-index: 5;

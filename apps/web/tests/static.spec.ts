@@ -356,6 +356,64 @@ test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, r
   await expect(page.getByText(story.scenes[0]!.sentences[0]!.en, { exact: true })).toBeVisible()
 })
 
+test('dica de toque aponta para a primeira palavra, some no primeiro uso e não guarda nada', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const first = story.scenes[0]!.sentences[0]!
+  const sentence = page.locator(`[data-sentence="${first.id}"]`)
+  const firstWord = page.locator('.english .word').first()
+  const tip = page.getByRole('note')
+  const textTop = () => page.locator('.english').evaluate(element => element.getBoundingClientRect().top + window.scrollY)
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto(pagePath)
+  await expect(tip).toContainText(/(Toque|Clique) numa palavra para traduzir/)
+  await expect(tip).toBeVisible()
+  // O destaque marca só o que o toque traduz (palavra ou expressão), nunca a frase inteira.
+  await expect(page.locator('.is-pointed')).toHaveCount(1)
+  await expect(firstWord).toHaveClass(/is-pointed/)
+  await expect(sentence).not.toHaveClass(/is-pointed/)
+  const arrow = await tip.evaluate((element) => {
+    const balloon = element.getBoundingClientRect()
+    const word = document.querySelector('.english .word')!.getBoundingClientRect()
+    return { x: parseFloat(getComputedStyle(element).getPropertyValue('--tip-x')), word: word.left + word.width / 2 - balloon.left, width: balloon.width }
+  })
+  expect(arrow.x).toBeGreaterThanOrEqual(20)
+  expect(arrow.x).toBeLessThanOrEqual(arrow.width - 20)
+  expect(Math.abs(arrow.x - Math.min(Math.max(arrow.word, 20), arrow.width - 20))).toBeLessThan(1)
+
+  // Fechar o balão não mexe no texto e devolve o foco à primeira palavra.
+  const before = await textTop()
+  await page.getByRole('button', { name: 'Fechar dica' }).click()
+  await expect(tip).toBeHidden()
+  await expect(page.locator('.is-pointed')).toHaveCount(0)
+  expect(await textTop()).toBe(before)
+  await expect(page.locator('.word[tabindex="0"]')).toBeFocused()
+
+  // Nada é guardado: a dica volta ao reabrir o livro e some no primeiro toque numa palavra.
+  await page.reload()
+  await expect(tip).toBeVisible()
+  const opened = await textTop()
+  await sentence.locator('.word').first().click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(tip).toBeHidden()
+  await expect(page.locator('.is-pointed')).toHaveCount(0)
+  expect(await textTop()).toBe(opened)
+  expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0)
+  await page.reload()
+  await expect(tip).toBeVisible()
+
+  // Virar a página também encerra a dica, que não aparece nas outras páginas.
+  if (story.scenes[1]) {
+    await page.getByRole('button', { name: 'Próxima página' }).click()
+    await expect(tip).toHaveCount(0)
+    await page.getByRole('button', { name: 'Anterior' }).click()
+    await expect(tip).toBeHidden()
+  }
+
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.reload()
+  await expect(tip).toHaveCSS('animation-name', 'none')
+})
+
 test('balão contextual sem reflow em celular, tablet e desktop', async ({ page }) => {
   test.skip(process.env.OTV_FIXTURE !== 'yes', 'Usa texto da fixture editorial')
   for (const width of [320, 768, 1280]) {
