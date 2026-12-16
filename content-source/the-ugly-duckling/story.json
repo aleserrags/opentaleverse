@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-ugly-duckling",
+  "title": "The Ugly Duckling",
+  "titlePt": "O Patinho Feio",
+  "level": "A1",
+  "description": "Um filhote cinzento é diferente dos patinhos do quintal. Depois de passar um inverno difícil, ele encontra três aves de asas brancas. Será que há lugar para ele entre elas?",
+  "sources": [
+    {
+      "title": "Den grimme Ælling (1843) — Hans Christian Andersen; edição histórica em inglês no Wikisource",
+      "url": "https://en.wikisource.org/wiki/Hans_Andersen%27s_fairy_tales_%28Robinson%29/The_Ugly_Duckling",
+      "license": "Obra original em domínio público. Andersen morreu em 1875. A edição histórica foi consultada para o enredo; o texto em inglês e a tradução em português são próprios desta adaptação."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-last-egg",
+      "title": "The Last Egg",
+      "titlePt": "O último ovo",
+      "image": "the-last-egg",
+      "sentences": [
+        {
+          "id": "on-her-eggs", "en": "A mother duck sits on her eggs.", "pt": "Uma pata choca seus ovos.",
+          "words": [
+            {"id": "a", "match": "A", "meaning": "uma"},
+            {"id": "mother-duck", "match": "mother duck", "meaning": "pata mãe"},
+            {"id": "sits-on", "match": "sits on", "meaning": "fica sentada sobre; choca (os ovos)"},
+            {"id": "her", "match": "her", "meaning": "seus (da pata)"},
+            {"id": "eggs", "match": "eggs", "meaning": "ovos"}
+          ]
+        },
+        {
+          "id": "one-by-one", "en": "One by one, the eggs hatch.", "pt": "Um a um, os ovos se abrem.",
+          "words": [
+            {"id": "one-by-one", "match": "One by one", "meaning": "um a um"},
+            {"id": "the", "match": "the", "meaning": "os"},
+            {"id": "eggs", "match": "eggs", "meaning": "ovos"},
+            {"id": "hatch", "match": "hatch", "meaning": "se abrem para os filhotes nascerem"}
+          ]
+        },
+        {
+          "id": "opens-last", "en": "The biggest egg opens last.", "pt": "O maior ovo se abre por último.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "o"},
+            {"id": "biggest", "match": "biggest", "meaning": "maior"},
+            {"id": "egg", "match": "egg", "meaning": "ovo"},
+            {"id": "opens", "match": "opens", "meaning": "se abre"},
+            {"id": "last", "match": "last", "meaning": "por último"}
+          ]
+        },
+        {
+          "id": "a-gray-baby", "en": "A gray baby bird comes out.", "pt": "Um filhote cinzento sai de dentro do ovo.",
+          "words": [
+            {"id": "a", "match": "A", "meaning": "um"},
+            {"id": "gray", "match": "gray", "meaning": "cinzento"},
+            {"id": "baby-bird", "match": "baby bird", "meaning": "filhote de ave"},
+            {"id": "comes-out", "match": "comes out", "meaning": "sai (do ovo)"}
+          ]
+        },
+        {
+          "id": "can-swim", "en": "He looks different, but he can swim.", "pt": "Ele é diferente dos outros, mas sabe nadar.",
+          "words": [
+            {"id": "he-first", "match": "He", "meaning": "ele (o filhote cinzento)"},
+            {"id": "looks", "match": "looks", "meaning": "tem aparência; parece"},
+            {"id": "different", "match": "different", "meaning": "diferente"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "he-second", "match": "he", "meaning": "ele (o filhote cinzento)"},
+            {"id": "can", "match": "can", "meaning": "sabe; consegue (nadar)"},
+            {"id": "swim", "match": "swim", "meaning": "nadar"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-the-duck-yard",
+      "title": "At the Duck Yard",
+      "titlePt": "No quintal dos patos",
+      "image": "at-the-duck-yard",
+      "sentences": [
+        {
+          "id": "to-the-yard", "en": "The mother duck takes her babies to the yard.", "pt": "A pata leva seus filhotes para o quintal.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "a"},
+            {"id": "mother-duck", "match": "mother duck", "meaning": "pata mãe"},
+            {"id": "takes", "match": "takes", "meaning": "leva"},
+            {"id": "her", "match": "her", "meaning": "seus (da pata)"},
+            {"id": "babies", "match": "babies", "meaning": "filhotes"},
+            {"id": "to", "match": "to", "meaning": "para"},
+            {"id": "the-yard", "match": "the yard", "meaning": "o quintal"}
+          ]
+        },
+        {
+          "id": "call-him-ugly", "en": "The other ducks call the gray one ugly.", "pt": "Os outros patos chamam o filhote cinzento de feio.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "os"},
+            {"id": "other", "match": "other", "meaning": "outros"},
+            {"id": "ducks", "match": "ducks", "meaning": "patos"},
+            {"id": "call", "match": "call", "meaning": "chamam (alguém de algo)"},
+            {"id": "the-gray-one", "match": "the gray one", "meaning": "o cinzento (o filhote)"},
+            {"id": "ugly", "match": "ugly", "meaning": "feio"}
+          ]
+        },
+        {
+          "id": "leave-him-alone", "en": "“Leave him alone,” says his mother.", "pt": "“Deixem ele em paz”, diz a mãe.",
+          "words": [
+            {"id": "leave-him-alone", "match": "Leave him alone", "meaning": "deixem ele em paz"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "his", "match": "his", "meaning": "dele (do filhote)"},
+            {"id": "mother", "match": "mother", "meaning": "mãe"}
+          ]
+        },
+        {
+          "id": "mean-to-him", "en": "Even his brothers and sisters are mean to him.", "pt": "Até os irmãos e as irmãs dele o tratam mal.",
+          "words": [
+            {"id": "even", "match": "Even", "meaning": "até; até mesmo"},
+            {"id": "his", "match": "his", "meaning": "dele (do filhote)"},
+            {"id": "brothers", "match": "brothers", "meaning": "irmãos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sisters", "match": "sisters", "meaning": "irmãs"},
+            {"id": "are-mean-to-him", "match": "are mean to him", "meaning": "tratam mal o filhote"}
+          ]
+        },
+        {
+          "id": "runs-away", "en": "One day, he runs away.", "pt": "Um dia, ele foge.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote cinzento)"},
+            {"id": "runs-away", "match": "runs away", "meaning": "foge; sai correndo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "among-the-reeds",
+      "title": "Among the Reeds",
+      "titlePt": "Entre os juncos",
+      "image": "among-the-reeds",
+      "sentences": [
+        {
+          "id": "hides-in-the-reeds", "en": "The little bird hides in the reeds.", "pt": "O filhote se esconde entre os juncos.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "o"},
+            {"id": "little-bird", "match": "little bird", "meaning": "passarinho; aqui, o filhote"},
+            {"id": "hides", "match": "hides", "meaning": "se esconde"},
+            {"id": "in", "match": "in", "meaning": "entre; no meio de"},
+            {"id": "the-reeds", "match": "the reeds", "meaning": "os juncos (plantas altas que crescem perto da água)"}
+          ]
+        },
+        {
+          "id": "swim-past", "en": "Some ducks swim past him.", "pt": "Alguns patos passam nadando por ele.",
+          "words": [
+            {"id": "some", "match": "Some", "meaning": "alguns"},
+            {"id": "ducks", "match": "ducks", "meaning": "patos"},
+            {"id": "swim-past", "match": "swim past", "meaning": "passam nadando por"},
+            {"id": "him", "match": "him", "meaning": "ele (o filhote)"}
+          ]
+        },
+        {
+          "id": "hears-the-hunters", "en": "Then he hears the hunters.", "pt": "Então ele ouve os caçadores.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "hears", "match": "hears", "meaning": "ouve"},
+            {"id": "the", "match": "the", "meaning": "os"},
+            {"id": "hunters", "match": "hunters", "meaning": "caçadores"}
+          ]
+        },
+        {
+          "id": "fly-away", "en": "The ducks fly away.", "pt": "Os patos vão embora voando.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "os"},
+            {"id": "ducks", "match": "ducks", "meaning": "patos"},
+            {"id": "fly-away", "match": "fly away", "meaning": "vão embora voando"}
+          ]
+        },
+        {
+          "id": "until-quiet", "en": "He waits until all is quiet.", "pt": "Ele espera até tudo ficar em silêncio.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "waits", "match": "waits", "meaning": "espera"},
+            {"id": "until", "match": "until", "meaning": "até (que)"},
+            {"id": "all", "match": "all", "meaning": "tudo"},
+            {"id": "is-quiet", "match": "is quiet", "meaning": "fica em silêncio"}
+          ]
+        },
+        {
+          "id": "leaves-the-reeds", "en": "Then he leaves the reeds.", "pt": "Então ele sai de entre os juncos.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "leaves", "match": "leaves", "meaning": "sai de; deixa um lugar"},
+            {"id": "the-reeds", "match": "the reeds", "meaning": "os juncos (plantas altas que crescem perto da água)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "white-wings",
+      "title": "White Wings",
+      "titlePt": "Asas brancas",
+      "image": "white-wings",
+      "sentences": [
+        {
+          "id": "leaves-turn-yellow", "en": "In the fall, the leaves turn yellow.", "pt": "No outono, as folhas ficam amarelas.",
+          "words": [
+            {"id": "in-the-fall", "match": "In the fall", "meaning": "no outono"},
+            {"id": "the", "match": "the", "occurrence": 2, "meaning": "as"},
+            {"id": "leaves", "match": "leaves", "meaning": "folhas (das árvores)"},
+            {"id": "turn-yellow", "match": "turn yellow", "meaning": "ficam amarelas"}
+          ]
+        },
+        {
+          "id": "three-white-birds", "en": "One evening, the little bird sees three white birds.", "pt": "Um dia, ao entardecer, o filhote vê três aves brancas.",
+          "words": [
+            {"id": "one-evening", "match": "One evening", "meaning": "um dia, ao entardecer"},
+            {"id": "the", "match": "the", "meaning": "o"},
+            {"id": "little-bird", "match": "little bird", "meaning": "passarinho; aqui, o filhote"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "three", "match": "three", "meaning": "três"},
+            {"id": "white", "match": "white", "meaning": "brancas"},
+            {"id": "birds", "match": "birds", "meaning": "aves"}
+          ]
+        },
+        {
+          "id": "necks-and-wings", "en": "They have long necks and big wings.", "pt": "Elas têm pescoços compridos e asas grandes.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (as três aves)"},
+            {"id": "have", "match": "have", "meaning": "têm"},
+            {"id": "long", "match": "long", "meaning": "compridos"},
+            {"id": "necks", "match": "necks", "meaning": "pescoços"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "big", "match": "big", "meaning": "grandes"},
+            {"id": "wings", "match": "wings", "meaning": "asas"}
+          ]
+        },
+        {
+          "id": "they-are-swans", "en": "They are swans.", "pt": "São cisnes.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (as três aves)"},
+            {"id": "are", "match": "are", "meaning": "são"},
+            {"id": "swans", "match": "swans", "meaning": "cisnes"}
+          ]
+        },
+        {
+          "id": "watches-them", "en": "They fly away, and he watches them.", "pt": "Eles vão embora voando, e o filhote fica olhando.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os cisnes)"},
+            {"id": "fly-away", "match": "fly away", "meaning": "vão embora voando"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "watches", "match": "watches", "meaning": "fica olhando; observa"},
+            {"id": "them", "match": "them", "meaning": "eles (os cisnes)"}
+          ]
+        },
+        {
+          "id": "see-them-again", "en": "“I want to see them again,” he says.", "pt": "“Quero ver os cisnes de novo”, diz ele.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "want-to", "match": "want to", "meaning": "quero (fazer algo)"},
+            {"id": "see", "match": "see", "meaning": "ver"},
+            {"id": "them", "match": "them", "meaning": "eles (os cisnes)"},
+            {"id": "again", "match": "again", "meaning": "de novo"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-frozen-pond",
+      "title": "The Frozen Pond",
+      "titlePt": "O lago congelado",
+      "image": "the-frozen-pond",
+      "sentences": [
+        {
+          "id": "ice-closes-around", "en": "In winter, ice closes around the little bird.", "pt": "No inverno, o gelo se fecha em volta do filhote.",
+          "words": [
+            {"id": "in-winter", "match": "In winter", "meaning": "no inverno"},
+            {"id": "ice", "match": "ice", "meaning": "gelo"},
+            {"id": "closes-around", "match": "closes around", "meaning": "se fecha em volta de"},
+            {"id": "the", "match": "the", "meaning": "o"},
+            {"id": "little-bird", "match": "little bird", "meaning": "passarinho; aqui, o filhote"}
+          ]
+        },
+        {
+          "id": "too-cold-to-move", "en": "He is too cold to move.", "pt": "Ele está com tanto frio que não consegue se mexer.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "too-cold-to-move", "match": "too cold to move", "meaning": "com tanto frio que não consegue se mexer"}
+          ]
+        },
+        {
+          "id": "farmer-breaks-ice", "en": "A farmer breaks the ice and takes him home.", "pt": "Um fazendeiro quebra o gelo e leva o filhote para casa.",
+          "words": [
+            {"id": "a", "match": "A", "meaning": "um"},
+            {"id": "farmer", "match": "farmer", "meaning": "fazendeiro"},
+            {"id": "breaks", "match": "breaks", "meaning": "quebra"},
+            {"id": "the", "match": "the", "meaning": "o"},
+            {"id": "ice", "match": "ice", "meaning": "gelo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "takes-him-home", "match": "takes him home", "meaning": "leva o filhote para casa"}
+          ]
+        },
+        {
+          "id": "children-want-to-play", "en": "The children want to play with him.", "pt": "As crianças querem brincar com ele.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "as"},
+            {"id": "children", "match": "children", "meaning": "crianças"},
+            {"id": "want-to", "match": "want to", "meaning": "querem (fazer algo)"},
+            {"id": "play-with", "match": "play with", "meaning": "brincar com"},
+            {"id": "him", "match": "him", "meaning": "ele (o filhote)"}
+          ]
+        },
+        {
+          "id": "runs-outside", "en": "He thinks they will hurt him, so he runs outside.", "pt": "Ele acha que vão machucá-lo, então corre para fora.",
+          "words": [
+            {"id": "he-first", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "thinks", "match": "thinks", "meaning": "acha; pensa"},
+            {"id": "they", "match": "they", "meaning": "elas (as crianças)"},
+            {"id": "will-hurt-him", "match": "will hurt him", "meaning": "vão machucá-lo"},
+            {"id": "so", "match": "so", "meaning": "então; por isso"},
+            {"id": "he-second", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "runs-outside", "match": "runs outside", "meaning": "corre para fora"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-the-water",
+      "title": "In the Water",
+      "titlePt": "Na água",
+      "image": "in-the-water",
+      "sentences": [
+        {
+          "id": "spring-comes", "en": "When spring comes, he can fly.", "pt": "Quando chega a primavera, ele já consegue voar.",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "spring", "match": "spring", "meaning": "primavera"},
+            {"id": "comes", "match": "comes", "meaning": "chega"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "can", "match": "can", "meaning": "consegue"},
+            {"id": "fly", "match": "fly", "meaning": "voar"}
+          ]
+        },
+        {
+          "id": "swans-on-the-water", "en": "He sees three swans on the water.", "pt": "Ele vê três cisnes na água.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "three", "match": "three", "meaning": "três"},
+            {"id": "swans", "match": "swans", "meaning": "cisnes"},
+            {"id": "on-the-water", "match": "on the water", "meaning": "na água; à superfície"}
+          ]
+        },
+        {
+          "id": "swims-to-them", "en": "He swims to them, but he is afraid.", "pt": "Ele nada até os cisnes, mas está com medo.",
+          "words": [
+            {"id": "he-first", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "swims", "match": "swims", "meaning": "nada"},
+            {"id": "to", "match": "to", "meaning": "até; em direção a"},
+            {"id": "them", "match": "them", "meaning": "eles (os cisnes)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "he-second", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "is-afraid", "match": "is afraid", "meaning": "está com medo"}
+          ]
+        },
+        {
+          "id": "will-they-hurt-me", "en": "“Will they hurt me?” he thinks.", "pt": "“Será que eles vão me machucar?”, pensa ele.",
+          "words": [
+            {"id": "will", "match": "Will", "meaning": "será que vão…? (indica uma pergunta sobre o futuro)"},
+            {"id": "they", "match": "they", "meaning": "eles (os cisnes)"},
+            {"id": "hurt-me", "match": "hurt me", "meaning": "me machucar"},
+            {"id": "he", "match": "he", "meaning": "ele (o filhote)"},
+            {"id": "thinks", "match": "thinks", "meaning": "pensa"}
+          ]
+        },
+        {
+          "id": "sees-a-swan", "en": "He looks down and sees a swan in the water.", "pt": "Ele olha para baixo e vê um cisne na água.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o filhote)"},
+            {"id": "looks-down", "match": "looks down", "meaning": "olha para baixo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "a", "match": "a", "meaning": "um"},
+            {"id": "swan", "match": "swan", "meaning": "cisne"},
+            {"id": "in-the-water", "match": "in the water", "meaning": "na água (refletido nela)"}
+          ]
+        },
+        {
+          "id": "his-own-face", "en": "It is his own face!", "pt": "É o próprio rosto dele!",
+          "words": [
+            {"id": "it-is", "match": "It is", "meaning": "é"},
+            {"id": "his-own", "match": "his own", "meaning": "o próprio (dele)"},
+            {"id": "face", "match": "face", "meaning": "rosto"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-new-swan",
+      "title": "A New Swan",
+      "titlePt": "Um novo cisne",
+      "image": "a-new-swan",
+      "sentences": [
+        {
+          "id": "swim-around-him", "en": "The swans swim around him.", "pt": "Os cisnes nadam em volta dele.",
+          "words": [
+            {"id": "the", "match": "The", "meaning": "os"},
+            {"id": "swans", "match": "swans", "meaning": "cisnes"},
+            {"id": "swim", "match": "swim", "meaning": "nadam"},
+            {"id": "around", "match": "around", "meaning": "em volta de"},
+            {"id": "him", "match": "him", "meaning": "ele (o cisne jovem)"}
+          ]
+        },
+        {
+          "id": "from-the-shore", "en": "Some children see him from the shore.", "pt": "Algumas crianças o veem da margem.",
+          "words": [
+            {"id": "some", "match": "Some", "meaning": "algumas"},
+            {"id": "children", "match": "children", "meaning": "crianças"},
+            {"id": "see", "match": "see", "meaning": "veem"},
+            {"id": "him", "match": "him", "meaning": "ele (o cisne jovem)"},
+            {"id": "from", "match": "from", "meaning": "de; a partir de"},
+            {"id": "the-shore", "match": "the shore", "meaning": "a margem (do lago)"}
+          ]
+        },
+        {
+          "id": "a-new-swan", "en": "“Look! A new swan!” they say.", "pt": "“Olhem! Um cisne novo!”, dizem elas.",
+          "words": [
+            {"id": "look", "match": "Look", "meaning": "olhem"},
+            {"id": "a", "match": "A", "meaning": "um"},
+            {"id": "new", "match": "new", "meaning": "novo (recém-chegado)"},
+            {"id": "swan", "match": "swan", "meaning": "cisne"},
+            {"id": "they", "match": "they", "meaning": "elas (as crianças)"},
+            {"id": "say", "match": "say", "meaning": "dizem"}
+          ]
+        },
+        {
+          "id": "under-his-wing", "en": "He is happy, and he hides his head under his wing.", "pt": "Ele está feliz e esconde a cabeça debaixo da asa.",
+          "words": [
+            {"id": "he-first", "match": "He", "meaning": "ele (o cisne jovem)"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "happy", "match": "happy", "meaning": "feliz"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he-second", "match": "he", "meaning": "ele (o cisne jovem)"},
+            {"id": "hides", "match": "hides", "meaning": "esconde"},
+            {"id": "his-head", "match": "his head", "meaning": "a cabeça dele"},
+            {"id": "under", "match": "under", "meaning": "debaixo de"},
+            {"id": "his-wing", "match": "his wing", "meaning": "a asa dele"}
+          ]
+        },
+        {
+          "id": "never-thought", "en": "“I never thought I could be this happy,” he says.", "pt": "“Nunca pensei que pudesse ser tão feliz”, diz ele.",
+          "words": [
+            {"id": "i-first", "match": "I", "occurrence": 1, "meaning": "eu"},
+            {"id": "never", "match": "never", "meaning": "nunca"},
+            {"id": "thought", "match": "thought", "meaning": "pensei"},
+            {"id": "i-second", "match": "I", "occurrence": 2, "meaning": "eu"},
+            {"id": "could-be", "match": "could be", "meaning": "pudesse ser"},
+            {"id": "this-happy", "match": "this happy", "meaning": "tão feliz assim"},
+            {"id": "he", "match": "he", "meaning": "ele (o cisne jovem)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        }
+      ]
+    }
+  ]
+}

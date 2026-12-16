@@ -1,0 +1,10 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1120, "height": 1400, "alt": "Um filhote cinzento de bico escuro está à beira de um lago, perto de duas metades de casca azul-clara, com o sol nascendo ao fundo."},
+  "the-last-egg": {"prompt": "prompts/02-the-last-egg.md", "original": "the-last-egg.png", "width": 1440, "height": 1080, "alt": "Um filhote cinzento sai de um ovo azul-claro no ninho, observado pela pata marrom e por dois patinhos amarelos."},
+  "at-the-duck-yard": {"prompt": "prompts/03-at-the-duck-yard.md", "original": "at-the-duck-yard.png", "width": 1440, "height": 1080, "alt": "A pata marrom se coloca entre o filhote cinzento e os outros patos, no quintal de uma casa de campo."},
+  "among-the-reeds": {"prompt": "prompts/04-among-the-reeds.md", "original": "among-the-reeds.png", "width": 1440, "height": 1080, "alt": "O filhote cinzento se abaixa entre os juncos altos na margem, enquanto patos selvagens levantam voo ao longe."},
+  "white-wings": {"prompt": "prompts/05-white-wings.md", "original": "white-wings.png", "width": 1440, "height": 1080, "alt": "Entre folhas amarelas, o filhote cinzento olha para três cisnes brancos que voam sobre o lago ao entardecer."},
+  "the-frozen-pond": {"prompt": "prompts/06-the-frozen-pond.md", "original": "the-frozen-pond.png", "width": 1440, "height": 1080, "alt": "Um fazendeiro se ajoelha na margem nevada para ajudar o filhote cinzento preso no gelo."},
+  "in-the-water": {"prompt": "prompts/07-in-the-water.md", "original": "in-the-water.png", "width": 1440, "height": 1080, "alt": "Um cisne jovem inclina a cabeça e vê o próprio reflexo na água, com três cisnes ao fundo e flores na margem."},
+  "a-new-swan": {"prompt": "prompts/08-a-new-swan.md", "original": "a-new-swan.png", "width": 1440, "height": 1080, "alt": "O cisne jovem esconde o rosto sob a asa, cercado por três cisnes, enquanto duas crianças observam da margem florida."}
+}
