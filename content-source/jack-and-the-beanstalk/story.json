@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "jack-and-the-beanstalk",
+  "title": "Jack and the Beanstalk",
+  "titlePt": "João e o Pé de Feijão",
+  "level": "A1",
+  "description": "Jack troca a vaca por cinco feijões mágicos, e um pé de feijão enorme cresce até as nuvens. O que será que tem lá em cima?",
+  "sources": [
+    {
+      "title": "Jack and the Beanstalk — English Fairy Tales (1890), Joseph Jacobs, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7439",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Jacobs morreu em 1916. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "five-magic-beans",
+      "title": "Five Magic Beans",
+      "titlePt": "Cinco feijões mágicos",
+      "image": "five-magic-beans",
+      "sentences": [
+        {
+          "id": "jack-and-his-mother", "en": "Jack and his mother are poor, but they have a cow.", "pt": "Jack e a mãe são pobres, mas têm uma vaca.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-mother", "match": "his mother", "meaning": "a mãe dele"},
+            {"id": "are-poor", "match": "are poor", "meaning": "são pobres"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "they-have", "match": "they have", "meaning": "eles têm"},
+            {"id": "a-cow", "match": "a cow", "meaning": "uma vaca"}
+          ]
+        },
+        {
+          "id": "milky-white", "en": "Her name is Milky-White.", "pt": "O nome dela é Milky-White.",
+          "words": [
+            {"id": "her-name", "match": "Her name", "meaning": "o nome dela (da vaca)"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "milky-white", "match": "Milky-White", "meaning": "Milky-White, o nome da vaca (branca como leite)"}
+          ]
+        },
+        {
+          "id": "no-milk", "en": "One morning, she gives no milk.", "pt": "Certa manhã, ela não dá leite.",
+          "words": [
+            {"id": "one-morning", "match": "One morning", "meaning": "certa manhã"},
+            {"id": "she", "match": "she", "meaning": "ela (a vaca)"},
+            {"id": "gives-no-milk", "match": "gives no milk", "meaning": "não dá leite"}
+          ]
+        },
+        {
+          "id": "sell-her", "en": "“Go to the market and sell her,” says his mother.", "pt": "“Vá à feira e venda a vaca”, diz a mãe dele.",
+          "words": [
+            {"id": "go", "match": "Go", "meaning": "vá"},
+            {"id": "to-the-market", "match": "to the market", "meaning": "à feira; ao mercado"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sell-her", "match": "sell her", "meaning": "venda a vaca"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "his-mother", "match": "his mother", "meaning": "a mãe dele"}
+          ]
+        },
+        {
+          "id": "old-man", "en": "On the road, Jack meets a funny old man.", "pt": "No caminho, Jack encontra um velhinho engraçado.",
+          "words": [
+            {"id": "on-the-road", "match": "On the road", "meaning": "no caminho; na estrada"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "meets", "match": "meets", "meaning": "encontra"},
+            {"id": "a-funny-old-man", "match": "a funny old man", "meaning": "um velhinho engraçado"}
+          ]
+        },
+        {
+          "id": "magic-beans", "en": "“Look! Five magic beans!” says the man.", "pt": "“Veja! Cinco feijões mágicos!”, diz o homem.",
+          "words": [
+            {"id": "look", "match": "Look", "meaning": "veja; olhe"},
+            {"id": "five-magic-beans", "match": "Five magic beans", "meaning": "cinco feijões mágicos"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-man", "match": "the man", "meaning": "o homem"}
+          ]
+        },
+        {
+          "id": "plant-them", "en": "“Plant them, and they grow up to the sky!”", "pt": "“Plante os feijões, e eles crescem até o céu!”",
+          "words": [
+            {"id": "plant-them", "match": "Plant them", "meaning": "plante-os (os feijões)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "they", "match": "they", "meaning": "eles (os feijões)"},
+            {"id": "grow-up-to-the-sky", "match": "grow up to the sky", "meaning": "crescem até o céu"}
+          ]
+        },
+        {
+          "id": "cow-for-beans", "en": "Jack gives him the cow and takes the beans.", "pt": "Jack entrega a vaca a ele e pega os feijões.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "gives-him", "match": "gives him", "meaning": "dá a ele; entrega a ele"},
+            {"id": "the-cow", "match": "the cow", "meaning": "a vaca"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "takes", "match": "takes", "meaning": "pega"},
+            {"id": "the-beans", "match": "the beans", "meaning": "os feijões"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out-the-window",
+      "title": "Out the Window",
+      "titlePt": "Pela janela",
+      "image": "out-the-window",
+      "sentences": [
+        {
+          "id": "beans-for-a-cow", "en": "“Five beans for our cow?” says Jack's mother.", "pt": "“Cinco feijões pela nossa vaca?”, diz a mãe de Jack.",
+          "words": [
+            {"id": "five-beans", "match": "Five beans", "meaning": "cinco feijões"},
+            {"id": "for-our-cow", "match": "for our cow", "meaning": "em troca da nossa vaca"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "jacks-mother", "match": "Jack's mother", "meaning": "a mãe de Jack"}
+          ]
+        },
+        {
+          "id": "very-angry", "en": "She is very angry.", "pt": "Ela está muito brava.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a mãe)"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "very-angry", "match": "very angry", "meaning": "muito brava"}
+          ]
+        },
+        {
+          "id": "throws-the-beans", "en": "She throws the beans out of the window.", "pt": "Ela joga os feijões pela janela.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a mãe)"},
+            {"id": "throws", "match": "throws", "meaning": "joga"},
+            {"id": "the-beans", "match": "the beans", "meaning": "os feijões"},
+            {"id": "out-of-the-window", "match": "out of the window", "meaning": "pela janela; para fora da janela"}
+          ]
+        },
+        {
+          "id": "no-supper", "en": "“Go to bed without supper!” she says.", "pt": "“Vá para a cama sem jantar!”, ela diz.",
+          "words": [
+            {"id": "go-to-bed", "match": "Go to bed", "meaning": "vá para a cama"},
+            {"id": "without-supper", "match": "without supper", "meaning": "sem jantar"},
+            {"id": "she", "match": "she", "meaning": "ela (a mãe)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "looks-out", "en": "In the morning, Jack looks out of the window.", "pt": "De manhã, Jack olha pela janela.",
+          "words": [
+            {"id": "in-the-morning", "match": "In the morning", "meaning": "de manhã"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "looks", "match": "looks", "meaning": "olha"},
+            {"id": "out-of-the-window", "match": "out of the window", "meaning": "pela janela"}
+          ]
+        },
+        {
+          "id": "huge-beanstalk", "en": "A huge beanstalk goes up, up, up into the clouds!", "pt": "Um pé de feijão enorme sobe, sobe, sobe até as nuvens!",
+          "words": [
+            {"id": "a-huge-beanstalk", "match": "A huge beanstalk", "meaning": "um pé de feijão enorme"},
+            {"id": "goes-up-up-up", "match": "goes up, up, up", "meaning": "sobe, sobe, sobe; sobe sem parar"},
+            {"id": "into-the-clouds", "match": "into the clouds", "meaning": "até dentro das nuvens"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-up-up",
+      "title": "Up, Up, Up",
+      "titlePt": "Sobe, sobe, sobe",
+      "image": "up-up-up",
+      "sentences": [
+        {
+          "id": "onto-the-beanstalk", "en": "Jack climbs the beanstalk, up, up, up!", "pt": "Jack sobe no pé de feijão: sobe, sobe, sobe!",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "climbs", "match": "climbs", "meaning": "sobe (escalando)"},
+            {"id": "the-beanstalk", "match": "the beanstalk", "meaning": "o pé de feijão"},
+            {"id": "up-up-up", "match": "up, up, up", "meaning": "sobe, sobe, sobe; cada vez mais alto"}
+          ]
+        },
+        {
+          "id": "long-road", "en": "At the top, there is a big house.", "pt": "Lá no alto, há uma casa grande.",
+          "words": [
+            {"id": "at-the-top", "match": "At the top", "meaning": "no topo; lá no alto"},
+            {"id": "there-is", "match": "there is", "meaning": "há; tem"},
+            {"id": "a-big-house", "match": "a big house", "meaning": "uma casa grande"}
+          ]
+        },
+        {
+          "id": "tall-woman", "en": "A very tall woman stands at the door.", "pt": "Uma mulher muito alta está na porta.",
+          "words": [
+            {"id": "a-very-tall-woman", "match": "A very tall woman", "meaning": "uma mulher muito alta"},
+            {"id": "stands", "match": "stands", "meaning": "está em pé"},
+            {"id": "at-the-door", "match": "at the door", "meaning": "na porta"}
+          ]
+        },
+        {
+          "id": "breakfast-please", "en": "“Can I have some breakfast, please?” asks Jack.", "pt": "“Posso tomar um café da manhã, por favor?”, pergunta Jack.",
+          "words": [
+            {"id": "can-i-have", "match": "Can I have", "meaning": "posso comer; posso receber"},
+            {"id": "some-breakfast", "match": "some breakfast", "meaning": "um café da manhã"},
+            {"id": "please", "match": "please", "meaning": "por favor"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"}
+          ]
+        },
+        {
+          "id": "go-away", "en": "“Go away!” says the woman.", "pt": "“Vá embora!”, diz a mulher.",
+          "words": [
+            {"id": "go-away", "match": "Go away", "meaning": "vá embora"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-woman", "match": "the woman", "meaning": "a mulher"}
+          ]
+        },
+        {
+          "id": "husband-is-a-giant", "en": "“My husband is a giant, and he eats boys!”", "pt": "“Meu marido é um gigante, e ele come meninos!”",
+          "words": [
+            {"id": "my-husband", "match": "My husband", "meaning": "meu marido"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "a-giant", "match": "a giant", "meaning": "um gigante"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele (o gigante)"},
+            {"id": "eats", "match": "eats", "meaning": "come"},
+            {"id": "boys", "match": "boys", "meaning": "meninos"}
+          ]
+        },
+        {
+          "id": "feels-sorry", "en": "But she feels sorry for him and gives him some bread.", "pt": "Mas ela fica com pena dele e lhe dá um pouco de pão.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "she", "match": "she", "meaning": "ela (a mulher)"},
+            {"id": "feels-sorry-for-him", "match": "feels sorry for him", "meaning": "fica com pena dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gives-him", "match": "gives him", "meaning": "dá a ele"},
+            {"id": "some-bread", "match": "some bread", "meaning": "um pouco de pão"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fee-fi-fo-fum",
+      "title": "Fee-Fi-Fo-Fum!",
+      "titlePt": "Fi, fá, fó, fum!",
+      "image": "fee-fi-fo-fum",
+      "sentences": [
+        {
+          "id": "thump-thump", "en": "Thump! Thump! Thump! The whole house shakes.", "pt": "Tum! Tum! Tum! A casa inteira treme.",
+          "words": [
+            {"id": "thump", "match": "Thump! Thump! Thump", "meaning": "tum, tum, tum (passos pesados)"},
+            {"id": "the-whole-house", "match": "The whole house", "meaning": "a casa inteira"},
+            {"id": "shakes", "match": "shakes", "meaning": "treme"}
+          ]
+        },
+        {
+          "id": "hide-in-the-oven", "en": "“Quick! Hide in the oven!” says the woman.", "pt": "“Depressa! Esconda-se no forno!”, diz a mulher.",
+          "words": [
+            {"id": "quick", "match": "Quick", "meaning": "depressa"},
+            {"id": "hide", "match": "Hide", "meaning": "esconda-se"},
+            {"id": "in-the-oven", "match": "in the oven", "meaning": "no forno"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-woman", "match": "the woman", "meaning": "a mulher"}
+          ]
+        },
+        {
+          "id": "cold-oven", "en": "The oven is cold, so Jack jumps in.", "pt": "O forno está frio, então Jack pula para dentro.",
+          "words": [
+            {"id": "the-oven", "match": "The oven", "meaning": "o forno"},
+            {"id": "is-cold", "match": "is cold", "meaning": "está frio"},
+            {"id": "so", "match": "so", "meaning": "então; por isso"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "jumps-in", "match": "jumps in", "meaning": "pula para dentro"}
+          ]
+        },
+        {
+          "id": "smell-a-boy", "en": "“Fee-fi-fo-fum! I smell a boy!” shouts the giant.", "pt": "“Fi, fá, fó, fum! Sinto cheiro de menino!”, grita o gigante.",
+          "words": [
+            {"id": "fee-fi-fo-fum", "match": "Fee-fi-fo-fum", "meaning": "fi, fá, fó, fum: o canto do gigante, sem sentido próprio", "phonemes": "fˈi fˈI fˈO fˈʌm"},
+            {"id": "i-smell", "match": "I smell", "meaning": "sinto cheiro de"},
+            {"id": "a-boy", "match": "a boy", "meaning": "um menino"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "the-giant", "match": "the giant", "meaning": "o gigante"}
+          ]
+        },
+        {
+          "id": "your-breakfast", "en": "“No, you smell your breakfast,” says his wife.", "pt": "“Não, você está sentindo o cheiro do seu café da manhã”, diz a esposa dele.",
+          "words": [
+            {"id": "no", "match": "No", "meaning": "não"},
+            {"id": "you-smell", "match": "you smell", "meaning": "você está sentindo o cheiro"},
+            {"id": "your-breakfast", "match": "your breakfast", "meaning": "seu café da manhã"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "his-wife", "match": "his wife", "meaning": "a esposa dele"}
+          ]
+        },
+        {
+          "id": "falls-asleep", "en": "The giant eats, counts his gold and falls asleep.", "pt": "O gigante come, conta o ouro e pega no sono.",
+          "words": [
+            {"id": "the-giant", "match": "The giant", "meaning": "o gigante"},
+            {"id": "eats", "match": "eats", "meaning": "come"},
+            {"id": "counts-his-gold", "match": "counts his gold", "meaning": "conta o ouro dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "falls-asleep", "match": "falls asleep", "meaning": "pega no sono"}
+          ]
+        },
+        {
+          "id": "bag-of-gold", "en": "Jack takes a bag of gold and climbs down, down, down.", "pt": "Jack pega um saco de ouro e desce, desce, desce.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "takes", "match": "takes", "meaning": "pega; leva"},
+            {"id": "a-bag-of-gold", "match": "a bag of gold", "meaning": "um saco de ouro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "climbs-down-down-down", "match": "climbs down, down, down", "meaning": "desce, desce, desce"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-golden-hen",
+      "title": "The Golden Hen",
+      "titlePt": "A galinha dos ovos de ouro",
+      "image": "the-golden-hen",
+      "sentences": [
+        {
+          "id": "gold-is-gone", "en": "When the gold is gone, Jack climbs up again.", "pt": "Quando o ouro acaba, Jack sobe de novo.",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "the-gold-is-gone", "match": "the gold is gone", "meaning": "o ouro acaba"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "climbs-up", "match": "climbs up", "meaning": "sobe (escalando)"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "sneaks-in", "en": "He sneaks into the house and hides in the oven.", "pt": "Ele entra escondido na casa e se esconde no forno.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (Jack)"},
+            {"id": "sneaks-into", "match": "sneaks into", "meaning": "entra escondido em"},
+            {"id": "the-house", "match": "the house", "meaning": "a casa"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "hides", "match": "hides", "meaning": "se esconde"},
+            {"id": "in-the-oven", "match": "in the oven", "meaning": "no forno"}
+          ]
+        },
+        {
+          "id": "bring-me-my-hen", "en": "“Bring me my hen!” says the giant.", "pt": "“Traga minha galinha!”, diz o gigante.",
+          "words": [
+            {"id": "bring-me", "match": "Bring me", "meaning": "traga para mim"},
+            {"id": "my-hen", "match": "my hen", "meaning": "minha galinha"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-giant", "match": "the giant", "meaning": "o gigante"}
+          ]
+        },
+        {
+          "id": "lay-a-golden-egg", "en": "“Lay!” he says, and the hen lays a golden egg.", "pt": "“Bote!”, ele diz, e a galinha bota um ovo de ouro.",
+          "words": [
+            {"id": "lay", "match": "Lay", "meaning": "bote (um ovo)"},
+            {"id": "he", "match": "he", "meaning": "ele (o gigante)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-hen", "match": "the hen", "meaning": "a galinha"},
+            {"id": "lays", "match": "lays", "meaning": "bota (um ovo)"},
+            {"id": "a-golden-egg", "match": "a golden egg", "meaning": "um ovo de ouro"}
+          ]
+        },
+        {
+          "id": "asleep-again", "en": "Soon the giant is asleep again.", "pt": "Logo o gigante está dormindo de novo.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "the-giant", "match": "the giant", "meaning": "o gigante"},
+            {"id": "is-asleep", "match": "is asleep", "meaning": "está dormindo"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "hen-clucks", "en": "Jack takes the hen, but she clucks loudly.", "pt": "Jack pega a galinha, mas ela cacareja alto.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "takes", "match": "takes", "meaning": "pega; leva"},
+            {"id": "the-hen", "match": "the hen", "meaning": "a galinha"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "she", "match": "she", "meaning": "ela (a galinha)"},
+            {"id": "clucks-loudly", "match": "clucks loudly", "meaning": "cacareja alto"}
+          ]
+        },
+        {
+          "id": "where-is-my-hen", "en": "“Where is my hen?” shouts the giant.", "pt": "“Cadê minha galinha?”, grita o gigante.",
+          "words": [
+            {"id": "where-is", "match": "Where is", "meaning": "cadê; onde está"},
+            {"id": "my-hen", "match": "my hen", "meaning": "minha galinha"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "the-giant", "match": "the giant", "meaning": "o gigante"}
+          ]
+        },
+        {
+          "id": "already-gone", "en": "But Jack is already gone.", "pt": "Mas Jack já foi embora.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "is-already-gone", "match": "is already gone", "meaning": "já foi embora"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-golden-harp",
+      "title": "The Golden Harp",
+      "titlePt": "A harpa de ouro",
+      "image": "the-golden-harp",
+      "sentences": [
+        {
+          "id": "one-more-time", "en": "But Jack wants to go up one more time.", "pt": "Mas Jack quer subir mais uma vez.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "wants-to-go-up", "match": "wants to go up", "meaning": "quer subir"},
+            {"id": "one-more-time", "match": "one more time", "meaning": "mais uma vez"}
+          ]
+        },
+        {
+          "id": "big-pot", "en": "This time, he hides in a big pot.", "pt": "Desta vez, ele se esconde em um caldeirão.",
+          "words": [
+            {"id": "this-time", "match": "This time", "meaning": "desta vez"},
+            {"id": "he", "match": "he", "meaning": "ele (Jack)"},
+            {"id": "hides", "match": "hides", "meaning": "se esconde"},
+            {"id": "in-a-big-pot", "match": "in a big pot", "meaning": "em um caldeirão (uma panela grande)"}
+          ]
+        },
+        {
+          "id": "golden-harp", "en": "The giant puts a golden harp on the table.", "pt": "O gigante coloca uma harpa de ouro na mesa.",
+          "words": [
+            {"id": "the-giant", "match": "The giant", "meaning": "o gigante"},
+            {"id": "puts", "match": "puts", "meaning": "coloca"},
+            {"id": "a-golden-harp", "match": "a golden harp", "meaning": "uma harpa de ouro"},
+            {"id": "on-the-table", "match": "on the table", "meaning": "na mesa"}
+          ]
+        },
+        {
+          "id": "sing", "en": "“Sing!” he says, and the harp sings.", "pt": "“Cante!”, ele diz, e a harpa canta.",
+          "words": [
+            {"id": "sing", "match": "Sing", "meaning": "cante"},
+            {"id": "he", "match": "he", "meaning": "ele (o gigante)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-harp", "match": "the harp", "meaning": "a harpa"},
+            {"id": "sings", "match": "sings", "meaning": "canta"}
+          ]
+        },
+        {
+          "id": "like-thunder", "en": "The giant falls asleep and snores like thunder.", "pt": "O gigante pega no sono e ronca como um trovão.",
+          "words": [
+            {"id": "the-giant", "match": "The giant", "meaning": "o gigante"},
+            {"id": "falls-asleep", "match": "falls asleep", "meaning": "pega no sono"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "snores", "match": "snores", "meaning": "ronca"},
+            {"id": "like-thunder", "match": "like thunder", "meaning": "como um trovão"}
+          ]
+        },
+        {
+          "id": "grabs-the-harp", "en": "Jack grabs the harp and runs.", "pt": "Jack agarra a harpa e sai correndo.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "grabs", "match": "grabs", "meaning": "agarra"},
+            {"id": "the-harp", "match": "the harp", "meaning": "a harpa"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "runs", "match": "runs", "meaning": "sai correndo"}
+          ]
+        },
+        {
+          "id": "master-master", "en": "“Master! Master!” cries the harp.", "pt": "“Mestre! Mestre!”, grita a harpa.",
+          "words": [
+            {"id": "master", "match": "Master! Master", "meaning": "mestre, mestre: é assim que a harpa chama o dono"},
+            {"id": "cries", "match": "cries", "meaning": "grita"},
+            {"id": "the-harp", "match": "the harp", "meaning": "a harpa"}
+          ]
+        },
+        {
+          "id": "runs-after-jack", "en": "The giant wakes up and runs after Jack!", "pt": "O gigante acorda e corre atrás de Jack!",
+          "words": [
+            {"id": "the-giant", "match": "The giant", "meaning": "o gigante"},
+            {"id": "wakes-up", "match": "wakes up", "meaning": "acorda"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "runs-after", "match": "runs after", "meaning": "corre atrás de"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bring-me-an-axe",
+      "title": "Bring Me an Axe!",
+      "titlePt": "Traga um machado!",
+      "image": "bring-me-an-axe",
+      "sentences": [
+        {
+          "id": "as-fast-as-he-can", "en": "Jack climbs down as fast as he can.", "pt": "Jack desce o mais rápido que consegue.",
+          "words": [
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"},
+            {"id": "climbs-down", "match": "climbs down", "meaning": "desce (escalando)"},
+            {"id": "as-fast-as-he-can", "match": "as fast as he can", "meaning": "o mais rápido que ele consegue"}
+          ]
+        },
+        {
+          "id": "giant-follows", "en": "The giant climbs down after him, and the beanstalk shakes.", "pt": "O gigante desce atrás dele, e o pé de feijão balança.",
+          "words": [
+            {"id": "the-giant", "match": "The giant", "meaning": "o gigante"},
+            {"id": "climbs-down", "match": "climbs down", "meaning": "desce (escalando)"},
+            {"id": "after-him", "match": "after him", "meaning": "atrás dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-beanstalk", "match": "the beanstalk", "meaning": "o pé de feijão"},
+            {"id": "shakes", "match": "shakes", "meaning": "balança; treme"}
+          ]
+        },
+        {
+          "id": "mom-bring-an-axe", "en": "“Mom, bring me an axe!” shouts Jack.", "pt": "“Mãe, traga um machado!”, grita Jack.",
+          "words": [
+            {"id": "mom", "match": "Mom", "meaning": "mãe"},
+            {"id": "bring-me", "match": "bring me", "meaning": "traga para mim"},
+            {"id": "an-axe", "match": "an axe", "meaning": "um machado"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "jack", "match": "Jack", "meaning": "Jack (João)"}
+          ]
+        },
+        {
+          "id": "chop-chop", "en": "Chop! Chop! Chop! He cuts the beanstalk.", "pt": "Tchac! Tchac! Tchac! Ele corta o pé de feijão.",
+          "words": [
+            {"id": "chop", "match": "Chop! Chop! Chop", "meaning": "tchac, tchac, tchac (machadadas)"},
+            {"id": "he", "match": "He", "meaning": "ele (Jack)"},
+            {"id": "cuts", "match": "cuts", "meaning": "corta"},
+            {"id": "the-beanstalk", "match": "the beanstalk", "meaning": "o pé de feijão"}
+          ]
+        },
+        {
+          "id": "crash", "en": "The beanstalk falls, and the giant falls, too. Crash!", "pt": "O pé de feijão cai, e o gigante cai também. Catapum!",
+          "words": [
+            {"id": "the-beanstalk", "match": "The beanstalk", "meaning": "o pé de feijão"},
+            {"id": "falls-first", "match": "falls", "meaning": "cai", "occurrence": 1},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-giant", "match": "the giant", "meaning": "o gigante"},
+            {"id": "falls-second", "match": "falls", "meaning": "cai", "occurrence": 2},
+            {"id": "too", "match": "too", "meaning": "também"},
+            {"id": "crash", "match": "Crash", "meaning": "catapum (estrondo da queda)"}
+          ]
+        },
+        {
+          "id": "never-hungry", "en": "With the hen and the harp, they are never hungry again.", "pt": "Com a galinha e a harpa, eles nunca mais passam fome.",
+          "words": [
+            {"id": "with-the-hen", "match": "With the hen", "meaning": "com a galinha"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-harp", "match": "the harp", "meaning": "a harpa"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "are-never-hungry-again", "match": "are never hungry again", "meaning": "nunca mais passam fome"}
+          ]
+        },
+        {
+          "id": "happily-ever-after", "en": "And they live happily ever after.", "pt": "E vivem felizes para sempre.",
+          "words": [
+            {"id": "and", "match": "And", "meaning": "e"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "live-happily-ever-after", "match": "live happily ever after", "meaning": "vivem felizes para sempre"}
+          ]
+        }
+      ]
+    }
+  ]
+}

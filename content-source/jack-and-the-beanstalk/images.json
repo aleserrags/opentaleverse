@@ -1,0 +1,10 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 1120, "height": 1400, "alt": "Jack, de camisa vermelha, escala um pé de feijão gigante e olha para cima, rumo a uma casa entre as nuvens; lá embaixo fica a casinha dele."},
+  "five-magic-beans": {"prompt": "prompts/02-five-magic-beans.md", "original": "five-magic-beans.png", "width": 1440, "height": 1080, "alt": "Na estrada, um velhinho de chapéu mostra cinco feijões na palma da mão a Jack, que segura a corda de uma vaca branca."},
+  "out-the-window": {"prompt": "prompts/03-out-the-window.md", "original": "out-the-window.png", "width": 1440, "height": 1080, "alt": "Na janela do quartinho no sótão, Jack olha espantado para um pé de feijão enorme que sobe até as nuvens."},
+  "up-up-up": {"prompt": "prompts/04-up-up-up.md", "original": "up-up-up.png", "width": 1440, "height": 1080, "alt": "Sobre as nuvens, diante da porta de uma casa enorme, uma mulher muito alta se curva para olhar o pequeno Jack."},
+  "fee-fi-fo-fum": {"prompt": "prompts/05-fee-fi-fo-fum.md", "original": "fee-fi-fo-fum.png", "width": 1440, "height": 1080, "alt": "Escondido num forno apagado, Jack espia enquanto o gigante, à mesa com sacos de ouro, fareja o ar."},
+  "the-golden-hen": {"prompt": "prompts/06-the-golden-hen.md", "original": "the-golden-hen.png", "width": 1440, "height": 1080, "alt": "Jack sai na ponta dos pés com a galinha dourada no colo, e o gigante dorme à mesa, com o rosto apoiado na mão, ao lado de um ovo de ouro."},
+  "the-golden-harp": {"prompt": "prompts/07-the-golden-harp.md", "original": "the-golden-harp.png", "width": 1440, "height": 1080, "alt": "Na estrada entre as nuvens, Jack corre abraçado à harpa de ouro, e o gigante sai correndo da casa atrás dele."},
+  "bring-me-an-axe": {"prompt": "prompts/08-bring-me-an-axe.md", "original": "bring-me-an-axe.png", "width": 1440, "height": 1080, "alt": "No quintal, Jack ergue o machado diante do pé de feijão já talhado. A mãe observa logo atrás e, lá no alto, o gigante se agarra ao caule que tomba."}
+}
