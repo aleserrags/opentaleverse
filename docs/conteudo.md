@@ -13,7 +13,7 @@ Crie `content-source/<id>/story.json`, `images.json` e `prompts/`. O `story.json
 
 ## Arte e áudio
 
-1. Escreva storyboard, ficha visual, manifesto e um prompt autocontido para cada imagem. Numere os prompts por ordem de primeira aparição, da capa (`prompts/01-cover.md`) às cenas. Indique os anexos e o papel de cada um, descreva a cena e a direção de arte em um bloco pronto para copiar e inclua formato, dimensões e destino do arquivo. Veja o [storyboard de Os Três Porquinhos](../content-source/the-three-little-pigs/storyboard.md). O responsável gera e revisa os PNGs em `content-source/<id>/originals/`.
+1. Escreva storyboard, ficha visual, manifesto e um prompt autocontido para cada imagem. Numere os prompts por ordem de primeira aparição, da capa (`prompts/01-cover.md`) às cenas. Indique os anexos e o papel de cada um, descreva a cena e a direção de arte em um bloco pronto para copiar e inclua formato, dimensões e destino do arquivo. Veja o [storyboard de Os Três Porquinhos](../content-source/the-three-little-pigs/storyboard.md). A IA gera e revisa os PNGs e os salva em `content-source/<id>/originals/`.
 2. Importe cada arquivo, passando a autoria/origem e a licença ou licença de uso verificada. Exemplo de comando (substitua os dois valores):
 
    ```sh
@@ -35,7 +35,7 @@ Ao reimportar uma imagem ou regerar um áudio, o arquivo anterior permanece na p
 
 A prévia da home e da página de privacidade (WhatsApp, redes sociais e buscadores) usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
 
-- `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. O responsável fornece o PNG em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
+- `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. A IA gera o PNG e o salva em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
 - `./run studio import-banner --credit '…' --license '…'` publica um único JPEG de **1200 × 630 px** (1,91:1) em `brand/media/`, com no máximo **250 KiB** (limite prático dos apps de mensagem), e registra origem, licença e SHA-256 em `brand/media/banner.json`. Uma nova importação substitui o arquivo anterior.
 - O build publica o JPEG em `/media/` com nome por hash e cache imutável, de modo que trocar o banner troca a URL e os apps leem a imagem nova. `validate` e o build conferem o registro, as dimensões e o tamanho.
 - O texto alternativo fica em `image.alt` no [`site.json`](../apps/web/src/site.json). O `og:image` e o `twitter:image` apontam para o mesmo arquivo; o cartão do X é grande só para imagens largas, e as capas verticais usam o cartão pequeno.
