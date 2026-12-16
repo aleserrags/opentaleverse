@@ -371,6 +371,8 @@ test('dica de toque aponta para a primeira palavra, some no primeiro uso e não 
   await expect(page.locator('.is-pointed')).toHaveCount(1)
   await expect(firstWord).toHaveClass(/is-pointed/)
   await expect(sentence).not.toHaveClass(/is-pointed/)
+  // Mede depois da animação de entrada, que encolhe o balão e mudaria a leitura conforme o momento.
+  await tip.evaluate(element => Promise.all(element.getAnimations().map(animation => animation.finished)))
   const arrow = await tip.evaluate((element) => {
     const balloon = element.getBoundingClientRect()
     const word = document.querySelector('.english .word')!.getBoundingClientRect()

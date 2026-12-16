@@ -60,9 +60,12 @@ function placeTip() {
   const word = scenePage.value?.querySelector<HTMLElement>('.english .word')
   if (!balloon || !word) return
   const box = balloon.getBoundingClientRect()
+  // A animação de entrada encolhe o balão a partir do centro: o centro não muda, e offsetWidth dá a largura final.
+  const width = balloon.offsetWidth
+  const left = box.left + (box.width - width) / 2
   const target = word.getClientRects()[0] ?? word.getBoundingClientRect()
-  const x = target.left + target.width / 2 - box.left
-  balloon.style.setProperty('--tip-x', `${Math.min(Math.max(x, 20), Math.max(20, box.width - 20))}px`)
+  const x = target.left + target.width / 2 - left
+  balloon.style.setProperty('--tip-x', `${Math.min(Math.max(x, 20), Math.max(20, width - 20))}px`)
 }
 
 function dismissTip(restoreFocus = false) {
