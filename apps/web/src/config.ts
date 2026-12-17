@@ -4,6 +4,7 @@ import metadata from './site.json' with { type: 'json' }
 export const site = {
   ...metadata,
   catalog: '/catalog.json',
+  icon: '/favicon.svg',
   privacy: '/privacidade/',
   owner: 'Alexandre Serra',
   contact: 'https://github.com/aleserrags/opentaleverse',

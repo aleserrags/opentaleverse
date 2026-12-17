@@ -15,6 +15,7 @@ const error = ref('')
 const route = /^\/historia\/([a-z0-9-]+)\/?$/.exec(location.pathname)
 const bookId = route?.[1]
 const privacy = /^\/privacidade\/?$/.test(location.pathname)
+const library = location.pathname === '/'
 
 async function getJson<T extends Catalog | Story>(url: string): Promise<T> {
   const response = await fetch(url)
@@ -60,24 +61,25 @@ onMounted(load)
 
 <template>
   <a class="skip-link" href="#principal">Pular para o conteúdo</a>
-  <header class="site-header">
+  <header class="site-header" :class="{ 'library-header': library }">
     <div class="shell header-inner">
-      <a class="brand" href="/"><span class="brand-mark"><Icon name="imprint" /></span>{{ site.name }}</a>
+      <a class="brand" href="/"><img :src="site.icon" width="48" height="42" alt="">{{ site.name }}</a>
       <div class="header-actions">
-        <a class="library-link" href="/" aria-label="Biblioteca" :aria-current="!bookId && !privacy && !error ? 'page' : undefined"><Icon :name="bookId ? 'left' : 'book'" /><span>Biblioteca</span></a>
+        <a v-if="!library" class="library-link" href="/" aria-label="Biblioteca"><Icon name="left" /><span>Biblioteca</span></a>
         <label class="theme-choice">
           <span class="visually-hidden">Tema</span>
-          <Icon name="theme" />
+          <Icon :name="theme === 'system' ? 'theme' : theme === 'dark' ? 'moon' : 'sun'" />
           <select v-model="theme">
             <option value="system">Sistema</option>
             <option value="light">Claro</option>
             <option value="dark">Escuro</option>
           </select>
+          <Icon name="down" />
         </label>
       </div>
     </div>
   </header>
-  <main id="principal" class="shell" :class="{ 'reading-shell': bookId }" tabindex="-1">
+  <main id="principal" :class="{ shell: !library || loading || error, 'reading-shell': bookId }" tabindex="-1">
     <template v-if="loading">
       <div v-if="bookId" class="story-loading" role="status">
         <svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -102,6 +104,14 @@ onMounted(load)
     <Library v-else-if="catalog" :catalog="catalog" />
   </main>
   <footer class="site-footer">
+    <svg v-if="library" class="valley-bridge" viewBox="0 0 200 40" aria-hidden="true">
+      <path fill="currentColor" opacity=".45" d="M0 33q46-25 89 0m24 0q38-22 87 0" />
+      <path fill="currentColor" d="M19 33q34-14 62-6v6m35-6q32-5 64 6h-64Z" />
+      <path fill="currentColor" d="M46 31Q36 22 48 3q9 22 0 28Zm12 0q-8-7 0-18 9 13 2 18Zm81-1q-9-7 0-20 9 13 2 20Zm12 0q-9-7 1-25 11 20 1 25Z" />
+      <path fill="#bd8151" d="M69 26q31-17 62 0v7h-15c-1-15-31-15-32 0H69Z" />
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M69 23q31-17 62 0M89 33h19m-6 4h12" />
+      <circle cx="111" cy="8" r="5" fill="var(--sun)" />
+    </svg>
     <div class="shell footer-inner">
       <span><Icon name="book" /> Ler. Ouvir. Descobrir.</span>
       <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>

@@ -1,13 +1,18 @@
 <script setup lang="ts">
-defineProps<{ name: 'book' | 'imprint' | 'sound' | 'play' | 'pause' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'search' }>()
+defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' }>()
 </script>
 
 <template>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path v-if="name === 'book'" d="M12 6c-2-2-6-3-9-2v14c3-1 7 0 9 2 2-2 6-3 9-2V4c-3-1-7 0-9 2v14" />
-    <g v-else-if="name === 'imprint'" stroke-linecap="square" stroke-linejoin="miter">
-      <path d="M18 7V4H5v16h13v-3" stroke-width="1.45" />
-      <path d="M9 10h12M9 14h8" stroke-width="2" />
+    <g v-else-if="name === 'shelf'" stroke="none">
+      <rect x="1" y="5" width="5" height="16" rx="1" fill="#d8714e" />
+      <rect x="7.5" y="2" width="5" height="19" rx="1" fill="#508579" />
+      <path stroke="#fff0cc" stroke-width="1" d="M2 9h3m3.5 8h3m-3-11h3" />
+      <g transform="rotate(-18 18 20)">
+        <rect x="17.5" y="4" width="5" height="17" rx="1" fill="#e6a437" />
+        <path stroke="#fff0cc" stroke-width="1" d="M18.5 8h3m-3 9h3" />
+      </g>
     </g>
     <path v-else-if="name === 'sound'" d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2.7-8.7a8 8 0 0 1 0 11.4" />
     <path v-else-if="name === 'play'" d="m9 5 11 7-11 7z" fill="currentColor" />
@@ -25,6 +30,11 @@ defineProps<{ name: 'book' | 'imprint' | 'sound' | 'play' | 'pause' | 'left' | '
     <g v-else-if="name === 'theme'">
       <circle cx="12" cy="12" r="8.5" />
       <path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor" stroke="none" />
+    </g>
+    <path v-else-if="name === 'moon'" d="M20.7 14.4A9 9 0 0 1 9.6 3.3a9 9 0 1 0 11.1 11.1Z" />
+    <g v-else-if="name === 'sun'">
+      <circle cx="12" cy="12" r="4.5" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
     </g>
     <path v-else d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zm0 0 8-8" />
   </svg>

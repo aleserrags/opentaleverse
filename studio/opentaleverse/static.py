@@ -22,6 +22,7 @@ STATIC = {
     "_headers": "apps/web/static/_headers",
     "404.html": "apps/web/static/404.html",
     "favicon.svg": "apps/web/favicon.svg",
+    "fonts.txt": "apps/web/static/fonts.txt",
 }
 
 
@@ -153,6 +154,12 @@ def verify_output(output):
     index_html = (output / "index.html").read_text()
     require(set(re.findall(r'(?:src|href)="/(assets/[^"]+)"', index_html)) == bundles.keys(), "HTML e bundle divergentes")
     expected.update(bundles)
+    # O Vite renomeia as fontes com hash. Só aceite os originais locais usados pela folha de estilos.
+    css = next(output / name for name in bundles if name.endswith(".css")).read_text()
+    for family in ("fraunces", "nunito"):
+        fonts = [name for name in files if re.fullmatch(rf"assets/{family}-[a-f0-9]{{16}}\.woff2", name)]
+        require(len(fonts) == 1 and f"/{fonts[0]}" in css, f"Fonte ausente ou divergente: {family}")
+        expected[fonts[0]] = digest((ROOT / f"apps/web/src/fonts/{family}.woff2").read_bytes())
     unexpected = files.keys() - expected.keys()
     require(not unexpected, f"Arquivos inesperados em dist: {', '.join(sorted(unexpected))}")
     require(files == expected, "Dist incompleto ou desatualizado em relação ao conteúdo")

@@ -158,6 +158,7 @@ test('estante com 300 histórias carrega capas e cartões em etapas', async ({ p
   await page.goto('/')
   const cards = page.locator('.book-card')
   await expect(page.getByText('24 de 300 histórias', { exact: true })).toBeVisible()
+  await expect(page.getByRole('combobox', { name: 'Nível de inglês' })).toHaveCount(0)
   await expect(cards).toHaveCount(24)
   await expect(cards.first().getByRole('img')).toHaveAttribute('loading', 'lazy')
   await expect.poll(() => loadedCovers.length).toBeGreaterThan(0)
@@ -203,6 +204,41 @@ test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL',
   await page.getByRole('button', { name: 'Limpar busca' }).click()
   await expect(search).toBeFocused()
   await expect(cards).toHaveCount(24)
+  expect(new URL(page.url()).search).toBe('')
+})
+
+test('filtro considera a estante inteira e combina o nível com a busca', async ({ page, request }) => {
+  const { catalog } = await firstStory(request)
+  const books = Array.from({ length: 30 }, (_, i) => ({
+    ...catalog.books[0]!,
+    id: `teste-${i}`,
+    level: i < 25 ? 'A1' : 'B2',
+    title: `Story ${i}`,
+    titlePt: `História ${i}`,
+    description: i === 0 || i === 29 ? 'Um pássaro azul.' : 'Um conto.',
+  }))
+  await page.route('**/catalog.json', route => route.fulfill({ json: { ...catalog, books } }))
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('/')
+  const level = page.getByRole('combobox', { name: 'Nível de inglês' })
+  await expect(level.getByRole('option')).toHaveText(['Todos os níveis', 'A1', 'B2'])
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+  await page.getByRole('searchbox').fill('historia passaro')
+  await expect(page.getByText('2 resultados')).toBeVisible()
+  await level.selectOption('B2')
+  await expect(page.getByText('1 resultado', { exact: true })).toBeVisible()
+  await page.reload()
+  await expect(level).toHaveValue('B2')
+  await expect(page.getByRole('searchbox')).toHaveValue('historia passaro')
+  const card = page.locator('.book-card')
+  await expect(card).toHaveCount(1)
+  await expect(card).toContainText('B2')
+  await expect(card.getByRole('heading')).toHaveText('Story 29')
+  await page.getByRole('searchbox').fill('Story 0')
+  await page.getByRole('button', { name: 'Limpar busca' }).click()
+  await expect(card).toHaveCount(5)
+  await level.selectOption('')
+  await expect(card).toHaveCount(24)
   expect(new URL(page.url()).search).toBe('')
 })
 

@@ -5,7 +5,7 @@ import { site } from './config'
 <template>
   <article class="legal">
     <h1>Privacidade</h1>
-    <p>Para pais, mães e responsáveis. Atualizada em 10 de dezembro de 2026.</p>
+    <p>Para pais, mães e responsáveis. Atualizada em 17 de dezembro de 2026.</p>
 
     <h2>Em resumo</h2>
     <p>O {{ site.name }} é uma biblioteca gratuita de histórias em inglês para crianças. Não pede cadastro, não tem publicidade, compras nem ferramentas de rastreamento, e não usa câmera ou microfone. A narração é feita por voz sintética, gerada antes da publicação.</p>
@@ -14,7 +14,7 @@ import { site } from './config'
     <ul>
       <li>Se você escolher o tema Claro ou Escuro, o navegador guarda essa preferência. Ela não é enviada a nós, e a opção Sistema a apaga.</li>
       <li>O navegador pode guardar páginas, imagens e áudios para abri-los mais rápido, além do histórico de navegação.</li>
-      <li>O texto digitado na busca aparece no endereço da página. Se a página for recarregada ou o endereço compartilhado, o texto segue junto. Não digite dados pessoais na busca.</li>
+      <li>O texto da busca e o filtro de nível, quando usado, aparecem no endereço da página. Se a página for recarregada ou o endereço compartilhado, essas informações seguem junto. Não digite dados pessoais na busca.</li>
     </ul>
 
     <h2>O que a hospedagem processa</h2>
