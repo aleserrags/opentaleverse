@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "hansel-and-gretel",
+  "title": "Hansel and Gretel",
+  "titlePt": "João e Maria",
+  "level": "A1",
+  "description": "Perdidos na floresta, dois irmãos encontram uma casa feita de pão, bolo e açúcar. Será que a esperteza de Gretel vai bastar para salvá-los?",
+  "sources": [
+    {
+      "title": "Hansel and Gretel — Grimms' Fairy Tales, Jacob e Wilhelm Grimm (tradução-base de Edgar Taylor e Marian Edwardes), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional; edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "no-bread-at-home",
+      "title": "No Bread at Home",
+      "titlePt": "Sem pão em casa",
+      "image": "no-bread-at-home",
+      "sentences": [
+        {
+          "id": "live-near-forest", "en": "Hansel and Gretel live near a big forest.", "pt": "Hansel e Gretel moram perto de uma floresta grande.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "live", "match": "live", "meaning": "moram", "phonemes": "lˈɪv"},
+            {"id": "near", "match": "near", "meaning": "perto de"},
+            {"id": "a-big-forest", "match": "a big forest", "meaning": "uma floresta grande"}
+          ]
+        },
+        {
+          "id": "live-with-family", "en": "They live with their father and their stepmother.", "pt": "Eles moram com o pai e a madrasta.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (Hansel e Gretel)", "phonemes": "ðˈA."},
+            {"id": "live", "match": "live", "meaning": "moram", "phonemes": "lˈɪv"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "their-father", "match": "their father", "meaning": "o pai deles"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "their-stepmother", "match": "their stepmother", "meaning": "a madrasta deles (a nova esposa do pai)"}
+          ]
+        },
+        {
+          "id": "poor-no-bread", "en": "The family is poor, and there is no bread.", "pt": "A família é pobre, e não há pão.",
+          "words": [
+            {"id": "the-family", "match": "The family", "meaning": "a família"},
+            {"id": "is-poor", "match": "is poor", "meaning": "é pobre"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "there-is-no-bread", "match": "there is no bread", "meaning": "não há pão"}
+          ]
+        },
+        {
+          "id": "leave-them", "en": "“Take the children into the forest and leave them there,” says the stepmother.", "pt": "“Leve as crianças para a floresta e deixe-as lá”, diz a madrasta.",
+          "words": [
+            {"id": "take-the-children", "match": "Take the children", "meaning": "leve as crianças"},
+            {"id": "into-the-forest", "match": "into the forest", "meaning": "para dentro da floresta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "leave-them-there", "match": "leave them there", "meaning": "deixe-as lá"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-stepmother", "match": "the stepmother", "meaning": "a madrasta"}
+          ]
+        },
+        {
+          "id": "my-children", "en": "“No! They are my children!” says the father.", "pt": "“Não! Eles são meus filhos!”, diz o pai.",
+          "words": [
+            {"id": "no", "match": "No", "meaning": "não"},
+            {"id": "they-are", "match": "They are", "meaning": "eles são"},
+            {"id": "my-children", "match": "my children", "meaning": "meus filhos"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-father", "match": "the father", "meaning": "o pai"}
+          ]
+        },
+        {
+          "id": "father-says-yes", "en": "At last, the father says yes, but he is very sad.", "pt": "Por fim, o pai diz sim, mas fica muito triste.",
+          "words": [
+            {"id": "at-last", "match": "At last", "meaning": "por fim; finalmente"},
+            {"id": "the-father", "match": "the father", "meaning": "o pai"},
+            {"id": "says-yes", "match": "says yes", "meaning": "diz sim"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "he-is-very-sad", "match": "he is very sad", "meaning": "ele fica muito triste"}
+          ]
+        },
+        {
+          "id": "pockets-of-pebbles", "en": "Hansel hears everything, and he fills his pockets with white pebbles.", "pt": "Hansel ouve tudo, e enche os bolsos de pedrinhas brancas.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "hears-everything", "match": "hears everything", "meaning": "ouve tudo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele (Hansel)"},
+            {"id": "fills", "match": "fills", "meaning": "enche"},
+            {"id": "his-pockets", "match": "his pockets", "meaning": "os bolsos dele"},
+            {"id": "with", "match": "with", "meaning": "de; com"},
+            {"id": "white-pebbles", "match": "white pebbles", "meaning": "pedrinhas brancas"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "white-pebbles",
+      "title": "White Pebbles",
+      "titlePt": "Pedrinhas brancas",
+      "image": "white-pebbles",
+      "sentences": [
+        {
+          "id": "walk-into-forest", "en": "The next day, they all walk into the forest.", "pt": "No dia seguinte, todos eles caminham para dentro da floresta.",
+          "words": [
+            {"id": "the-next-day", "match": "The next day", "meaning": "no dia seguinte"},
+            {"id": "they-all", "match": "they all", "meaning": "todos eles"},
+            {"id": "walk", "match": "walk", "meaning": "caminham"},
+            {"id": "into-the-forest", "match": "into the forest", "meaning": "para dentro da floresta"}
+          ]
+        },
+        {
+          "id": "drops-pebbles", "en": "Hansel walks slowly and drops a white pebble, and another, and another.", "pt": "Hansel anda devagar e deixa cair uma pedrinha branca, e outra, e mais outra.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "walks-slowly", "match": "walks slowly", "meaning": "anda devagar"},
+            {"id": "and", "match": "and", "occurrence": 1, "meaning": "e"},
+            {"id": "drops", "match": "drops", "meaning": "deixa cair"},
+            {"id": "a-white-pebble", "match": "a white pebble", "meaning": "uma pedrinha branca"},
+            {"id": "and-2", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "another", "match": "another", "occurrence": 1, "meaning": "outra"},
+            {"id": "and-3", "match": "and", "occurrence": 3, "meaning": "e"},
+            {"id": "another-2", "match": "another", "occurrence": 2, "meaning": "mais outra"}
+          ]
+        },
+        {
+          "id": "wait-here", "en": "“Wait here,” says the stepmother, and the parents go away.", "pt": "“Esperem aqui”, diz a madrasta, e os pais vão embora.",
+          "words": [
+            {"id": "wait-here", "match": "Wait here", "meaning": "esperem aqui"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-stepmother", "match": "the stepmother", "meaning": "a madrasta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-parents", "match": "the parents", "meaning": "os pais"},
+            {"id": "go-away", "match": "go away", "meaning": "vão embora"}
+          ]
+        },
+        {
+          "id": "silver-coins", "en": "At night, the white pebbles shine like silver coins.", "pt": "À noite, as pedrinhas brancas brilham como moedas de prata.",
+          "words": [
+            {"id": "at-night", "match": "At night", "meaning": "à noite"},
+            {"id": "the-white-pebbles", "match": "the white pebbles", "meaning": "as pedrinhas brancas"},
+            {"id": "shine", "match": "shine", "meaning": "brilham"},
+            {"id": "like", "match": "like", "meaning": "como"},
+            {"id": "silver-coins", "match": "silver coins", "meaning": "moedas de prata"}
+          ]
+        },
+        {
+          "id": "follow-the-pebbles", "en": "“Follow the pebbles, Gretel!” says Hansel.", "pt": "“Siga as pedrinhas, Gretel!”, diz Hansel.",
+          "words": [
+            {"id": "follow-the-pebbles", "match": "Follow the pebbles", "meaning": "siga as pedrinhas"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"}
+          ]
+        },
+        {
+          "id": "find-the-way", "en": "They find the way home.", "pt": "Eles encontram o caminho de casa.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (Hansel e Gretel)", "phonemes": "ðˈA."},
+            {"id": "find", "match": "find", "meaning": "encontram"},
+            {"id": "the-way-home", "match": "the way home", "meaning": "o caminho de casa"}
+          ]
+        },
+        {
+          "id": "father-happy", "en": "The father is happy, but the stepmother is angry.", "pt": "O pai fica feliz, mas a madrasta fica brava.",
+          "words": [
+            {"id": "the-father", "match": "The father", "meaning": "o pai"},
+            {"id": "is-happy", "match": "is happy", "meaning": "fica feliz"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-stepmother", "match": "the stepmother", "meaning": "a madrasta"},
+            {"id": "is-angry", "match": "is angry", "meaning": "fica brava"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bread-crumbs",
+      "title": "Bread Crumbs",
+      "titlePt": "Migalhas de pão",
+      "image": "bread-crumbs",
+      "sentences": [
+        {
+          "id": "same-plan", "en": "A few days later, the stepmother has the same plan.", "pt": "Alguns dias depois, a madrasta tem o mesmo plano.",
+          "words": [
+            {"id": "a-few-days-later", "match": "A few days later", "meaning": "alguns dias depois"},
+            {"id": "the-stepmother", "match": "the stepmother", "meaning": "a madrasta"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "the-same-plan", "match": "the same plan", "meaning": "o mesmo plano"}
+          ]
+        },
+        {
+          "id": "locked-door", "en": "This time, she locks the door, and Hansel cannot get any pebbles.", "pt": "Desta vez, ela tranca a porta, e Hansel não consegue pegar nenhuma pedrinha.",
+          "words": [
+            {"id": "this-time", "match": "This time", "meaning": "desta vez"},
+            {"id": "she", "match": "she", "meaning": "ela (a madrasta)"},
+            {"id": "locks-the-door", "match": "locks the door", "meaning": "tranca a porta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "cannot-get", "match": "cannot get", "meaning": "não consegue pegar"},
+            {"id": "any-pebbles", "match": "any pebbles", "meaning": "nenhuma pedrinha"}
+          ]
+        },
+        {
+          "id": "small-piece-of-bread", "en": "Hansel has only a small piece of bread.", "pt": "Hansel tem só um pedacinho de pão.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "only", "match": "only", "meaning": "só; apenas"},
+            {"id": "a-small-piece-of-bread", "match": "a small piece of bread", "meaning": "um pedacinho de pão"}
+          ]
+        },
+        {
+          "id": "drops-crumbs", "en": "In the forest, he breaks the bread into crumbs and drops them on the path.", "pt": "Na floresta, ele parte o pão em migalhas e as deixa cair no caminho.",
+          "words": [
+            {"id": "in-the-forest", "match": "In the forest", "meaning": "na floresta"},
+            {"id": "he", "match": "he", "meaning": "ele (Hansel)"},
+            {"id": "breaks", "match": "breaks", "meaning": "parte; esfarela"},
+            {"id": "the-bread", "match": "the bread", "meaning": "o pão"},
+            {"id": "into-crumbs", "match": "into crumbs", "meaning": "em migalhas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "drops-them", "match": "drops them", "meaning": "deixa cair as migalhas"},
+            {"id": "on-the-path", "match": "on the path", "meaning": "no caminho"}
+          ]
+        },
+        {
+          "id": "parents-away-again", "en": "The parents go away again.", "pt": "Os pais vão embora de novo.",
+          "words": [
+            {"id": "the-parents", "match": "The parents", "meaning": "os pais"},
+            {"id": "go-away", "match": "go away", "meaning": "vão embora"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "birds-eat-crumbs", "en": "But the birds eat all the crumbs!", "pt": "Mas os passarinhos comem todas as migalhas!",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "the-birds", "match": "the birds", "meaning": "os passarinhos"},
+            {"id": "eat", "match": "eat", "meaning": "comem"},
+            {"id": "all-the-crumbs", "match": "all the crumbs", "meaning": "todas as migalhas"}
+          ]
+        },
+        {
+          "id": "we-are-lost", "en": "“We are lost, Hansel!” cries Gretel.", "pt": "“Estamos perdidos, Hansel!”, chora Gretel.",
+          "words": [
+            {"id": "we-are-lost", "match": "We are lost", "meaning": "estamos perdidos"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "cries", "match": "cries", "meaning": "chora"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sweet-house",
+      "title": "The Sweet House",
+      "titlePt": "A casa de doces",
+      "image": "the-sweet-house",
+      "sentences": [
+        {
+          "id": "walk-and-walk", "en": "The children walk and walk, and they are very hungry.", "pt": "As crianças andam e andam, e estão com muita fome.",
+          "words": [
+            {"id": "the-children", "match": "The children", "meaning": "as crianças"},
+            {"id": "walk-and-walk", "match": "walk and walk", "meaning": "andam e andam; andam sem parar"},
+            {"id": "and", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "they-are-very-hungry", "match": "they are very hungry", "meaning": "estão com muita fome"}
+          ]
+        },
+        {
+          "id": "little-house", "en": "Then they see a little house in the trees.", "pt": "Então eles veem uma casinha entre as árvores.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "they", "match": "they", "meaning": "eles", "phonemes": "ðˈA."},
+            {"id": "see", "match": "see", "meaning": "veem"},
+            {"id": "a-little-house", "match": "a little house", "meaning": "uma casinha"},
+            {"id": "in-the-trees", "match": "in the trees", "meaning": "entre as árvores"}
+          ]
+        },
+        {
+          "id": "walls-roof-windows", "en": "The walls are bread, the roof is cake, and the windows are sugar!", "pt": "As paredes são de pão, o telhado é de bolo, e as janelas são de açúcar!",
+          "words": [
+            {"id": "the-walls", "match": "The walls", "meaning": "as paredes"},
+            {"id": "are-bread", "match": "are bread", "meaning": "são de pão"},
+            {"id": "the-roof", "match": "the roof", "meaning": "o telhado"},
+            {"id": "is-cake", "match": "is cake", "meaning": "é de bolo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-windows", "match": "the windows", "meaning": "as janelas"},
+            {"id": "are-sugar", "match": "are sugar", "meaning": "são de açúcar"}
+          ]
+        },
+        {
+          "id": "lets-eat", "en": "“Let's eat!” says Hansel, and the children nibble the house.", "pt": "“Vamos comer!”, diz Hansel, e as crianças mordiscam a casa.",
+          "words": [
+            {"id": "lets-eat", "match": "Let's eat", "meaning": "vamos comer"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-children", "match": "the children", "meaning": "as crianças"},
+            {"id": "nibble", "match": "nibble", "meaning": "mordiscam; dão pequenas mordidas em"},
+            {"id": "the-house", "match": "the house", "meaning": "a casa"}
+          ]
+        },
+        {
+          "id": "who-is-eating", "en": "“Nibble, nibble, who is eating my house?” says a voice.", "pt": "“Mordisca, mordisca, quem está comendo a minha casa?”, diz uma voz.",
+          "words": [
+            {"id": "nibble", "match": "Nibble", "meaning": "mordisca"},
+            {"id": "nibble-2", "match": "nibble", "meaning": "mordisca (de novo)"},
+            {"id": "who-is-eating", "match": "who is eating", "meaning": "quem está comendo"},
+            {"id": "my-house", "match": "my house", "meaning": "a minha casa"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "a-voice", "match": "a voice", "meaning": "uma voz"}
+          ]
+        },
+        {
+          "id": "the-wind", "en": "“The wind, the wind!” says Gretel.", "pt": "“É o vento, é o vento!”, diz Gretel.",
+          "words": [
+            {"id": "the-wind", "match": "The wind", "meaning": "o vento; foi o vento"},
+            {"id": "the-wind-2", "match": "the wind", "meaning": "o vento (de novo)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"}
+          ]
+        },
+        {
+          "id": "old-woman", "en": "An old woman opens the door and says, “Come in, children!”", "pt": "Uma velhinha abre a porta e diz: “Entrem, crianças!”",
+          "words": [
+            {"id": "an-old-woman", "match": "An old woman", "meaning": "uma velhinha"},
+            {"id": "opens-the-door", "match": "opens the door", "meaning": "abre a porta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "come-in", "match": "Come in", "meaning": "entrem"},
+            {"id": "children", "match": "children", "meaning": "crianças"}
+          ]
+        },
+        {
+          "id": "pancakes-and-beds", "en": "She gives them pancakes and two soft beds.", "pt": "Ela dá a eles panquecas e duas camas macias.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a velhinha)"},
+            {"id": "gives-them", "match": "gives them", "meaning": "dá a eles"},
+            {"id": "pancakes", "match": "pancakes", "meaning": "panquecas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "two-soft-beds", "match": "two soft beds", "meaning": "duas camas macias"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eat-hansel-eat",
+      "title": "Eat, Hansel, Eat!",
+      "titlePt": "Coma, Hansel, coma!",
+      "image": "eat-hansel-eat",
+      "sentences": [
+        {
+          "id": "a-witch", "en": "But the old woman is a witch.", "pt": "Mas a velhinha é uma bruxa.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "the-old-woman", "match": "the old woman", "meaning": "a velhinha"},
+            {"id": "is-a-witch", "match": "is a witch", "meaning": "é uma bruxa"}
+          ]
+        },
+        {
+          "id": "red-eyes", "en": "Her eyes are red, and she cannot see well.", "pt": "Os olhos dela são vermelhos, e ela não enxerga bem.",
+          "words": [
+            {"id": "her-eyes", "match": "Her eyes", "meaning": "os olhos dela"},
+            {"id": "are-red", "match": "are red", "meaning": "são vermelhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (a bruxa)"},
+            {"id": "cannot-see-well", "match": "cannot see well", "meaning": "não enxerga bem"}
+          ]
+        },
+        {
+          "id": "the-cage", "en": "In the morning, she locks Hansel in a cage.", "pt": "De manhã, ela tranca Hansel numa jaula.",
+          "words": [
+            {"id": "in-the-morning", "match": "In the morning", "meaning": "de manhã"},
+            {"id": "she", "match": "she", "meaning": "ela (a bruxa)"},
+            {"id": "locks", "match": "locks", "meaning": "tranca"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "in-a-cage", "match": "in a cage", "meaning": "numa jaula"}
+          ]
+        },
+        {
+          "id": "cook-for-brother", "en": "“Cook for your brother, Gretel!” she shouts.", "pt": "“Cozinhe para o seu irmão, Gretel!”, grita ela.",
+          "words": [
+            {"id": "cook-for", "match": "Cook for", "meaning": "cozinhe para"},
+            {"id": "your-brother", "match": "your brother", "meaning": "o seu irmão"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "she", "match": "she", "meaning": "ela (a bruxa)"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"}
+          ]
+        },
+        {
+          "id": "eat-hansel-eat", "en": "“Eat, Hansel, eat! Soon you will be fat, and I will eat you!” says the witch.", "pt": "“Coma, Hansel, coma! Logo você vai ficar gordo, e eu vou comer você!”, diz a bruxa.",
+          "words": [
+            {"id": "eat", "match": "Eat", "meaning": "coma"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "eat-2", "match": "eat", "occurrence": 1, "meaning": "coma (de novo)"},
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "you-will-be-fat", "match": "you will be fat", "meaning": "você vai ficar gordo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i-will-eat-you", "match": "I will eat you", "meaning": "eu vou comer você"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "put-out-finger", "en": "Every day, the witch says, “Put out your finger!”", "pt": "Todos os dias, a bruxa diz: “Estique o seu dedo!”",
+          "words": [
+            {"id": "every-day", "match": "Every day", "meaning": "todos os dias"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "put-out", "match": "Put out", "meaning": "estique; ponha para fora"},
+            {"id": "your-finger", "match": "your finger", "meaning": "o seu dedo"}
+          ]
+        },
+        {
+          "id": "little-bone", "en": "Hansel puts out a little bone, and the witch thinks it is his finger.", "pt": "Hansel estica um ossinho, e a bruxa pensa que é o dedo dele.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "puts-out", "match": "puts out", "meaning": "estica; põe para fora"},
+            {"id": "a-little-bone", "match": "a little bone", "meaning": "um ossinho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "thinks", "match": "thinks", "meaning": "pensa"},
+            {"id": "it-is-his-finger", "match": "it is his finger", "meaning": "é o dedo dele"}
+          ]
+        },
+        {
+          "id": "too-thin", "en": "“Still too thin!” says the witch.", "pt": "“Ainda magro demais!”, diz a bruxa.",
+          "words": [
+            {"id": "still", "match": "Still", "meaning": "ainda"},
+            {"id": "too-thin", "match": "too thin", "meaning": "magro demais"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-big-oven",
+      "title": "The Big Oven",
+      "titlePt": "O forno grande",
+      "image": "the-big-oven",
+      "sentences": [
+        {
+          "id": "eat-today", "en": "One day, the witch shouts, “I will eat Hansel today!”", "pt": "Um dia, a bruxa grita: “Vou comer o Hansel hoje!”",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "i-will-eat", "match": "I will eat", "meaning": "eu vou comer"},
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "today", "match": "today", "meaning": "hoje"}
+          ]
+        },
+        {
+          "id": "get-inside", "en": "“Gretel, get inside the oven and see if it is hot!” she says.", "pt": "“Gretel, entre no forno e veja se está quente!”, diz ela.",
+          "words": [
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "get-inside", "match": "get inside", "meaning": "entre; entre dentro"},
+            {"id": "the-oven", "match": "the oven", "meaning": "o forno"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "see", "match": "see", "meaning": "veja"},
+            {"id": "if-it-is-hot", "match": "if it is hot", "meaning": "se está quente"},
+            {"id": "she", "match": "she", "meaning": "ela (a bruxa)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "bad-plan", "en": "But Gretel knows the witch has a bad plan.", "pt": "Mas Gretel sabe que a bruxa tem um plano ruim.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "knows", "match": "knows", "meaning": "sabe"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "has-a-bad-plan", "match": "has a bad plan", "meaning": "tem um plano ruim"}
+          ]
+        },
+        {
+          "id": "show-me", "en": "“I don't know how,” says Gretel. “Please show me.”", "pt": "“Eu não sei como”, diz Gretel. “Mostre-me, por favor.”",
+          "words": [
+            {"id": "i-dont-know-how", "match": "I don't know how", "meaning": "eu não sei como"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "show-me", "match": "show me", "meaning": "mostre-me"}
+          ]
+        },
+        {
+          "id": "head-in-oven", "en": "The witch puts her head into the big oven.", "pt": "A bruxa põe a cabeça dentro do forno grande.",
+          "words": [
+            {"id": "the-witch", "match": "The witch", "meaning": "a bruxa"},
+            {"id": "puts", "match": "puts", "meaning": "põe"},
+            {"id": "her-head", "match": "her head", "meaning": "a cabeça dela"},
+            {"id": "into-the-big-oven", "match": "into the big oven", "meaning": "dentro do forno grande"}
+          ]
+        },
+        {
+          "id": "big-push", "en": "Gretel gives her a big push!", "pt": "Gretel dá um grande empurrão nela!",
+          "words": [
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "gives-her", "match": "gives her", "meaning": "dá a ela"},
+            {"id": "a-big-push", "match": "a big push", "meaning": "um grande empurrão"}
+          ]
+        },
+        {
+          "id": "falls-in", "en": "The witch falls into the oven, and Gretel shuts the door.", "pt": "A bruxa cai dentro do forno, e Gretel fecha a porta.",
+          "words": [
+            {"id": "the-witch", "match": "The witch", "meaning": "a bruxa"},
+            {"id": "falls", "match": "falls", "meaning": "cai"},
+            {"id": "into-the-oven", "match": "into the oven", "meaning": "dentro do forno"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "shuts-the-door", "match": "shuts the door", "meaning": "fecha a porta"}
+          ]
+        },
+        {
+          "id": "cannot-hurt", "en": "The witch cannot hurt the children again.", "pt": "A bruxa não pode mais machucar as crianças.",
+          "words": [
+            {"id": "the-witch", "match": "The witch", "meaning": "a bruxa"},
+            {"id": "cannot-hurt", "match": "cannot hurt", "meaning": "não pode machucar"},
+            {"id": "the-children", "match": "the children", "meaning": "as crianças"},
+            {"id": "again", "match": "again", "meaning": "de novo; mais"}
+          ]
+        },
+        {
+          "id": "we-are-free", "en": "“Hansel, we are free!” says Gretel, and she opens the cage.", "pt": "“Hansel, estamos livres!”, diz Gretel, e ela abre a jaula.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "we-are-free", "match": "we are free", "meaning": "estamos livres"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "opens-the-cage", "match": "opens the cage", "meaning": "abre a jaula"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-again",
+      "title": "Home Again",
+      "titlePt": "De volta para casa",
+      "image": "home-again",
+      "sentences": [
+        {
+          "id": "box-of-pearls", "en": "In the witch's house, the children find a box of pearls.", "pt": "Na casa da bruxa, as crianças encontram uma caixa de pérolas.",
+          "words": [
+            {"id": "in-the-witchs-house", "match": "In the witch's house", "meaning": "na casa da bruxa"},
+            {"id": "the-children", "match": "the children", "meaning": "as crianças"},
+            {"id": "find", "match": "find", "meaning": "encontram"},
+            {"id": "a-box-of-pearls", "match": "a box of pearls", "meaning": "uma caixa de pérolas"}
+          ]
+        },
+        {
+          "id": "fill-pockets", "en": "Hansel fills his pockets with pearls, and Gretel fills her apron.", "pt": "Hansel enche os bolsos de pérolas, e Gretel enche o avental.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "fills-his-pockets", "match": "fills his pockets", "meaning": "enche os bolsos"},
+            {"id": "with-pearls", "match": "with pearls", "meaning": "de pérolas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "fills-her-apron", "match": "fills her apron", "meaning": "enche o avental"}
+          ]
+        },
+        {
+          "id": "way-home-again", "en": "They walk through the forest, and this time they find the way home.", "pt": "Eles atravessam a floresta, e desta vez encontram o caminho de casa.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (Hansel e Gretel)", "phonemes": "ðˈA."},
+            {"id": "walk-through", "match": "walk through", "meaning": "atravessam; caminham por"},
+            {"id": "the-forest", "match": "the forest", "meaning": "a floresta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "this-time", "match": "this time", "meaning": "desta vez"},
+            {"id": "they-2", "match": "they", "meaning": "eles", "phonemes": "ðˈA."},
+            {"id": "find", "match": "find", "meaning": "encontram"},
+            {"id": "the-way-home", "match": "the way home", "meaning": "o caminho de casa"}
+          ]
+        },
+        {
+          "id": "father-runs-out", "en": "The father sees them and runs out of the house.", "pt": "O pai vê as crianças e sai correndo de casa.",
+          "words": [
+            {"id": "the-father", "match": "The father", "meaning": "o pai"},
+            {"id": "sees-them", "match": "sees them", "meaning": "vê as crianças"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "runs-out-of-the-house", "match": "runs out of the house", "meaning": "sai correndo de casa"}
+          ]
+        },
+        {
+          "id": "father-hugs", "en": "“My children!” he cries, and he hugs them.", "pt": "“Meus filhos!”, exclama ele, e abraça as crianças.",
+          "words": [
+            {"id": "my-children", "match": "My children", "meaning": "meus filhos"},
+            {"id": "he", "match": "he", "occurrence": 1, "meaning": "ele (o pai)"},
+            {"id": "cries", "match": "cries", "meaning": "exclama; chora de alegria"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he-2", "match": "he", "occurrence": 2, "meaning": "ele"},
+            {"id": "hugs", "match": "hugs", "meaning": "abraça"},
+            {"id": "them", "match": "them", "meaning": "as crianças"}
+          ]
+        },
+        {
+          "id": "stepmother-gone", "en": "The stepmother is not there now.", "pt": "A madrasta não está mais lá.",
+          "words": [
+            {"id": "the-stepmother", "match": "The stepmother", "meaning": "a madrasta"},
+            {"id": "is-not-there", "match": "is not there", "meaning": "não está lá"},
+            {"id": "now", "match": "now", "meaning": "agora; mais"}
+          ]
+        },
+        {
+          "id": "pearls-for-father", "en": "Hansel and Gretel give the pearls to their father.", "pt": "Hansel e Gretel dão as pérolas ao pai.",
+          "words": [
+            {"id": "hansel", "match": "Hansel", "meaning": "Hansel (João)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "gretel", "match": "Gretel", "meaning": "Gretel (Maria)"},
+            {"id": "give", "match": "give", "meaning": "dão"},
+            {"id": "the-pearls", "match": "the pearls", "meaning": "as pérolas"},
+            {"id": "to-their-father", "match": "to their father", "meaning": "ao pai deles"}
+          ]
+        },
+        {
+          "id": "never-hungry", "en": "Now the family is never hungry again.", "pt": "Agora a família nunca mais passa fome.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "the-family", "match": "the family", "meaning": "a família"},
+            {"id": "is-never-hungry-again", "match": "is never hungry again", "meaning": "nunca mais passa fome"}
+          ]
+        }
+      ]
+    }
+  ]
+}

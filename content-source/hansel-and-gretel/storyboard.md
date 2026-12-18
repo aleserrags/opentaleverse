@@ -1,0 +1,49 @@
+# João e Maria · storyboard e continuidade
+
+Adaptação A1 em inglês americano para crianças de 7 a 10 anos. A história segue [a versão dos Irmãos Grimm no Project Gutenberg](https://www.gutenberg.org/ebooks/2591): o lenhador pobre cede à madrasta e as crianças são levadas à floresta; Hansel volta para casa seguindo pedrinhas brancas; na segunda vez, os pássaros comem as migalhas e os irmãos se perdem; eles chegam a uma casa de pão, bolo e açúcar, onde uma bruxa prende Hansel para engordá-lo; Hansel mostra um osso no lugar do dedo, Gretel empurra a bruxa para dentro do forno, solta o irmão e os dois voltam para casa com pérolas. A adaptação preserva a premissa, o conflito, os papéis, as consequências e a lição: a esperteza e a união dos irmãos vencem o perigo.
+
+Mudanças aprovadas pelo responsável: o abandono continua, com o pai triste e contrário ao plano, sem a fome extrema nem as feras do relato original; a bruxa cai no forno e Gretel fecha a porta, sem fogo, sofrimento nem a palavra `death`, como o gigante de *João e o Pé de Feijão*; no fim, o texto diz só que a madrasta `is not there now`, sem falar em morte.
+
+Cortes e ajustes de adaptação (a confirmar na revisão): o estábulo de grades vira uma jaula; saem o gato e o pombinho de Hansel, a fogueira dos pais, o pássaro branco que guia os irmãos até a casa, os caranguejos de Gretel, as quatro semanas de espera e o pato que atravessa o rio. A bruxa continua tendo `red eyes` e enxergando mal, o que explica o truque do osso. O forno aparece como armadilha para Gretel (`get inside the oven`), que justifica o empurrão. A ameaça de comer Hansel permanece (`I will eat you`), no mesmo grau do gigante de *João e o Pé de Feijão* (`he eats boys`), sem detalhes de cozimento. Gretel enche o avental de pérolas, e Hansel, os bolsos, como no original. O texto usa só o relato dos Grimm; a ópera de Humperdinck e os filmes não foram consultados.
+
+Foco de leitura: `white pebbles` e `bread crumbs`, `get lost` / `We are lost`, `find the way home`, o refrão `Nibble, nibble, who is eating my house?` e `The wind, the wind!`, `Come in`, `Put out your finger!`, `Still too thin!`, `Please show me`, `a big push` e `never hungry again`. As pedrinhas (`pockets with white pebbles`) voltam como pérolas (`fills his pockets with pearls`), e `find the way home` aparece nas cenas 02 e 07.
+
+Gere uma imagem por pedido, na ordem abaixo. Use apenas versões revisadas como referência. Examine o PNG inteiro e os detalhes em zoom, inclusive as mãos de Hansel e Gretel (lateralidade, polegares e dedos), o osso entre as grades, o empurrão de Gretel com a mão direita, o avental com pérolas, as quatro patas e as asas dos passarinhos, as barras da jaula e o forno apagado. Os textos alternativos de entrega ficam em `images.json`.
+
+| Ordem e prompt | O que a criança pode inferir pela imagem | Referências |
+| --- | --- | --- |
+| [01 · Capa](prompts/01-cover.md) | Dois irmãos de mãos dadas acenam diante de uma casinha de pão, bolo e açúcar; na porta, uma silhueta os observa. | Nenhuma |
+| [02 · Sem pão em casa](prompts/02-no-bread-at-home.md) | A família é pobre: o pai está triste, a madrasta insiste, e as crianças escutam escondidas. | `cover.png` |
+| [03 · Pedrinhas brancas](prompts/03-white-pebbles.md) | As pedrinhas brilham ao luar e mostram o caminho de volta para casa. | `cover.png` |
+| [04 · Migalhas de pão](prompts/04-bread-crumbs.md) | Os passarinhos comeram as migalhas, e os irmãos estão perdidos. | `cover.png` |
+| [05 · A casa de doces](prompts/05-the-sweet-house.md) | As crianças mordiscam a casa, e a velhinha da porta sorri um pouco demais. | `cover.png` |
+| [06 · Coma, Hansel, coma!](prompts/06-eat-hansel-eat.md) | Hansel, preso, engana a bruxa com um osso; Gretel cozinha. | `cover.png`, `the-sweet-house.png` |
+| [07 · O forno grande](prompts/07-the-big-oven.md) | Gretel vai empurrar a bruxa para dentro do forno e soltar o irmão. | `cover.png`, `eat-hansel-eat.png` |
+| [08 · De volta para casa](prompts/08-home-again.md) | O pai abraça os filhos, as pérolas saem do bolso da calça e do avental, e a madrasta não está. | `cover.png`, `white-pebbles.png`, `no-bread-at-home.png` |
+
+**Direção de arte:** aquarela espessa e lápis de cor sobre papel de algodão de grão fino, contorno suave em lápis marrom, formas arredondadas e paleta de outono: verdes de floresta, sombras verde-azuladas, ocre, dourado e creme. As cenas noturnas (02 e 03) usam azul-violeta e luz dourada da lua. Silhuetas e objetos devem funcionar em tela pequena. Sem sangue, fogo, armas nem presas.
+
+**Ficha visual:** Hansel tem cerca de 9 anos, pele azeitonada clara, cabelo castanho curto e bagunçado, olhos castanhos grandes e bochechas rosadas; usa camisa mostarda de mangas arregaçadas, colete de lã verde-musgo com dois bolsos de remendo na frente, na altura do quadril, um de cada lado da linha de botões (de costas, sem bolsos nem botões; de perfil, só o bolso da frente, encurtado), calça marrom até o joelho, meias cinza e botas marrons. Gretel tem cerca de 7 anos, a mesma pele, duas tranças grossas castanho-mel com laços coral; usa vestido coral de mangas curtas e bufantes sobre blusa creme, avental de algodão creme, meias brancas e botinhas marrons. O pai é um lenhador alto e magro de uns 40 anos, barba curta castanha, casaco marrom remendado, camisa azul-acinzentada desbotada e rosto bondoso e cansado. A madrasta é esguia, de pele clara, cabelo escuro em coque baixo e apertado, vestido ameixa de gola cinza e expressão severa e impaciente, sem caricatura. A bruxa é pequena, curvada e muito velha, de pele pálida e enrugada, cabelo branco-acinzentado em coque solto, olhos redondos de borda avermelhada, nariz comum, sem verrugas, presas nem chapéu pontudo; veste vestido ferrugem, xale de retalhos verde-petróleo e avental cinza, e usa uma bengala torta. Hansel chega à altura do ombro do pai e Gretel, à da cintura dele.
+
+**Cenários:** a casa da família é de tábuas, pobre e pequena, com uma janela, uma porta de madeira e um quintal de pedrinhas brancas; vista de longe (cena 03), tem a janela acesa. A floresta tem troncos grossos e antigos, musgo, samambaias e chão ocre. A casa de doces tem paredes de pão dourado com textura de miolo, telhado de bolo em camadas com glacê cremoso e frutas cristalizadas, janelas de açúcar âmbar com molduras de glacê, porta de pão de mel e chaminé de biscoitos; sem pirulitos nem bengalas doces. A cozinha da bruxa tem madeira escura, feixes de ervas, prateleiras com potes, lareira fria e apagada, uma jaula de madeira de barras grossas e um forno de tijolos de arco redondo com porta de ferro; o forno aparece sempre apagado e sem brilho.
+
+**Narração:** Kokoro `af_heart`, inglês americano. Conferir por escuta `Hansel`, `Gretel`, `live` como verbo, `pebbles`, `crumbs`, `nibble`, `stepmother`, `wind` (substantivo), `oven`, `pearls` e as contrações `Let's`, `witch's` e `don't`.
+
+**Registro da arte (gerada pela IA; a confirmar na revisão final):** a capa nativa tem 1122 × 1402 px (`originals/cover-nativa-1122x1402.png`); `originals/cover.png` é o recorte de 1 px por borda, 1120 × 1400, porque o importador exige 4:5 exato. As cenas vêm em 1448 × 1086 e passam na proporção 4:3 do manifesto. Na capa, as crianças acenam com a mão de fora e dão a outra mão uma à outra, depois de a primeira versão (pão e açúcar entre os dedos) deixar os polegares ambíguos. Na cena 04, Gretel junta as duas mãos ao peito em vez de agarrar a manga de Hansel, depois de duas tentativas em que o braço de cima não se ligava ao corpo.
+
+**Revisão de arte de 18/12 (cinco defeitos apontados pelo responsável, confirmados no PNG e corrigidos por edição das cenas 02, 03, 05, 07 e 08):** na versão anterior, as mãos cruzadas da madrasta (02) eram “luvas” sem polegar; os bolsos do colete de Hansel apareciam nas costas (03) e achatados no flanco (02, 05, 08); a mão que puxa o bolo (05) tinha formato de mão esquerda num braço direito; e a mão de cima de Gretel (07) tinha cinco dígitos longos sem polegar. A cena 07 foi recortada de 1447 × 1087 para 1444 × 1083 (4:3 exato); a versão nativa fica no backup dos originais.
+
+| Cena | Mão | Braço (como soube) | Face | Dedos para | Polegar | Veredito |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 | Hansel, porta | direito (de trás, ajoelhado, à esquerda da porta) | dorso | a direita | em cima, curto e separado | ok |
+| 02 | Gretel, no ombro | direito (ela está atrás dele) | dorso, mão deitada | a direita | embaixo, encurtado | ok (polegar curto; olhar humano) |
+| 02 | madrasta | braços cruzados | mãos escondidas sob os braços | — | — | ok |
+| 05 | Hansel, bolo | direito (de perfil para a direita; botões na borda da frente) | dorso | a direita | em cima | ok |
+| 05 | Hansel, pendente | esquerdo (braço de trás) | lado | para baixo | à frente | ok |
+| 07 | Gretel, empurrão | direito (de perfil para a direita; laço do avental nas costas) | dorso | para cima e a direita | em cima, curto e separado | ok |
+| 07 | Gretel, outra | esquerdo, escondido atrás do corpo | — | — | — | ok |
+| 08 | Gretel, avental | direita (à esquerda da imagem) e esquerda (à direita), de frente | dorso | para baixo | para o lado de dentro, espelhados | ok (giradas, uma é o espelho da outra) |
+| 08 | pai, no ombro de Hansel | direito (à esquerda da imagem) | dorso | a direita | em cima | ok |
+| 08 | pai, em Gretel; Hansel no pescoço | esquerdo; ambos | escondidas atrás de Gretel e dos ombros | — | — | ok |
+
+Continuam para o olhar humano: o aperto de mãos da capa e o da cena 03 (de costas, mãos sobrepostas, polegar da mão de cima atravessado), as mãos de Gretel no vidro de açúcar (05) e na colher (06), e a mão de osso de Hansel (06). Roupa: o colete aparece com bolsos só na frente (capa e 04), liso de costas (02, 03) e de perfil (05, 08, com os botões na borda da frente); as pérolas da cena 08 saem do bolso da calça, no quadril.
