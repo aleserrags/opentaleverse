@@ -296,6 +296,60 @@ test('tema acompanha o sistema e guarda a escolha entre biblioteca e leitor', as
   await expect(root).toHaveCSS('color-scheme', 'dark')
 })
 
+test('tradução da página intercala os idiomas e acompanha a leitura só enquanto o livro está aberto', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const scene = story.scenes[0]!
+  const original = scene.sentences.map(sentence => sentence.en).join(' ')
+  const prose = page.locator('#scene-prose')
+  const toggle = page.locator('.translation-toggle')
+  const translations = prose.locator('[lang="pt-BR"]')
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto(pagePath)
+  await expect(toggle).toHaveAccessibleName('Ver tradução da página')
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+  await expect(translations).toHaveCount(0)
+  expect(await prose.textContent()).toBe(original)
+
+  await toggle.press('Enter')
+  await expect(toggle).toBeFocused()
+  await expect(toggle).toHaveAccessibleName('Ocultar tradução')
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+  await expect(page.getByRole('note')).toBeHidden()
+  if (scene.titlePt) await expect(page.locator('.title-translation')).toHaveText(scene.titlePt)
+  await expect(prose.locator('[lang="en-US"]')).toHaveText(scene.sentences.map(sentence => sentence.en))
+  await expect(translations).toHaveText(scene.sentences.map(sentence => sentence.pt))
+  await expect(translations.first()).toHaveCSS('animation-name', 'none')
+  for (const width of [320, 768, 1280]) {
+    await page.setViewportSize({ width, height: 850 })
+    await page.emulateMedia({ colorScheme: width === 768 ? 'dark' : 'light' })
+    const paired = await prose.locator('.reading-sentence').evaluateAll(sentences => sentences.every(sentence => {
+      const en = sentence.querySelector('[lang="en-US"]')!.getBoundingClientRect()
+      const pt = sentence.querySelector('[lang="pt-BR"]')!.getBoundingClientRect()
+      const next = sentence.nextElementSibling?.getBoundingClientRect()
+      return en.bottom <= pt.top && pt.height > 0 && (!next || pt.bottom < next.top)
+    }))
+    expect(paired).toBe(true)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+  }
+
+  const next = story.scenes[1]
+  if (next) {
+    await page.getByRole('button', { name: 'Próxima página' }).click()
+    await expect(translations).toHaveText(next.sentences.map(sentence => sentence.pt))
+    await expect(page.locator('.title-translation')).toHaveText(next.titlePt ? [next.titlePt] : [])
+    await page.getByRole('button', { name: 'Página anterior' }).click()
+    await expect(translations).toHaveText(scene.sentences.map(sentence => sentence.pt))
+  }
+  await toggle.press('Space')
+  await expect(translations).toHaveCount(0)
+  expect(await prose.textContent()).toBe(original)
+  await toggle.click()
+  await expect(translations.first()).toBeVisible()
+  await page.reload()
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+  await expect(translations).toHaveCount(0)
+})
+
 test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   const scene = story.scenes[0]!
@@ -353,6 +407,7 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   await expect(annotation).toBeFocused()
   expect(await page.evaluate(() => window.scrollY)).toBe(initialScroll)
 
+  await page.getByRole('button', { name: 'Ver tradução da página' }).click()
   await page.getByRole('button', { name: 'Ouvir página' }).click()
   await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
   await expect(page.locator('.is-spoken')).not.toHaveCount(0)
@@ -363,12 +418,14 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
     slider.dispatchEvent(new Event('input', { bubbles: true }))
   }, target.cue!.startMs / 1000 + 0.15)
   await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', target.id)
+  await expect(page.locator('.is-spoken [lang="pt-BR"]')).toHaveText(target.pt)
   await annotation.click()
   await expect(help).toBeVisible()
   await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
   if (word) await help.getByRole('button', { name: 'Frase inteira' }).click()
   await help.getByRole('button', { name: 'Ouvir frase' }).click()
   await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', sentence.id)
+  await expect(page.locator('.is-spoken [lang="pt-BR"]')).toHaveText(sentence.pt)
   await expect(page.getByRole('button', { name: 'Ouvir página' })).toBeVisible()
   const expectedAudio = wordUrl ? [wordUrl, scene.narration!.url] : [scene.narration!.url]
   expect(audioRequests).toEqual(expectedAudio)
@@ -398,7 +455,7 @@ test('dica de toque aponta para a primeira palavra, some no primeiro uso e não 
   const sentence = page.locator(`[data-sentence="${first.id}"]`)
   const firstWord = page.locator('.english .word').first()
   const tip = page.getByRole('note')
-  const textTop = () => page.locator('.english').evaluate(element => element.getBoundingClientRect().top + window.scrollY)
+  const textTop = () => page.locator('#scene-prose').evaluate(element => element.getBoundingClientRect().top + window.scrollY)
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto(pagePath)
   await expect(tip).toContainText(/(Toque|Clique) numa palavra para traduzir/)

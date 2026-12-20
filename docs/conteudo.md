@@ -6,6 +6,7 @@ Crie `content-source/<id>/story.json`, `images.json` e `prompts/`. O `story.json
 
 - Escreva o `title` de cada cena em inglês e registre a tradução brasileira em `titlePt`. O leitor mostra o título em inglês e revela a tradução ao tocar nele. Sem `titlePt`, o título aparece como texto simples.
 - A frase `en` é exibida integralmente e `pt` contém sua tradução. Cada anotação tem `match` literal e `meaning` contextual; quando o mesmo texto ocorre mais de uma vez na frase, informe `occurrence` (começa em 1). Não sobreponha seletores. Anote como um só trecho expressões como `Let me in`: tocar em qualquer palavra desse trecho abre seu significado completo e o áudio do conjunto.
+- **Ver tradução da página** mostra `titlePt` abaixo do título e cada `pt` logo abaixo do respectivo `en`. Mantenha o mesmo trecho em cada par de frases: durante a narração, o leitor destaca o par inteiro.
 - Cubra todas as palavras da história, individualmente ou dentro de expressões anotadas. No ambiente local, palavras ainda fora de `words` abrem a ajuda da frase. `validate` e o build exigem que nenhum trecho de texto alfanumérico fique fora das anotações e que cada anotação tenha seu clipe.
 - `speech` pode conter a forma de síntese da frase, inclusive marcação Kokoro como `[can](/kən/)`. `phonemes` pode sobrescrever a pronúncia isolada de uma anotação. Essas instruções não são exportadas para o leitor.
 - O manifesto `images.json` dá a cada imagem um ID, caminho do prompt, original PNG, tamanho desejado e texto alternativo. A capa e cada cena apontam para esses IDs.

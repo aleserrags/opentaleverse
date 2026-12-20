@@ -13,7 +13,8 @@
 
 :root {
   color-scheme: light dark;
-  font-family: Nunito, system-ui, sans-serif;
+  --sans: Nunito, system-ui, sans-serif;
+  font-family: var(--sans);
   color: CanvasText;
   background: Canvas;
   font-synthesis: none;
@@ -331,6 +332,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 }
 .scene-title-button:hover, .scene-title-button[aria-expanded="true"] { background: var(--accent-soft); }
 .scene-title-button svg { color: var(--accent); font-size: .6em; }
+.title-translation { color: var(--accent); font-size: 1.1rem; font-weight: 650; text-wrap: balance; }
 .narrator {
   display: flex;
   align-items: center;
@@ -363,7 +365,32 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .reading-tip { margin-top: .8rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }
 .audio-status { color: var(--accent); font-size: .9rem; }
 .audio-status:not(:empty) { margin-top: .6rem; }
-.english { margin-top: 1.15rem; font: clamp(1.3rem, 3vw, 1.65rem)/1.75 var(--serif); white-space: pre-wrap; overflow-wrap: anywhere; }
+.reading-tools { display: flex; flex-direction: column; }
+.translation-toggle {
+  align-self: center;
+  margin-top: .8rem;
+  max-inline-size: 100%;
+  border-radius: 2rem;
+  font-size: .92rem;
+}
+.translation-toggle[aria-expanded="true"] { background: var(--accent-soft); border-color: var(--accent-soft); }
+.translation-toggle[aria-expanded="true"] svg:last-child { transform: rotate(180deg); }
+.prose { margin-top: 1.15rem; font: clamp(1.3rem, 3vw, 1.65rem)/1.75 var(--serif); white-space: pre-wrap; overflow-wrap: anywhere; }
+.is-bilingual .reading-sentence { display: block; line-height: 1.45; text-wrap: pretty; }
+.is-bilingual .reading-sentence + .reading-sentence { margin-top: 1.15rem; }
+.sentence-translation {
+  display: block;
+  margin-top: .12rem;
+  color: var(--accent);
+  font: 550 .82em/1.45 var(--sans);
+}
+@keyframes translation-in {
+  from { opacity: 0; transform: translateY(-.2rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .translation-toggle svg:last-child { transition: transform .2s ease; }
+  .title-translation, .sentence-translation { animation: translation-in .2s ease-out; }
+}
 /* Dica de toque: o balão ocupa o lugar da nota, então mostrá-lo ou escondê-lo não mexe no texto. */
 .word-tip-slot { display: grid; align-items: end; }
 .word-tip-slot > .reading-tip, .word-tip-slot > .word-tip { grid-area: 1 / 1; }
@@ -425,6 +452,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .word-tip, .word-tip.is-gone { transition: none; }
 }
 .reading-sentence.is-spoken { border-radius: .18rem; background: var(--gold); box-decoration-break: clone; }
+.is-bilingual .reading-sentence.is-spoken { box-shadow: 0 0 0 .4rem var(--gold); }
 /* O realce cresce além do texto com box-shadow, que não altera a quebra de linha. */
 .word {
   cursor: pointer;
@@ -518,6 +546,9 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .page-number { justify-content: start; }
   .page-number::before { display: none; }
   .narrator { margin-top: 0; }
+  .reading-tools { flex-direction: row-reverse; align-items: end; justify-content: space-between; gap: .75rem; }
+  .word-tip-slot > .reading-tip { align-self: center; }
+  .translation-toggle { flex: none; }
 }
 
 @media (min-width: 46rem) and (max-height: 52rem) {
@@ -525,7 +556,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .scene-text { padding-block-start: 1rem; }
   .story-heading { margin-block: .65rem; }
   .story-heading h1 { font-size: 1.85rem; }
-  .english { margin-top: .85rem; }
+  .prose { margin-top: .85rem; }
 }
 
 @media (max-width: 54rem) {

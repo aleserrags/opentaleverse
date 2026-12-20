@@ -26,6 +26,7 @@ const chapter = ref(0)
 const scene = computed(() => props.story.scenes[chapter.value])
 const scenePage = ref<HTMLElement>()
 const sceneHeading = ref<HTMLElement>()
+const showTranslation = ref(false)
 const lookup = ref<Lookup>()
 const focusWord = ref<string>()
 const audioHelpId = ref<string>()
@@ -134,6 +135,12 @@ async function move(index: number) {
   scenePage.value?.scrollIntoView({ block: 'start' })
 }
 
+function toggleTranslation() {
+  dismissTip()
+  closeHelp(false)
+  showTranslation.value = !showTranslation.value
+}
+
 function toggleNarration() {
   if (!scene.value?.narration) return
   dismissTip()
@@ -196,6 +203,7 @@ function clock(seconds: number) {
               ><span lang="en-US">{{ scene.title }}</span> <Icon name="translate" /></button>
               <template v-else>{{ scene.title }}</template>
             </h2>
+            <p v-if="showTranslation && scene.titlePt" class="title-translation" lang="pt-BR">{{ scene.titlePt }}</p>
           </header>
           <div v-if="scene.narration" class="narrator">
             <button class="narrator-play" type="button" :disabled="pending" @click="toggleNarration"><span class="play-disc"><Icon :name="playing && mode === 'narration' ? 'pause' : 'play'" /></span>{{ playing && mode === 'narration' ? 'Pausar narração' : 'Ouvir página' }}</button>
@@ -207,32 +215,51 @@ function clock(seconds: number) {
           <p v-else class="reading-tip">Narração indisponível nesta cena.</p>
         </div>
         <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
-        <div class="word-tip-slot">
-          <p id="word-help" :class="chapter === 0 ? ['reading-tip', { 'is-covered': tipVisible }] : 'visually-hidden'">{{ verb }} numa palavra para ver a ajuda.<span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span></p>
-          <div v-if="chapter === 0" ref="tip" class="word-tip" :class="{ 'is-gone': !tipVisible }" role="note">
+        <div class="reading-tools">
+          <button
+            class="button translation-toggle"
+            type="button"
+            :aria-expanded="showTranslation"
+            aria-controls="scene-prose"
+            @click="toggleTranslation"
+          >
             <Icon name="translate" />
-            <p>{{ verb }} numa palavra para traduzir</p>
-            <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
+            {{ showTranslation ? 'Ocultar tradução' : 'Ver tradução da página' }}
+            <Icon name="down" />
+          </button>
+          <div class="word-tip-slot">
+            <p id="word-help" :class="chapter === 0 ? ['reading-tip', { 'is-covered': tipVisible }] : 'visually-hidden'">
+              {{ verb }} numa palavra{{ showTranslation ? ' em inglês' : '' }} para ver a ajuda.
+              <span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span>
+            </p>
+            <div v-if="chapter === 0" ref="tip" class="word-tip" :class="{ 'is-gone': !tipVisible }" role="note">
+              <Icon name="translate" />
+              <p>{{ verb }} numa palavra para traduzir</p>
+              <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
+            </div>
           </div>
         </div>
 
-        <p class="english" lang="en-US">
+        <p id="scene-prose" class="prose" :class="{ 'is-bilingual': showTranslation }">
           <template v-for="({ sentence, parts }, index) in prose" :key="sentence.id">
-            <span class="reading-sentence" :class="{ 'is-spoken': activeSentence === sentence.id }" :data-sentence="sentence.id"><template v-for="(part, offset) in parts" :key="offset"><span
-              v-if="part.lookup"
-              :id="`word-${part.lookup.id}`"
-              class="word"
-              :class="{ 'is-pointed': tipVisible && wordKeys[0] === part.lookup.id }"
-              role="button"
-              :tabindex="focusWord === part.lookup.id ? 0 : -1"
-              aria-haspopup="dialog"
-              :aria-expanded="lookup?.id === part.lookup.id"
-              :aria-controls="lookup?.id === part.lookup.id ? 'reading-help' : undefined"
-              :aria-describedby="wordKeys[0] === part.lookup.id ? 'word-help' : undefined"
-              @focus="focusWord = part.lookup.id"
-              @keydown="navigateWords($event, { ...part.lookup, text: part.text, sentence })"
-              @click="openHelp($event, { ...part.lookup, text: part.text, sentence })"
-            >{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>{{ index + 1 < prose.length ? ' ' : '' }}
+            <span class="reading-sentence" :class="{ 'is-spoken': activeSentence === sentence.id }" :data-sentence="sentence.id">
+              <span class="english" lang="en-US"><template v-for="(part, offset) in parts" :key="offset"><span
+                v-if="part.lookup"
+                :id="`word-${part.lookup.id}`"
+                class="word"
+                :class="{ 'is-pointed': tipVisible && wordKeys[0] === part.lookup.id }"
+                role="button"
+                :tabindex="focusWord === part.lookup.id ? 0 : -1"
+                aria-haspopup="dialog"
+                :aria-expanded="lookup?.id === part.lookup.id"
+                :aria-controls="lookup?.id === part.lookup.id ? 'reading-help' : undefined"
+                :aria-describedby="wordKeys[0] === part.lookup.id ? 'word-help' : undefined"
+                @focus="focusWord = part.lookup.id"
+                @keydown="navigateWords($event, { ...part.lookup, text: part.text, sentence })"
+                @click="openHelp($event, { ...part.lookup, text: part.text, sentence })"
+              >{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
+              <span v-if="showTranslation" class="sentence-translation" lang="pt-BR">{{ sentence.pt }}</span>
+            </span>{{ !showTranslation && index + 1 < prose.length ? ' ' : '' }}
           </template>
         </p>
         <ReadingHelp
