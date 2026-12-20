@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "rapunzel",
+  "title": "Rapunzel",
+  "titlePt": "Rapunzel",
+  "level": "A1",
+  "description": "Uma bruxa prende Rapunzel numa torre sem porta, e só sobe quem chama: “Rapunzel, Rapunzel, jogue suas tranças!”. Um dia, um príncipe ouve a canção da moça. Será que os dois vão ficar juntos?",
+  "sources": [
+    {
+      "title": "Rapunzel — Grimms' Fairy Tales, Jacob e Wilhelm Grimm (tradução-base de Edgar Taylor e Marian Edwardes), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional dos irmãos Grimm (Wilhelm morreu em 1859 e Jacob, em 1863); edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-witchs-garden",
+      "title": "The Witch's Garden",
+      "titlePt": "O jardim da bruxa",
+      "image": "the-witchs-garden",
+      "sentences": [
+        {
+          "id": "waiting-for-baby", "en": "A man and a woman are waiting for a baby.", "pt": "Um homem e uma mulher estão esperando um bebê.",
+          "words": [
+            {"id": "a-man", "match": "A man", "meaning": "um homem"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-woman", "match": "a woman", "meaning": "uma mulher"},
+            {"id": "are-waiting-for", "match": "are waiting for", "meaning": "estão esperando"},
+            {"id": "a-baby", "match": "a baby", "meaning": "um bebê"}
+          ]
+        },
+        {
+          "id": "witchs-garden", "en": "Behind their house, there is a witch's garden with a high wall.", "pt": "Atrás da casa deles, há o jardim de uma bruxa, com um muro alto.",
+          "words": [
+            {"id": "behind-their-house", "match": "Behind their house", "meaning": "atrás da casa deles"},
+            {"id": "there-is", "match": "there is", "meaning": "há"},
+            {"id": "a-witch-s-garden", "match": "a witch's garden", "meaning": "o jardim de uma bruxa"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "a-high-wall", "match": "a high wall", "meaning": "um muro alto"}
+          ]
+        },
+        {
+          "id": "plant-called-rapunzel", "en": "From her window, the woman sees a green plant called rapunzel.", "pt": "Da janela, a mulher vê uma planta verde chamada rapunzel (rapôncio).", "speech": "From her window, the woman sees a green plant called [rapunzel](/ɹəpˈʌnzᵊl/).",
+          "words": [
+            {"id": "from-her-window", "match": "From her window", "meaning": "da janela dela"},
+            {"id": "the-woman", "match": "the woman", "meaning": "a mulher"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "a-green-plant", "match": "a green plant", "meaning": "uma planta verde"},
+            {"id": "called", "match": "called", "meaning": "chamada"},
+            {"id": "rapunzel-plant", "match": "rapunzel", "meaning": "rapôncio, uma planta de folhas verdes que se come em salada (em inglês, rapunzel)", "phonemes": "ɹəpˈʌnzᵊl"}
+          ]
+        },
+        {
+          "id": "wants-to-eat", "en": "She wants to eat it very much, and she feels sick without it.", "pt": "Ela quer muito comer essa planta e se sente mal sem ela.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a mulher)"},
+            {"id": "wants-to-eat-it", "match": "wants to eat it", "meaning": "quer comê-la"},
+            {"id": "very-much", "match": "very much", "meaning": "muito"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she-2", "match": "she", "meaning": "ela"},
+            {"id": "feels-sick", "match": "feels sick", "meaning": "se sente mal"},
+            {"id": "without-it", "match": "without it", "meaning": "sem ela (a planta)"}
+          ]
+        },
+        {
+          "id": "climbs-over-wall", "en": "At night, the man climbs over the wall and takes some rapunzel.", "pt": "À noite, o homem pula o muro e pega um pouco de rapôncio.", "speech": "At night, the man climbs over the wall and takes some [rapunzel](/ɹəpˈʌnzᵊl/).",
+          "words": [
+            {"id": "at-night", "match": "At night", "meaning": "à noite"},
+            {"id": "the-man", "match": "the man", "meaning": "o homem"},
+            {"id": "climbs-over-the-wall", "match": "climbs over the wall", "meaning": "pula o muro (sobe e passa por cima dele)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "takes", "match": "takes", "meaning": "pega"},
+            {"id": "some-rapunzel", "match": "some rapunzel", "meaning": "um pouco de rapôncio", "phonemes": "sˌʌm ɹəpˈʌnzᵊl"}
+          ]
+        },
+        {
+          "id": "witch-is-there", "en": "The next night, he goes back, but the witch is there!", "pt": "Na noite seguinte, ele volta, mas a bruxa está lá!",
+          "words": [
+            {"id": "the-next-night", "match": "The next night", "meaning": "na noite seguinte"},
+            {"id": "he", "match": "he", "meaning": "ele (o homem)"},
+            {"id": "goes-back", "match": "goes back", "meaning": "volta"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "is-there", "match": "is there", "meaning": "está lá"}
+          ]
+        },
+        {
+          "id": "stop-thief", "en": "“Stop, thief!” shouts the witch.", "pt": "“Pare, ladrão!”, grita a bruxa.",
+          "words": [
+            {"id": "stop", "match": "Stop", "meaning": "pare"},
+            {"id": "thief", "match": "thief", "meaning": "ladrão"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "wife-needs-it", "en": "“Please, my wife is sick, and she needs your rapunzel,” says the man.", "pt": "“Por favor, minha esposa está doente e precisa do seu rapôncio”, diz o homem.", "speech": "“Please, my wife is sick, and she needs your [rapunzel](/ɹəpˈʌnzᵊl/),” says the man.",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "my-wife", "match": "my wife", "meaning": "minha esposa"},
+            {"id": "is-sick", "match": "is sick", "meaning": "está doente"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (a esposa)"},
+            {"id": "needs", "match": "needs", "meaning": "precisa de"},
+            {"id": "your-rapunzel", "match": "your rapunzel", "meaning": "o seu rapôncio", "phonemes": "jʊɹ ɹəpˈʌnzᵊl"},
+            {"id": "says-the-man", "match": "says the man", "meaning": "diz o homem"}
+          ]
+        },
+        {
+          "id": "baby-is-mine", "en": "“Take it,” says the witch. “But when your baby comes, the baby is mine!”", "pt": "“Pode levar”, diz a bruxa. “Mas, quando o bebê de vocês nascer, ele será meu!”",
+          "words": [
+            {"id": "take-it", "match": "Take it", "meaning": "pode levar (leve)"},
+            {"id": "says-the-witch", "match": "says the witch", "meaning": "diz a bruxa"},
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "when", "match": "when", "meaning": "quando"},
+            {"id": "your-baby-comes", "match": "your baby comes", "meaning": "o bebê de vocês nascer (chegar)"},
+            {"id": "the-baby-is-mine", "match": "the baby is mine", "meaning": "o bebê será meu"}
+          ]
+        },
+        {
+          "id": "says-yes", "en": "The man is very afraid, so he says yes.", "pt": "O homem fica com muito medo, então diz sim.",
+          "words": [
+            {"id": "the-man", "match": "The man", "meaning": "o homem"},
+            {"id": "is-very-afraid", "match": "is very afraid", "meaning": "fica com muito medo"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "says-yes", "match": "says yes", "meaning": "diz sim"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tall-tower",
+      "title": "The Tall Tower",
+      "titlePt": "A torre alta",
+      "image": "the-tall-tower",
+      "sentences": [
+        {
+          "id": "baby-girl-born", "en": "Soon, a baby girl is born, and the witch takes her away.", "pt": "Logo nasce uma menininha, e a bruxa a leva embora.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "a-baby-girl", "match": "a baby girl", "meaning": "uma menininha (uma bebê)"},
+            {"id": "is-born", "match": "is born", "meaning": "nasce"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "takes-her-away", "match": "takes her away", "meaning": "a leva embora"}
+          ]
+        },
+        {
+          "id": "calls-her-rapunzel", "en": "She calls the baby Rapunzel, like the green plant.", "pt": "Ela dá à bebê o nome de Rapunzel, como a planta verde.", "speech": "She calls the baby [Rapunzel](/ɹəpˈʌnzᵊl/), like the green plant.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a bruxa)"},
+            {"id": "calls", "match": "calls", "meaning": "chama de (dá o nome de)"},
+            {"id": "the-baby", "match": "the baby", "meaning": "a bebê"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel (o nome da menina)", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "like-the-green-plant", "match": "like the green plant", "meaning": "como a planta verde"}
+          ]
+        },
+        {
+          "id": "grows-up", "en": "Rapunzel grows up, and her golden hair grows very, very long.", "pt": "Rapunzel cresce, e o cabelo dourado dela fica muito, muito comprido.", "speech": "[Rapunzel](/ɹəpˈʌnzᵊl/) grows up, and her golden hair grows very, very long.",
+          "words": [
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "grows-up", "match": "grows up", "meaning": "cresce (vira uma moça)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "her-golden-hair", "match": "her golden hair", "meaning": "o cabelo dourado dela"},
+            {"id": "grows", "match": "grows", "occurrence": 2, "meaning": "cresce e fica"},
+            {"id": "very-very-long", "match": "very, very long", "meaning": "muito, muito comprido"}
+          ]
+        },
+        {
+          "id": "puts-her-in-tower", "en": "Then the witch puts her in a tall tower in the forest.", "pt": "Então a bruxa a coloca numa torre alta na floresta.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "puts-her", "match": "puts her", "meaning": "a coloca"},
+            {"id": "in-a-tall-tower", "match": "in a tall tower", "meaning": "numa torre alta"},
+            {"id": "in-the-forest", "match": "in the forest", "meaning": "na floresta"}
+          ]
+        },
+        {
+          "id": "no-door-no-stairs", "en": "The tower has no door and no stairs, only one little window at the top.", "pt": "A torre não tem porta nem escada, só uma janelinha lá no alto.",
+          "words": [
+            {"id": "the-tower", "match": "The tower", "meaning": "a torre"},
+            {"id": "has-no-door", "match": "has no door", "meaning": "não tem porta"},
+            {"id": "and-no-stairs", "match": "and no stairs", "meaning": "nem escada"},
+            {"id": "only", "match": "only", "meaning": "só"},
+            {"id": "one-little-window", "match": "one little window", "meaning": "uma janelinha"},
+            {"id": "at-the-top", "match": "at the top", "meaning": "lá no alto"}
+          ]
+        },
+        {
+          "id": "witch-calls", "en": "Every day, the witch stands under the window and calls, “Rapunzel, Rapunzel, let down your hair!”", "pt": "Todo dia, a bruxa fica embaixo da janela e chama: “Rapunzel, Rapunzel, jogue suas tranças!”", "speech": "Every day, the witch stands under the window and calls, “[Rapunzel](/ɹəpˈʌnzᵊl/), [Rapunzel](/ɹəpˈʌnzᵊl/), let down your hair!”",
+          "words": [
+            {"id": "every-day", "match": "Every day", "meaning": "todo dia"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "stands", "match": "stands", "meaning": "fica (em pé)"},
+            {"id": "under-the-window", "match": "under the window", "meaning": "embaixo da janela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "calls", "match": "calls", "meaning": "chama"},
+            {"id": "rapunzel-rapunzel", "match": "Rapunzel, Rapunzel", "meaning": "Rapunzel, Rapunzel", "phonemes": "ɹəpˈʌnzᵊl, ɹəpˈʌnzᵊl"},
+            {"id": "let-down-your-hair", "match": "let down your hair", "meaning": "jogue suas tranças (solte o cabelo pela janela)"}
+          ]
+        },
+        {
+          "id": "witch-climbs-up", "en": "Rapunzel lets down her long braid, and the witch climbs up.", "pt": "Rapunzel joga a longa trança, e a bruxa sobe por ela.", "speech": "[Rapunzel](/ɹəpˈʌnzᵊl/) lets down her long braid, and the witch climbs up.",
+          "words": [
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "lets-down", "match": "lets down", "meaning": "joga (solta para baixo)"},
+            {"id": "her-long-braid", "match": "her long braid", "meaning": "a longa trança dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "climbs-up", "match": "climbs up", "meaning": "sobe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-song-in-the-forest",
+      "title": "A Song in the Forest",
+      "titlePt": "Uma canção na floresta",
+      "image": "a-song-in-the-forest",
+      "sentences": [
+        {
+          "id": "prince-hears-song", "en": "One day, a prince rides through the forest and hears a beautiful song.", "pt": "Um dia, um príncipe passa a cavalo pela floresta e ouve uma canção linda.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "a-prince", "match": "a prince", "meaning": "um príncipe"},
+            {"id": "rides-through", "match": "rides through", "meaning": "passa a cavalo por"},
+            {"id": "the-forest", "match": "the forest", "meaning": "a floresta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "hears", "match": "hears", "meaning": "ouve"},
+            {"id": "a-beautiful-song", "match": "a beautiful song", "meaning": "uma canção linda"}
+          ]
+        },
+        {
+          "id": "sings-alone", "en": "It is Rapunzel. She sings because she is all alone.", "pt": "É Rapunzel. Ela canta porque está sozinha.", "speech": "It is [Rapunzel](/ɹəpˈʌnzᵊl/). She sings because she is all alone.",
+          "words": [
+            {"id": "it-is-rapunzel", "match": "It is Rapunzel", "meaning": "é Rapunzel", "phonemes": "ˌɪt ɪz ɹəpˈʌnzᵊl"},
+            {"id": "she", "match": "She", "meaning": "ela (Rapunzel)"},
+            {"id": "sings", "match": "sings", "meaning": "canta"},
+            {"id": "because", "match": "because", "meaning": "porque"},
+            {"id": "she-2", "match": "she", "meaning": "ela"},
+            {"id": "is-all-alone", "match": "is all alone", "meaning": "está sozinha"}
+          ]
+        },
+        {
+          "id": "looks-for-door", "en": "The prince looks for a door, but there is no door.", "pt": "O príncipe procura uma porta, mas não há porta.",
+          "words": [
+            {"id": "the-prince", "match": "The prince", "meaning": "o príncipe"},
+            {"id": "looks-for", "match": "looks for", "meaning": "procura"},
+            {"id": "a-door", "match": "a door", "meaning": "uma porta"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "there-is-no-door", "match": "there is no door", "meaning": "não há porta"}
+          ]
+        },
+        {
+          "id": "comes-back", "en": "Every day, he comes back to listen.", "pt": "Todo dia, ele volta para ouvir.",
+          "words": [
+            {"id": "every-day", "match": "Every day", "meaning": "todo dia"},
+            {"id": "he", "match": "he", "meaning": "ele (o príncipe)"},
+            {"id": "comes-back", "match": "comes back", "meaning": "volta"},
+            {"id": "to-listen", "match": "to listen", "meaning": "para ouvir"}
+          ]
+        },
+        {
+          "id": "hides-behind-tree", "en": "One evening, he hides behind a tree and sees the witch.", "pt": "Num fim de tarde, ele se esconde atrás de uma árvore e vê a bruxa.",
+          "words": [
+            {"id": "one-evening", "match": "One evening", "meaning": "num fim de tarde"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "hides", "match": "hides", "meaning": "se esconde"},
+            {"id": "behind-a-tree", "match": "behind a tree", "meaning": "atrás de uma árvore"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "witch-calls", "en": "“Rapunzel, Rapunzel, let down your hair!” calls the witch.", "pt": "“Rapunzel, Rapunzel, jogue suas tranças!”, chama a bruxa.", "speech": "“[Rapunzel](/ɹəpˈʌnzᵊl/), [Rapunzel](/ɹəpˈʌnzᵊl/), let down your hair!” calls the witch.",
+          "words": [
+            {"id": "rapunzel-rapunzel", "match": "Rapunzel, Rapunzel", "meaning": "Rapunzel, Rapunzel", "phonemes": "ɹəpˈʌnzᵊl, ɹəpˈʌnzᵊl"},
+            {"id": "let-down-your-hair", "match": "let down your hair", "meaning": "jogue suas tranças (solte o cabelo pela janela)"},
+            {"id": "calls", "match": "calls", "meaning": "chama"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "braid-comes-down", "en": "The long braid comes down, and the witch climbs up.", "pt": "A longa trança desce, e a bruxa sobe.",
+          "words": [
+            {"id": "the-long-braid", "match": "The long braid", "meaning": "a longa trança"},
+            {"id": "comes-down", "match": "comes down", "meaning": "desce"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "climbs-up", "match": "climbs up", "meaning": "sobe"}
+          ]
+        },
+        {
+          "id": "way-up", "en": "“So that is the way up!” says the prince.", "pt": "“Então é assim que se sobe!”, diz o príncipe.",
+          "words": [
+            {"id": "so", "match": "So", "meaning": "então"},
+            {"id": "that-is-the-way-up", "match": "that is the way up", "meaning": "é assim que se sobe (esse é o caminho para cima)"},
+            {"id": "says-the-prince", "match": "says the prince", "meaning": "diz o príncipe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-ladder-of-silk",
+      "title": "A Ladder of Silk",
+      "titlePt": "Uma escada de seda",
+      "image": "a-ladder-of-silk",
+      "sentences": [
+        {
+          "id": "prince-calls", "en": "The next evening, the prince stands under the window and calls, “Rapunzel, Rapunzel, let down your hair!”", "pt": "No fim de tarde seguinte, o príncipe fica embaixo da janela e chama: “Rapunzel, Rapunzel, jogue suas tranças!”", "speech": "The next evening, the prince stands under the window and calls, “[Rapunzel](/ɹəpˈʌnzᵊl/), [Rapunzel](/ɹəpˈʌnzᵊl/), let down your hair!”",
+          "words": [
+            {"id": "the-next-evening", "match": "The next evening", "meaning": "no fim de tarde seguinte"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "stands", "match": "stands", "meaning": "fica (em pé)"},
+            {"id": "under-the-window", "match": "under the window", "meaning": "embaixo da janela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "calls", "match": "calls", "meaning": "chama"},
+            {"id": "rapunzel-rapunzel", "match": "Rapunzel, Rapunzel", "meaning": "Rapunzel, Rapunzel", "phonemes": "ɹəpˈʌnzᵊl, ɹəpˈʌnzᵊl"},
+            {"id": "let-down-your-hair", "match": "let down your hair", "meaning": "jogue suas tranças (solte o cabelo pela janela)"}
+          ]
+        },
+        {
+          "id": "prince-climbs-up", "en": "The braid comes down, and the prince climbs up.", "pt": "A trança desce, e o príncipe sobe.",
+          "words": [
+            {"id": "the-braid", "match": "The braid", "meaning": "a trança"},
+            {"id": "comes-down", "match": "comes down", "meaning": "desce"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "climbs-up", "match": "climbs up", "meaning": "sobe"}
+          ]
+        },
+        {
+          "id": "only-knows-witch", "en": "At first, Rapunzel is afraid, because she only knows the witch.", "pt": "No começo, Rapunzel fica com medo, porque só conhece a bruxa.", "speech": "At first, [Rapunzel](/ɹəpˈʌnzᵊl/) is afraid, because she only knows the witch.",
+          "words": [
+            {"id": "at-first", "match": "At first", "meaning": "no começo"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "is-afraid", "match": "is afraid", "meaning": "fica com medo"},
+            {"id": "because", "match": "because", "meaning": "porque"},
+            {"id": "she", "match": "she", "meaning": "ela (Rapunzel)"},
+            {"id": "only-knows", "match": "only knows", "meaning": "só conhece"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "old-friends", "en": "But the prince is kind, and they talk like old friends.", "pt": "Mas o príncipe é gentil, e os dois conversam como velhos amigos.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "is-kind", "match": "is kind", "meaning": "é gentil"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "they", "match": "they", "meaning": "eles (os dois)", "phonemes": "ðˈA."},
+            {"id": "talk", "match": "talk", "meaning": "conversam"},
+            {"id": "like-old-friends", "match": "like old friends", "meaning": "como velhos amigos"}
+          ]
+        },
+        {
+          "id": "marry-me", "en": "“Will you marry me?” asks the prince. “Yes!” says Rapunzel.", "pt": "“Você quer se casar comigo?”, pergunta o príncipe. “Sim!”, diz Rapunzel.", "speech": "“Will you marry me?” asks the prince. “Yes!” says [Rapunzel](/ɹəpˈʌnzᵊl/).",
+          "words": [
+            {"id": "will-you-marry-me", "match": "Will you marry me", "meaning": "você quer se casar comigo"},
+            {"id": "asks-the-prince", "match": "asks the prince", "meaning": "pergunta o príncipe"},
+            {"id": "yes", "match": "Yes", "meaning": "sim"},
+            {"id": "says-rapunzel", "match": "says Rapunzel", "meaning": "diz Rapunzel", "phonemes": "sˈɛz ɹəpˈʌnzᵊl"}
+          ]
+        },
+        {
+          "id": "cant-get-down", "en": "“But I can't get down from the tower,” she says.", "pt": "“Mas eu não consigo descer da torre”, ela diz.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "i-can-t-get-down", "match": "I can't get down", "meaning": "eu não consigo descer"},
+            {"id": "from-the-tower", "match": "from the tower", "meaning": "da torre"},
+            {"id": "she-says", "match": "she says", "meaning": "ela diz"}
+          ]
+        },
+        {
+          "id": "bring-silk", "en": "“Bring me some silk every time you come, and I will make a ladder.”", "pt": "“Traga um pouco de seda toda vez que vier, e eu vou fazer uma escada.”",
+          "words": [
+            {"id": "bring-me", "match": "Bring me", "meaning": "traga para mim"},
+            {"id": "some-silk", "match": "some silk", "meaning": "um pouco de seda (fio de seda)"},
+            {"id": "every-time-you-come", "match": "every time you come", "meaning": "toda vez que você vier"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i-will-make", "match": "I will make", "meaning": "eu vou fazer"},
+            {"id": "a-ladder", "match": "a ladder", "meaning": "uma escada (de corda, para descer)"}
+          ]
+        },
+        {
+          "id": "visits-every-evening", "en": "So the prince visits every evening, when the witch is not there.", "pt": "Então o príncipe a visita todo fim de tarde, quando a bruxa não está lá.",
+          "words": [
+            {"id": "so", "match": "So", "meaning": "então"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "visits", "match": "visits", "meaning": "a visita"},
+            {"id": "every-evening", "match": "every evening", "meaning": "todo fim de tarde"},
+            {"id": "when", "match": "when", "meaning": "quando"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "is-not-there", "match": "is not there", "meaning": "não está lá"}
+          ]
+        },
+        {
+          "id": "ladder-gets-longer", "en": "Little by little, the silk ladder gets longer.", "pt": "Pouco a pouco, a escada de seda fica mais comprida.",
+          "words": [
+            {"id": "little-by-little", "match": "Little by little", "meaning": "pouco a pouco"},
+            {"id": "the-silk-ladder", "match": "the silk ladder", "meaning": "a escada de seda"},
+            {"id": "gets-longer", "match": "gets longer", "meaning": "fica mais comprida"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-scissors",
+      "title": "The Scissors",
+      "titlePt": "A tesoura",
+      "image": "the-scissors",
+      "sentences": [
+        {
+          "id": "heavier-than-prince", "en": "One day, Rapunzel pulls the witch up and says, “You are heavier than the prince!”", "pt": "Um dia, Rapunzel puxa a bruxa para cima e diz: “Você é mais pesada que o príncipe!”", "speech": "One day, [Rapunzel](/ɹəpˈʌnzᵊl/) pulls the witch up and says, “You are heavier than the prince!”",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "pulls-the-witch-up", "match": "pulls the witch up", "meaning": "puxa a bruxa para cima"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "you-are-heavier-than", "match": "You are heavier than", "meaning": "você é mais pesada que"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"}
+          ]
+        },
+        {
+          "id": "witch-knows", "en": "Oh no! Now the witch knows about the prince.", "pt": "Ah, não! Agora a bruxa sabe do príncipe.",
+          "words": [
+            {"id": "oh-no", "match": "Oh no", "meaning": "ah, não"},
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "knows-about", "match": "knows about", "meaning": "sabe de"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"}
+          ]
+        },
+        {
+          "id": "you-tricked-me", "en": "The witch is very angry. “You tricked me!” she shouts.", "pt": "A bruxa fica muito brava. “Você me enganou!”, ela grita.",
+          "words": [
+            {"id": "the-witch-is-very-angry", "match": "The witch is very angry", "meaning": "a bruxa fica muito brava"},
+            {"id": "you-tricked-me", "match": "You tricked me", "meaning": "você me enganou"},
+            {"id": "she-shouts", "match": "she shouts", "meaning": "ela grita"}
+          ]
+        },
+        {
+          "id": "cuts-off-braid", "en": "She takes a pair of scissors and, snip, snap, cuts off the long braid.", "pt": "Ela pega uma tesoura e, tec, tec, corta fora a longa trança.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a bruxa)"},
+            {"id": "takes", "match": "takes", "meaning": "pega"},
+            {"id": "a-pair-of-scissors", "match": "a pair of scissors", "meaning": "uma tesoura"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "snip-snap", "match": "snip, snap", "meaning": "tec, tec (o som da tesoura)"},
+            {"id": "cuts-off", "match": "cuts off", "meaning": "corta fora"},
+            {"id": "the-long-braid", "match": "the long braid", "meaning": "a longa trança"}
+          ]
+        },
+        {
+          "id": "braid-falls", "en": "The beautiful golden braid falls to the floor.", "pt": "A linda trança dourada cai no chão.",
+          "words": [
+            {"id": "the-beautiful-golden-braid", "match": "The beautiful golden braid", "meaning": "a linda trança dourada"},
+            {"id": "falls-to-the-floor", "match": "falls to the floor", "meaning": "cai no chão"}
+          ]
+        },
+        {
+          "id": "far-away", "en": "Then the witch takes Rapunzel far away, to a dry and empty place.", "pt": "Então a bruxa leva Rapunzel para bem longe, para um lugar seco e vazio.", "speech": "Then the witch takes [Rapunzel](/ɹəpˈʌnzᵊl/) far away, to a dry and empty place.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "takes", "match": "takes", "meaning": "leva"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "far-away", "match": "far away", "meaning": "para bem longe"},
+            {"id": "to-a-dry-and-empty-place", "match": "to a dry and empty place", "meaning": "para um lugar seco e vazio"}
+          ]
+        },
+        {
+          "id": "all-alone", "en": "Rapunzel is all alone there, and she is very sad.", "pt": "Lá, Rapunzel fica sozinha e muito triste.", "speech": "[Rapunzel](/ɹəpˈʌnzᵊl/) is all alone there, and she is very sad.",
+          "words": [
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "is-all-alone", "match": "is all alone", "meaning": "fica sozinha"},
+            {"id": "there", "match": "there", "meaning": "lá"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "is-very-sad", "match": "is very sad", "meaning": "fica muito triste"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-thorns",
+      "title": "The Thorns",
+      "titlePt": "Os espinhos",
+      "image": "the-thorns",
+      "sentences": [
+        {
+          "id": "ties-braid", "en": "That evening, the witch ties the braid to the window and waits.", "pt": "Naquele fim de tarde, a bruxa amarra a trança na janela e espera.",
+          "words": [
+            {"id": "that-evening", "match": "That evening", "meaning": "naquele fim de tarde"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"},
+            {"id": "ties", "match": "ties", "meaning": "amarra"},
+            {"id": "the-braid", "match": "the braid", "meaning": "a trança"},
+            {"id": "to-the-window", "match": "to the window", "meaning": "na janela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "waits", "match": "waits", "meaning": "espera"}
+          ]
+        },
+        {
+          "id": "prince-calls", "en": "The prince comes and calls, “Rapunzel, Rapunzel, let down your hair!”", "pt": "O príncipe chega e chama: “Rapunzel, Rapunzel, jogue suas tranças!”", "speech": "The prince comes and calls, “[Rapunzel](/ɹəpˈʌnzᵊl/), [Rapunzel](/ɹəpˈʌnzᵊl/), let down your hair!”",
+          "words": [
+            {"id": "the-prince", "match": "The prince", "meaning": "o príncipe"},
+            {"id": "comes", "match": "comes", "meaning": "chega"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "calls", "match": "calls", "meaning": "chama"},
+            {"id": "rapunzel-rapunzel", "match": "Rapunzel, Rapunzel", "meaning": "Rapunzel, Rapunzel", "phonemes": "ɹəpˈʌnzᵊl, ɹəpˈʌnzᵊl"},
+            {"id": "let-down-your-hair", "match": "let down your hair", "meaning": "jogue suas tranças (solte o cabelo pela janela)"}
+          ]
+        },
+        {
+          "id": "prince-climbs-up", "en": "The witch lets down the braid, and the prince climbs up.", "pt": "A bruxa joga a trança, e o príncipe sobe.",
+          "words": [
+            {"id": "the-witch", "match": "The witch", "meaning": "a bruxa"},
+            {"id": "lets-down", "match": "lets down", "meaning": "joga (solta para baixo)"},
+            {"id": "the-braid", "match": "the braid", "meaning": "a trança"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "climbs-up", "match": "climbs up", "meaning": "sobe"}
+          ]
+        },
+        {
+          "id": "sees-the-witch", "en": "But at the top, he does not see Rapunzel. He sees the witch!", "pt": "Mas, lá em cima, ele não vê Rapunzel. Ele vê a bruxa!", "speech": "But at the top, he does not see [Rapunzel](/ɹəpˈʌnzᵊl/). He sees the witch!",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "at-the-top", "match": "at the top", "meaning": "lá em cima"},
+            {"id": "he", "match": "he", "meaning": "ele (o príncipe)"},
+            {"id": "does-not-see", "match": "does not see", "meaning": "não vê"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "he-2", "match": "He", "meaning": "ele"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-witch", "match": "the witch", "meaning": "a bruxa"}
+          ]
+        },
+        {
+          "id": "never-see-her", "en": "“Rapunzel is gone! You will never see her again!” says the witch.", "pt": "“Rapunzel foi embora! Você nunca mais vai vê-la!”, diz a bruxa.", "speech": "“[Rapunzel](/ɹəpˈʌnzᵊl/) is gone! You will never see her again!” says the witch.",
+          "words": [
+            {"id": "rapunzel-is-gone", "match": "Rapunzel is gone", "meaning": "Rapunzel foi embora", "phonemes": "ɹəpˈʌnzᵊl ɪz ɡˈɔn"},
+            {"id": "you-will-never-see-her-again", "match": "You will never see her again", "meaning": "você nunca mais vai vê-la"},
+            {"id": "says-the-witch", "match": "says the witch", "meaning": "diz a bruxa"}
+          ]
+        },
+        {
+          "id": "falls-from-tower", "en": "The prince is very scared. He steps back and falls from the tower.", "pt": "O príncipe fica muito assustado. Ele dá um passo para trás e cai da torre.",
+          "words": [
+            {"id": "the-prince-is-very-scared", "match": "The prince is very scared", "meaning": "o príncipe fica muito assustado"},
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "steps-back", "match": "steps back", "meaning": "dá um passo para trás"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "falls-from-the-tower", "match": "falls from the tower", "meaning": "cai da torre"}
+          ]
+        },
+        {
+          "id": "cannot-see", "en": "He falls into the thorns, and the thorns hurt his eyes. Now he cannot see.", "pt": "Ele cai nos espinhos, e os espinhos machucam os olhos dele. Agora ele não consegue enxergar.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "falls-into", "match": "falls into", "meaning": "cai em"},
+            {"id": "the-thorns", "match": "the thorns", "occurrence": 1, "meaning": "os espinhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-thorns-2", "match": "the thorns", "occurrence": 2, "meaning": "os espinhos"},
+            {"id": "hurt-his-eyes", "match": "hurt his eyes", "meaning": "machucam os olhos dele"},
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "he-2", "match": "he", "meaning": "ele"},
+            {"id": "cannot-see", "match": "cannot see", "meaning": "não consegue enxergar"}
+          ]
+        },
+        {
+          "id": "walks-and-cries", "en": "For a long time, he walks through the forest, eats berries, and cries for Rapunzel.", "pt": "Por muito tempo, ele anda pela floresta, come frutinhas e chora por Rapunzel.", "speech": "For a long time, he walks through the forest, eats berries, and cries for [Rapunzel](/ɹəpˈʌnzᵊl/).",
+          "words": [
+            {"id": "for-a-long-time", "match": "For a long time", "meaning": "por muito tempo"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "walks-through", "match": "walks through", "meaning": "anda por"},
+            {"id": "the-forest", "match": "the forest", "meaning": "a floresta"},
+            {"id": "eats-berries", "match": "eats berries", "meaning": "come frutinhas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "cries-for", "match": "cries for", "meaning": "chora por"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-tears",
+      "title": "Two Tears",
+      "titlePt": "Duas lágrimas",
+      "image": "two-tears",
+      "sentences": [
+        {
+          "id": "empty-place", "en": "One day, the prince comes to a dry and empty place.", "pt": "Um dia, o príncipe chega a um lugar seco e vazio.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "the-prince", "match": "the prince", "meaning": "o príncipe"},
+            {"id": "comes-to", "match": "comes to", "meaning": "chega a"},
+            {"id": "a-dry-and-empty-place", "match": "a dry and empty place", "meaning": "um lugar seco e vazio"}
+          ]
+        },
+        {
+          "id": "knows-that-voice", "en": "He hears a song, and he knows that voice.", "pt": "Ele ouve uma canção e reconhece aquela voz.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o príncipe)"},
+            {"id": "hears", "match": "hears", "meaning": "ouve"},
+            {"id": "a-song", "match": "a song", "meaning": "uma canção"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he-2", "match": "he", "meaning": "ele"},
+            {"id": "knows", "match": "knows", "meaning": "reconhece"},
+            {"id": "that-voice", "match": "that voice", "meaning": "aquela voz"}
+          ]
+        },
+        {
+          "id": "follows-song", "en": "He follows the song, and Rapunzel sees him.", "pt": "Ele segue a canção, e Rapunzel o vê.", "speech": "He follows the song, and [Rapunzel](/ɹəpˈʌnzᵊl/) sees him.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "follows", "match": "follows", "meaning": "segue"},
+            {"id": "the-song", "match": "the song", "meaning": "a canção"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "sees-him", "match": "sees him", "meaning": "o vê"}
+          ]
+        },
+        {
+          "id": "my-prince", "en": "“My prince!” she says, and she runs to him.", "pt": "“Meu príncipe!”, ela diz, e corre até ele.",
+          "words": [
+            {"id": "my-prince", "match": "My prince", "meaning": "meu príncipe"},
+            {"id": "she-says", "match": "she says", "meaning": "ela diz"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "occurrence": 2, "meaning": "ela"},
+            {"id": "runs-to-him", "match": "runs to him", "meaning": "corre até ele"}
+          ]
+        },
+        {
+          "id": "hugs-him", "en": "She hugs him and cries.", "pt": "Ela o abraça e chora.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Rapunzel)"},
+            {"id": "hugs-him", "match": "hugs him", "meaning": "o abraça"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "cries", "match": "cries", "meaning": "chora"}
+          ]
+        },
+        {
+          "id": "two-tears", "en": "Two of her tears fall on his eyes, and he can see again!", "pt": "Duas lágrimas dela caem nos olhos dele, e ele volta a enxergar!",
+          "words": [
+            {"id": "two-of-her-tears", "match": "Two of her tears", "meaning": "duas lágrimas dela"},
+            {"id": "fall-on-his-eyes", "match": "fall on his eyes", "meaning": "caem nos olhos dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "can-see-again", "match": "can see again", "meaning": "volta a enxergar"}
+          ]
+        },
+        {
+          "id": "takes-her-home", "en": "He takes Rapunzel home to his kingdom, and everybody is happy.", "pt": "Ele leva Rapunzel para o reino dele, e todos ficam felizes.", "speech": "He takes [Rapunzel](/ɹəpˈʌnzᵊl/) home to his kingdom, and everybody is happy.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "takes", "match": "takes", "meaning": "leva"},
+            {"id": "rapunzel", "match": "Rapunzel", "meaning": "Rapunzel", "phonemes": "ɹəpˈʌnzᵊl"},
+            {"id": "home-to-his-kingdom", "match": "home to his kingdom", "meaning": "para casa, no reino dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "everybody-is-happy", "match": "everybody is happy", "meaning": "todos ficam felizes"}
+          ]
+        },
+        {
+          "id": "get-married", "en": "Soon, Rapunzel and the prince get married, and they live happily for a long, long time.", "pt": "Logo, Rapunzel e o príncipe se casam e vivem felizes por muito, muito tempo.", "speech": "Soon, [Rapunzel](/ɹəpˈʌnzᵊl/) and the prince get married, and they live happily for a long, long time.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "rapunzel-and-the-prince", "match": "Rapunzel and the prince", "meaning": "Rapunzel e o príncipe", "phonemes": "ɹəpˈʌnzᵊl ænd ðə pɹˈɪns"},
+            {"id": "get-married", "match": "get married", "meaning": "se casam"},
+            {"id": "and", "match": "and", "occurrence": 2, "meaning": "e"},
+            {"id": "they", "match": "they", "meaning": "eles", "phonemes": "ðˈA."},
+            {"id": "live", "match": "live", "meaning": "vivem", "phonemes": "lˈɪv"},
+            {"id": "happily", "match": "happily", "meaning": "felizes (com alegria)"},
+            {"id": "for-a-long-long-time", "match": "for a long, long time", "meaning": "por muito, muito tempo"}
+          ]
+        }
+      ]
+    }
+  ]
+}
