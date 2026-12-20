@@ -1,0 +1,24 @@
+# 07 · A maçã vermelha — Branca de Neve
+
+- **Anexos:** `cover.png` e `the-pretty-ribbon.png`: cover.png: Branca de Neve e o exterior da casinha; the-pretty-ribbon.png: a velha (rosto, corpo e cesta).
+- **Entrega:** PNG horizontal 4:3 em `content-source/snow-white/originals/the-red-apple.png`.
+
+## Copie e cole no ChatGPT
+
+```text
+Create one original illustration for Snow White, an OpenTaleVerse children's picture book based on the public-domain tale by the Brothers Grimm, with entirely original designs, scene The Red Apple.
+
+Use the cover image (cover.png) for Snow White and the look of the cottage, and the second image (the-pretty-ribbon.png) for the old woman's face and body, but she now wears different clothes, described below. Do not copy their compositions.
+
+Snow White is a girl of about nine with fair porcelain-white skin, rosy round cheeks, small red lips, big dark-brown eyes and wavy jet-black hair that reaches her shoulders, parted on the side, with no hair accessory. She wears a rose-red long-sleeved dress that reaches mid-calf, with a round white collar, two tiny gold buttons on the front below the collar, narrow white cuffs and a flat dark-plum waistband with no bow (from behind, the collar and the waistband continue around the body and the back is plain, with no pockets, buttons or bow), white stockings and small dark-brown lace-up ankle boots. No cape, no hat, no hair bow, no puffed sleeves. The old woman is the queen in disguise: small, hunched and very old-looking, with pale wrinkled skin, an ordinary-sized nose, no warts, no fangs and no pointed hat, gray hair mostly hidden under a headscarf, and the same narrow gray-green eyes and arched dark eyebrows as the queen, so the reader can recognize her. Her smile is polite but a little too wide. The dwarfs' cottage is small and cozy: stone lower walls, timber-framed upper walls, a steep roof thick with green moss, a round-arched forest-green wooden door with a black iron ring knocker, an arched window with six small panes, green shutters with a small heart-shaped cutout each, a wooden flower box with red flowers under the window, and a tall stone chimney.
+
+Outside the cottage window, in warm late-afternoon light. In this picture the old woman wears a mustard-brown headscarf, a moss-brown shawl over a dark-green dress and a plain white apron, and has a woven basket full of shiny red apples hanging in front of her body from the crook of her near RIGHT arm, the handle looped over the forearm under the shawl, so that hand is hidden. She has exactly two brown shoes, both pointing right. She stands at the left, bent forward a little, in three-quarter view facing right, toward the window, and holds out one big, glossy red apple with a small stem and a single green leaf: it rests on her open far LEFT hand, held palm up with that arm stretched toward the window. We see the hand from its little-finger side: the four fingers lie together under the apple, and her thumb is on the far side of the hand, completely hidden behind the apple, so no thumb is visible and no finger or thumb crosses in front of the apple. The apple looks sweet and perfect, with no sign of poison: no skull, no green glow, no dripping. Her eyes are narrowed and her smile is polite but a little too wide. The cottage window is open with its green shutters, and Snow White looks out from inside at the right of the picture, seen from the chest up, her face tempted and hesitant, eyes fixed on the apple and lips slightly parted. The red-flower box under the window hides her hands completely. Ferns and moss around, and a mountain slope behind. Tone: sweet, bright and slightly uneasy.
+
+Paint in soft gouache and colored pencil on warm off-white paper with visible grain, with thin warm-brown pencil contour lines, simple rounded shapes and silhouettes that stay readable on a phone. Palette: deep forest greens, night blues, snow white, ebony black and a few rose-red accents, with warm lantern gold for cozy light.
+
+The mood is gentle and a little mysterious, safe for children aged seven to ten: no blood, no weapons, no scary teeth and no visible violence.
+
+Anatomy check: every person has exactly two arms, two legs and two hands with five fingers each, thumbs on the correct side, joints bending naturally; no extra, fused, floating or duplicated limbs. Handedness must be correct: a left hand on the left arm and a right hand on the right arm, with the thumb on the matching side; never two right hands or two left hands on the same person. Every visible hand shows a clear, recognizable thumb, except the one thumb the scene hides behind the apple. Every bird has exactly two legs, two wings and one beak. No text, letters, numbers, border, watermark or signature. No reference to any film, book edition or existing illustration.
+
+Generate a single landscape 4:3 PNG, target 1440 × 1080 px. Destination: content-source/snow-white/originals/the-red-apple.png.
+```

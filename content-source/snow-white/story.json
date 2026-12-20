@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "snow-white",
+  "title": "Snow White",
+  "titlePt": "Branca de Neve",
+  "level": "A1",
+  "description": "A rainha quer ser a mais bonita de todas e manda Branca de Neve para a floresta. Na casa de sete anõezinhos, a menina faz amigos, mas a rainha descobre onde ela está. Será que Branca de Neve vai abrir a porta?",
+  "sources": [
+    {
+      "title": "Snowdrop — Grimms' Fairy Tales, Jacob e Wilhelm Grimm (tradução-base de Edgar Taylor e Marian Edwardes), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional dos irmãos Grimm (Wilhelm morreu em 1859 e Jacob, em 1863); edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-magic-mirror",
+      "title": "The Magic Mirror",
+      "titlePt": "O espelho mágico",
+      "image": "the-magic-mirror",
+      "sentences": [
+        {
+          "id": "skin-cheeks-hair", "en": "Snow White has white skin like snow, red cheeks, and black hair.", "pt": "Branca de Neve tem pele branca como a neve, bochechas vermelhas e cabelo preto.",
+          "words": [
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "white-skin", "match": "white skin", "meaning": "pele branca"},
+            {"id": "like-snow", "match": "like snow", "meaning": "como a neve"},
+            {"id": "red-cheeks", "match": "red cheeks", "meaning": "bochechas vermelhas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "black-hair", "match": "black hair", "meaning": "cabelo preto"}
+          ]
+        },
+        {
+          "id": "lives-in-castle", "en": "She lives in a big castle with her stepmother, the queen.", "pt": "Ela mora em um castelo grande com a madrasta, a rainha.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Branca de Neve)"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "in-a-big-castle", "match": "in a big castle", "meaning": "em um castelo grande"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "her-stepmother", "match": "her stepmother", "meaning": "a madrasta dela"},
+            {"id": "the-queen", "match": "the queen", "meaning": "a rainha"}
+          ]
+        },
+        {
+          "id": "magic-mirror", "en": "The queen has a magic mirror.", "pt": "A rainha tem um espelho mágico.",
+          "words": [
+            {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "a-magic-mirror", "match": "a magic mirror", "meaning": "um espelho mágico"}
+          ]
+        },
+        {
+          "id": "who-is-prettiest", "en": "Every day, she asks, “Mirror, mirror, on the wall, who is the prettiest of all?”", "pt": "Todo dia, ela pergunta: “Espelho, espelho meu, quem é a mais bonita de todas?”",
+          "words": [
+            {"id": "every-day", "match": "Every day", "meaning": "Todo dia"},
+            {"id": "she", "match": "she", "meaning": "ela (a rainha)"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "mirror-mirror-on-the-wall", "match": "Mirror, mirror, on the wall", "meaning": "Espelho, espelho meu"},
+            {"id": "who-is-the-prettiest-of-all", "match": "who is the prettiest of all", "meaning": "quem é a mais bonita de todas"}
+          ]
+        },
+        {
+          "id": "you-are-my-queen", "en": "“You are, my queen,” says the mirror.", "pt": "“A senhora é, minha rainha”, diz o espelho.",
+          "words": [
+            {"id": "you-are-my-queen", "match": "You are, my queen", "meaning": "A senhora é (a mais bonita), minha rainha"},
+            {"id": "says-the-mirror", "match": "says the mirror", "meaning": "diz o espelho"}
+          ]
+        },
+        {
+          "id": "snow-white-prettiest", "en": "But one day, the mirror says, “Snow White is the prettiest of all.”", "pt": "Mas um dia o espelho diz: “Branca de Neve é a mais bonita de todas.”",
+          "words": [
+            {"id": "but-one-day", "match": "But one day", "meaning": "Mas um dia"},
+            {"id": "the-mirror", "match": "the mirror", "meaning": "o espelho"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "snow-white-is-the-prettiest-of-all", "match": "Snow White is the prettiest of all", "meaning": "Branca de Neve é a mais bonita de todas"}
+          ]
+        },
+        {
+          "id": "queen-angry", "en": "The queen is very angry.", "pt": "A rainha fica muito brava.",
+          "words": [
+            {"id": "the-queen-is-very-angry", "match": "The queen is very angry", "meaning": "A rainha fica muito brava"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "into-the-forest",
+      "title": "Into the Forest",
+      "titlePt": "Para dentro da floresta",
+      "image": "into-the-forest",
+      "sentences": [
+        {
+          "id": "take-her-away", "en": "“Hunter, take Snow White far away, and never bring her back!” says the queen.", "pt": "“Caçador, leve Branca de Neve para bem longe e nunca a traga de volta!”, diz a rainha.",
+          "words": [
+            {"id": "hunter", "match": "Hunter", "meaning": "Caçador"},
+            {"id": "take-snow-white-far-away", "match": "take Snow White far away", "meaning": "leve Branca de Neve para bem longe"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never-bring-her-back", "match": "never bring her back", "meaning": "nunca a traga de volta"},
+            {"id": "says-the-queen", "match": "says the queen", "meaning": "diz a rainha"}
+          ]
+        },
+        {
+          "id": "afraid-of-queen", "en": "The hunter is afraid, so he walks with Snow White into the dark forest.", "pt": "O caçador tem medo, então caminha com Branca de Neve para dentro da floresta escura.",
+          "words": [
+            {"id": "the-hunter-is-afraid", "match": "The hunter is afraid", "meaning": "O caçador tem medo"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "he", "match": "he", "meaning": "ele (o caçador)"},
+            {"id": "walks", "match": "walks", "meaning": "caminha"},
+            {"id": "with-snow-white", "match": "with Snow White", "meaning": "com Branca de Neve"},
+            {"id": "into-the-dark-forest", "match": "into the dark forest", "meaning": "para dentro da floresta escura"}
+          ]
+        },
+        {
+          "id": "dont-leave-me", "en": "“Please, don't leave me here!” says Snow White.", "pt": "“Por favor, não me deixe aqui!”, diz Branca de Neve.",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "Por favor"},
+            {"id": "don-t-leave-me-here", "match": "don't leave me here", "meaning": "não me deixe aqui"},
+            {"id": "says-snow-white", "match": "says Snow White", "meaning": "diz Branca de Neve"}
+          ]
+        },
+        {
+          "id": "soft-heart", "en": "The hunter looks at her, and his heart is soft.", "pt": "O caçador olha para ela, e o coração dele amolece.",
+          "words": [
+            {"id": "the-hunter", "match": "The hunter", "meaning": "O caçador"},
+            {"id": "looks-at", "match": "looks at", "meaning": "olha para"},
+            {"id": "her", "match": "her", "meaning": "ela (Branca de Neve)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-heart-is-soft", "match": "his heart is soft", "meaning": "o coração dele amolece"}
+          ]
+        },
+        {
+          "id": "cant-hurt-you", "en": "“I can't hurt you,” says the hunter.", "pt": "“Eu não consigo machucar você”, diz o caçador.",
+          "words": [
+            {"id": "i-can-t-hurt-you", "match": "I can't hurt you", "meaning": "Eu não consigo machucar você"},
+            {"id": "says-the-hunter", "match": "says the hunter", "meaning": "diz o caçador"}
+          ]
+        },
+        {
+          "id": "run-away-hide", "en": "“Run away and hide!”", "pt": "“Fuja e se esconda!”",
+          "words": [
+            {"id": "run-away", "match": "Run away", "meaning": "Fuja"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "hide", "match": "hide", "meaning": "se esconda"}
+          ]
+        },
+        {
+          "id": "runs-and-runs", "en": "Snow White runs and runs through the forest.", "pt": "Branca de Neve corre e corre pela floresta.",
+          "words": [
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "runs-and-runs", "match": "runs and runs", "meaning": "corre e corre"},
+            {"id": "through-the-forest", "match": "through the forest", "meaning": "pela floresta"}
+          ]
+        },
+        {
+          "id": "snow-white-is-gone", "en": "The hunter goes back to the castle and says, “Snow White is gone.”", "pt": "O caçador volta para o castelo e diz: “Branca de Neve se foi.”",
+          "words": [
+            {"id": "the-hunter", "match": "The hunter", "meaning": "O caçador"},
+            {"id": "goes-back", "match": "goes back", "meaning": "volta"},
+            {"id": "to-the-castle", "match": "to the castle", "meaning": "para o castelo"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "snow-white-is-gone", "match": "Snow White is gone", "meaning": "Branca de Neve se foi"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-little-house",
+      "title": "The Little House",
+      "titlePt": "A casinha",
+      "image": "the-little-house",
+      "sentences": [
+        {
+          "id": "tired-hungry", "en": "It is night, and Snow White is tired and hungry.", "pt": "É noite, e Branca de Neve está cansada e com fome.",
+          "words": [
+            {"id": "it-is-night", "match": "It is night", "meaning": "É noite"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 1},
+            {"id": "snow-white-is-tired-and-hungry", "match": "Snow White is tired and hungry", "meaning": "Branca de Neve está cansada e com fome"}
+          ]
+        },
+        {
+          "id": "sees-house", "en": "Then she sees a little house between the trees.", "pt": "Então ela vê uma casinha entre as árvores.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "she", "match": "she", "meaning": "ela (Branca de Neve)"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "a-little-house", "match": "a little house", "meaning": "uma casinha"},
+            {"id": "between-the-trees", "match": "between the trees", "meaning": "entre as árvores"}
+          ]
+        },
+        {
+          "id": "knocks-goes-in", "en": "She knocks, but nobody answers, so she goes in.", "pt": "Ela bate à porta, mas ninguém responde, então ela entra.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Branca de Neve)"},
+            {"id": "knocks", "match": "knocks", "meaning": "bate à porta"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "nobody-answers", "match": "nobody answers", "meaning": "ninguém responde"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "she-2", "match": "she", "meaning": "ela (Branca de Neve)"},
+            {"id": "goes-in", "match": "goes in", "meaning": "entra"}
+          ]
+        },
+        {
+          "id": "seven-plates", "en": "On the table, there are seven little plates and seven little cups.", "pt": "Em cima da mesa, há sete pratinhos e sete copinhos.",
+          "words": [
+            {"id": "on-the-table", "match": "On the table", "meaning": "Em cima da mesa"},
+            {"id": "there-are", "match": "there are", "meaning": "há"},
+            {"id": "seven", "match": "seven", "meaning": "sete", "occurrence": 1},
+            {"id": "little-plates", "match": "little plates", "meaning": "pratinhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "seven-2", "match": "seven", "meaning": "sete", "occurrence": 2},
+            {"id": "little-cups", "match": "little cups", "meaning": "copinhos"}
+          ]
+        },
+        {
+          "id": "seven-beds", "en": "By the wall, there are seven little beds.", "pt": "Perto da parede, há sete caminhas.",
+          "words": [
+            {"id": "by-the-wall", "match": "By the wall", "meaning": "Perto da parede"},
+            {"id": "there-are", "match": "there are", "meaning": "há"},
+            {"id": "seven", "match": "seven", "meaning": "sete"},
+            {"id": "little-beds", "match": "little beds", "meaning": "caminhas"}
+          ]
+        },
+        {
+          "id": "counts-beds", "en": "Snow White counts the beds: “One, two, three, four, five, six, seven!”", "pt": "Branca de Neve conta as caminhas: “Um, dois, três, quatro, cinco, seis, sete!”",
+          "words": [
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "counts", "match": "counts", "meaning": "conta"},
+            {"id": "the-beds", "match": "the beds", "meaning": "as caminhas"},
+            {"id": "one", "match": "One", "meaning": "um"},
+            {"id": "two", "match": "two", "meaning": "dois"},
+            {"id": "three", "match": "three", "meaning": "três"},
+            {"id": "four", "match": "four", "meaning": "quatro"},
+            {"id": "five", "match": "five", "meaning": "cinco"},
+            {"id": "six", "match": "six", "meaning": "seis"},
+            {"id": "seven", "match": "seven", "meaning": "sete"}
+          ]
+        },
+        {
+          "id": "eats-and-sleeps", "en": "She eats a little bread, drinks a little milk, and falls asleep on the last bed.", "pt": "Ela come um pouquinho de pão, bebe um pouquinho de leite e adormece na última caminha.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (Branca de Neve)"},
+            {"id": "eats-a-little-bread", "match": "eats a little bread", "meaning": "come um pouquinho de pão"},
+            {"id": "drinks-a-little-milk", "match": "drinks a little milk", "meaning": "bebe um pouquinho de leite"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "falls-asleep", "match": "falls asleep", "meaning": "adormece"},
+            {"id": "on-the-last-bed", "match": "on the last bed", "meaning": "na última caminha"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven-friends",
+      "title": "Seven Little Friends",
+      "titlePt": "Sete amiguinhos",
+      "image": "seven-friends",
+      "sentences": [
+        {
+          "id": "dwarfs-come-home", "en": "Soon, seven little dwarfs come home from the mountain.", "pt": "Logo, sete anõezinhos chegam em casa, vindos da montanha.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "Logo"},
+            {"id": "seven-little-dwarfs", "match": "seven little dwarfs", "meaning": "sete anõezinhos"},
+            {"id": "come-home", "match": "come home", "meaning": "chegam em casa"},
+            {"id": "from-the-mountain", "match": "from the mountain", "meaning": "da montanha"}
+          ]
+        },
+        {
+          "id": "somebody-in-house", "en": "“Somebody is in my house!” says the first dwarf.", "pt": "“Alguém está na minha casa!”, diz o primeiro anão.",
+          "words": [
+            {"id": "somebody", "match": "Somebody", "meaning": "Alguém"},
+            {"id": "is-in-my-house", "match": "is in my house", "meaning": "está na minha casa"},
+            {"id": "says-the-first-dwarf", "match": "says the first dwarf", "meaning": "diz o primeiro anão"}
+          ]
+        },
+        {
+          "id": "girl-in-my-bed", "en": "“A girl is in my bed!” says the seventh dwarf.", "pt": "“Uma menina está na minha cama!”, diz o sétimo anão.",
+          "words": [
+            {"id": "a-girl", "match": "A girl", "meaning": "Uma menina"},
+            {"id": "is-in-my-bed", "match": "is in my bed", "meaning": "está na minha cama"},
+            {"id": "says-the-seventh-dwarf", "match": "says the seventh dwarf", "meaning": "diz o sétimo anão"}
+          ]
+        },
+        {
+          "id": "what-a-nice-girl", "en": "The dwarfs smile and say, “What a nice girl!”", "pt": "Os anões sorriem e dizem: “Que menina simpática!”",
+          "words": [
+            {"id": "the-dwarfs", "match": "The dwarfs", "meaning": "Os anões"},
+            {"id": "smile", "match": "smile", "meaning": "sorriem"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "say", "match": "say", "meaning": "dizem"},
+            {"id": "what-a-nice-girl", "match": "What a nice girl", "meaning": "Que menina simpática"}
+          ]
+        },
+        {
+          "id": "tells-about-queen", "en": "In the morning, Snow White tells them about the queen.", "pt": "De manhã, Branca de Neve conta a eles sobre a rainha.",
+          "words": [
+            {"id": "in-the-morning", "match": "In the morning", "meaning": "De manhã"},
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "tells-them-about", "match": "tells them about", "meaning": "conta a eles sobre"},
+            {"id": "the-queen", "match": "the queen", "meaning": "a rainha"}
+          ]
+        },
+        {
+          "id": "never-open-door", "en": "“Stay with us, but never open the door to anybody!” say the dwarfs.", "pt": "“Fique com a gente, mas nunca abra a porta para ninguém!”, dizem os anões.",
+          "words": [
+            {"id": "stay-with-us", "match": "Stay with us", "meaning": "Fique com a gente"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "never-open-the-door", "match": "never open the door", "meaning": "nunca abra a porta"},
+            {"id": "to-anybody", "match": "to anybody", "meaning": "para ninguém"},
+            {"id": "say-the-dwarfs", "match": "say the dwarfs", "meaning": "dizem os anões"}
+          ]
+        },
+        {
+          "id": "i-will-stay", "en": "“Yes, I will stay, and I will not open the door,” says Snow White.", "pt": "“Sim, eu vou ficar, e eu não vou abrir a porta”, diz Branca de Neve.",
+          "words": [
+            {"id": "yes", "match": "Yes", "meaning": "Sim"},
+            {"id": "i-will-stay", "match": "I will stay", "meaning": "eu vou ficar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i-will-not-open-the-door", "match": "I will not open the door", "meaning": "eu não vou abrir a porta"},
+            {"id": "says-snow-white", "match": "says Snow White", "meaning": "diz Branca de Neve"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-pretty-ribbon",
+      "title": "The Pretty Ribbon",
+      "titlePt": "A fita bonita",
+      "image": "the-pretty-ribbon",
+      "sentences": [
+        {
+          "id": "mirror-again", "en": "The queen asks the mirror again.", "pt": "A rainha pergunta ao espelho de novo.",
+          "words": [
+            {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "the-mirror", "match": "the mirror", "meaning": "ao espelho"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "with-the-dwarfs", "en": "“Snow White is the prettiest of all,” says the mirror. “She is with the seven dwarfs.”", "pt": "“Branca de Neve é a mais bonita de todas”, diz o espelho. “Ela está com os sete anões.”",
+          "words": [
+            {"id": "snow-white-is-the-prettiest-of-all", "match": "Snow White is the prettiest of all", "meaning": "Branca de Neve é a mais bonita de todas"},
+            {"id": "says-the-mirror", "match": "says the mirror", "meaning": "diz o espelho"},
+            {"id": "she-is-with-the-seven-dwarfs", "match": "She is with the seven dwarfs", "meaning": "Ela está com os sete anões"}
+          ]
+        },
+        {
+          "id": "old-clothes", "en": "The queen puts on old clothes and looks like a poor old woman.", "pt": "A rainha veste roupas velhas e parece uma velha pobre.",
+          "words": [
+            {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
+            {"id": "puts-on-old-clothes", "match": "puts on old clothes", "meaning": "veste roupas velhas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "looks-like", "match": "looks like", "meaning": "parece"},
+            {"id": "a-poor-old-woman", "match": "a poor old woman", "meaning": "uma velha pobre"}
+          ]
+        },
+        {
+          "id": "knocks-ribbons", "en": "At the little house, the old woman knocks and shouts, “Pretty ribbons for sale!”", "pt": "Na casinha, a velha bate à porta e grita: “Fitas bonitas à venda!”",
+          "words": [
+            {"id": "at-the-little-house", "match": "At the little house", "meaning": "Na casinha"},
+            {"id": "the-old-woman", "match": "the old woman", "meaning": "a velha"},
+            {"id": "knocks", "match": "knocks", "meaning": "bate à porta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"},
+            {"id": "pretty-ribbons-for-sale", "match": "Pretty ribbons for sale", "meaning": "Fitas bonitas à venda"}
+          ]
+        },
+        {
+          "id": "opens-door", "en": "Snow White forgets and opens the door.", "pt": "Branca de Neve se esquece do aviso e abre a porta.",
+          "words": [
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "forgets", "match": "forgets", "meaning": "se esquece (do aviso)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "opens-the-door", "match": "opens the door", "meaning": "abre a porta"}
+          ]
+        },
+        {
+          "id": "ties-ribbon", "en": "The old woman ties the ribbon too tight, and Snow White falls down.", "pt": "A velha amarra a fita apertada demais, e Branca de Neve cai.",
+          "words": [
+            {"id": "the-old-woman", "match": "The old woman", "meaning": "A velha"},
+            {"id": "ties", "match": "ties", "meaning": "amarra"},
+            {"id": "the-ribbon", "match": "the ribbon", "meaning": "a fita"},
+            {"id": "too-tight", "match": "too tight", "meaning": "apertada demais"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "falls-down", "match": "falls down", "meaning": "cai"}
+          ]
+        },
+        {
+          "id": "dwarfs-cut-ribbon", "en": "That evening, the dwarfs cut the ribbon, and Snow White opens her eyes.", "pt": "Naquela noite, os anões cortam a fita, e Branca de Neve abre os olhos.",
+          "words": [
+            {"id": "that-evening", "match": "That evening", "meaning": "Naquela noite"},
+            {"id": "the-dwarfs", "match": "the dwarfs", "meaning": "os anões"},
+            {"id": "cut-the-ribbon", "match": "cut the ribbon", "meaning": "cortam a fita"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "opens-her-eyes", "match": "opens her eyes", "meaning": "abre os olhos"}
+          ]
+        },
+        {
+          "id": "dont-open-again", "en": "“Don't open the door again!” they say.", "pt": "“Não abra a porta de novo!”, eles dizem.",
+          "words": [
+            {"id": "don-t-open-the-door-again", "match": "Don't open the door again", "meaning": "Não abra a porta de novo"},
+            {"id": "they-say", "match": "they say", "meaning": "eles dizem"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-red-apple",
+      "title": "The Red Apple",
+      "titlePt": "A maçã vermelha",
+      "image": "the-red-apple",
+      "sentences": [
+        {
+          "id": "poison-apple", "en": "The queen makes a big red apple with poison inside.", "pt": "A rainha prepara uma maçã grande e vermelha, com veneno por dentro.",
+          "words": [
+            {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
+            {"id": "makes", "match": "makes", "meaning": "prepara"},
+            {"id": "a-big-red-apple", "match": "a big red apple", "meaning": "uma maçã grande e vermelha"},
+            {"id": "with-poison-inside", "match": "with poison inside", "meaning": "com veneno por dentro"}
+          ]
+        },
+        {
+          "id": "new-clothes", "en": "She puts on new clothes and goes to the little house again.", "pt": "Ela veste roupas diferentes e vai até a casinha de novo.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a rainha)"},
+            {"id": "puts-on-new-clothes", "match": "puts on new clothes", "meaning": "veste roupas diferentes"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "goes-to-the-little-house", "match": "goes to the little house", "meaning": "vai até a casinha"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "cant-open", "en": "“I can't open the door,” says Snow White.", "pt": "“Não posso abrir a porta”, diz Branca de Neve.",
+          "words": [
+            {"id": "i-can-t-open-the-door", "match": "I can't open the door", "meaning": "Não posso abrir a porta"},
+            {"id": "says-snow-white", "match": "says Snow White", "meaning": "diz Branca de Neve"}
+          ]
+        },
+        {
+          "id": "a-present", "en": "“Take this apple. It is a present!” says the old woman.", "pt": "“Pegue esta maçã. É um presente!”, diz a velha.",
+          "words": [
+            {"id": "take-this-apple", "match": "Take this apple", "meaning": "Pegue esta maçã"},
+            {"id": "it-is-a-present", "match": "It is a present", "meaning": "É um presente"},
+            {"id": "says-the-old-woman", "match": "says the old woman", "meaning": "diz a velha"}
+          ]
+        },
+        {
+          "id": "one-bite", "en": "The apple looks very good, so Snow White takes one bite and falls to the floor.", "pt": "A maçã parece muito gostosa, então Branca de Neve dá uma mordida e cai no chão.",
+          "words": [
+            {"id": "the-apple-looks-very-good", "match": "The apple looks very good", "meaning": "A maçã parece muito gostosa"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "takes-one-bite", "match": "takes one bite", "meaning": "dá uma mordida"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "falls-to-the-floor", "match": "falls to the floor", "meaning": "cai no chão"}
+          ]
+        },
+        {
+          "id": "cannot-wake-her", "en": "That evening, the dwarfs cry, but they cannot wake her up.", "pt": "Naquela noite, os anões choram, mas não conseguem acordá-la.",
+          "words": [
+            {"id": "that-evening", "match": "That evening", "meaning": "Naquela noite"},
+            {"id": "the-dwarfs", "match": "the dwarfs", "meaning": "os anões"},
+            {"id": "cry", "match": "cry", "meaning": "choram"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "they", "match": "they", "meaning": "eles (os anões)", "phonemes": "ðˈA."},
+            {"id": "cannot-wake-her-up", "match": "cannot wake her up", "meaning": "não conseguem acordá-la"}
+          ]
+        },
+        {
+          "id": "glass-box", "en": "They put her in a glass box on the mountain.", "pt": "Eles colocam ela em uma caixa de vidro na montanha.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os anões)", "phonemes": "ðˈA."},
+            {"id": "put-her-in-a-glass-box", "match": "put her in a glass box", "meaning": "colocam ela em uma caixa de vidro"},
+            {"id": "on-the-mountain", "match": "on the mountain", "meaning": "na montanha"}
+          ]
+        },
+        {
+          "id": "looks-asleep", "en": "She looks like she is asleep.", "pt": "Ela parece estar dormindo.",
+          "words": [
+            {"id": "she-looks-like-she-is-asleep", "match": "She looks like she is asleep", "meaning": "Ela parece estar dormindo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-prince",
+      "title": "The Prince",
+      "titlePt": "O príncipe",
+      "image": "the-prince",
+      "sentences": [
+        {
+          "id": "prince-sees-box", "en": "One day, a prince sees the glass box on the mountain.", "pt": "Um dia, um príncipe vê a caixa de vidro na montanha.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "Um dia"},
+            {"id": "a-prince", "match": "a prince", "meaning": "um príncipe"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "the-glass-box", "match": "the glass box", "meaning": "a caixa de vidro"},
+            {"id": "on-the-mountain", "match": "on the mountain", "meaning": "na montanha"}
+          ]
+        },
+        {
+          "id": "let-me-take-her", "en": "“Please let me take her to my castle,” says the prince.", "pt": "“Por favor, deixem-me levá-la para o meu castelo”, diz o príncipe.",
+          "words": [
+            {"id": "please-let-me-take-her", "match": "Please let me take her", "meaning": "Por favor, deixem-me levá-la"},
+            {"id": "to-my-castle", "match": "to my castle", "meaning": "para o meu castelo"},
+            {"id": "says-the-prince", "match": "says the prince", "meaning": "diz o príncipe"}
+          ]
+        },
+        {
+          "id": "dwarfs-say-yes", "en": "At last, the dwarfs say yes.", "pt": "Por fim, os anões dizem sim.",
+          "words": [
+            {"id": "at-last", "match": "At last", "meaning": "Por fim"},
+            {"id": "the-dwarfs", "match": "the dwarfs", "meaning": "os anões"},
+            {"id": "say-yes", "match": "say yes", "meaning": "dizem sim"}
+          ]
+        },
+        {
+          "id": "apple-falls-out", "en": "The prince's men lift the glass box, and a little piece of apple falls out of Snow White's mouth.", "pt": "Os homens do príncipe levantam a caixa de vidro, e um pedacinho de maçã cai da boca de Branca de Neve.",
+          "words": [
+            {"id": "the-prince-s-men", "match": "The prince's men", "meaning": "Os homens do príncipe"},
+            {"id": "lift", "match": "lift", "meaning": "levantam"},
+            {"id": "the-glass-box", "match": "the glass box", "meaning": "a caixa de vidro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-little-piece-of-apple", "match": "a little piece of apple", "meaning": "um pedacinho de maçã"},
+            {"id": "falls-out-of", "match": "falls out of", "meaning": "cai da"},
+            {"id": "snow-white-s-mouth", "match": "Snow White's mouth", "meaning": "boca de Branca de Neve"}
+          ]
+        },
+        {
+          "id": "where-am-i", "en": "Snow White opens her eyes and says, “Where am I?”", "pt": "Branca de Neve abre os olhos e diz: “Onde eu estou?”",
+          "words": [
+            {"id": "snow-white", "match": "Snow White", "meaning": "Branca de Neve"},
+            {"id": "opens-her-eyes", "match": "opens her eyes", "meaning": "abre os olhos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "where-am-i", "match": "Where am I", "meaning": "Onde eu estou"}
+          ]
+        },
+        {
+          "id": "safe-with-me", "en": "“You are safe with me,” says the prince.", "pt": "“Você está segura comigo”, diz o príncipe.",
+          "words": [
+            {"id": "you-are-safe", "match": "You are safe", "meaning": "Você está segura"},
+            {"id": "with-me", "match": "with me", "meaning": "comigo"},
+            {"id": "says-the-prince", "match": "says the prince", "meaning": "diz o príncipe"}
+          ]
+        },
+        {
+          "id": "get-married", "en": "Soon, Snow White and the prince get married.", "pt": "Logo, Branca de Neve e o príncipe se casam.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "Logo"},
+            {"id": "snow-white-and-the-prince", "match": "Snow White and the prince", "meaning": "Branca de Neve e o príncipe"},
+            {"id": "get-married", "match": "get married", "meaning": "se casam"}
+          ]
+        },
+        {
+          "id": "queen-at-party", "en": "The queen comes, too, and she looks at the bride. It is Snow White!", "pt": "A rainha vem também e olha para a noiva. É Branca de Neve!",
+          "words": [
+            {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
+            {"id": "comes", "match": "comes", "meaning": "vem"},
+            {"id": "too", "match": "too", "meaning": "também"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (a rainha)"},
+            {"id": "looks-at", "match": "looks at", "meaning": "olha para"},
+            {"id": "the-bride", "match": "the bride", "meaning": "a noiva"},
+            {"id": "it-is-snow-white", "match": "It is Snow White", "meaning": "É Branca de Neve"}
+          ]
+        },
+        {
+          "id": "queen-runs-away", "en": "The queen is very angry. She runs far away and never comes back.", "pt": "A rainha fica muito brava. Ela corre para bem longe e nunca mais volta.",
+          "words": [
+            {"id": "the-queen-is-very-angry", "match": "The queen is very angry", "meaning": "A rainha fica muito brava"},
+            {"id": "she", "match": "She", "meaning": "ela (a rainha)"},
+            {"id": "runs-far-away", "match": "runs far away", "meaning": "corre para bem longe"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never-comes-back", "match": "never comes back", "meaning": "nunca mais volta"}
+          ]
+        },
+        {
+          "id": "safe-and-happy", "en": "Now Snow White is safe and happy.", "pt": "Agora Branca de Neve está segura e feliz.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "Agora"},
+            {"id": "snow-white-is-safe-and-happy", "match": "Snow White is safe and happy", "meaning": "Branca de Neve está segura e feliz"}
+          ]
+        }
+      ]
+    }
+  ]
+}

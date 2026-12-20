@@ -1,0 +1,24 @@
+# 05 · Sete amiguinhos — Branca de Neve
+
+- **Anexos:** `cover.png` e `the-little-house.png`: cover.png: Branca de Neve e os sete anões; the-little-house.png: o interior da casinha e as sete caminhas.
+- **Entrega:** PNG horizontal 4:3 em `content-source/snow-white/originals/seven-friends.png`.
+
+## Copie e cole no ChatGPT
+
+```text
+Create one original illustration for Snow White, an OpenTaleVerse children's picture book based on the public-domain tale by the Brothers Grimm, with entirely original designs, scene Seven Little Friends.
+
+Use the cover image (cover.png) for the faces, hair, clothes and painting style of Snow White and for the seven dwarfs (same hat colors and beards), and the second image (the-little-house.png) for the interior of the cottage, the table and the seven beds with their quilts. Do not copy their compositions.
+
+Snow White is a girl of about nine with fair porcelain-white skin, rosy round cheeks, small red lips, big dark-brown eyes and wavy jet-black hair that reaches her shoulders, parted on the side, with no hair accessory. She wears a rose-red long-sleeved dress that reaches mid-calf, with a round white collar, two tiny gold buttons on the front below the collar, narrow white cuffs and a flat dark-plum waistband with no bow (from behind, the collar and the waistband continue around the body and the back is plain, with no pockets, buttons or bow), white stockings and small dark-brown lace-up ankle boots. No cape, no hat, no hair bow, no puffed sleeves. The seven dwarfs are small, sturdy grown men, each reaching only up to Snow White's shoulder, with round noses, rosy cheeks and kind eyes. They dress alike except for the hat and the beard: a long pointed knit hat that droops at the tip, a cream long-sleeved shirt with the sleeves rolled to the elbows, an olive-green wool vest with a row of buttons on the front (plain from behind), dark-brown trousers and sturdy brown boots. From the oldest to the youngest: (1) the oldest has a mustard-yellow hat and a long white beard down to his belt; (2) a thin one with a brick-red hat and a short gray beard with a mustache; (3) a round, cheerful one with a cobalt-blue hat and a round reddish-brown beard; (4) the tallest and thinnest, with a plum-purple hat and a black pointed beard; (5) a stocky one with a rust-orange hat and a bright ginger beard in a short braid; (6) a broad one with a teal hat, thick eyebrows and a short dark-brown beard; (7) the youngest and smallest, with a charcoal-gray hat, big eyes and a tiny fluffy light-brown beard. Each wears exactly the same hat color in every picture.
+
+The inside of the dwarfs' cottage, the same room, a little later in the night, now warmly lit by seven small brass lanterns that the dwarfs have set down: some on the table, some on the floor and one on a stool. All seven dwarfs have just come home and gather around the seventh bed, at the right of the picture, where Snow White sleeps curled on her side under the charcoal-gray quilt, her face calm, both hands under the quilt. The dwarfs lean forward with their eyes wide and gentle, smiling in wonder, in a loose crescent around the bed, the youngest and smallest dwarf standing on a wooden stool at the head of the bed to see better and the oldest in front. Every dwarf's hands are hidden behind his back, as if he were careful not to wake her, so no hands are visible. Seen from the foot of the bed, with the table and the other six beds and quilts in the soft background. Make sure all seven dwarfs are present, each easy to tell apart by hat color and beard. No other people and no fire except the lantern flames.
+
+Paint in soft gouache and colored pencil on warm off-white paper with visible grain, with thin warm-brown pencil contour lines, simple rounded shapes and silhouettes that stay readable on a phone. Palette: deep forest greens, night blues, snow white, ebony black and a few rose-red accents, with warm lantern gold for cozy light.
+
+The mood is gentle and a little mysterious, safe for children aged seven to ten: no blood, no weapons, no scary teeth and no visible violence.
+
+Anatomy check: every person has exactly two arms, two legs and two hands with five fingers each, thumbs on the correct side, joints bending naturally; no extra, fused, floating or duplicated limbs. Handedness must be correct: a left hand on the left arm and a right hand on the right arm, with the thumb on the matching side; never two right hands or two left hands on the same person. Every visible hand shows a clear, recognizable thumb. Every bird has exactly two legs, two wings and one beak. No text, letters, numbers, border, watermark or signature. No reference to any film, book edition or existing illustration.
+
+Generate a single landscape 4:3 PNG, target 1440 × 1080 px. Destination: content-source/snow-white/originals/seven-friends.png.
+```
