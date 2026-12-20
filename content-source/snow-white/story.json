@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "snow-white",
   "title": "Snow White",
   "titlePt": "Branca de Neve",
@@ -556,23 +556,25 @@
           ]
         },
         {
-          "id": "get-married", "en": "Soon, Snow White and the prince get married.", "pt": "Logo, Branca de Neve e o príncipe se casam.",
+          "id": "big-party", "en": "Soon, there is a big party for Snow White at the prince's castle.", "pt": "Logo, há uma grande festa para Branca de Neve no castelo do príncipe.",
           "words": [
             {"id": "soon", "match": "Soon", "meaning": "Logo"},
-            {"id": "snow-white-and-the-prince", "match": "Snow White and the prince", "meaning": "Branca de Neve e o príncipe"},
-            {"id": "get-married", "match": "get married", "meaning": "se casam"}
+            {"id": "there-is", "match": "there is", "meaning": "há"},
+            {"id": "a-big-party", "match": "a big party", "meaning": "uma grande festa"},
+            {"id": "for-snow-white", "match": "for Snow White", "meaning": "para Branca de Neve"},
+            {"id": "at-the-prince-s-castle", "match": "at the prince's castle", "meaning": "no castelo do príncipe"}
           ]
         },
         {
-          "id": "queen-at-party", "en": "The queen comes, too, and she looks at the bride. It is Snow White!", "pt": "A rainha vem também e olha para a noiva. É Branca de Neve!",
+          "id": "queen-at-party", "en": "The queen comes, too, and she looks at the happy girl. It is Snow White!", "pt": "A rainha vem também e olha para a menina feliz. É Branca de Neve!",
           "words": [
             {"id": "the-queen", "match": "The queen", "meaning": "A rainha"},
-            {"id": "comes", "match": "comes", "meaning": "vem"},
+            {"id": "comes", "match": "comes", "meaning": "vem (à festa)"},
             {"id": "too", "match": "too", "meaning": "também"},
             {"id": "and", "match": "and", "meaning": "e"},
             {"id": "she", "match": "she", "meaning": "ela (a rainha)"},
             {"id": "looks-at", "match": "looks at", "meaning": "olha para"},
-            {"id": "the-bride", "match": "the bride", "meaning": "a noiva"},
+            {"id": "the-happy-girl", "match": "the happy girl", "meaning": "a menina feliz"},
             {"id": "it-is-snow-white", "match": "It is Snow White", "meaning": "É Branca de Neve"}
           ]
         },
