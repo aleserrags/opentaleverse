@@ -5,6 +5,9 @@ import Icon from './Icon.vue'
 import Library from './Library.vue'
 import Privacy from './Privacy.vue'
 import Reader from './Reader.vue'
+import StoryValley from './StoryValley.vue'
+import ShelfLoading from './loading/ShelfLoading.vue'
+import StoryLoading from './loading/StoryLoading.vue'
 import { pageTitle, site, storyTitle } from './config'
 import { theme } from './theme'
 
@@ -79,21 +82,14 @@ onMounted(load)
       </div>
     </div>
   </header>
-  <main id="principal" :class="{ shell: !library || loading || error, 'reading-shell': bookId }" tabindex="-1">
-    <template v-if="loading">
-      <div v-if="bookId" class="story-loading" role="status">
-        <svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M32 10C25 5 14 4 5 7v32c10-3 20-2 27 3 7-5 17-6 27-3V7C50 4 39 5 32 10Z" fill="var(--paper)" />
-          <path d="M32 10v32M12 15c4-.6 9-.3 13 1m-13 6c3-.5 6-.4 9 .2m18-6.2c4-1.3 9-1.6 13-1m-13 8c3-.9 6-1.3 9-1.2" />
-          <g class="story-loading-page">
-            <path d="M32 10c7-5 17-6 25-3v28c-8-3-18-2-25 3Z" fill="var(--accent-soft)" />
-            <path d="M39 15c4-1.3 8-1.5 12-1m-12 8c3-.9 6-1.2 8-1.2" />
-          </g>
-        </svg>
-        <p>Abrindo história…</p>
-      </div>
-      <p v-else class="notice" role="status">Abrindo a biblioteca…</p>
-    </template>
+  <main id="principal" :class="{ shell: privacy || story || error, 'reading-shell': story }" tabindex="-1">
+    <section v-if="library && !error" class="hero">
+      <StoryValley />
+      <h1 lang="en-US">Once upon a time…</h1>
+      <p>Histórias em inglês com áudio e tradução.</p>
+    </section>
+    <ShelfLoading v-if="loading && library" />
+    <StoryLoading v-else-if="loading && bookId" />
     <Privacy v-else-if="privacy" />
     <section v-else-if="error" class="notice">
       <h1>{{ error }}</h1>

@@ -3,7 +3,6 @@ import { computed, nextTick, ref, watch } from 'vue'
 import type { Catalog, Level } from './content.generated'
 import Artwork from './Artwork.vue'
 import Icon from './Icon.vue'
-import StoryValley from './StoryValley.vue'
 import { bookPath } from './config'
 
 const props = defineProps<{ catalog: Catalog }>()
@@ -66,11 +65,6 @@ async function showMore() {
 </script>
 
 <template>
-  <section class="hero">
-    <StoryValley />
-    <h1 lang="en-US">Once upon a time…</h1>
-    <p>Histórias em inglês com áudio e tradução.</p>
-  </section>
 
   <section id="livros" class="shell shelf" aria-labelledby="shelf-title">
     <form class="shelf-heading" role="search" @submit.prevent>

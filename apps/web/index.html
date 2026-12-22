@@ -8,9 +8,20 @@
     <title>OpenTaleVerse</title>
     <!-- /page -->
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" vite-ignore>
+    <link rel="stylesheet" href="/src/style.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <div class="site-header boot-header" aria-hidden="true">
+        <div class="shell header-inner">
+          <span class="brand"><img src="/favicon.svg" width="48" height="42" alt="" vite-ignore><span class="skeleton"></span></span>
+          <span class="skeleton"></span>
+        </div>
+        <div class="hero"><h1></h1><p></p></div>
+      </div>
+      <!-- loading --><!-- /loading -->
+    </div>
+    <noscript>Ative o JavaScript para abrir a biblioteca e ler as histórias.</noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

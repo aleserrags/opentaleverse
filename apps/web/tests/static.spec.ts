@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import type { APIRequestContext } from '@playwright/test'
+import type { APIRequestContext, Page } from '@playwright/test'
 import type { Catalog, Story } from '../src/content.generated'
 import { bookPath, pageTitle, site, storyTitle } from '../src/config'
 
@@ -108,31 +108,80 @@ test('página de privacidade abre por URL direta e pelo rodapé', async ({ page 
   expect(traffic).not.toContain('/catalog.json')
 })
 
-test('história lenta mostra o livro carregando e respeita movimento reduzido', async ({ page, request }) => {
-  const { catalog, story, pagePath } = await firstStory(request)
-  let finishRequest!: () => void
-  const pendingStory = new Promise<void>(resolve => { finishRequest = resolve })
-  await page.route(catalog.books[0]!.story, async route => {
-    await pendingStory
+async function holdRequest(page: Page, url: string) {
+  let release!: () => void
+  const waiting = new Promise<void>(resolve => { release = resolve })
+  await page.route(url, async route => {
+    await waiting
     await route.continue()
   })
+  return release
+}
 
-  const loading = page.getByRole('status').filter({ hasText: 'Abrindo história…' })
-  const animatedPage = loading.locator('.story-loading-page')
+test('a estante reserva as capas desde o HTML e libera os títulos antes das imagens', async ({ page, request }) => {
+  const { catalog, story } = await firstStory(request)
+  const start = await holdRequest(page, '**/assets/*.js')
+  const sendCatalog = await holdRequest(page, '**/catalog.json')
+  const sendCover = await holdRequest(page, catalog.books[0]!.cover!.url)
+  const loading = page.getByRole('status').filter({ hasText: 'Abrindo a biblioteca…' })
+  const first = page.locator('.book-cover').first()
   try {
-    await page.goto('/')
-    await page.locator(`a[href="${pagePath}"]`).click()
-    await expect(loading).toHaveCSS('opacity', '1')
-    await expect(animatedPage).toHaveCSS('animation-name', 'story-page-turn')
-    await page.emulateMedia({ reducedMotion: 'reduce' })
-    await expect(animatedPage).toHaveCSS('animation-name', 'none')
-    await expect(loading).toHaveCSS('opacity', '1')
+    await page.goto('/', { waitUntil: 'commit' })
+    await expect(page.locator('.boot-header')).toBeVisible()
+    await expect(loading).toBeVisible()
+    await expect(first).toBeInViewport()
+    const initial = await first.boundingBox()
+    start()
+    await expect(page.getByRole('heading', { name: 'Once upon a time…' })).toBeVisible()
+    await expect(loading).toBeVisible()
+    await expect(page.locator('.book-card')).toHaveCount(0)
+    sendCatalog()
+    await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
+    await expect(loading).toHaveCount(0)
+    await expect(first.locator('.artwork.skeleton')).toBeVisible()
+    const pending = await first.boundingBox()
+    expect(pending!.width).toBe(initial!.width)
+    expect(pending!.height).toBe(initial!.height)
+    expect(Math.abs(pending!.y - initial!.y)).toBeLessThan(5)
+    sendCover()
+    await expect(first.locator('.skeleton')).toHaveCount(0)
+    await expect(first.getByRole('img')).toHaveCSS('opacity', '1')
+    expect(await first.boundingBox()).toEqual(pending)
   } finally {
-    finishRequest()
+    start()
+    sendCatalog()
+    sendCover()
   }
+})
 
-  await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
-  await expect(loading).toHaveCount(0)
+test('história lenta respeita movimento reduzido e libera a leitura antes da ilustração', async ({ page, request }) => {
+  const { catalog, story, pagePath } = await firstStory(request)
+  const sendStory = await holdRequest(page, catalog.books[0]!.story)
+  const sendImage = await holdRequest(page, story.scenes[0]!.image!.url)
+  const loading = page.getByRole('status').filter({ hasText: 'Abrindo história…' })
+  const frame = page.locator('.scene-visual .artwork')
+  const animation = () => frame.evaluate(el => getComputedStyle(el, '::before').animationName)
+  try {
+    await page.goto(pagePath, { waitUntil: 'domcontentloaded' })
+    await expect(loading).toBeVisible()
+    await expect(loading.locator('.prose')).toBeVisible()
+    await expect.poll(animation).toBe('page-light')
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await expect.poll(animation).toBe('none')
+    sendStory()
+    await expect(page.getByRole('heading', { name: story.title, exact: true })).toBeVisible()
+    await expect(loading).toHaveCount(0)
+    await expect(page.locator('#scene-prose')).toBeVisible()
+    await expect(frame).toHaveClass(/skeleton/)
+    const pending = await frame.boundingBox()
+    sendImage()
+    await expect(frame).not.toHaveClass(/skeleton/)
+    await expect(frame.getByRole('img')).toHaveCSS('opacity', '1')
+    expect(await frame.boundingBox()).toEqual(pending)
+  } finally {
+    sendStory()
+    sendImage()
+  }
 })
 
 test('estante com 300 histórias carrega capas e cartões em etapas', async ({ page, request }) => {

@@ -4,8 +4,8 @@ import type { Image } from './content.generated'
 import Icon from './Icon.vue'
 
 const props = defineProps<{ image?: Image; cover?: boolean }>()
-const failed = ref(false)
-watch(() => props.image?.url, () => { failed.value = false })
+const state = ref<'pending' | 'loaded' | 'failed'>('pending')
+watch(() => props.image?.url, () => { state.value = 'pending' })
 
 // Small shelf covers fit many per screen, and the browser's own lazy margin
 // (thousands of pixels) would fetch a whole batch at once. Covers wait until
@@ -26,11 +26,22 @@ onBeforeUnmount(() => observer?.disconnect())
 </script>
 
 <template>
-  <div ref="frame" class="artwork" :class="{ 'artwork-cover': cover }">
-    <template v-if="image && !failed">
-      <img v-if="near" :src="image.url" :alt="image.alt" :width="image.width" :height="image.height" :loading="cover ? 'lazy' : undefined" :decoding="cover ? 'async' : undefined" @error="failed = true">
+  <div ref="frame" class="artwork" :class="{ 'artwork-cover': cover, skeleton: image && near && state === 'pending' }">
+    <template v-if="image && state !== 'failed'">
+      <img
+        v-if="near"
+        :key="image.url"
+        :src="image.url"
+        :alt="image.alt"
+        :width="image.width"
+        :height="image.height"
+        :loading="cover ? 'lazy' : undefined"
+        :decoding="cover ? 'async' : undefined"
+        @load="state = 'loaded'"
+        @error="state = 'failed'"
+      >
     </template>
-    <div v-else-if="failed" class="art-missing" role="status"><Icon name="leaf" /> Imagem indisponível</div>
+    <div v-else-if="state === 'failed'" class="art-missing" role="status"><Icon name="leaf" /> Imagem indisponível</div>
     <div v-else class="art-placeholder">
       <svg viewBox="0 0 420 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <path fill="var(--landscape-sky)" d="M0 0h420v260H0z"/>

@@ -18,6 +18,7 @@ MAX_BYTES = 20 * 1024**2
 BUNDLE = re.compile(r"assets/(?:index)-[a-f0-9]{16}\.(?:js|css)")
 SITE = ROOT / "apps/web/src/site.json"
 HEAD = re.compile(r"<!-- page -->.*?<!-- /page -->", re.S)
+LOADING = re.compile(r"<!-- loading -->.*?<!-- /loading -->", re.S)
 STATIC = {
     "_headers": "apps/web/static/_headers",
     "404.html": "apps/web/static/404.html",
@@ -67,8 +68,8 @@ def scan(output):
     return files, total
 
 
-def render(template, site, path, title, description, image=None):
-    """Troca o bloco marcado do HTML pelos metadados da rota; repetir a troca não muda o resultado."""
+def render(template, site, path, title, description, image=None, loading=""):
+    """Preenche os metadados e a tela inicial da rota sem depender do JavaScript."""
     url = site["origin"] + path
     properties = {
         "og:type": "website", "og:locale": "pt_BR", "og:site_name": site["name"],
@@ -97,6 +98,8 @@ def render(template, site, path, title, description, image=None):
     ])
     html, count = HEAD.subn(lambda _: block, template)
     require(count == 1, "index.html: bloco de metadados ausente ou repetido")
+    html, count = LOADING.subn(lambda _: f"<!-- loading -->{loading}<!-- /loading -->", html)
+    require(count == 1, "index.html: bloco de carregamento ausente ou repetido")
     return html.encode()
 
 
@@ -117,17 +120,21 @@ def generated(output):
     else:
         # Sem banner, a estante usa a primeira capa disponível como imagem de prévia.
         share = next((book["cover"] for book in books if "cover" in book), None)
+    # Os mesmos fragmentos são usados pelo Vue enquanto aguarda os dados.
+    loading = SITE.parent / "loading"
+    shelf_loading = (loading / "shelf.html").read_text()
+    story_loading = (loading / "story.html").read_text()
     # A home e a privacidade levam a imagem do site; cada história mantém a própria capa.
-    pages = [("/", texts["library"], share)]
+    pages = [("/", texts["library"], share, shelf_loading)]
     for book in books:
         story = {key: text.format(**book) for key, text in texts["story"].items()}
-        pages.append((f"/historia/{book['id']}/", story, book.get("cover") or share))
-    pages.append(("/privacidade/", texts["privacy"], share))
+        pages.append((f"/historia/{book['id']}/", story, book.get("cover") or share, story_loading))
+    pages.append(("/privacidade/", texts["privacy"], share, ""))
     files |= {
-        f"{path[1:]}index.html": render(template, site, path, image=image, **text)
-        for path, text, image in pages
+        f"{path[1:]}index.html": render(template, site, path, image=image, loading=fragment, **text)
+        for path, text, image, fragment in pages
     }
-    locations = "".join(f"  <url><loc>{escape(site['origin'] + path)}</loc></url>\n" for path, _, _ in pages)
+    locations = "".join(f"  <url><loc>{escape(site['origin'] + path)}</loc></url>\n" for path, *_ in pages)
     files["sitemap.xml"] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locations}</urlset>\n'

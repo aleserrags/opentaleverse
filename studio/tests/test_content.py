@@ -13,6 +13,8 @@ from opentaleverse.export import asset_url, export
 from opentaleverse.sound import pack_clips
 from opentaleverse.static import SITE, generated, scan
 
+TEMPLATE = b"<head><!-- page --><title>x</title><!-- /page --></head><!-- loading --><!-- /loading -->"
+
 
 class EditorialTests(unittest.TestCase):
     def test_offsets_keep_quotes_whitespace_and_contractions(self):
@@ -114,13 +116,16 @@ class EditorialTests(unittest.TestCase):
         book = {"id": "sample", "title": 'A "Door"', "titlePt": r"Porta <azul> & \1", "level": "A1", "description": "Uma porta."}
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary)
-            write(output / "index.html", b"<head><!-- page --><title>x</title><!-- /page --></head>")
+            write(output / "index.html", TEMPLATE)
             write(output / "catalog.json", json_bytes({"schemaVersion": 1, "books": [book]}))
             files = generated(output)
             page = files["historia/sample/index.html"].decode()
             self.assertIn(r"<title>Porta &lt;azul&gt; &amp; \1 em inglês", page)
             self.assertIn("A &quot;Door&quot;", page)
             self.assertIn(f'<link rel="canonical" href="{origin}/historia/sample/">', page)
+            self.assertIn("story-loading", page)
+            self.assertIn(b"shelf-loading", files["index.html"])
+            self.assertNotIn(b'role="status"', files["privacidade/index.html"])
             self.assertIn(f"<loc>{origin}/historia/sample/</loc>".encode(), files["sitemap.xml"])
             # A verificação do build refaz as páginas a partir do index.html já preenchido.
             write(output / "index.html", files["index.html"])
@@ -228,7 +233,7 @@ class SharePreviewTests(unittest.TestCase):
         ]
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary)
-            write(output / "index.html", b"<head><!-- page --><title>x</title><!-- /page --></head>")
+            write(output / "index.html", TEMPLATE)
             write(output / "catalog.json", json_bytes({"schemaVersion": 1, "books": books}))
             with patch("opentaleverse.static.load_banner", return_value=banner):
                 return generated(output)
