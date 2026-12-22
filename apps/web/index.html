@@ -1,9 +1,20 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme-key="opentaleverse:theme">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
+    <!-- Antes do CSS e do Vue. Ao editar este script, atualize seu hash em static/_headers. -->
+    <script>
+      try {
+        const root = document.documentElement
+        const saved = localStorage.getItem(root.dataset.themeKey)
+        if (saved === 'light' || saved === 'dark') {
+          root.dataset.theme = saved
+          document.querySelector('meta[name="color-scheme"]').content = saved
+        }
+      } catch {}
+    </script>
     <!-- page -->
     <title>OpenTaleVerse</title>
     <!-- /page -->

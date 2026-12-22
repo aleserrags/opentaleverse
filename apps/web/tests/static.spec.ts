@@ -303,6 +303,52 @@ test('a primeira capa aparece sem rolar em celular e notebook', async ({ page })
   }
 })
 
+test('a tela inicial usa o tema escolhido antes de carregar o Vue, mesmo com o sistema no tema oposto', async ({ page, request }) => {
+  const { pagePath } = await firstStory(request)
+  const theme = page.getByRole('combobox', { name: 'Tema' })
+  const root = page.locator('html')
+  await page.goto('/')
+  for (const [saved, system, path] of [['light', 'dark', pagePath], ['dark', 'light', '/']] as const) {
+    await page.emulateMedia({ colorScheme: system })
+    await theme.selectOption(saved)
+    await expect(root).toHaveCSS('color-scheme', saved)
+    const background = await root.evaluate(el => getComputedStyle(el).backgroundColor)
+    const start = await holdRequest(page, '**/assets/*.js')
+    try {
+      const response = await page.goto(path, { waitUntil: 'commit' })
+      expect(response?.headers()['content-security-policy']).not.toContain('unsafe-inline')
+      await expect(page.locator('.boot-header')).toBeVisible()
+      await expect(root).toHaveCSS('color-scheme', saved)
+      await expect(root).toHaveCSS('background-color', background)
+    } finally {
+      start()
+    }
+    await expect(theme).toHaveValue(saved)
+    await expect(root).toHaveCSS('background-color', background)
+  }
+})
+
+test('sem acesso ao armazenamento, a tela inicial e o leitor seguem o sistema', async ({ page, request }) => {
+  const { pagePath } = await firstStory(request)
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Bloqueado', 'SecurityError') } })
+  })
+  await page.emulateMedia({ colorScheme: 'dark' })
+  const start = await holdRequest(page, '**/assets/*.js')
+  const root = page.locator('html')
+  let background: string
+  try {
+    await page.goto(pagePath, { waitUntil: 'commit' })
+    await expect(page.locator('.boot-header')).toBeVisible()
+    background = await root.evaluate(el => getComputedStyle(el).backgroundColor)
+  } finally {
+    start()
+  }
+  await expect(page.getByRole('combobox', { name: 'Tema' })).toHaveValue('system')
+  await expect(root).toHaveCSS('color-scheme', 'dark')
+  await expect(root).toHaveCSS('background-color', background)
+})
+
 test('tema acompanha o sistema e guarda a escolha entre biblioteca e leitor', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   const theme = page.getByRole('combobox', { name: 'Tema' })

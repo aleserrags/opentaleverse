@@ -594,7 +594,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .narrator-timeline { flex-basis: 100%; }
 }
 
-/* Antes do Vue, o HTML estático acompanha o tema do sistema. */
+/* Sem preferência salva, a tela inicial acompanha o tema do sistema. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     --canvas: #131f33;
