@@ -29,6 +29,12 @@ def probe(data):
     )
 
 
+def check_duration(source, duration_ms, record):
+    # Decode from a seekable source so MP3 encoder padding is honored.
+    decoded = command("ffmpeg", "-v", "error", "-i", str(source), "-f", "s16le", "pipe:1")
+    require(abs(len(decoded) / 2 / RATE * 1000 - duration_ms) <= 1, f"{record}: duração não corresponde ao MP3")
+
+
 def pack_clips(clips, emit):
     published = {}
     pack = bytearray()
@@ -55,7 +61,8 @@ def pack_clips(clips, emit):
     return published
 
 
-def project_audio(folder, scene, emit, strict, vocabulary):
+def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
+    """inspect(função, *argumentos) agenda a análise do MP3; sem ele, só os hashes são conferidos."""
     target = folder / "media" / "audio"
     record = target / f"{scene['id']}.json"
     if not record.exists():
@@ -93,8 +100,8 @@ def project_audio(folder, scene, emit, strict, vocabulary):
     def load(checksum):
         require(isinstance(checksum, str) and SHA.fullmatch(checksum), f"{record}: SHA-256 inválido")
         data = asset(target / f"{checksum}.mp3", checksum)
-        if strict:
-            probe(data)
+        if inspect:
+            inspect(probe, data)
         return data
 
     narration_data = load(info["sha256"])
@@ -114,9 +121,6 @@ def project_audio(folder, scene, emit, strict, vocabulary):
         sentence_id: {word_id: vocabulary[checksum] for word_id, checksum in words.items()}
         for sentence_id, words in pronunciation_checksums.items()
     }
-    if strict:
-        # Decode from a seekable source so MP3 encoder padding is honored.
-        source = target / f"{info['sha256']}.mp3"
-        decoded = command("ffmpeg", "-v", "error", "-i", str(source), "-f", "s16le", "pipe:1")
-        require(abs(len(decoded) / 2 / RATE * 1000 - info["durationMs"]) <= 1, f"{record}: duração não corresponde ao MP3")
+    if inspect:
+        inspect(check_duration, target / f"{info['sha256']}.mp3", info["durationMs"], record)
     return narration, pronunciations, info

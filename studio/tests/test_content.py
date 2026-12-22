@@ -106,6 +106,14 @@ class EditorialTests(unittest.TestCase):
                 catalog, _ = export(strict=False)
             self.assertEqual([book["id"] for book in catalog["books"]], [folder.name])
 
+    def test_audio_is_inspected_on_export_but_not_when_only_comparing_hashes(self):
+        with patch("opentaleverse.export.folders", return_value=[SOURCE / "the-three-little-pigs"]):
+            with patch("opentaleverse.sound.command", side_effect=InvalidContent("áudio inválido")) as command:
+                export(strict=True, check_audio=False)
+                command.assert_not_called()
+                with self.assertRaisesRegex(InvalidContent, "áudio inválido"):
+                    export(strict=True)
+
     def test_build_requires_a_story(self):
         with patch("opentaleverse.export.folders", return_value=[]):
             with self.assertRaisesRegex(InvalidContent, "Nenhuma história"):

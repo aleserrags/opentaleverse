@@ -152,7 +152,8 @@ def assemble(output):
 
 def verify_output(output):
     validate_config()
-    catalog, expected = export(strict=True)
+    # O release já analisou o áudio; qualquer mudança desde então aparece na comparação dos hashes.
+    catalog, expected = export(strict=True, check_audio=False)
     files, total = scan(output)
     require("index.html" in files, "Leitor não compilado")
     expected.update({name: digest(data) for name, data in generated(output).items()})

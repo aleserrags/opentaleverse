@@ -1,4 +1,5 @@
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 from .content import (
     InvalidContent, annotations, digest, folders, json_bytes, load_story, read_json, require, validate_schema, write,
@@ -21,7 +22,7 @@ def asset_url(directory, prefix, extension, data):
     return f"/{directory}/{prefix}{digest(data)[:32]}.{extension}"
 
 
-def story_projection(folder, emit, strict):
+def story_projection(folder, emit, strict, inspect=None):
     draft, images = load_story(folder)
     release = {key: value for key, value in draft.items() if key not in ("cover", "scenes")}
     image_projection = {}
@@ -38,7 +39,7 @@ def story_projection(folder, emit, strict):
             view["titlePt"] = scene["titlePt"]
         if image := image_projection[scene["image"]]:
             view["image"] = image
-        narration, pronunciations, audio_record = project_audio(folder, scene, emit, strict, vocabulary)
+        narration, pronunciations, audio_record = project_audio(folder, scene, emit, strict, vocabulary, inspect)
         if narration:
             view["narration"] = narration
         sentences = []
@@ -59,8 +60,12 @@ def story_projection(folder, emit, strict):
     return release
 
 
-def export(strict, output=None):
-    """Exporta todos os contos; strict exige as mídias e o vocabulário completos."""
+def export(strict, output=None, check_audio=True):
+    """Exporta todos os contos; strict exige as mídias e o vocabulário completos.
+
+    No modo strict, ffprobe e ffmpeg analisam os áudios em paralelo. Use check_audio=False ao conferir
+    um dist já compilado: a comparação dos hashes basta, e a análise ficou com a exportação que o gerou.
+    """
     files = {}
 
     def emit(directory, prefix, extension, data):
@@ -76,13 +81,22 @@ def export(strict, output=None):
         return url
 
     books = []
-    for folder in folders():
-        story = story_projection(folder, emit, strict)
-        book = {key: story[key] for key in ("id", "title", "titlePt", "level", "description")}
-        if "cover" in story:
-            book["cover"] = story["cover"]
-        book["story"] = emit("data", f"{story['id']}.", "json", json_bytes(story))
-        books.append(book)
+    checks = []
+    pool = ThreadPoolExecutor()
+    inspect = (lambda check, *args: checks.append(pool.submit(check, *args))) if strict and check_audio else None
+    try:
+        for folder in folders():
+            story = story_projection(folder, emit, strict, inspect)
+            book = {key: story[key] for key in ("id", "title", "titlePt", "level", "description")}
+            if "cover" in story:
+                book["cover"] = story["cover"]
+            book["story"] = emit("data", f"{story['id']}.", "json", json_bytes(story))
+            books.append(book)
+        # Levanta a primeira falha na ordem dos contos, como na análise em série.
+        for check in checks:
+            check.result()
+    finally:
+        pool.shutdown(cancel_futures=True)
 
     if strict and not books:
         raise InvalidContent("Nenhuma história em content-source/.")
