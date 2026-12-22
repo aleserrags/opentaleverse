@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-three-billy-goats-gruff",
+  "title": "The Three Billy Goats Gruff",
+  "titlePt": "Os Três Bodes Valentes",
+  "level": "A1",
+  "description": "Três bodes querem comer a grama doce do morro, mas uma ponte está no caminho, e embaixo dela mora um troll. O menor passa, o do meio passa… e o maior? Quem vai vencer?",
+  "sources": [
+    {
+      "title": "The Three Billy-Goats Gruff — Popular Tales from the Norse, Peter Christen Asbjørnsen e Jørgen Moe (tradução de George Webbe Dasent), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/8933",
+      "license": "Conto tradicional norueguês (Asbjørnsen morreu em 1885, Moe em 1882 e Dasent em 1896); edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-green-hill",
+      "title": "The Green Hill",
+      "titlePt": "O morro verde",
+      "image": "the-green-hill",
+      "sentences": [
+        {
+          "id": "three-goats", "en": "Three goats live in a small valley.", "pt": "Três bodes moram num pequeno vale.",
+          "words": [
+            {"id": "three-goats", "match": "Three goats", "meaning": "três bodes"},
+            {"id": "live", "match": "live", "meaning": "moram", "phonemes": "lˈɪv"},
+            {"id": "small-valley", "match": "in a small valley", "meaning": "num pequeno vale"}
+          ]
+        },
+        {
+          "id": "brothers", "en": "They are brothers, and all three are called Gruff.", "pt": "Eles são irmãos, e os três se chamam Gruff.",
+          "words": [
+            {"id": "they-are", "match": "They are", "meaning": "eles são"},
+            {"id": "brothers", "match": "brothers", "meaning": "irmãos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "all-three", "match": "all three", "meaning": "os três"},
+            {"id": "are-called", "match": "are called", "meaning": "se chamam"},
+            {"id": "gruff", "match": "Gruff", "meaning": "Gruff, o nome dos três bodes (em inglês, a palavra também descreve uma voz grossa e rouca)"}
+          ]
+        },
+        {
+          "id": "green-hill", "en": "Across the stream, there is a green hill with sweet grass.", "pt": "Do outro lado do riacho, há um morro verde com grama doce.",
+          "words": [
+            {"id": "across-the-stream", "match": "Across the stream", "meaning": "do outro lado do riacho"},
+            {"id": "there-is", "match": "there is", "meaning": "há"},
+            {"id": "a-green-hill", "match": "a green hill", "meaning": "um morro verde"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "sweet-grass", "match": "sweet grass", "meaning": "grama doce; capim gostoso"}
+          ]
+        },
+        {
+          "id": "bridge", "en": "A bridge goes over the stream.", "pt": "Uma ponte atravessa o riacho.",
+          "words": [
+            {"id": "a-bridge", "match": "A bridge", "meaning": "uma ponte"},
+            {"id": "goes-over", "match": "goes over", "meaning": "passa por cima de; atravessa"},
+            {"id": "the-stream", "match": "the stream", "meaning": "o riacho"}
+          ]
+        },
+        {
+          "id": "troll-lives", "en": "But a troll lives under the bridge!", "pt": "Mas um troll mora embaixo da ponte!",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "a-troll", "match": "a troll", "meaning": "um troll (criatura grande e feia dos contos do norte da Europa, que mora embaixo de pontes)"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "phonemes": "lˈɪvz"},
+            {"id": "under-the-bridge", "match": "under the bridge", "meaning": "embaixo da ponte"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "little-gruff",
+      "title": "Little Gruff",
+      "titlePt": "O pequeno Gruff",
+      "image": "little-gruff",
+      "sentences": [
+        {
+          "id": "little-first", "en": "Little Gruff goes first.", "pt": "O pequeno Gruff vai primeiro.",
+          "words": [
+            {"id": "little-gruff", "match": "Little Gruff", "meaning": "o pequeno Gruff (o menor dos três bodes)"},
+            {"id": "goes", "match": "goes", "meaning": "vai"},
+            {"id": "first", "match": "first", "meaning": "primeiro"}
+          ]
+        },
+        {
+          "id": "trip-trap", "en": "Trip, trap! Trip, trap!", "pt": "Tec, tec! Tec, tec!",
+          "words": [
+            {"id": "trip-trap", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 1},
+            {"id": "trip-trap-2", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 2}
+          ]
+        },
+        {
+          "id": "who-is-that", "en": "“Who's that on my bridge?” roars the troll.", "pt": "“Quem está na minha ponte?”, ruge o troll.",
+          "words": [
+            {"id": "whos-that", "match": "Who's that", "meaning": "quem é esse; quem está aí"},
+            {"id": "on-my-bridge", "match": "on my bridge", "meaning": "na minha ponte"},
+            {"id": "roars", "match": "roars", "meaning": "ruge; grita bem alto, com voz grossa"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "only-me", "en": "“It's only me, Little Gruff,” says the goat in a small voice.", "pt": "“Sou só eu, o pequeno Gruff”, diz o bode com uma voz fininha.",
+          "words": [
+            {"id": "its-only-me", "match": "It's only me", "meaning": "sou só eu"},
+            {"id": "little-gruff", "match": "Little Gruff", "meaning": "o pequeno Gruff"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-goat", "match": "the goat", "meaning": "o bode"},
+            {"id": "small-voice", "match": "in a small voice", "meaning": "com uma voz fininha"}
+          ]
+        },
+        {
+          "id": "eat-you-up", "en": "“I'm coming to eat you up!” says the troll.", "pt": "“Estou indo devorar você!”, diz o troll.",
+          "words": [
+            {"id": "im-coming", "match": "I'm coming", "meaning": "estou indo; estou chegando"},
+            {"id": "to-eat-you-up", "match": "to eat you up", "meaning": "para devorar você; para comer você de uma vez"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "too-little", "en": "“Please don't! I'm too little. Wait for my brother. He is much bigger!”", "pt": "“Por favor, não! Eu sou pequeno demais. Espere meu irmão. Ele é muito maior!”",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "dont", "match": "don't", "meaning": "não faça isso; não me coma"},
+            {"id": "im-too-little", "match": "I'm too little", "meaning": "eu sou pequeno demais"},
+            {"id": "wait-for", "match": "Wait for", "meaning": "espere por"},
+            {"id": "my-brother", "match": "my brother", "meaning": "meu irmão"},
+            {"id": "he-is", "match": "He is", "meaning": "ele é"},
+            {"id": "much-bigger", "match": "much bigger", "meaning": "muito maior"}
+          ]
+        },
+        {
+          "id": "go-on", "en": "“Go on, then,” says the troll.", "pt": "“Pode ir, então”, diz o troll.",
+          "words": [
+            {"id": "go-on", "match": "Go on", "meaning": "vá em frente; pode ir"},
+            {"id": "then", "match": "then", "meaning": "então"},
+            {"id": "says-the-troll", "match": "says the troll", "meaning": "diz o troll"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle-gruff",
+      "title": "Middle Gruff",
+      "titlePt": "O Gruff do meio",
+      "image": "middle-gruff",
+      "sentences": [
+        {
+          "id": "middle-next", "en": "Middle Gruff goes next.", "pt": "O Gruff do meio vai em seguida.",
+          "words": [
+            {"id": "middle-gruff", "match": "Middle Gruff", "meaning": "o Gruff do meio (o bode de tamanho médio)"},
+            {"id": "goes", "match": "goes", "meaning": "vai"},
+            {"id": "next", "match": "next", "meaning": "em seguida; depois"}
+          ]
+        },
+        {
+          "id": "trip-trap", "en": "Trip, trap! Trip, trap! Trip, trap!", "pt": "Tec, tec! Tec, tec! Tec, tec!",
+          "words": [
+            {"id": "trip-trap", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 1},
+            {"id": "trip-trap-2", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 2},
+            {"id": "trip-trap-3", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 3}
+          ]
+        },
+        {
+          "id": "who-is-that", "en": "“Who's that on my bridge?” roars the troll.", "pt": "“Quem está na minha ponte?”, ruge o troll.",
+          "words": [
+            {"id": "whos-that", "match": "Who's that", "meaning": "quem é esse; quem está aí"},
+            {"id": "on-my-bridge", "match": "on my bridge", "meaning": "na minha ponte"},
+            {"id": "roars", "match": "roars", "meaning": "ruge; grita bem alto, com voz grossa"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "its-me", "en": "“It's me, Middle Gruff,” says the goat in a louder voice.", "pt": "“Sou eu, o Gruff do meio”, diz o bode com uma voz mais forte.",
+          "words": [
+            {"id": "its-me", "match": "It's me", "meaning": "sou eu"},
+            {"id": "middle-gruff", "match": "Middle Gruff", "meaning": "o Gruff do meio"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-goat", "match": "the goat", "meaning": "o bode"},
+            {"id": "louder-voice", "match": "in a louder voice", "meaning": "com uma voz mais forte"}
+          ]
+        },
+        {
+          "id": "eat-you-up", "en": "“I'm coming to eat you up!” says the troll.", "pt": "“Estou indo devorar você!”, diz o troll.",
+          "words": [
+            {"id": "im-coming", "match": "I'm coming", "meaning": "estou indo; estou chegando"},
+            {"id": "to-eat-you-up", "match": "to eat you up", "meaning": "para devorar você; para comer você de uma vez"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "wait-bigger", "en": "“Please don't! Wait for my brother. He is much bigger!”", "pt": "“Por favor, não! Espere meu irmão. Ele é muito maior!”",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "dont", "match": "don't", "meaning": "não faça isso; não me coma"},
+            {"id": "wait-for", "match": "Wait for", "meaning": "espere por"},
+            {"id": "my-brother", "match": "my brother", "meaning": "meu irmão"},
+            {"id": "he-is", "match": "He is", "meaning": "ele é"},
+            {"id": "much-bigger", "match": "much bigger", "meaning": "muito maior"}
+          ]
+        },
+        {
+          "id": "very-well", "en": "“Very well. Go on,” says the troll.", "pt": "“Está bem. Pode ir”, diz o troll.",
+          "words": [
+            {"id": "very-well", "match": "Very well", "meaning": "está bem; muito bem"},
+            {"id": "go-on", "match": "Go on", "meaning": "pode ir; vá em frente"},
+            {"id": "says-the-troll", "match": "says the troll", "meaning": "diz o troll"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-gruff",
+      "title": "Big Gruff",
+      "titlePt": "O grande Gruff",
+      "image": "big-gruff",
+      "sentences": [
+        {
+          "id": "big-last", "en": "Big Gruff comes last.", "pt": "O grande Gruff vem por último.",
+          "words": [
+            {"id": "big-gruff", "match": "Big Gruff", "meaning": "o grande Gruff (o maior dos três bodes)"},
+            {"id": "comes", "match": "comes", "meaning": "vem"},
+            {"id": "last", "match": "last", "meaning": "por último"}
+          ]
+        },
+        {
+          "id": "trip-trap", "en": "Trip, trap! Trip, trap! Trip, trap!", "pt": "Tec, tec! Tec, tec! Tec, tec!",
+          "words": [
+            {"id": "trip-trap", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 1},
+            {"id": "trip-trap-2", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 2},
+            {"id": "trip-trap-3", "match": "Trip, trap", "meaning": "tec, tec (o barulho dos cascos do bode na ponte de madeira)", "occurrence": 3}
+          ]
+        },
+        {
+          "id": "creaks", "en": "The old bridge creaks and shakes.", "pt": "A ponte velha range e treme.",
+          "words": [
+            {"id": "the-old-bridge", "match": "The old bridge", "meaning": "a ponte velha"},
+            {"id": "creaks", "match": "creaks", "meaning": "range (faz o barulho de madeira velha)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "shakes", "match": "shakes", "meaning": "treme; balança"}
+          ]
+        },
+        {
+          "id": "who-is-that", "en": "“Who's that on my bridge?” roars the troll.", "pt": "“Quem está na minha ponte?”, ruge o troll.",
+          "words": [
+            {"id": "whos-that", "match": "Who's that", "meaning": "quem é esse; quem está aí"},
+            {"id": "on-my-bridge", "match": "on my bridge", "meaning": "na minha ponte"},
+            {"id": "roars", "match": "roars", "meaning": "ruge; grita bem alto, com voz grossa"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "its-me", "en": "“It's me, Big Gruff,” says the goat in a deep voice.", "pt": "“Sou eu, o grande Gruff”, diz o bode com uma voz grave.",
+          "words": [
+            {"id": "its-me", "match": "It's me", "meaning": "sou eu"},
+            {"id": "big-gruff", "match": "Big Gruff", "meaning": "o grande Gruff"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-goat", "match": "the goat", "meaning": "o bode"},
+            {"id": "deep-voice", "match": "in a deep voice", "meaning": "com uma voz grave; grossa"}
+          ]
+        },
+        {
+          "id": "eat-you-up-roar", "en": "“I'm coming to eat you up!” roars the troll.", "pt": "“Estou indo devorar você!”, ruge o troll.",
+          "words": [
+            {"id": "im-coming", "match": "I'm coming", "meaning": "estou indo; estou chegando"},
+            {"id": "to-eat-you-up", "match": "to eat you up", "meaning": "para devorar você; para comer você de uma vez"},
+            {"id": "roars", "match": "roars", "meaning": "ruge; grita bem alto, com voz grossa"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "come-on", "en": "“Come on, then!” says Big Gruff.", "pt": "“Venha, então!”, diz o grande Gruff.",
+          "words": [
+            {"id": "come-on", "match": "Come on", "meaning": "venha; pode vir"},
+            {"id": "then", "match": "then", "meaning": "então"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "big-gruff", "match": "Big Gruff", "meaning": "o grande Gruff"}
+          ]
+        },
+        {
+          "id": "not-afraid", "en": "He is not afraid.", "pt": "Ele não tem medo.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o grande Gruff)"},
+            {"id": "is-not-afraid", "match": "is not afraid", "meaning": "não tem medo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "off-the-bridge",
+      "title": "Off the Bridge",
+      "titlePt": "Fora da ponte",
+      "image": "off-the-bridge",
+      "sentences": [
+        {
+          "id": "lowers-horns", "en": "Big Gruff lowers his big horns.", "pt": "O grande Gruff abaixa os chifres grandes.",
+          "words": [
+            {"id": "big-gruff", "match": "Big Gruff", "meaning": "o grande Gruff"},
+            {"id": "lowers", "match": "lowers", "meaning": "abaixa"},
+            {"id": "his-big-horns", "match": "his big horns", "meaning": "os chifres grandes dele"}
+          ]
+        },
+        {
+          "id": "runs-at", "en": "He runs at the troll.", "pt": "Ele corre na direção do troll.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o grande Gruff)"},
+            {"id": "runs-at", "match": "runs at", "meaning": "corre na direção de; investe contra"},
+            {"id": "the-troll", "match": "the troll", "meaning": "o troll"}
+          ]
+        },
+        {
+          "id": "bump", "en": "Bump! The troll flies off the bridge.", "pt": "Bum! O troll voa para fora da ponte.",
+          "words": [
+            {"id": "bump", "match": "Bump", "meaning": "bum (o barulho de uma batida forte)"},
+            {"id": "the-troll", "match": "The troll", "meaning": "o troll"},
+            {"id": "flies-off", "match": "flies off", "meaning": "voa para fora de; sai voando de"},
+            {"id": "the-bridge", "match": "the bridge", "meaning": "a ponte"}
+          ]
+        },
+        {
+          "id": "splash", "en": "Splash! The troll falls into the stream.", "pt": "Splash! O troll cai no riacho.",
+          "words": [
+            {"id": "splash", "match": "Splash", "meaning": "splash (o barulho de algo caindo na água)"},
+            {"id": "the-troll", "match": "The troll", "meaning": "o troll"},
+            {"id": "falls-into", "match": "falls into", "meaning": "cai em"},
+            {"id": "the-stream", "match": "the stream", "meaning": "o riacho"}
+          ]
+        },
+        {
+          "id": "swims-away", "en": "He swims away and never comes back.", "pt": "Ele sai nadando e nunca mais volta.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o troll)"},
+            {"id": "swims-away", "match": "swims away", "meaning": "sai nadando; nada para longe"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never-comes-back", "match": "never comes back", "meaning": "nunca mais volta"}
+          ]
+        },
+        {
+          "id": "brothers-cheer", "en": "Little Gruff and Middle Gruff cheer on the hill.", "pt": "O pequeno Gruff e o Gruff do meio vibram no morro.",
+          "words": [
+            {"id": "little-and-middle", "match": "Little Gruff and Middle Gruff", "meaning": "o pequeno Gruff e o Gruff do meio"},
+            {"id": "cheer", "match": "cheer", "meaning": "vibram; comemoram com gritos de alegria"},
+            {"id": "on-the-hill", "match": "on the hill", "meaning": "no morro"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sweet-grass",
+      "title": "The Sweet Grass",
+      "titlePt": "A grama doce",
+      "image": "the-sweet-grass",
+      "sentences": [
+        {
+          "id": "crosses", "en": "Big Gruff crosses the bridge and goes up the hill.", "pt": "O grande Gruff atravessa a ponte e sobe o morro.",
+          "words": [
+            {"id": "big-gruff", "match": "Big Gruff", "meaning": "o grande Gruff"},
+            {"id": "crosses", "match": "crosses", "meaning": "atravessa"},
+            {"id": "the-bridge", "match": "the bridge", "meaning": "a ponte"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "goes-up", "match": "goes up", "meaning": "sobe"},
+            {"id": "the-hill", "match": "the hill", "meaning": "o morro"}
+          ]
+        },
+        {
+          "id": "eat-grass", "en": "The three brothers eat the sweet grass all day.", "pt": "Os três irmãos comem a grama doce o dia todo.",
+          "words": [
+            {"id": "three-brothers", "match": "The three brothers", "meaning": "os três irmãos"},
+            {"id": "eat", "match": "eat", "meaning": "comem"},
+            {"id": "the-sweet-grass", "match": "the sweet grass", "meaning": "a grama doce"},
+            {"id": "all-day", "match": "all day", "meaning": "o dia todo"}
+          ]
+        },
+        {
+          "id": "big-and-round", "en": "They eat and eat, and they get big and round.", "pt": "Eles comem e comem, e ficam grandes e redondos.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os três irmãos)"},
+            {"id": "eat-and-eat", "match": "eat and eat", "meaning": "comem e comem (comem sem parar)"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 2},
+            {"id": "they-2", "match": "they", "meaning": "eles"},
+            {"id": "get", "match": "get", "meaning": "ficam"},
+            {"id": "big-and-round", "match": "big and round", "meaning": "grandes e redondos"}
+          ]
+        },
+        {
+          "id": "troll-gone", "en": "The troll is gone, and the bridge is safe.", "pt": "O troll se foi, e a ponte está segura.",
+          "words": [
+            {"id": "the-troll", "match": "The troll", "meaning": "o troll"},
+            {"id": "is-gone", "match": "is gone", "meaning": "se foi; foi embora"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-bridge", "match": "the bridge", "meaning": "a ponte"},
+            {"id": "is-safe", "match": "is safe", "meaning": "está segura"}
+          ]
+        },
+        {
+          "id": "snip-snap", "en": "Snip, snap, snout! This tale is told out.", "pt": "Snip, snap, snout! Esta história chegou ao fim.",
+          "words": [
+            {"id": "snip-snap-snout", "match": "Snip, snap, snout", "meaning": "snip, snap, snout: fórmula tradicional que encerra o conto, sem tradução literal"},
+            {"id": "this-tale", "match": "This tale", "meaning": "esta história"},
+            {"id": "is-told-out", "match": "is told out", "meaning": "chegou ao fim; foi contada até o fim"}
+          ]
+        }
+      ]
+    }
+  ]
+}

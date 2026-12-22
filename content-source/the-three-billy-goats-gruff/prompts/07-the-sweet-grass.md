@@ -1,0 +1,24 @@
+# 07 · A grama doce — The Three Billy Goats Gruff
+
+- **Anexos:** `cover.png` (os três bodes) e `the-green-hill.png` (o morro e o cenário).
+- **Entrega:** PNG horizontal 4:3 em `content-source/the-three-billy-goats-gruff/originals/the-sweet-grass.png`.
+
+## Copie e cole no ChatGPT
+
+```text
+Create one original illustration for The Three Billy Goats Gruff, an OpenTaleVerse children's picture book based on the public-domain Norwegian folk tale collected by Asbjørnsen and Moe, with entirely original designs, scene The Sweet Grass.
+
+Use the cover image (cover.png) for the three goats and the second image (the-green-hill.png) for the hill and the setting. Do not copy their compositions. There is no troll in this picture.
+
+Three goat brothers, each wearing a thick woven wool collar with one brass bell hanging at the front of the neck, under the chin (seen as a band around the neck, with the bell hanging below the throat). LITTLE GRUFF is the smallest, about half the height of Big Gruff: a kid-sized goat with a soft cream-white coat, exactly two very small pointed horn buds, one on each side of the top of his head and never a third or a larger curved horn, a tiny tuft of beard, large round dark friendly eyes and a bright RED collar with a small bell. MIDDLE GRUFF is about three quarters of Big Gruff's height: a warm caramel-tan coat with a cream muzzle and cream belly, two medium horns curving gently back, a short beard and a BLUE collar with a medium bell. BIG GRUFF is the biggest, sturdy and broad-shouldered: a thick charcoal-gray coat with a white chest and a long white beard, two large ridged horns that sweep back in a strong curve and a GREEN collar with a large bell. Every goat has exactly four legs ending in dark cloven hooves, two eyes, two ears, two horns (tiny buds on Little Gruff) and one short tail; no clothes, no hands, friendly round eyes with small pupils, never scary. The bridge is a short, old, gently humped wooden plank bridge with weathered gray-brown planks and dark iron nails, a low wooden post-and-rail fence on each side, resting on two mossy stone abutments. Below the deck is a dark arched hollow between the stones, with roots hanging at its edges and the stream flowing through it. The bridge always runs from left to right across the picture: the valley bank (home) is at the left and the green hill is at the right, and the goats always cross from left to right. The setting is a small Norwegian-style valley: at the far left, a red-painted wooden barn with a grass-covered sod roof beside a few pine trees and birches; a clear, rushing mountain stream with rocks that runs across the picture under the bridge; at the right, a steep, bright green hill dotted with white, yellow and little blue wildflowers and a few birch trees, with tall blue mountains far behind.
+
+Warm golden late-afternoon light, a calm, happy ending. On the bright green hill, among white, yellow and little blue wildflowers, the three goats graze together in the foreground: Big Gruff and Middle Gruff with their heads down in the grass, and Little Gruff, in front, with his head up, chewing with a content, sleepy smile and looking toward us. All three have pleasantly round bellies, and their collars (green, blue and red) and bells are in place. Far below at the left, small in the distance, the old plank bridge crosses the calm stream; the dark hollow under it is empty and a ray of sunlight falls into it; no troll, no eyes and no creature are visible anywhere. Birch trees, blue mountains and a pale sky with soft clouds complete the scene. The picture should make it clear that the goats are safe and well fed and that the troll is gone.
+
+Paint in gouache and colored pencil on warm cream paper with a visible grain, with soft warm-brown pencil contour lines, simple rounded shapes and silhouettes that stay readable on a phone. Palette: fresh meadow greens, birch yellow-green, clear stream blue, granite grays, weathered wood browns, barn red and warm sunlight; the red, blue and green collars of the goats are the strongest color accents.
+
+The mood is playful and a little suspenseful, safe for children aged six to ten: no blood, no wounds, no weapons, no scary teeth and no visible violence.
+
+Anatomy check: every goat has exactly four legs with cloven hooves, two eyes, two ears, two horns (buds on Little Gruff) and one tail, with legs attached naturally to the body and joints bending the way a goat's do; no extra, fused, floating or duplicated limbs; each goat keeps its own size, coat color and collar color in every picture. No text, letters, numbers, sound words, border, watermark or signature. No reference to any film, animated movie, book edition or existing illustration.
+
+Generate a single landscape 4:3 PNG, target 1440 × 1080 px. Destination: content-source/the-three-billy-goats-gruff/originals/the-sweet-grass.png.
+```
