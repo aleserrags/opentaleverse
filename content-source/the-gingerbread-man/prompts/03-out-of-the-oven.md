@@ -1,0 +1,30 @@
+# 03 · Para fora do forno — The Gingerbread Man
+
+- **Anexos:** `cover.png` (o boneco de gengibre) e `the-little-old-house.png` (a velhinha, o velhinho e a casa).
+- **Entrega:** PNG horizontal 4:3 em `content-source/the-gingerbread-man/originals/out-of-the-oven.png`.
+
+## Copie e cole no ChatGPT
+
+```text
+Create one original illustration for The Gingerbread Man, an OpenTaleVerse children's picture book based on the public-domain American folk tale first printed in St. Nicholas magazine in 1875, with entirely original designs, scene Out of the Oven.
+
+Use the first attached image (cover.png) for the gingerbread man and the style, and the second attached image (the-little-old-house.png) for the little old woman, the little old man and the look of the cottage. Do not copy their compositions. This is the picture in which the gingerbread man comes alive: he is now fully baked, golden-brown, with his icing smile, raisin eyes and icing buttons.
+
+THE GINGERBREAD MAN is a small living cookie, about knee-high to the little old woman: a rich golden-brown baked gingerbread cookie in the classic cookie-cutter shape (a round head, two short rounded arms and two short rounded legs), with a slightly darker toasted edge and a soft, thick cookie volume. His face is made of white icing: a wide, happy smile and two small round dark raisin eyes with tiny white highlights, no nose and no eyebrows. Three small round white icing dots run down the center of his chest as buttons, and thin white icing frills circle each wrist and each ankle. He has exactly one head, two arms and two legs; his arms and feet are rounded cookie shapes with no fingers, no thumbs and no toes; he wears no clothes. He is always drawn in a three-quarter view, turned a little toward us, so that his two eyes, his smile and his three icing buttons stay visible even when he runs to the right.
+
+THE LITTLE OLD WOMAN is short and round, with rosy cheeks, a kind wrinkled face with small round eyes (no glasses), soft white hair pulled into a low bun at the back of her head, a soft lavender-blue ankle-length dress with the sleeves rolled to the elbows, a cream-white apron with a plain bib tied at the waist with a bow at the back (no pockets), and sturdy brown shoes. She has exactly two arms, two legs and two hands, each hand with four fingers and one clearly recognizable thumb.
+
+THE LITTLE OLD MAN is short, a little taller than the little old woman, with a round belly, a kind round face with rosy cheeks, a bushy white mustache and no beard, small round eyes (no glasses), a flat gray-green cap, a cream collarless shirt with the sleeves rolled to the elbows, rust-brown trousers held up by two dark-brown suspenders that cross at the back (two straps over the shoulders in front), no vest, no jacket and no pockets, and brown boots. He has exactly two arms, two legs and two hands, each hand with four fingers and one clearly recognizable thumb.
+
+Inside the cottage's cozy kitchen, in bright morning light. At the left, a black cast-iron wood stove with a front-opening oven door that is hinged at the bottom and is now open flat like a little shelf; warm orange light glows from the oven. The gingerbread man is in the middle of the picture, in mid-leap, jumping out of the oven onto and off the open oven door toward the right, with both arms up, his legs kicking and a big laughing icing smile, in three-quarter view with his face and all three buttons visible. The little old woman stands at the left, next to the stove, in three-quarter view turned toward the right, her eyebrows high and her mouth in a surprised round 'O'; she hugs an empty baking tray flat against her chest with both arms, and the tray covers both of her hands completely, so no hand is visible. The little old man stands at the right of the middle, behind a wooden kitchen table, leaning forward over it toward the cookie with wide eyes and an open mouth, in three-quarter view turned toward the left; the table edge hides both of his arms below the elbow, so no hand is visible. At the far right, an open green kitchen door shows the sunny dirt road and the green wood outside, the way he will run. Kitchen details: a small window with checkered curtains, wooden shelves with bowls, a few copper pots on hooks, wooden plank floor, a braided oval rug. Everything is warm and cozy, with golden light.
+
+Hands: no hand is visible in this picture. The tray hides the woman's hands and the table hides the man's.
+
+Paint in soft gouache and colored pencil on warm cream paper with a visible grain, with soft warm-brown pencil contour lines, simple rounded shapes and silhouettes that stay readable on a phone. Palette of an American farm in early autumn: honey-gold light, wheat and straw yellows, apple greens, warm barn red, dusty sky blue and warm browns; the golden-brown gingerbread man with his white icing is the strongest color accent in every picture.
+
+The mood is playful, funny and a little suspenseful, safe for children aged four to eight: no blood, no wounds, no weapons, no scary teeth and no visible violence.
+
+Anatomy check: The gingerbread man has exactly one head, two eyes, one smile, three icing buttons, two arms and two legs, each limb attached naturally to the body, and no fingers, thumbs or toes; he keeps the same golden-brown color, size and icing in every picture. The little old woman and the little old man each have exactly two arms (the woman's both arms wrap around the tray, the man's both arms go down behind the table), two legs where visible, two eyes and natural joints; no hand is visible, so none may appear (no stray hands, no extra fingers). The woman keeps her apron bow at the back (not visible from this angle) and the man keeps the two suspender straps in front; neither has pockets. No text, letters, numbers, sound words, border, watermark or signature. No reference to any film, animated movie, book edition or existing illustration.
+
+Generate a single landscape 4:3 PNG, target 1440 × 1080 px. Destination: content-source/the-gingerbread-man/originals/out-of-the-oven.png.
+```

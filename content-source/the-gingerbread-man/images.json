@@ -1,0 +1,58 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1120,
+    "height": 1400,
+    "alt": "O homem de gengibre, sorrindo e de braços abertos, corre pela estrada de terra de uma fazenda no outono; atrás dele, em fila, correm um porco, uma vaca, dois fazendeiros e, bem longe, os dois velhinhos. À frente, atrás de uma moita, uma raposa o espia com um sorrisinho."
+  },
+  "the-little-old-house": {
+    "prompt": "prompts/02-the-little-old-house.md",
+    "original": "the-little-old-house.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Numa casinha de madeira na beira de um bosque, a velhinha, vista da janela da cozinha, sorri olhando para uma bandeja no parapeito, onde há um homenzinho de massa de gengibre ainda cru; o velhinho, do lado de fora, com as mãos para trás, olha também. Ao lado da porta há uma cadeirinha vazia de criança."
+  },
+  "out-of-the-oven": {
+    "prompt": "prompts/03-out-of-the-oven.md",
+    "original": "out-of-the-oven.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Na cozinha, o homem de gengibre dourado, de olhos de passas e sorriso de glacê, salta rindo do forno aberto de um fogão de ferro; a velhinha, de bandeja vazia abraçada ao peito, e o velhinho, atrás da mesa, olham de olhos arregalados. Pela porta aberta se vê a estrada de terra ao sol."
+  },
+  "the-farmers": {
+    "prompt": "prompts/04-the-farmers.md",
+    "original": "the-farmers.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "O homem de gengibre corre na frente, olhando para trás com um sorriso esperto. Atrás dele, dois fazendeiros de chapéu de palha saem do celeiro vermelho e outros dois correm ao lado do campo de trigo dourado; bem ao longe, na estrada, os dois velhinhos também correm."
+  },
+  "the-cow": {
+    "prompt": "prompts/05-the-cow.md",
+    "original": "the-cow.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "O homem de gengibre corre na estrada, olhando para trás com um sorriso; uma vaca branca de manchas marrons trota atrás dele, mas há uma boa distância entre os dois. Mais atrás, pequenos, correm os fazendeiros e os dois velhinhos."
+  },
+  "the-pig": {
+    "prompt": "prompts/06-the-pig.md",
+    "original": "the-pig.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Um porco rosa e redondo, de uma pinta marrom nas costas, corre pela estrada diante do chiqueiro, atrás do homem de gengibre, que vai à frente com um sorriso; atrás do porco vêm a vaca, três fazendeiros e, bem longe, os dois velhinhos, em uma fila cada vez maior."
+  },
+  "the-fox": {
+    "prompt": "prompts/07-the-fox.md",
+    "original": "the-fox.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Sentada na estrada, junto à moita, a raposa laranja de peito branco segura o homem de gengibre em pé entre as patas da frente, com um sorriso esperto; ele a olha de olhos arregalados, com a boca de glacê em forma de 'o'. Ao longe, os outros perseguidores ficaram para trás."
+  },
+  "all-gone": {
+    "prompt": "prompts/08-all-gone.md",
+    "original": "all-gone.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Sentada na estrada, perto da moita, a raposa de olhos fechados lambe o focinho, contente. No chão, à frente dela, só restam algumas migalhas douradas e uns pedacinhos de glacê; o resto do caminho está vazio."
+  }
+}

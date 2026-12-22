@@ -1,0 +1,1179 @@
+{
+ "schemaVersion": 1,
+ "version": "1.0.0",
+ "id": "the-gingerbread-man",
+ "title": "The Gingerbread Man",
+ "titlePt": "O Homem de Gengibre",
+ "level": "A1",
+ "description": "Um homenzinho de gengibre pula do forno e sai correndo. A velhinha, o velhinho, fazendeiros, uma vaca e um porco correm atrás dele. Será que alguém vai conseguir pegá-lo?",
+ "sources": [
+  {
+   "title": "The Gingerbread Boy — St. Nicholas, vol. 2, n. 7, maio de 1875, p. 448–449 (conto sem assinatura, recolhido da tradição oral)",
+   "url": "https://archive.org/details/stnicholasserial02dodg",
+   "license": "Conto tradicional anglo-americano publicado sem assinatura em 1875: obra anônima em domínio público nos Estados Unidos e no Brasil (art. 43 da Lei 9.610/1998: 70 anos contados de 1º de janeiro do ano seguinte ao da primeira publicação). Edição histórica consultada como referência de enredo e do refrão tradicional. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+  },
+  {
+   "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+   "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+  }
+ ],
+ "license": "CC BY 4.0",
+ "cover": "cover",
+ "scenes": [
+  {
+   "id": "the-little-old-house",
+   "title": "The Little Old House",
+   "titlePt": "A casinha velha",
+   "image": "the-little-old-house",
+   "sentences": [
+    {
+     "id": "old-couple",
+     "en": "A little old man and a little old woman live in a little old house.",
+     "pt": "Um velhinho e uma velhinha moram numa casinha velha.",
+     "words": [
+      {
+       "id": "a-little-old-man",
+       "match": "A little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "live-in",
+       "match": "live in",
+       "meaning": "moram em"
+      },
+      {
+       "id": "a-little-old-house",
+       "match": "a little old house",
+       "meaning": "uma casinha velha"
+      }
+     ]
+    },
+    {
+     "id": "next-to-wood",
+     "en": "The house is next to a wood.",
+     "pt": "A casa fica ao lado de um bosque.",
+     "words": [
+      {
+       "id": "the-house",
+       "match": "The house",
+       "meaning": "a casa"
+      },
+      {
+       "id": "is-next-to",
+       "match": "is next to",
+       "meaning": "fica ao lado de; fica perto de"
+      },
+      {
+       "id": "a-wood",
+       "match": "a wood",
+       "meaning": "um bosque (um lugar com muitas árvores)"
+      }
+     ]
+    },
+    {
+     "id": "no-child",
+     "en": "They are happy, but they have no child.",
+     "pt": "Eles são felizes, mas não têm nenhum filho.",
+     "words": [
+      {
+       "id": "they-are",
+       "match": "They are",
+       "meaning": "eles são; os dois são"
+      },
+      {
+       "id": "happy",
+       "match": "happy",
+       "meaning": "felizes; contentes"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "they-have",
+       "match": "they have",
+       "meaning": "eles têm"
+      },
+      {
+       "id": "no-child",
+       "match": "no child",
+       "meaning": "nenhum filho; sem filhos"
+      }
+     ]
+    },
+    {
+     "id": "makes-gingerbread",
+     "en": "One day, the little old woman makes gingerbread.",
+     "pt": "Um dia, a velhinha faz biscoitos de gengibre.",
+     "words": [
+      {
+       "id": "one-day",
+       "match": "One day",
+       "meaning": "um dia"
+      },
+      {
+       "id": "the-little-old-woman",
+       "match": "the little old woman",
+       "meaning": "a velhinha"
+      },
+      {
+       "id": "makes",
+       "match": "makes",
+       "meaning": "faz; prepara"
+      },
+      {
+       "id": "gingerbread",
+       "match": "gingerbread",
+       "meaning": "biscoito de gengibre (um doce marrom, com gengibre e mel)"
+      }
+     ]
+    },
+    {
+     "id": "makes-a-man",
+     "en": "She makes a little gingerbread man.",
+     "pt": "Ela faz um homenzinho de gengibre.",
+     "words": [
+      {
+       "id": "she-makes",
+       "match": "She makes",
+       "meaning": "ela faz"
+      },
+      {
+       "id": "a-little-gingerbread-man",
+       "match": "a little gingerbread man",
+       "meaning": "um homenzinho de biscoito de gengibre"
+      }
+     ]
+    },
+    {
+     "id": "in-the-oven",
+     "en": "She puts him in the oven.",
+     "pt": "Ela põe o homenzinho no forno.",
+     "words": [
+      {
+       "id": "she-puts",
+       "match": "She puts",
+       "meaning": "ela põe; ela coloca"
+      },
+      {
+       "id": "him",
+       "match": "him",
+       "meaning": "ele (o homenzinho de gengibre)"
+      },
+      {
+       "id": "in-the-oven",
+       "match": "in the oven",
+       "meaning": "no forno (o lugar quente onde se assam biscoitos e pães)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out-of-the-oven",
+   "title": "Out of the Oven",
+   "titlePt": "Para fora do forno",
+   "image": "out-of-the-oven",
+   "sentences": [
+    {
+     "id": "opens-the-door",
+     "en": "The little old woman opens the oven door.",
+     "pt": "A velhinha abre a porta do forno.",
+     "words": [
+      {
+       "id": "the-little-old-woman",
+       "match": "The little old woman",
+       "meaning": "a velhinha"
+      },
+      {
+       "id": "opens",
+       "match": "opens",
+       "meaning": "abre"
+      },
+      {
+       "id": "the-oven-door",
+       "match": "the oven door",
+       "meaning": "a porta do forno"
+      }
+     ]
+    },
+    {
+     "id": "pop",
+     "en": "Pop! The gingerbread man jumps out!",
+     "pt": "Pop! O homem de gengibre pula para fora!",
+     "words": [
+      {
+       "id": "pop",
+       "match": "Pop",
+       "meaning": "pop! (o barulhinho de algo que salta de repente)"
+      },
+      {
+       "id": "the-gingerbread-man",
+       "match": "The gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      },
+      {
+       "id": "jumps-out",
+       "match": "jumps out",
+       "meaning": "pula para fora"
+      }
+     ]
+    },
+    {
+     "id": "runs-away",
+     "en": "He runs away as fast as he can.",
+     "pt": "Ele sai correndo o mais rápido que pode.",
+     "words": [
+      {
+       "id": "he",
+       "match": "He",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "runs-away",
+       "match": "runs away",
+       "meaning": "sai correndo; foge"
+      },
+      {
+       "id": "as-fast-as-he-can",
+       "match": "as fast as he can",
+       "meaning": "o mais rápido que ele pode"
+      }
+     ]
+    },
+    {
+     "id": "calls-the-man",
+     "en": "The little old woman calls the little old man.",
+     "pt": "A velhinha chama o velhinho.",
+     "words": [
+      {
+       "id": "the-little-old-woman",
+       "match": "The little old woman",
+       "meaning": "a velhinha"
+      },
+      {
+       "id": "calls",
+       "match": "calls",
+       "meaning": "chama"
+      },
+      {
+       "id": "the-little-old-man",
+       "match": "the little old man",
+       "meaning": "o velhinho"
+      }
+     ]
+    },
+    {
+     "id": "run-after-him",
+     "en": "They run after him, but they can't catch him.",
+     "pt": "Eles correm atrás dele, mas não conseguem pegá-lo.",
+     "words": [
+      {
+       "id": "they",
+       "match": "They",
+       "meaning": "eles (a velhinha e o velhinho)"
+      },
+      {
+       "id": "run-after-him",
+       "match": "run after him",
+       "meaning": "correm atrás dele"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "they-2",
+       "match": "they",
+       "meaning": "eles"
+      },
+      {
+       "id": "can-t",
+       "match": "can't",
+       "meaning": "não conseguem; não podem"
+      },
+      {
+       "id": "catch-him",
+       "match": "catch him",
+       "meaning": "pegá-lo; alcançá-lo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-farmers",
+   "title": "The Farmers",
+   "titlePt": "Os fazendeiros",
+   "image": "the-farmers",
+   "sentences": [
+    {
+     "id": "barn-full",
+     "en": "Soon he comes to a barn full of farmers.",
+     "pt": "Logo ele chega a um celeiro cheio de fazendeiros.",
+     "words": [
+      {
+       "id": "soon",
+       "match": "Soon",
+       "meaning": "logo; daqui a pouco"
+      },
+      {
+       "id": "he",
+       "match": "he",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "comes-to",
+       "match": "comes to",
+       "meaning": "chega a"
+      },
+      {
+       "id": "a-barn",
+       "match": "a barn",
+       "meaning": "um celeiro (a construção grande da fazenda, onde ficam palha e animais)"
+      },
+      {
+       "id": "full-of",
+       "match": "full of",
+       "meaning": "cheio de"
+      },
+      {
+       "id": "farmers",
+       "match": "farmers",
+       "meaning": "fazendeiros (pessoas que trabalham na fazenda)"
+      }
+     ]
+    },
+    {
+     "id": "song-one",
+     "en": "“I ran away from a little old woman, a little old man, and I can run away from you, I can!”",
+     "pt": "“Eu fugi de uma velhinha, de um velhinho, e posso fugir de vocês também, posso sim!”",
+     "words": [
+      {
+       "id": "i-ran-away-from",
+       "match": "I ran away from",
+       "meaning": "eu fugi de (ran é o passado de run, correr)"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "a-little-old-man",
+       "match": "a little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e"
+      },
+      {
+       "id": "i-can-run-away-from-you",
+       "match": "I can run away from you",
+       "meaning": "eu consigo fugir de vocês; eu sei fugir de vocês"
+      },
+      {
+       "id": "i-can",
+       "match": "I can",
+       "meaning": "eu consigo sim; é verdade que eu consigo",
+       "occurrence": 2
+      }
+     ]
+    },
+    {
+     "id": "farmers-run",
+     "en": "The farmers run after him, but they can't catch him.",
+     "pt": "Os fazendeiros correm atrás dele, mas não conseguem pegá-lo.",
+     "words": [
+      {
+       "id": "the-farmers",
+       "match": "The farmers",
+       "meaning": "os fazendeiros"
+      },
+      {
+       "id": "run-after-him",
+       "match": "run after him",
+       "meaning": "correm atrás dele"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "they",
+       "match": "they",
+       "meaning": "eles (os fazendeiros)"
+      },
+      {
+       "id": "can-t",
+       "match": "can't",
+       "meaning": "não conseguem; não podem"
+      },
+      {
+       "id": "catch-him",
+       "match": "catch him",
+       "meaning": "pegá-lo; alcançá-lo"
+      }
+     ]
+    },
+    {
+     "id": "field-full",
+     "en": "Then he comes to a field full of farmers.",
+     "pt": "Depois ele chega a um campo cheio de fazendeiros.",
+     "words": [
+      {
+       "id": "then",
+       "match": "Then",
+       "meaning": "depois; em seguida"
+      },
+      {
+       "id": "he",
+       "match": "he",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "comes-to",
+       "match": "comes to",
+       "meaning": "chega a"
+      },
+      {
+       "id": "a-field",
+       "match": "a field",
+       "meaning": "um campo (uma área aberta, onde se planta e se colhe)"
+      },
+      {
+       "id": "full-of",
+       "match": "full of",
+       "meaning": "cheio de"
+      },
+      {
+       "id": "farmers",
+       "match": "farmers",
+       "meaning": "fazendeiros (pessoas que trabalham na fazenda)"
+      }
+     ]
+    },
+    {
+     "id": "song-two",
+     "en": "“I ran away from a little old woman, a little old man, a barn full of farmers, and I can run away from you, I can!”",
+     "pt": "“Eu fugi de uma velhinha, de um velhinho, de um celeiro cheio de fazendeiros, e posso fugir de vocês também, posso sim!”",
+     "words": [
+      {
+       "id": "i-ran-away-from",
+       "match": "I ran away from",
+       "meaning": "eu fugi de (ran é o passado de run, correr)"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "a-little-old-man",
+       "match": "a little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "a-barn-full-of-farmers",
+       "match": "a barn full of farmers",
+       "meaning": "um celeiro cheio de fazendeiros"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e"
+      },
+      {
+       "id": "i-can-run-away-from-you",
+       "match": "I can run away from you",
+       "meaning": "eu consigo fugir de vocês; eu sei fugir de vocês"
+      },
+      {
+       "id": "i-can",
+       "match": "I can",
+       "meaning": "eu consigo sim; é verdade que eu consigo",
+       "occurrence": 2
+      }
+     ]
+    },
+    {
+     "id": "field-farmers-run",
+     "en": "These farmers run after him too, but they can't catch him.",
+     "pt": "Esses fazendeiros também correm atrás dele, mas não conseguem pegá-lo.",
+     "words": [
+      {
+       "id": "these-farmers",
+       "match": "These farmers",
+       "meaning": "esses fazendeiros (os que estavam no campo)"
+      },
+      {
+       "id": "run-after-him",
+       "match": "run after him",
+       "meaning": "correm atrás dele"
+      },
+      {
+       "id": "too",
+       "match": "too",
+       "meaning": "também"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "they",
+       "match": "they",
+       "meaning": "eles (os fazendeiros)"
+      },
+      {
+       "id": "can-t",
+       "match": "can't",
+       "meaning": "não conseguem; não podem"
+      },
+      {
+       "id": "catch-him",
+       "match": "catch him",
+       "meaning": "pegá-lo; alcançá-lo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-cow",
+   "title": "The Cow",
+   "titlePt": "A vaca",
+   "image": "the-cow",
+   "sentences": [
+    {
+     "id": "next-cow",
+     "en": "Next, he comes to a cow.",
+     "pt": "Em seguida, ele chega a uma vaca.",
+     "words": [
+      {
+       "id": "next",
+       "match": "Next",
+       "meaning": "em seguida; depois"
+      },
+      {
+       "id": "he",
+       "match": "he",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "comes-to",
+       "match": "comes to",
+       "meaning": "chega a"
+      },
+      {
+       "id": "a-cow",
+       "match": "a cow",
+       "meaning": "uma vaca"
+      }
+     ]
+    },
+    {
+     "id": "song-three",
+     "en": "“I ran away from a little old woman, a little old man, a barn full of farmers, a field full of farmers, and I can run away from you, I can!”",
+     "pt": "“Eu fugi de uma velhinha, de um velhinho, de um celeiro cheio de fazendeiros, de um campo cheio de fazendeiros, e posso fugir de você também, posso sim!”",
+     "words": [
+      {
+       "id": "i-ran-away-from",
+       "match": "I ran away from",
+       "meaning": "eu fugi de (ran é o passado de run, correr)"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "a-little-old-man",
+       "match": "a little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "a-barn-full-of-farmers",
+       "match": "a barn full of farmers",
+       "meaning": "um celeiro cheio de fazendeiros"
+      },
+      {
+       "id": "a-field-full-of-farmers",
+       "match": "a field full of farmers",
+       "meaning": "um campo cheio de fazendeiros"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e"
+      },
+      {
+       "id": "i-can-run-away-from-you",
+       "match": "I can run away from you",
+       "meaning": "eu consigo fugir de você; eu sei fugir de você"
+      },
+      {
+       "id": "i-can",
+       "match": "I can",
+       "meaning": "eu consigo sim; é verdade que eu consigo",
+       "occurrence": 2
+      }
+     ]
+    },
+    {
+     "id": "moo",
+     "en": "Moo!",
+     "pt": "Muuu!",
+     "words": [
+      {
+       "id": "moo",
+       "match": "Moo",
+       "meaning": "muuu! (o som que a vaca faz)"
+      }
+     ]
+    },
+    {
+     "id": "cow-runs",
+     "en": "The cow runs after him, but she can't catch him.",
+     "pt": "A vaca corre atrás dele, mas não consegue pegá-lo.",
+     "words": [
+      {
+       "id": "the-cow",
+       "match": "The cow",
+       "meaning": "a vaca"
+      },
+      {
+       "id": "runs-after-him",
+       "match": "runs after him",
+       "meaning": "corre atrás dele"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "she",
+       "match": "she",
+       "meaning": "ela (a vaca)"
+      },
+      {
+       "id": "can-t",
+       "match": "can't",
+       "meaning": "não consegue; não pode"
+      },
+      {
+       "id": "catch-him",
+       "match": "catch him",
+       "meaning": "pegá-lo; alcançá-lo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-pig",
+   "title": "The Pig",
+   "titlePt": "O porco",
+   "image": "the-pig",
+   "sentences": [
+    {
+     "id": "after-that",
+     "en": "After that, he comes to a pig.",
+     "pt": "Depois disso, ele chega a um porco.",
+     "words": [
+      {
+       "id": "after-that",
+       "match": "After that",
+       "meaning": "depois disso"
+      },
+      {
+       "id": "he",
+       "match": "he",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "comes-to",
+       "match": "comes to",
+       "meaning": "chega a"
+      },
+      {
+       "id": "a-pig",
+       "match": "a pig",
+       "meaning": "um porco"
+      }
+     ]
+    },
+    {
+     "id": "song-four",
+     "en": "“I ran away from a little old woman, a little old man, a barn full of farmers, a field full of farmers, a cow, and I can run away from you, I can!”",
+     "pt": "“Eu fugi de uma velhinha, de um velhinho, de um celeiro cheio de fazendeiros, de um campo cheio de fazendeiros, de uma vaca, e posso fugir de você também, posso sim!”",
+     "words": [
+      {
+       "id": "i-ran-away-from",
+       "match": "I ran away from",
+       "meaning": "eu fugi de (ran é o passado de run, correr)"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "a-little-old-man",
+       "match": "a little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "a-barn-full-of-farmers",
+       "match": "a barn full of farmers",
+       "meaning": "um celeiro cheio de fazendeiros"
+      },
+      {
+       "id": "a-field-full-of-farmers",
+       "match": "a field full of farmers",
+       "meaning": "um campo cheio de fazendeiros"
+      },
+      {
+       "id": "a-cow",
+       "match": "a cow",
+       "meaning": "uma vaca"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e"
+      },
+      {
+       "id": "i-can-run-away-from-you",
+       "match": "I can run away from you",
+       "meaning": "eu consigo fugir de você; eu sei fugir de você"
+      },
+      {
+       "id": "i-can",
+       "match": "I can",
+       "meaning": "eu consigo sim; é verdade que eu consigo",
+       "occurrence": 2
+      }
+     ]
+    },
+    {
+     "id": "oink",
+     "en": "Oink!",
+     "pt": "Oinc!",
+     "words": [
+      {
+       "id": "oink",
+       "match": "Oink",
+       "meaning": "oinc! (o som que o porco faz)"
+      }
+     ]
+    },
+    {
+     "id": "pig-runs",
+     "en": "The pig runs and runs, but the gingerbread man is too fast.",
+     "pt": "O porco corre e corre, mas o homem de gengibre é rápido demais.",
+     "words": [
+      {
+       "id": "the-pig",
+       "match": "The pig",
+       "meaning": "o porco"
+      },
+      {
+       "id": "runs-and-runs",
+       "match": "runs and runs",
+       "meaning": "corre e corre; corre sem parar"
+      },
+      {
+       "id": "but",
+       "match": "but",
+       "meaning": "mas"
+      },
+      {
+       "id": "the-gingerbread-man",
+       "match": "the gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      },
+      {
+       "id": "is",
+       "match": "is",
+       "meaning": "é"
+      },
+      {
+       "id": "too-fast",
+       "match": "too fast",
+       "meaning": "rápido demais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-fox",
+   "title": "The Fox",
+   "titlePt": "A raposa",
+   "image": "the-fox",
+   "sentences": [
+    {
+     "id": "at-last",
+     "en": "At last, he comes to a fox.",
+     "pt": "Por fim, ele chega a uma raposa.",
+     "words": [
+      {
+       "id": "at-last",
+       "match": "At last",
+       "meaning": "por fim; finalmente"
+      },
+      {
+       "id": "he",
+       "match": "he",
+       "meaning": "ele (o homem de gengibre)"
+      },
+      {
+       "id": "comes-to",
+       "match": "comes to",
+       "meaning": "chega a"
+      },
+      {
+       "id": "a-fox",
+       "match": "a fox",
+       "meaning": "uma raposa"
+      }
+     ]
+    },
+    {
+     "id": "song-five",
+     "en": "“I ran away from a little old woman, a little old man, a barn full of farmers, a field full of farmers, a cow and a pig, and I can run away from you, I can!”",
+     "pt": "“Eu fugi de uma velhinha, de um velhinho, de um celeiro cheio de fazendeiros, de um campo cheio de fazendeiros, de uma vaca e de um porco, e posso fugir de você também, posso sim!”",
+     "words": [
+      {
+       "id": "i-ran-away-from",
+       "match": "I ran away from",
+       "meaning": "eu fugi de (ran é o passado de run, correr)"
+      },
+      {
+       "id": "a-little-old-woman",
+       "match": "a little old woman",
+       "meaning": "uma velhinha (uma senhora de idade, pequena e simpática)"
+      },
+      {
+       "id": "a-little-old-man",
+       "match": "a little old man",
+       "meaning": "um velhinho (um senhor de idade, pequeno e simpático)"
+      },
+      {
+       "id": "a-barn-full-of-farmers",
+       "match": "a barn full of farmers",
+       "meaning": "um celeiro cheio de fazendeiros"
+      },
+      {
+       "id": "a-field-full-of-farmers",
+       "match": "a field full of farmers",
+       "meaning": "um campo cheio de fazendeiros"
+      },
+      {
+       "id": "a-cow",
+       "match": "a cow",
+       "meaning": "uma vaca"
+      },
+      {
+       "id": "and",
+       "match": "and",
+       "meaning": "e",
+       "occurrence": 1
+      },
+      {
+       "id": "a-pig",
+       "match": "a pig",
+       "meaning": "um porco"
+      },
+      {
+       "id": "and-2",
+       "match": "and",
+       "meaning": "e",
+       "occurrence": 2
+      },
+      {
+       "id": "i-can-run-away-from-you",
+       "match": "I can run away from you",
+       "meaning": "eu consigo fugir de você; eu sei fugir de você"
+      },
+      {
+       "id": "i-can",
+       "match": "I can",
+       "meaning": "eu consigo sim; é verdade que eu consigo",
+       "occurrence": 2
+      }
+     ]
+    },
+    {
+     "id": "fox-runs",
+     "en": "The fox runs after him.",
+     "pt": "A raposa corre atrás dele.",
+     "words": [
+      {
+       "id": "the-fox",
+       "match": "The fox",
+       "meaning": "a raposa"
+      },
+      {
+       "id": "runs-after-him",
+       "match": "runs after him",
+       "meaning": "corre atrás dele"
+      }
+     ]
+    },
+    {
+     "id": "foxes-fast",
+     "en": "Foxes can run very fast!",
+     "pt": "Raposas correm muito rápido!",
+     "words": [
+      {
+       "id": "foxes",
+       "match": "Foxes",
+       "meaning": "raposas (todas as raposas)"
+      },
+      {
+       "id": "can-run",
+       "match": "can run",
+       "meaning": "conseguem correr; sabem correr"
+      },
+      {
+       "id": "very-fast",
+       "match": "very fast",
+       "meaning": "muito rápido"
+      }
+     ]
+    },
+    {
+     "id": "fox-catches",
+     "en": "The fox catches the gingerbread man.",
+     "pt": "A raposa pega o homem de gengibre.",
+     "words": [
+      {
+       "id": "the-fox",
+       "match": "The fox",
+       "meaning": "a raposa"
+      },
+      {
+       "id": "catches",
+       "match": "catches",
+       "meaning": "pega; alcança"
+      },
+      {
+       "id": "the-gingerbread-man",
+       "match": "the gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "all-gone",
+   "title": "All Gone",
+   "titlePt": "Sumiu de vez",
+   "image": "all-gone",
+   "sentences": [
+    {
+     "id": "starts-to-eat",
+     "en": "The fox starts to eat the gingerbread man.",
+     "pt": "A raposa começa a comer o homem de gengibre.",
+     "words": [
+      {
+       "id": "the-fox",
+       "match": "The fox",
+       "meaning": "a raposa"
+      },
+      {
+       "id": "starts-to-eat",
+       "match": "starts to eat",
+       "meaning": "começa a comer"
+      },
+      {
+       "id": "the-gingerbread-man",
+       "match": "the gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      }
+     ]
+    },
+    {
+     "id": "oh-dear",
+     "en": "“Oh, dear!” says the gingerbread man.",
+     "pt": "“Ai, ai!”, diz o homem de gengibre.",
+     "words": [
+      {
+       "id": "oh-dear",
+       "match": "Oh, dear",
+       "meaning": "ai, ai!; meu Deus! (para mostrar susto ou preocupação)"
+      },
+      {
+       "id": "says",
+       "match": "says",
+       "meaning": "diz"
+      },
+      {
+       "id": "the-gingerbread-man",
+       "match": "the gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      }
+     ]
+    },
+    {
+     "id": "quarter-gone",
+     "en": "“I'm a quarter gone!”",
+     "pt": "“Já sumiu um quarto de mim!”",
+     "words": [
+      {
+       "id": "i-m",
+       "match": "I'm",
+       "meaning": "eu estou"
+      },
+      {
+       "id": "a-quarter",
+       "match": "a quarter",
+       "meaning": "um quarto (uma de quatro partes iguais)"
+      },
+      {
+       "id": "gone",
+       "match": "gone",
+       "meaning": "sumido; que já se foi"
+      }
+     ]
+    },
+    {
+     "id": "half-gone",
+     "en": "“I'm half gone!”",
+     "pt": "“Já sumiu metade de mim!”",
+     "words": [
+      {
+       "id": "i-m",
+       "match": "I'm",
+       "meaning": "eu estou"
+      },
+      {
+       "id": "half",
+       "match": "half",
+       "meaning": "metade (duas de quatro partes iguais)"
+      },
+      {
+       "id": "gone",
+       "match": "gone",
+       "meaning": "sumido; que já se foi"
+      }
+     ]
+    },
+    {
+     "id": "three-quarters-gone",
+     "en": "“I'm three-quarters gone!”",
+     "pt": "“Já sumiram três quartos de mim!”",
+     "words": [
+      {
+       "id": "i-m",
+       "match": "I'm",
+       "meaning": "eu estou"
+      },
+      {
+       "id": "three-quarters",
+       "match": "three-quarters",
+       "meaning": "três quartos (três de quatro partes iguais)"
+      },
+      {
+       "id": "gone",
+       "match": "gone",
+       "meaning": "sumido; que já se foi"
+      }
+     ]
+    },
+    {
+     "id": "im-all-gone",
+     "en": "“I'm all gone!”",
+     "pt": "“Sumi todinho!”",
+     "words": [
+      {
+       "id": "i-m",
+       "match": "I'm",
+       "meaning": "eu estou"
+      },
+      {
+       "id": "all-gone",
+       "match": "all gone",
+       "meaning": "tudo sumido; não sobrou nada de mim"
+      }
+     ]
+    },
+    {
+     "id": "crumbs",
+     "en": "Only a few crumbs are left.",
+     "pt": "Só sobraram algumas migalhas.",
+     "words": [
+      {
+       "id": "only",
+       "match": "Only",
+       "meaning": "só; apenas"
+      },
+      {
+       "id": "a-few",
+       "match": "a few",
+       "meaning": "alguns; poucos"
+      },
+      {
+       "id": "crumbs",
+       "match": "crumbs",
+       "meaning": "migalhas (pedacinhos bem pequenos de biscoito)"
+      },
+      {
+       "id": "are-left",
+       "match": "are left",
+       "meaning": "sobraram; restam"
+      }
+     ]
+    },
+    {
+     "id": "never-again",
+     "en": "The gingerbread man never talks again.",
+     "pt": "O homem de gengibre nunca mais fala.",
+     "words": [
+      {
+       "id": "the-gingerbread-man",
+       "match": "The gingerbread man",
+       "meaning": "o homem de gengibre (o biscoito em forma de homenzinho)"
+      },
+      {
+       "id": "never",
+       "match": "never",
+       "meaning": "nunca"
+      },
+      {
+       "id": "talks",
+       "match": "talks",
+       "meaning": "fala"
+      },
+      {
+       "id": "again",
+       "match": "again",
+       "meaning": "de novo; outra vez (never… again = nunca mais)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
