@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-boy-who-cried-wolf",
+  "title": "The Boy Who Cried Wolf",
+  "titlePt": "O Menino que Gritava Lobo",
+  "level": "A1",
+  "description": "Um pastorzinho entediado grita “Lobo!” só para ver todo mundo correr. O que vai acontecer quando um lobo aparecer de verdade?",
+  "sources": [
+    {
+      "title": "The Shepherd Boy & the Wolf — The Æsop for Children (1919), Biblioteca do Congresso dos EUA",
+      "url": "https://read.gov/aesop/043.html",
+      "license": "Fábula tradicional atribuída a Esopo, em domínio público. Edição histórica consultada como referência de enredo; texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-shepherd-boy",
+      "title": "The Shepherd Boy",
+      "titlePt": "O pastorzinho",
+      "image": "the-shepherd-boy",
+      "sentences": [
+        {
+          "id": "takes-care", "en": "A boy takes care of sheep.", "pt": "Um menino cuida de ovelhas.",
+          "words": [
+            {"id": "a-boy", "match": "A boy", "meaning": "um menino"},
+            {"id": "takes-care-of", "match": "takes care of", "meaning": "cuida de; toma conta de"},
+            {"id": "sheep", "match": "sheep", "meaning": "ovelhas (em inglês, o plural também é “sheep”)"}
+          ]
+        },
+        {
+          "id": "on-a-hill", "en": "He sits on a green hill, near a dark forest.", "pt": "Ele fica sentado num morro verde, perto de uma floresta escura.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o menino)"},
+            {"id": "sits", "match": "sits", "meaning": "fica sentado; senta-se"},
+            {"id": "on-a-green-hill", "match": "on a green hill", "meaning": "num morro verde"},
+            {"id": "near", "match": "near", "meaning": "perto de"},
+            {"id": "a-dark-forest", "match": "a dark forest", "meaning": "uma floresta escura"}
+          ]
+        },
+        {
+          "id": "the-village", "en": "The village is down the hill.", "pt": "A aldeia fica morro abaixo.",
+          "words": [
+            {"id": "the-village", "match": "The village", "meaning": "a aldeia; a vila"},
+            {"id": "is", "match": "is", "meaning": "fica; está"},
+            {"id": "down-the-hill", "match": "down the hill", "meaning": "morro abaixo; lá embaixo"}
+          ]
+        },
+        {
+          "id": "all-day", "en": "All day, the sheep eat grass.", "pt": "O dia todo, as ovelhas comem capim.",
+          "words": [
+            {"id": "all-day", "match": "All day", "meaning": "o dia todo"},
+            {"id": "the-sheep", "match": "the sheep", "meaning": "as ovelhas"},
+            {"id": "eat", "match": "eat", "meaning": "comem"},
+            {"id": "grass", "match": "grass", "meaning": "capim; grama"}
+          ]
+        },
+        {
+          "id": "so-bored", "en": "“I'm so bored!” says the boy.", "pt": "“Que tédio!”, diz o menino.",
+          "words": [
+            {"id": "im-so-bored", "match": "I'm so bored", "meaning": "estou muito entediado"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-boy", "match": "the boy", "meaning": "o menino"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wolf-wolf",
+      "title": "Wolf! Wolf!",
+      "titlePt": "Lobo! Lobo!",
+      "image": "wolf-wolf",
+      "sentences": [
+        {
+          "id": "an-idea", "en": "Then he has an idea.", "pt": "Então ele tem uma ideia.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "has-an-idea", "match": "has an idea", "meaning": "tem uma ideia"}
+          ]
+        },
+        {
+          "id": "he-cries", "en": "“Wolf! Wolf!” he cries.", "pt": "“Lobo! Lobo!”, grita ele.",
+          "words": [
+            {"id": "wolf-wolf", "match": "Wolf! Wolf", "meaning": "lobo! lobo! (o grito de alarme)"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "cries", "match": "cries", "meaning": "grita (aqui, “cries” não é “chora”)"}
+          ]
+        },
+        {
+          "id": "help", "en": "“Help! A wolf wants my sheep!”", "pt": "“Socorro! Um lobo quer as minhas ovelhas!”",
+          "words": [
+            {"id": "help", "match": "Help", "meaning": "socorro!"},
+            {"id": "a-wolf", "match": "A wolf", "meaning": "um lobo"},
+            {"id": "wants", "match": "wants", "meaning": "quer"},
+            {"id": "my-sheep", "match": "my sheep", "meaning": "minhas ovelhas"}
+          ]
+        },
+        {
+          "id": "they-hear", "en": "The people in the village hear him.", "pt": "As pessoas da aldeia o escutam.",
+          "words": [
+            {"id": "the-people", "match": "The people", "meaning": "as pessoas"},
+            {"id": "in-the-village", "match": "in the village", "meaning": "da aldeia; na aldeia"},
+            {"id": "hear", "match": "hear", "meaning": "escutam; ouvem"},
+            {"id": "him", "match": "him", "meaning": "ele (o menino)"}
+          ]
+        },
+        {
+          "id": "they-run", "en": "They stop working and run up the hill to help.", "pt": "Elas largam o trabalho e sobem o morro correndo para ajudar.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "elas (as pessoas)"},
+            {"id": "stop-working", "match": "stop working", "meaning": "param de trabalhar; largam o trabalho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "run-up-the-hill", "match": "run up the hill", "meaning": "sobem o morro correndo"},
+            {"id": "to-help", "match": "to help", "meaning": "para ajudar"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-wolf",
+      "title": "No Wolf",
+      "titlePt": "Nada de lobo",
+      "image": "no-wolf",
+      "sentences": [
+        {
+          "id": "where", "en": "“Where is the wolf?” they ask.", "pt": "“Onde está o lobo?”, perguntam.",
+          "words": [
+            {"id": "where-is", "match": "Where is", "meaning": "onde está"},
+            {"id": "the-wolf", "match": "the wolf", "meaning": "o lobo"},
+            {"id": "they", "match": "they", "meaning": "elas (as pessoas)"},
+            {"id": "ask", "match": "ask", "meaning": "perguntam"}
+          ]
+        },
+        {
+          "id": "there-is-no-wolf", "en": "There is no wolf.", "pt": "Não tem lobo nenhum.",
+          "words": [
+            {"id": "there-is-no", "match": "There is no", "meaning": "não há; não tem"},
+            {"id": "wolf", "match": "wolf", "meaning": "lobo"}
+          ]
+        },
+        {
+          "id": "laughs", "en": "The boy laughs and laughs.", "pt": "O menino ri sem parar.",
+          "words": [
+            {"id": "the-boy", "match": "The boy", "meaning": "o menino"},
+            {"id": "laughs-and-laughs", "match": "laughs and laughs", "meaning": "ri sem parar"}
+          ]
+        },
+        {
+          "id": "a-joke", "en": "“It's just a joke!” he says.", "pt": "“É só uma brincadeira!”, diz ele.",
+          "words": [
+            {"id": "its-just-a-joke", "match": "It's just a joke", "meaning": "é só uma brincadeira"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "no-lies", "en": "“Don't tell lies,” says an old woman.", "pt": "“Não conte mentiras”, diz uma senhora idosa.",
+          "words": [
+            {"id": "dont-tell-lies", "match": "Don't tell lies", "meaning": "não conte mentiras"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "an-old-woman", "match": "an old woman", "meaning": "uma senhora idosa"}
+          ]
+        },
+        {
+          "id": "walk-back", "en": "The people walk back down the hill.", "pt": "As pessoas descem o morro de volta.",
+          "words": [
+            {"id": "the-people", "match": "The people", "meaning": "as pessoas"},
+            {"id": "walk-back", "match": "walk back", "meaning": "voltam andando"},
+            {"id": "down-the-hill", "match": "down the hill", "meaning": "morro abaixo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Again!",
+      "titlePt": "De novo!",
+      "image": "again",
+      "sentences": [
+        {
+          "id": "next-day", "en": "The next day, the boy is bored again.", "pt": "No dia seguinte, o menino está entediado de novo.",
+          "words": [
+            {"id": "the-next-day", "match": "The next day", "meaning": "no dia seguinte"},
+            {"id": "the-boy", "match": "the boy", "meaning": "o menino"},
+            {"id": "is-bored", "match": "is bored", "meaning": "está entediado"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "he-cries", "en": "“Wolf! Wolf!” he cries.", "pt": "“Lobo! Lobo!”, grita ele.",
+          "words": [
+            {"id": "wolf-wolf", "match": "Wolf! Wolf", "meaning": "lobo! lobo! (o grito de alarme)"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "cries", "match": "cries", "meaning": "grita (aqui, “cries” não é “chora”)"}
+          ]
+        },
+        {
+          "id": "help", "en": "“Help! A wolf wants my sheep!”", "pt": "“Socorro! Um lobo quer as minhas ovelhas!”",
+          "words": [
+            {"id": "help", "match": "Help", "meaning": "socorro!"},
+            {"id": "a-wolf", "match": "A wolf", "meaning": "um lobo"},
+            {"id": "wants", "match": "wants", "meaning": "quer"},
+            {"id": "my-sheep", "match": "my sheep", "meaning": "minhas ovelhas"}
+          ]
+        },
+        {
+          "id": "run-again", "en": "The people run up the hill again.", "pt": "As pessoas sobem o morro correndo de novo.",
+          "words": [
+            {"id": "the-people", "match": "The people", "meaning": "as pessoas"},
+            {"id": "run-up-the-hill", "match": "run up the hill", "meaning": "sobem o morro correndo"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "but-no-wolf", "en": "But there is no wolf.", "pt": "Mas não tem lobo nenhum.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "there-is-no", "match": "there is no", "meaning": "não há; não tem"},
+            {"id": "wolf", "match": "wolf", "meaning": "lobo"}
+          ]
+        },
+        {
+          "id": "laughs-again", "en": "The boy laughs again.", "pt": "O menino ri de novo.",
+          "words": [
+            {"id": "the-boy", "match": "The boy", "meaning": "o menino"},
+            {"id": "laughs", "match": "laughs", "meaning": "ri; dá risada"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "angry", "en": "Now the people are angry.", "pt": "Agora as pessoas estão bravas.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "the-people", "match": "the people", "meaning": "as pessoas"},
+            {"id": "are-angry", "match": "are angry", "meaning": "estão bravas"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-real-wolf",
+      "title": "A Real Wolf",
+      "titlePt": "Um lobo de verdade",
+      "image": "a-real-wolf",
+      "sentences": [
+        {
+          "id": "one-evening", "en": "One evening, the sun goes down behind the trees.", "pt": "Num fim de tarde, o sol se põe atrás das árvores.",
+          "words": [
+            {"id": "one-evening", "match": "One evening", "meaning": "num fim de tarde"},
+            {"id": "the-sun", "match": "the sun", "meaning": "o sol"},
+            {"id": "goes-down", "match": "goes down", "meaning": "se põe"},
+            {"id": "behind", "match": "behind", "meaning": "atrás de"},
+            {"id": "the-trees", "match": "the trees", "meaning": "as árvores"}
+          ]
+        },
+        {
+          "id": "something-moves", "en": "Something moves in the forest.", "pt": "Alguma coisa se mexe na floresta.",
+          "words": [
+            {"id": "something", "match": "Something", "meaning": "alguma coisa"},
+            {"id": "moves", "match": "moves", "meaning": "se mexe"},
+            {"id": "in-the-forest", "match": "in the forest", "meaning": "na floresta"}
+          ]
+        },
+        {
+          "id": "real-wolf", "en": "It's a wolf! A real wolf!", "pt": "É um lobo! Um lobo de verdade!",
+          "words": [
+            {"id": "its", "match": "It's", "meaning": "é"},
+            {"id": "a-wolf", "match": "a wolf", "meaning": "um lobo"},
+            {"id": "a-real-wolf", "match": "A real wolf", "meaning": "um lobo de verdade"}
+          ]
+        },
+        {
+          "id": "to-the-sheep", "en": "The wolf runs to the sheep.", "pt": "O lobo corre na direção das ovelhas.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "runs-to", "match": "runs to", "meaning": "corre na direção de"},
+            {"id": "the-sheep", "match": "the sheep", "meaning": "as ovelhas"}
+          ]
+        },
+        {
+          "id": "scared", "en": "Now the boy is very scared.", "pt": "Agora o menino está com muito medo.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "the-boy", "match": "the boy", "meaning": "o menino"},
+            {"id": "is-very-scared", "match": "is very scared", "meaning": "está com muito medo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nobody-comes",
+      "title": "Nobody Comes",
+      "titlePt": "Ninguém vem",
+      "image": "nobody-comes",
+      "sentences": [
+        {
+          "id": "he-cries", "en": "“Wolf! Wolf!” he cries.", "pt": "“Lobo! Lobo!”, grita ele.",
+          "words": [
+            {"id": "wolf-wolf", "match": "Wolf! Wolf", "meaning": "lobo! lobo! (o grito de alarme)"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "cries", "match": "cries", "meaning": "grita (aqui, “cries” não é “chora”)"}
+          ]
+        },
+        {
+          "id": "this-time", "en": "“Please help! This time it's true!”", "pt": "“Por favor, socorro! Desta vez é verdade!”",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "help", "match": "help", "meaning": "socorro; ajudem"},
+            {"id": "this-time", "match": "This time", "meaning": "desta vez"},
+            {"id": "its-true", "match": "it's true", "meaning": "é verdade"}
+          ]
+        },
+        {
+          "id": "they-hear", "en": "The people in the village hear him.", "pt": "As pessoas da aldeia o escutam.",
+          "words": [
+            {"id": "the-people", "match": "The people", "meaning": "as pessoas"},
+            {"id": "in-the-village", "match": "in the village", "meaning": "da aldeia; na aldeia"},
+            {"id": "hear", "match": "hear", "meaning": "escutam; ouvem"},
+            {"id": "him", "match": "him", "meaning": "ele (o menino)"}
+          ]
+        },
+        {
+          "id": "fool-us", "en": "“He can't fool us again,” they say.", "pt": "“Ele não vai nos enganar de novo”, dizem.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o menino)"},
+            {"id": "cant-fool-us", "match": "can't fool us", "meaning": "não vai conseguir nos enganar"},
+            {"id": "again", "match": "again", "meaning": "de novo"},
+            {"id": "they", "match": "they", "meaning": "elas (as pessoas)"},
+            {"id": "say", "match": "say", "meaning": "dizem"}
+          ]
+        },
+        {
+          "id": "nobody", "en": "Nobody runs up the hill.", "pt": "Ninguém sobe o morro correndo.",
+          "words": [
+            {"id": "nobody", "match": "Nobody", "meaning": "ninguém"},
+            {"id": "runs-up-the-hill", "match": "runs up the hill", "meaning": "sobe o morro correndo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "too-late",
+      "title": "Too Late",
+      "titlePt": "Tarde demais",
+      "image": "too-late",
+      "sentences": [
+        {
+          "id": "many-sheep", "en": "The wolf takes many sheep into the forest.", "pt": "O lobo leva muitas ovelhas para a floresta.",
+          "words": [
+            {"id": "the-wolf", "match": "The wolf", "meaning": "o lobo"},
+            {"id": "takes", "match": "takes", "meaning": "leva embora"},
+            {"id": "many-sheep", "match": "many sheep", "meaning": "muitas ovelhas"},
+            {"id": "into-the-forest", "match": "into the forest", "meaning": "para dentro da floresta"}
+          ]
+        },
+        {
+          "id": "later", "en": "Later, the people come up the hill.", "pt": "Mais tarde, as pessoas sobem o morro.",
+          "words": [
+            {"id": "later", "match": "Later", "meaning": "mais tarde"},
+            {"id": "the-people", "match": "the people", "meaning": "as pessoas"},
+            {"id": "come-up-the-hill", "match": "come up the hill", "meaning": "sobem o morro"}
+          ]
+        },
+        {
+          "id": "sad", "en": "The boy is very sad.", "pt": "O menino está muito triste.",
+          "words": [
+            {"id": "the-boy", "match": "The boy", "meaning": "o menino"},
+            {"id": "is-very-sad", "match": "is very sad", "meaning": "está muito triste"}
+          ]
+        },
+        {
+          "id": "why", "en": "“Why didn't you come?” he asks.", "pt": "“Por que vocês não vieram?”, pergunta ele.",
+          "words": [
+            {"id": "why", "match": "Why", "meaning": "por que"},
+            {"id": "didnt-you-come", "match": "didn't you come", "meaning": "vocês não vieram"},
+            {"id": "he", "match": "he", "meaning": "ele (o menino)"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"}
+          ]
+        },
+        {
+          "id": "when-you-lie", "en": "“When you tell lies, people don't believe you,” says the old woman.", "pt": "“Quando você conta mentiras, as pessoas não acreditam em você”, diz a senhora idosa.",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "you-tell-lies", "match": "you tell lies", "meaning": "você conta mentiras"},
+            {"id": "people", "match": "people", "meaning": "as pessoas"},
+            {"id": "dont-believe-you", "match": "don't believe you", "meaning": "não acreditam em você"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-old-woman", "match": "the old woman", "meaning": "a senhora idosa"}
+          ]
+        },
+        {
+          "id": "not-even", "en": "“Not even when you tell the truth.”", "pt": "“Nem mesmo quando você diz a verdade.”",
+          "words": [
+            {"id": "not-even", "match": "Not even", "meaning": "nem mesmo"},
+            {"id": "when", "match": "when", "meaning": "quando"},
+            {"id": "you-tell-the-truth", "match": "you tell the truth", "meaning": "você diz a verdade"}
+          ]
+        },
+        {
+          "id": "after-that", "en": "After that day, the boy always tells the truth.", "pt": "Depois daquele dia, o menino sempre diz a verdade.",
+          "words": [
+            {"id": "after-that-day", "match": "After that day", "meaning": "depois daquele dia"},
+            {"id": "the-boy", "match": "the boy", "meaning": "o menino"},
+            {"id": "always", "match": "always", "meaning": "sempre"},
+            {"id": "tells-the-truth", "match": "tells the truth", "meaning": "diz a verdade"}
+          ]
+        }
+      ]
+    }
+  ]
+}
