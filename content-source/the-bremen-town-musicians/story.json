@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-bremen-town-musicians",
+  "title": "The Bremen Town Musicians",
+  "titlePt": "Os Músicos de Bremen",
+  "level": "A1",
+  "description": "Um burro, um cachorro, uma gata e um galo fogem de casa para ser músicos em Bremen. No caminho, veem uma casinha iluminada no bosque. Quem será que está lá dentro?",
+  "sources": [
+    {
+      "title": "The Travelling Musicians — Grimms' Fairy Tales, Jacob e Wilhelm Grimm (tradução-base de Edgar Taylor e Marian Edwardes), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto tradicional alemão (Jacob Grimm morreu em 1863 e Wilhelm Grimm em 1859); edição histórica em domínio público consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-old-donkey",
+      "title": "The Old Donkey",
+      "titlePt": "O burro velho",
+      "image": "the-old-donkey",
+      "sentences": [
+        {
+          "id": "on-a-farm", "en": "A donkey works on a farm.", "pt": "Um burro trabalha numa fazenda.",
+          "words": [
+            {"id": "a-donkey", "match": "A donkey", "meaning": "um burro"},
+            {"id": "works", "match": "works", "meaning": "trabalha"},
+            {"id": "on-a-farm", "match": "on a farm", "meaning": "numa fazenda"}
+          ]
+        },
+        {
+          "id": "too-old", "en": "Now he is old, and he can't carry the heavy bags.", "pt": "Agora ele está velho e não consegue carregar os sacos pesados.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "he-is", "match": "he is", "meaning": "ele está"},
+            {"id": "old", "match": "old", "meaning": "velho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he-cant", "match": "he can't", "meaning": "ele não consegue"},
+            {"id": "carry", "match": "carry", "meaning": "carregar"},
+            {"id": "the-heavy-bags", "match": "the heavy bags", "meaning": "os sacos pesados"}
+          ]
+        },
+        {
+          "id": "not-wanted", "en": "The farmer doesn't want him anymore.", "pt": "O fazendeiro não o quer mais.",
+          "words": [
+            {"id": "the-farmer", "match": "The farmer", "meaning": "o fazendeiro"},
+            {"id": "doesnt-want", "match": "doesn't want", "meaning": "não quer"},
+            {"id": "him", "match": "him", "meaning": "o burro (ele)"},
+            {"id": "anymore", "match": "anymore", "meaning": "mais (em “não quer mais”)"}
+          ]
+        },
+        {
+          "id": "go-to-bremen", "en": "“I will go to Bremen,” says the donkey.", "pt": "“Vou para Bremen”, diz o burro.",
+          "words": [
+            {"id": "i-will-go", "match": "I will go", "meaning": "eu vou; eu irei"},
+            {"id": "to-bremen", "match": "to Bremen", "meaning": "para Bremen (uma cidade da Alemanha)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"}
+          ]
+        },
+        {
+          "id": "be-a-musician", "en": "“I will be a musician!”", "pt": "“Vou ser músico!”",
+          "words": [
+            {"id": "i-will-be", "match": "I will be", "meaning": "eu vou ser"},
+            {"id": "a-musician", "match": "a musician", "meaning": "um músico (quem toca ou canta)"}
+          ]
+        },
+        {
+          "id": "down-the-road", "en": "So he walks down the road.", "pt": "Então ele segue pela estrada.",
+          "words": [
+            {"id": "so", "match": "So", "meaning": "então"},
+            {"id": "he-walks", "match": "he walks", "meaning": "ele caminha; ele anda"},
+            {"id": "down-the-road", "match": "down the road", "meaning": "pela estrada"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tired-dog",
+      "title": "The Tired Dog",
+      "titlePt": "O cachorro cansado",
+      "image": "the-tired-dog",
+      "sentences": [
+        {
+          "id": "sees-a-dog", "en": "On the road, the donkey sees a tired dog.", "pt": "Na estrada, o burro vê um cachorro cansado.",
+          "words": [
+            {"id": "on-the-road", "match": "On the road", "meaning": "na estrada"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"},
+            {"id": "sees", "match": "sees", "meaning": "vê"},
+            {"id": "a-tired-dog", "match": "a tired dog", "meaning": "um cachorro cansado"}
+          ]
+        },
+        {
+          "id": "whats-wrong", "en": "“What's wrong?” asks the donkey.", "pt": "“O que foi?”, pergunta o burro.",
+          "words": [
+            {"id": "whats-wrong", "match": "What's wrong", "meaning": "o que foi?; o que aconteceu?"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"}
+          ]
+        },
+        {
+          "id": "cannot-run", "en": "“I'm old, and I can't run fast,” says the dog.", "pt": "“Estou velho e não consigo correr rápido”, diz o cachorro.",
+          "words": [
+            {"id": "im-old", "match": "I'm old", "meaning": "eu estou velho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i-cant", "match": "I can't", "meaning": "eu não consigo"},
+            {"id": "run-fast", "match": "run fast", "meaning": "correr rápido"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"}
+          ]
+        },
+        {
+          "id": "not-wanted", "en": "“My owner doesn't want me anymore.”", "pt": "“Meu dono não me quer mais.”",
+          "words": [
+            {"id": "my-owner", "match": "My owner", "meaning": "meu dono"},
+            {"id": "doesnt-want", "match": "doesn't want", "meaning": "não quer"},
+            {"id": "me", "match": "me", "meaning": "a mim (o cachorro)"},
+            {"id": "anymore", "match": "anymore", "meaning": "mais (em “não quer mais”)"}
+          ]
+        },
+        {
+          "id": "come-with-me", "en": "“Come with me to Bremen!” says the donkey.", "pt": "“Venha comigo para Bremen!”, diz o burro.",
+          "words": [
+            {"id": "come-with-me", "match": "Come with me", "meaning": "venha comigo"},
+            {"id": "to-bremen", "match": "to Bremen", "meaning": "para Bremen"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"}
+          ]
+        },
+        {
+          "id": "musician-too", "en": "“You can be a musician, too.”", "pt": "“Você também pode ser músico.”", "speech": "“You [can](/kən/) be a musician, too.”",
+          "words": [
+            {"id": "you-can-be", "match": "You can be", "meaning": "você pode ser"},
+            {"id": "a-musician", "match": "a musician", "meaning": "um músico"},
+            {"id": "too", "match": "too", "meaning": "também"}
+          ]
+        },
+        {
+          "id": "yes", "en": "“Woof! Yes!” says the dog.", "pt": "“Au! Sim!”, diz o cachorro.",
+          "words": [
+            {"id": "woof", "match": "Woof", "meaning": "au! (o latido do cachorro)"},
+            {"id": "yes", "match": "Yes", "meaning": "sim"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sad-cat",
+      "title": "The Sad Cat",
+      "titlePt": "A gata triste",
+      "image": "the-sad-cat",
+      "sentences": [
+        {
+          "id": "sees-a-cat", "en": "Soon, they see a sad cat.", "pt": "Logo eles veem uma gata triste.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo; pouco depois"},
+            {"id": "they", "match": "they", "meaning": "eles (os animais)", "phonemes": "ðˈA"},
+            {"id": "see", "match": "see", "meaning": "veem"},
+            {"id": "a-sad-cat", "match": "a sad cat", "meaning": "uma gata triste"}
+          ]
+        },
+        {
+          "id": "whats-wrong", "en": "“What's wrong?” asks the dog.", "pt": "“O que foi?”, pergunta o cachorro.",
+          "words": [
+            {"id": "whats-wrong", "match": "What's wrong", "meaning": "o que foi?; o que aconteceu?"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"}
+          ]
+        },
+        {
+          "id": "too-old", "en": "“I'm too old to catch mice,” says the cat.", "pt": "“Estou velha demais para pegar ratos”, diz a gata.",
+          "words": [
+            {"id": "im-too-old", "match": "I'm too old", "meaning": "estou velha demais"},
+            {"id": "to-catch", "match": "to catch", "meaning": "para pegar"},
+            {"id": "mice", "match": "mice", "meaning": "ratos (vários camundongos)"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-cat", "match": "the cat", "meaning": "a gata"}
+          ]
+        },
+        {
+          "id": "not-wanted", "en": "“My owner doesn't want me anymore.”", "pt": "“Minha dona não me quer mais.”",
+          "words": [
+            {"id": "my-owner", "match": "My owner", "meaning": "minha dona"},
+            {"id": "doesnt-want", "match": "doesn't want", "meaning": "não quer"},
+            {"id": "me", "match": "me", "meaning": "a mim (a gata)"},
+            {"id": "anymore", "match": "anymore", "meaning": "mais (em “não quer mais”)"}
+          ]
+        },
+        {
+          "id": "come-with-us", "en": "“Come with us!” says the donkey.", "pt": "“Venha com a gente!”, diz o burro.",
+          "words": [
+            {"id": "come-with-us", "match": "Come with us", "meaning": "venha com a gente"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"}
+          ]
+        },
+        {
+          "id": "sing-at-night", "en": "“You can sing at night.”", "pt": "“Você pode cantar à noite.”", "speech": "“You [can](/kən/) sing at night.”",
+          "words": [
+            {"id": "you-can-sing", "match": "You can sing", "meaning": "você pode cantar"},
+            {"id": "at-night", "match": "at night", "meaning": "à noite"}
+          ]
+        },
+        {
+          "id": "good-idea", "en": "“Meow! What a good idea!” says the cat.", "pt": "“Miau! Que boa ideia!”, diz a gata.",
+          "words": [
+            {"id": "meow", "match": "Meow", "meaning": "miau! (o miado da gata)"},
+            {"id": "what-a-good-idea", "match": "What a good idea", "meaning": "que boa ideia!"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-cat", "match": "the cat", "meaning": "a gata"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-rooster",
+      "title": "The Rooster",
+      "titlePt": "O galo",
+      "image": "the-rooster",
+      "sentences": [
+        {
+          "id": "on-a-gate", "en": "Next, they see a rooster on a gate.", "pt": "Depois eles veem um galo em cima de um portão.",
+          "words": [
+            {"id": "next", "match": "Next", "meaning": "depois; em seguida"},
+            {"id": "they", "match": "they", "meaning": "eles (os animais)", "phonemes": "ðˈA"},
+            {"id": "see", "match": "see", "meaning": "veem"},
+            {"id": "a-rooster", "match": "a rooster", "meaning": "um galo"},
+            {"id": "on-a-gate", "match": "on a gate", "meaning": "em cima de um portão"}
+          ]
+        },
+        {
+          "id": "he-shouts", "en": "“Cock-a-doodle-doo!” he shouts.", "pt": "“Cocoricó!”, grita ele.",
+          "words": [
+            {"id": "cock-a-doodle-doo", "match": "Cock-a-doodle-doo", "meaning": "cocoricó! (o canto do galo)"},
+            {"id": "he-shouts", "match": "he shouts", "meaning": "ele grita"}
+          ]
+        },
+        {
+          "id": "whats-wrong", "en": "“What's wrong?” asks the cat.", "pt": "“O que foi?”, pergunta a gata.",
+          "words": [
+            {"id": "whats-wrong", "match": "What's wrong", "meaning": "o que foi?; o que aconteceu?"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "the-cat", "match": "the cat", "meaning": "a gata"}
+          ]
+        },
+        {
+          "id": "soup-tomorrow", "en": "“The cook wants to make soup tomorrow,” says the rooster.", "pt": "“A cozinheira quer fazer sopa amanhã”, diz o galo.",
+          "words": [
+            {"id": "the-cook", "match": "The cook", "meaning": "a cozinheira (quem faz a comida)"},
+            {"id": "wants-to-make", "match": "wants to make", "meaning": "quer fazer"},
+            {"id": "soup", "match": "soup", "meaning": "sopa"},
+            {"id": "tomorrow", "match": "tomorrow", "meaning": "amanhã"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-rooster", "match": "the rooster", "meaning": "o galo"}
+          ]
+        },
+        {
+          "id": "rooster-soup", "en": "“Rooster soup!”", "pt": "“Sopa de galo!”",
+          "words": [
+            {"id": "rooster-soup", "match": "Rooster soup", "meaning": "sopa de galo"}
+          ]
+        },
+        {
+          "id": "great-voice", "en": "“Come with us!” says the donkey. “You have a great voice.”", "pt": "“Venha com a gente!”, diz o burro. “Você tem uma voz ótima.”",
+          "words": [
+            {"id": "come-with-us", "match": "Come with us", "meaning": "venha com a gente"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"},
+            {"id": "you-have", "match": "You have", "meaning": "você tem"},
+            {"id": "a-great-voice", "match": "a great voice", "meaning": "uma voz ótima"}
+          ]
+        },
+        {
+          "id": "four-friends", "en": "Now four friends walk to Bremen.", "pt": "Agora são quatro amigos caminhando para Bremen.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "four-friends", "match": "four friends", "meaning": "quatro amigos"},
+            {"id": "walk", "match": "walk", "meaning": "caminham"},
+            {"id": "to-bremen", "match": "to Bremen", "meaning": "para Bremen"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-light-in-the-night",
+      "title": "A Light in the Night",
+      "titlePt": "Uma luz na noite",
+      "image": "a-light-in-the-night",
+      "sentences": [
+        {
+          "id": "night-comes", "en": "Bremen is far away, and night comes.", "pt": "Bremen fica longe, e a noite chega.",
+          "words": [
+            {"id": "bremen", "match": "Bremen", "meaning": "Bremen (a cidade)"},
+            {"id": "is-far-away", "match": "is far away", "meaning": "fica longe"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "night-comes", "match": "night comes", "meaning": "a noite chega"}
+          ]
+        },
+        {
+          "id": "in-the-woods", "en": "The four friends stop in the woods.", "pt": "Os quatro amigos param no bosque.",
+          "words": [
+            {"id": "the-four-friends", "match": "The four friends", "meaning": "os quatro amigos"},
+            {"id": "stop", "match": "stop", "meaning": "param"},
+            {"id": "in-the-woods", "match": "in the woods", "meaning": "no bosque"}
+          ]
+        },
+        {
+          "id": "a-light", "en": "“I see a light!” says the rooster.", "pt": "“Estou vendo uma luz!”, diz o galo.",
+          "words": [
+            {"id": "i-see", "match": "I see", "meaning": "eu vejo; estou vendo"},
+            {"id": "a-light", "match": "a light", "meaning": "uma luz"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-rooster", "match": "the rooster", "meaning": "o galo"}
+          ]
+        },
+        {
+          "id": "little-house", "en": "It comes from a little house.", "pt": "Ela vem de uma casinha.",
+          "words": [
+            {"id": "it-comes-from", "match": "It comes from", "meaning": "ela (a luz) vem de"},
+            {"id": "a-little-house", "match": "a little house", "meaning": "uma casinha"}
+          ]
+        },
+        {
+          "id": "looks-in", "en": "The donkey looks in the window.", "pt": "O burro olha pela janela.",
+          "words": [
+            {"id": "the-donkey", "match": "The donkey", "meaning": "o burro"},
+            {"id": "looks-in", "match": "looks in", "meaning": "olha para dentro"},
+            {"id": "the-window", "match": "the window", "meaning": "a janela"}
+          ]
+        },
+        {
+          "id": "three-robbers", "en": "He sees three robbers and a table full of food.", "pt": "Ele vê três ladrões e uma mesa cheia de comida.",
+          "words": [
+            {"id": "he-sees", "match": "He sees", "meaning": "ele vê"},
+            {"id": "three-robbers", "match": "three robbers", "meaning": "três ladrões"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-table", "match": "a table", "meaning": "uma mesa"},
+            {"id": "full-of-food", "match": "full of food", "meaning": "cheia de comida"}
+          ]
+        },
+        {
+          "id": "hungry-and-cold", "en": "“We are hungry and cold,” says the dog.", "pt": "“Estamos com fome e com frio”, diz o cachorro.",
+          "words": [
+            {"id": "we-are", "match": "We are", "meaning": "nós estamos"},
+            {"id": "hungry", "match": "hungry", "meaning": "com fome"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "cold", "match": "cold", "meaning": "com frio"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"}
+          ]
+        },
+        {
+          "id": "an-idea", "en": "“I have an idea,” says the donkey.", "pt": "“Tenho uma ideia”, diz o burro.",
+          "words": [
+            {"id": "i-have", "match": "I have", "meaning": "eu tenho"},
+            {"id": "an-idea", "match": "an idea", "meaning": "uma ideia"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-donkey", "match": "the donkey", "meaning": "o burro"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-big-song",
+      "title": "The Big Song",
+      "titlePt": "A grande cantoria",
+      "image": "the-big-song",
+      "sentences": [
+        {
+          "id": "front-feet", "en": "The donkey puts his front feet on the window.", "pt": "O burro apoia as patas da frente na janela.",
+          "words": [
+            {"id": "the-donkey", "match": "The donkey", "meaning": "o burro"},
+            {"id": "puts", "match": "puts", "meaning": "apoia; coloca"},
+            {"id": "his-front-feet", "match": "his front feet", "meaning": "as patas da frente dele"},
+            {"id": "on-the-window", "match": "on the window", "meaning": "na janela"}
+          ]
+        },
+        {
+          "id": "dog-jumps", "en": "The dog jumps on the donkey's back.", "pt": "O cachorro pula nas costas do burro.",
+          "words": [
+            {"id": "the-dog", "match": "The dog", "meaning": "o cachorro"},
+            {"id": "jumps-on", "match": "jumps on", "meaning": "pula em cima de"},
+            {"id": "the-donkeys-back", "match": "the donkey's back", "meaning": "as costas do burro"}
+          ]
+        },
+        {
+          "id": "cat-climbs", "en": "The cat climbs on the dog.", "pt": "A gata sobe no cachorro.",
+          "words": [
+            {"id": "the-cat", "match": "The cat", "meaning": "a gata"},
+            {"id": "climbs-on", "match": "climbs on", "meaning": "sobe em"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"}
+          ]
+        },
+        {
+          "id": "rooster-flies", "en": "The rooster flies up to the top.", "pt": "O galo voa até o alto.",
+          "words": [
+            {"id": "the-rooster", "match": "The rooster", "meaning": "o galo"},
+            {"id": "flies-up", "match": "flies up", "meaning": "voa para cima"},
+            {"id": "to-the-top", "match": "to the top", "meaning": "até o alto; até o topo"}
+          ]
+        },
+        {
+          "id": "they-sing", "en": "Then they all sing!", "pt": "Então todos cantam!",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "they-all", "match": "they all", "meaning": "todos eles"},
+            {"id": "sing", "match": "sing", "meaning": "cantam"}
+          ]
+        },
+        {
+          "id": "the-song", "en": "Hee-haw! Woof! Meow! Cock-a-doodle-doo!", "pt": "Ió-ió! Au! Miau! Cocoricó!",
+          "words": [
+            {"id": "hee-haw", "match": "Hee-haw", "meaning": "ió-ió! (o zurro do burro)"},
+            {"id": "woof", "match": "Woof", "meaning": "au! (o latido do cachorro)"},
+            {"id": "meow", "match": "Meow", "meaning": "miau! (o miado da gata)"},
+            {"id": "cock-a-doodle-doo", "match": "Cock-a-doodle-doo", "meaning": "cocoricó! (o canto do galo)"}
+          ]
+        },
+        {
+          "id": "crash", "en": "Crash! The window opens, and they all fall in.", "pt": "Crash! A janela se abre, e todos caem lá dentro.",
+          "words": [
+            {"id": "crash", "match": "Crash", "meaning": "crash! (um barulho bem forte)"},
+            {"id": "the-window", "match": "The window", "meaning": "a janela"},
+            {"id": "opens", "match": "opens", "meaning": "se abre"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "they-all", "match": "they all", "meaning": "todos eles"},
+            {"id": "fall-in", "match": "fall in", "meaning": "caem para dentro"}
+          ]
+        },
+        {
+          "id": "a-monster", "en": "“A monster!” shout the robbers, and they run away.", "pt": "“Um monstro!”, gritam os ladrões, e saem correndo.",
+          "words": [
+            {"id": "a-monster", "match": "A monster", "meaning": "um monstro"},
+            {"id": "shout", "match": "shout", "meaning": "gritam"},
+            {"id": "the-robbers", "match": "the robbers", "meaning": "os ladrões"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "they-run-away", "match": "they run away", "meaning": "eles fogem; eles saem correndo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-robber-comes-back",
+      "title": "The Robber Comes Back",
+      "titlePt": "O ladrão volta",
+      "image": "the-robber-comes-back",
+      "sentences": [
+        {
+          "id": "go-to-sleep", "en": "The friends eat and go to sleep.", "pt": "Os amigos comem e vão dormir.",
+          "words": [
+            {"id": "the-friends", "match": "The friends", "meaning": "os amigos"},
+            {"id": "eat", "match": "eat", "meaning": "comem"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "go-to-sleep", "match": "go to sleep", "meaning": "vão dormir"}
+          ]
+        },
+        {
+          "id": "comes-back", "en": "Later, one robber comes back.", "pt": "Mais tarde, um ladrão volta.",
+          "words": [
+            {"id": "later", "match": "Later", "meaning": "mais tarde"},
+            {"id": "one-robber", "match": "one robber", "meaning": "um dos ladrões"},
+            {"id": "comes-back", "match": "comes back", "meaning": "volta"}
+          ]
+        },
+        {
+          "id": "dark-house", "en": "In the dark house, he sees two bright eyes.", "pt": "Na casa escura, ele vê dois olhos brilhantes.",
+          "words": [
+            {"id": "in-the-dark-house", "match": "In the dark house", "meaning": "na casa escura"},
+            {"id": "he-sees", "match": "he sees", "meaning": "ele vê"},
+            {"id": "two-bright-eyes", "match": "two bright eyes", "meaning": "dois olhos brilhantes"}
+          ]
+        },
+        {
+          "id": "cat-and-dog", "en": "The cat scratches him, and the dog bites his leg.", "pt": "A gata o arranha, e o cachorro morde a perna dele.",
+          "words": [
+            {"id": "the-cat", "match": "The cat", "meaning": "a gata"},
+            {"id": "scratches-him", "match": "scratches him", "meaning": "o arranha"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-dog", "match": "the dog", "meaning": "o cachorro"},
+            {"id": "bites", "match": "bites", "meaning": "morde"},
+            {"id": "his-leg", "match": "his leg", "meaning": "a perna dele"}
+          ]
+        },
+        {
+          "id": "donkey-kicks", "en": "The donkey kicks him, and the rooster shouts.", "pt": "O burro lhe dá um coice, e o galo grita.",
+          "words": [
+            {"id": "the-donkey", "match": "The donkey", "meaning": "o burro"},
+            {"id": "kicks-him", "match": "kicks him", "meaning": "dá um coice nele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-rooster", "match": "the rooster", "meaning": "o galo"},
+            {"id": "shouts", "match": "shouts", "meaning": "grita"}
+          ]
+        },
+        {
+          "id": "runs-back", "en": "The robber runs back to his friends.", "pt": "O ladrão volta correndo para os amigos.",
+          "words": [
+            {"id": "the-robber", "match": "The robber", "meaning": "o ladrão"},
+            {"id": "runs-back", "match": "runs back", "meaning": "volta correndo"},
+            {"id": "to-his-friends", "match": "to his friends", "meaning": "para os amigos dele"}
+          ]
+        },
+        {
+          "id": "a-witch", "en": "“There is a witch in the house!” he says. “And a giant monster!”", "pt": "“Tem uma bruxa na casa!”, diz ele. “E um monstro gigante!”",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "há; tem"},
+            {"id": "a-witch", "match": "a witch", "meaning": "uma bruxa"},
+            {"id": "in-the-house", "match": "in the house", "meaning": "na casa"},
+            {"id": "he-says", "match": "he says", "meaning": "ele diz"},
+            {"id": "and", "match": "And", "meaning": "e"},
+            {"id": "a-giant-monster", "match": "a giant monster", "meaning": "um monstro gigante"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-new-home",
+      "title": "A New Home",
+      "titlePt": "Um novo lar",
+      "image": "a-new-home",
+      "sentences": [
+        {
+          "id": "never-come-back", "en": "The robbers never come back.", "pt": "Os ladrões nunca mais voltam.",
+          "words": [
+            {"id": "the-robbers", "match": "The robbers", "meaning": "os ladrões"},
+            {"id": "never-come-back", "match": "never come back", "meaning": "nunca mais voltam"}
+          ]
+        },
+        {
+          "id": "love-the-house", "en": "The four friends love the little house.", "pt": "Os quatro amigos adoram a casinha.",
+          "words": [
+            {"id": "the-four-friends", "match": "The four friends", "meaning": "os quatro amigos"},
+            {"id": "love", "match": "love", "meaning": "adoram"},
+            {"id": "the-little-house", "match": "the little house", "meaning": "a casinha"}
+          ]
+        },
+        {
+          "id": "warm-and-food", "en": "It is warm, and there is a lot of food.", "pt": "Ela é quentinha e tem muita comida.",
+          "words": [
+            {"id": "it-is", "match": "It is", "meaning": "ela (a casa) é"},
+            {"id": "warm", "match": "warm", "meaning": "quentinha; aconchegante"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "there-is", "match": "there is", "meaning": "há; tem"},
+            {"id": "a-lot-of-food", "match": "a lot of food", "meaning": "muita comida"}
+          ]
+        },
+        {
+          "id": "a-home", "en": "Now they have a home and good friends.", "pt": "Agora eles têm um lar e bons amigos.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "they-have", "match": "they have", "meaning": "eles têm"},
+            {"id": "a-home", "match": "a home", "meaning": "um lar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "good-friends", "match": "good friends", "meaning": "bons amigos"}
+          ]
+        },
+        {
+          "id": "every-night", "en": "Every night, they sing together.", "pt": "Toda noite, eles cantam juntos.",
+          "words": [
+            {"id": "every-night", "match": "Every night", "meaning": "toda noite"},
+            {"id": "they", "match": "they", "meaning": "eles (os animais)", "phonemes": "ðˈA"},
+            {"id": "sing", "match": "sing", "meaning": "cantam"},
+            {"id": "together", "match": "together", "meaning": "juntos"}
+          ]
+        },
+        {
+          "id": "never-go", "en": "And they never go to Bremen!", "pt": "E eles nunca vão para Bremen!",
+          "words": [
+            {"id": "and", "match": "And", "meaning": "e"},
+            {"id": "they", "match": "they", "meaning": "eles", "phonemes": "ðˈA"},
+            {"id": "never-go", "match": "never go", "meaning": "nunca vão"},
+            {"id": "to-bremen", "match": "to Bremen", "meaning": "para Bremen"}
+          ]
+        }
+      ]
+    }
+  ]
+}

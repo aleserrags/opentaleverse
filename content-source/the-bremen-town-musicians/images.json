@@ -1,0 +1,65 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1120,
+    "height": 1400,
+    "alt": "Contra o céu azul-escuro e uma lua cheia, um burro de lenço vermelho leva nas costas um cachorro de coleira azul, que leva uma gata de fita amarela, que leva um galo. Os quatro cantam de boca aberta numa estrada de terra; ao longe há uma casinha de janelas acesas."
+  },
+  "the-old-donkey": {
+    "prompt": "prompts/02-the-old-donkey.md",
+    "original": "the-old-donkey.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Numa manhã de outono, o burro de lenço vermelho caminha pela estrada, de cabeça erguida e boca aberta, rumo a uma placa em forma de seta. Atrás ficam três sacos pesados no chão e o fazendeiro, de costas, na porta do celeiro."
+  },
+  "the-tired-dog": {
+    "prompt": "prompts/03-the-tired-dog.md",
+    "original": "the-tired-dog.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Na beira da estrada, um cachorro de coleira azul está deitado na grama, cansado e de língua de fora. O burro para e abaixa a cabeça para falar com ele."
+  },
+  "the-sad-cat": {
+    "prompt": "prompts/04-the-sad-cat.md",
+    "original": "the-sad-cat.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Uma gata cinzenta de fita amarela está sentada num toco, de orelhas caídas e muito triste. O burro e o cachorro olham para ela com pena."
+  },
+  "the-rooster": {
+    "prompt": "prompts/05-the-rooster.md",
+    "original": "the-rooster.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Um galo canta bem alto em cima de um portão de madeira; atrás dele, na porta da casa, há um caldeirão e legumes. O burro, o cachorro e a gata olham para o galo, espantados."
+  },
+  "a-light-in-the-night": {
+    "prompt": "prompts/06-a-light-in-the-night.md",
+    "original": "a-light-in-the-night.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "De noite, no bosque, os quatro animais espiam a janela iluminada de uma casa de pedra, onde três ladrões mascarados riem ao redor de uma mesa com frutas, pão, queijo, torta e, no chão, um saco de moedas de ouro."
+  },
+  "the-big-song": {
+    "prompt": "prompts/07-the-big-song.md",
+    "original": "the-big-song.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Com as patas da frente no parapeito, o burro leva nas costas o cachorro, a gata e o galo, todos gritando ao mesmo tempo. Dentro da casa, os três ladrões se levantam assustados e um banco tomba."
+  },
+  "the-robber-comes-back": {
+    "prompt": "prompts/08-the-robber-comes-back.md",
+    "original": "the-robber-comes-back.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Dentro da casa escura, um ladrão foge assustado para a porta, com o chapéu voando: o cachorro puxa a calça dele, a gata se arrepia na mesa, o galo bate as asas numa viga e o burro levanta uma pata lá fora."
+  },
+  "a-new-home": {
+    "prompt": "prompts/09-a-new-home.md",
+    "original": "a-new-home.png",
+    "width": 1448,
+    "height": 1086,
+    "alt": "Numa noite de outono, os quatro amigos cantam de olhos fechados diante da casa iluminada: o burro deitado na palha, o cachorro no tapete, a gata na janela e o galo na cerca."
+  }
+}
