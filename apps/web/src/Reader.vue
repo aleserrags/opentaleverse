@@ -40,6 +40,8 @@ const { mode, playing, pending, position, spokenTime, message, play, pause, seek
 
 const prose = computed(() => (scene.value?.sentences ?? []).map(sentence => ({ sentence, parts: readingParts(sentence) })))
 const wordKeys = computed(() => prose.value.flatMap(({ parts }) => parts.flatMap(part => part.lookup ? [part.lookup.id] : [])))
+const narrating = computed(() => playing.value && mode.value === 'narration')
+const narrationLabel = computed(() => narrating.value ? 'Pausar narração' : 'Ouvir página')
 const audioStatus = computed(() => pending.value ? 'Carregando áudio…' : message.value)
 const isLookupStatus = computed(() => Boolean(lookup.value && audioHelpId.value === lookup.value.id))
 const activeSentence = computed(() => {
@@ -55,23 +57,25 @@ watch(scene, () => {
   focusWord.value = wordKeys.value[0]
 }, { immediate: true })
 
-/** Aponta a seta do balão para o centro da primeira palavra, que fica na primeira linha do texto. */
+/** A dica fica abaixo da primeira palavra, sem cobrir os controles nem deslocar o texto. */
 function placeTip() {
   const balloon = tip.value
   const word = scenePage.value?.querySelector<HTMLElement>('.english .word')
-  if (!balloon || !word) return
+  if (!balloon?.parentElement || !word) return
   const box = balloon.getBoundingClientRect()
   // A animação de entrada encolhe o balão a partir do centro: o centro não muda, e offsetWidth dá a largura final.
   const width = balloon.offsetWidth
   const left = box.left + (box.width - width) / 2
   const target = word.getClientRects()[0] ?? word.getBoundingClientRect()
   const x = target.left + target.width / 2 - left
+  balloon.style.top = `${target.bottom - balloon.parentElement.getBoundingClientRect().top + 10}px`
   balloon.style.setProperty('--tip-x', `${Math.min(Math.max(x, 20), Math.max(20, width - 20))}px`)
 }
 
 function dismissTip(restoreFocus = false) {
   if (!tipOpen.value) return
   tipOpen.value = false
+  tipObserver?.disconnect()
   if (restoreFocus) {
     void nextTick(() => document.getElementById(`word-${focusWord.value}`)?.focus({ preventScroll: true }))
   }
@@ -117,6 +121,7 @@ function navigateWords(event: KeyboardEvent, target: LookupTarget) {
   }
   if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return
   event.preventDefault()
+  dismissTip()
   const keys = wordKeys.value
   const current = keys.indexOf(focusWord.value ?? '')
   const next = event.key === 'Home' ? 0 : event.key === 'End' ? keys.length - 1 :
@@ -145,7 +150,7 @@ function toggleNarration() {
   if (!scene.value?.narration) return
   dismissTip()
   audioHelpId.value = undefined
-  if (playing.value && mode.value === 'narration') pause()
+  if (narrating.value) pause()
   else void play(scene.value.narration.url, 'narration', position.value)
 }
 
@@ -187,56 +192,54 @@ function clock(seconds: number) {
         <Artwork :image="scene.image" />
       </figure>
       <div class="scene-text">
-        <div class="scene-intro">
-          <header class="scene-heading">
-            <p class="page-number">Página {{ chapter + 1 }} de {{ story.scenes.length }}</p>
-            <h2 id="scene-title" ref="sceneHeading" tabindex="-1">
-              <button
-                v-if="scene.titlePt"
-                class="scene-title-button"
-                type="button"
-                title="Ver tradução do título"
-                aria-haspopup="dialog"
-                :aria-expanded="lookup?.id === 'scene-title'"
-                :aria-controls="lookup?.id === 'scene-title' ? 'reading-help' : undefined"
-                @click="openHelp($event, { id: 'scene-title', text: scene.title, titlePt: scene.titlePt })"
-              ><span lang="en-US">{{ scene.title }}</span> <Icon name="translate" /></button>
-              <template v-else>{{ scene.title }}</template>
-            </h2>
-            <p v-if="showTranslation && scene.titlePt" class="title-translation" lang="pt-BR">{{ scene.titlePt }}</p>
-          </header>
+        <header class="scene-heading">
+          <h2 id="scene-title" ref="sceneHeading" tabindex="-1" aria-describedby="page-number">
+            <button
+              v-if="scene.titlePt"
+              class="scene-title-button"
+              type="button"
+              title="Ver tradução do título"
+              aria-haspopup="dialog"
+              :aria-expanded="lookup?.id === 'scene-title'"
+              :aria-controls="lookup?.id === 'scene-title' ? 'reading-help' : undefined"
+              @click="openHelp($event, { id: 'scene-title', text: scene.title, titlePt: scene.titlePt })"
+            ><span lang="en-US">{{ scene.title }}</span> <Icon name="translate" /></button>
+            <template v-else>{{ scene.title }}</template>
+          </h2>
+          <p v-if="showTranslation && scene.titlePt" class="title-translation" lang="pt-BR">{{ scene.titlePt }}</p>
+        </header>
+        <div class="reading-tools">
           <div v-if="scene.narration" class="narrator">
-            <button class="narrator-play" type="button" :disabled="pending" @click="toggleNarration"><span class="play-disc"><Icon :name="playing && mode === 'narration' ? 'pause' : 'play'" /></span>{{ playing && mode === 'narration' ? 'Pausar narração' : 'Ouvir página' }}</button>
+            <button class="narrator-play" type="button" :aria-label="narrationLabel" :disabled="pending" @click="toggleNarration">
+              <span class="play-disc"><Icon :name="narrating ? 'pause' : 'play'" /></span>
+              <span class="narrator-label">{{ narrationLabel }}</span>
+            </button>
             <div class="narrator-timeline">
               <input type="range" aria-label="Posição da narração" :aria-valuetext="`${clock(position)} de ${clock(scene.narration.durationMs / 1000)}`" min="0" :max="scene.narration.durationMs / 1000" step="0.01" :value="position" @input="skip">
               <span aria-hidden="true">{{ clock(position) }} / {{ clock(scene.narration.durationMs / 1000) }}</span>
             </div>
           </div>
-          <p v-else class="reading-tip">Narração indisponível nesta cena.</p>
-        </div>
-        <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
-        <div class="reading-tools">
+          <p v-else class="narration-missing">Narração indisponível nesta cena.</p>
           <button
             class="button translation-toggle"
             type="button"
+            :aria-label="showTranslation ? 'Ocultar tradução da página' : 'Traduzir página'"
             :aria-expanded="showTranslation"
             aria-controls="scene-prose"
             @click="toggleTranslation"
           >
             <Icon name="translate" />
-            {{ showTranslation ? 'Ocultar tradução' : 'Ver tradução da página' }}
-            <Icon name="down" />
+            <span v-if="showTranslation">Ocultar<span class="translation-detail"> tradução</span></span>
+            <span v-else>Traduzir<span class="translation-detail"> página</span></span>
           </button>
-          <div class="word-tip-slot">
-            <p id="word-help" :class="chapter === 0 ? ['reading-tip', { 'is-covered': tipVisible }] : 'visually-hidden'">
-              {{ verb }} numa palavra{{ showTranslation ? ' em inglês' : '' }} para ver a ajuda.
-              <span class="visually-hidden"> Pelo teclado, use as setas e pressione Enter.</span>
-            </p>
-            <div v-if="chapter === 0" ref="tip" class="word-tip" :class="{ 'is-gone': !tipVisible }" role="note">
-              <Icon name="translate" />
-              <p>{{ verb }} numa palavra para traduzir</p>
-              <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
-            </div>
+        </div>
+        <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
+        <p id="word-help" class="visually-hidden">Use as setas para escolher uma palavra e pressione Enter para ver a tradução.</p>
+        <div v-if="tipVisible" class="word-tip-slot">
+          <div ref="tip" class="word-tip" role="note">
+            <Icon name="translate" />
+            <p>{{ verb }} numa palavra para traduzir</p>
+            <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
           </div>
         </div>
 
@@ -280,6 +283,7 @@ function clock(seconds: number) {
           @listen="playSentence"
         />
         <nav class="page-nav" aria-label="Páginas do livro">
+          <p id="page-number" class="page-number">Página {{ chapter + 1 }} de {{ story.scenes.length }}</p>
           <div class="page-turn">
             <button type="button" class="button" aria-label="Página anterior" :disabled="chapter === 0" @click="move(chapter - 1)"><Icon name="left" /> Anterior</button>
             <button v-if="chapter < story.scenes.length - 1" type="button" class="button button-primary" @click="move(chapter + 1)">Próxima página <Icon name="right" /></button>

@@ -391,6 +391,57 @@ test('tema acompanha o sistema e guarda a escolha entre biblioteca e leitor', as
   await expect(root).toHaveCSS('color-scheme', 'dark')
 })
 
+test('título e controles centralizados, texto logo abaixo e numeração junto à navegação', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  await page.goto(pagePath)
+  await page.getByRole('button', { name: 'Fechar dica' }).click()
+  const number = `Página 1 de ${story.scenes.length}`
+  await expect(page.locator('#scene-title')).toHaveAccessibleDescription(number)
+  await expect(page.locator('#scene-title')).toHaveCSS('text-align', 'center')
+  await expect(page.locator('.page-nav .page-number')).toHaveText(number)
+  await expect(page.locator('.narrator-play')).toHaveAccessibleName('Ouvir página')
+  await expect(page.locator('.word').first()).toHaveAccessibleDescription(/setas.*Enter/)
+  await expect(page.getByText(/numa palavra.*para ver a ajuda/)).toHaveCount(0)
+
+  for (const width of [320, 360, 540, 768, 1280]) {
+    await page.setViewportSize({ width, height: 780 })
+    const layout = await page.locator('.scene-text').evaluate(async scene => {
+      await document.fonts.ready
+      const box = (selector: string) => scene.querySelector(selector)!.getBoundingClientRect()
+      const title = box('#scene-title')
+      const audio = box('.narrator')
+      const play = box('.narrator-play')
+      const slider = box('input[type="range"]')
+      const translation = box('.translation-toggle')
+      const prose = box('.prose')
+      const number = box('.page-number')
+      return {
+        controlsCentered: Math.abs(audio.left + translation.right - prose.left - prose.right) < 2,
+        together: title.bottom <= audio.top && audio.top === translation.top && audio.right < translation.left,
+        gap: prose.top - Math.max(audio.bottom, translation.bottom),
+        footer: prose.bottom <= number.top && number.bottom <= box('.page-turn').top,
+        singleRow: play.right <= slider.left && slider.right <= box('.narrator-timeline span').left,
+        height: Math.max(audio.height, translation.height),
+        playWidth: play.width,
+        playLabel: box('.narrator-label').width > 0,
+        slider: slider.width,
+        label: scene.querySelector<HTMLElement>('.translation-toggle')!.innerText.trim(),
+      }
+    })
+    expect(layout.controlsCentered).toBe(true)
+    expect(layout.together).toBe(true)
+    expect(layout.gap).toBeGreaterThanOrEqual(0)
+    expect(layout.gap).toBeLessThan(24)
+    expect(layout.footer).toBe(true)
+    expect(layout.singleRow).toBe(true)
+    expect(layout.height).toBeLessThanOrEqual(53)
+    expect(layout.playWidth).toBeGreaterThanOrEqual(44)
+    expect(layout.playLabel).toBe(width >= 540)
+    expect(layout.slider).toBeGreaterThan(60)
+    expect(layout.label).toBe(width <= 540 ? 'Traduzir' : 'Traduzir página')
+  }
+})
+
 test('tradução da página intercala os idiomas e acompanha a leitura só enquanto o livro está aberto', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   const scene = story.scenes[0]!
@@ -400,14 +451,14 @@ test('tradução da página intercala os idiomas e acompanha a leitura só enqua
   const translations = prose.locator('[lang="pt-BR"]')
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto(pagePath)
-  await expect(toggle).toHaveAccessibleName('Ver tradução da página')
+  await expect(toggle).toHaveAccessibleName('Traduzir página')
   await expect(toggle).toHaveAttribute('aria-expanded', 'false')
   await expect(translations).toHaveCount(0)
   expect(await prose.textContent()).toBe(original)
 
   await toggle.press('Enter')
   await expect(toggle).toBeFocused()
-  await expect(toggle).toHaveAccessibleName('Ocultar tradução')
+  await expect(toggle).toHaveAccessibleName('Ocultar tradução da página')
   await expect(toggle).toHaveAttribute('aria-expanded', 'true')
   await expect(page.getByRole('note')).toBeHidden()
   if (scene.titlePt) await expect(page.locator('.title-translation')).toHaveText(scene.titlePt)
@@ -502,7 +553,7 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   await expect(annotation).toBeFocused()
   expect(await page.evaluate(() => window.scrollY)).toBe(initialScroll)
 
-  await page.getByRole('button', { name: 'Ver tradução da página' }).click()
+  await page.getByRole('button', { name: 'Traduzir página' }).click()
   await page.getByRole('button', { name: 'Ouvir página' }).click()
   await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
   await expect(page.locator('.is-spoken')).not.toHaveCount(0)
@@ -564,8 +615,15 @@ test('dica de toque aponta para a primeira palavra, some no primeiro uso e não 
   const arrow = await tip.evaluate((element) => {
     const balloon = element.getBoundingClientRect()
     const word = document.querySelector('.english .word')!.getBoundingClientRect()
-    return { x: parseFloat(getComputedStyle(element).getPropertyValue('--tip-x')), word: word.left + word.width / 2 - balloon.left, width: balloon.width }
+    return {
+      x: parseFloat(getComputedStyle(element).getPropertyValue('--tip-x')),
+      word: word.left + word.width / 2 - balloon.left,
+      width: balloon.width,
+      gap: balloon.top - word.bottom,
+    }
   })
+  expect(arrow.gap).toBeGreaterThan(0)
+  expect(arrow.gap).toBeLessThan(20)
   expect(arrow.x).toBeGreaterThanOrEqual(20)
   expect(arrow.x).toBeLessThanOrEqual(arrow.width - 20)
   expect(Math.abs(arrow.x - Math.min(Math.max(arrow.word, 20), arrow.width - 20))).toBeLessThan(1)
