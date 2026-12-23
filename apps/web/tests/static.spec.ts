@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 import type { APIRequestContext, Page } from '@playwright/test'
-import type { Catalog, Story } from '../src/content.generated'
+import type { Catalog, Clip, Story } from '../src/content.generated'
 import { bookPath, pageTitle, site, storyTitle } from '../src/config'
 
 async function firstStory(request: APIRequestContext) {
@@ -579,9 +579,86 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
     await page.getByRole('button', { name: 'Próxima página' }).click()
     const heading = page.getByRole('heading', { name: nextScene.title, exact: true })
     await expect(heading).toBeFocused()
-    await expect(heading.getByRole('button')).toHaveCount(nextScene.titlePt ? 1 : 0)
+    await expect(heading.getByRole('button')).toHaveCount(nextScene.titlePt || nextScene.titleAudio ? 1 : 0)
     expect(audioRequests).toEqual(expectedAudio)
   }
+})
+
+test.describe('balões com cópia', () => {
+  test.use({ permissions: ['clipboard-read', 'clipboard-write'] })
+
+  test('nome e título têm tradução, áudio sob demanda e cópia; a palavra e a frase também se copiam', async ({ page, request }) => {
+    const { story, pagePath } = await firstStory(request)
+    const scene = story.scenes[0]!
+    const audioRequests: string[] = []
+    page.on('request', req => {
+      const path = new URL(req.url()).pathname
+      if (/\.(mp3|bin)$/.test(path)) audioRequests.push(path)
+    })
+    const clipboard = () => page.evaluate(() => navigator.clipboard.readText())
+    const url = (clip: Clip) => typeof clip === 'string' ? clip : clip.url
+    const help = page.getByRole('dialog')
+    await page.setViewportSize({ width: 320, height: 700 })
+    await page.goto(pagePath)
+    // No topo ficam só o nome em inglês e o selo; a tradução aparece no balão.
+    await expect(page.locator('.story-heading')).toHaveText(`${story.title} Nível de inglês ${story.level}`)
+
+    for (const [level, text, translation, clip] of [
+      [1, story.title, story.titlePt, story.titleAudio!],
+      [2, scene.title, scene.titlePt!, scene.titleAudio!],
+    ] as const) {
+      const title = page.getByRole('heading', { level, name: text, exact: true }).getByRole('button')
+      expect((await title.boundingBox())!.height).toBeGreaterThanOrEqual(43.5)
+      const before = audioRequests.length
+      await title.click()
+      await expect(help).toHaveAccessibleName(text)
+      await expect(help.getByText(translation, { exact: true })).toBeVisible()
+      expect(audioRequests).toHaveLength(before)
+      await help.getByRole('button', { name: 'Copiar título em inglês' }).click()
+      await expect.poll(clipboard).toBe(text)
+      await help.getByRole('button', { name: 'Ouvir título' }).click()
+      await expect(help.getByRole('button', { name: 'Parar título' })).toBeVisible()
+      expect(audioRequests.at(-1)).toBe(url(clip))
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+      await page.keyboard.press('Escape')
+      await expect(title).toBeFocused()
+    }
+
+    const sentence = scene.sentences[0]!
+    const word = sentence.words[0]!
+    const text = Array.from(sentence.en).slice(word.start, word.end).join('')
+    await page.locator(`[data-sentence="${sentence.id}"]`).getByRole('button', { name: text, exact: true }).first().click()
+    const copyText = help.getByRole('button', { name: 'Copiar trecho em inglês' })
+    await copyText.click()
+    await expect.poll(clipboard).toBe(text)
+    await expect(help.getByRole('status').filter({ hasText: 'Texto copiado' })).toHaveCount(1)
+    await help.getByRole('button', { name: 'Frase inteira' }).click()
+    await help.getByRole('button', { name: 'Copiar frase em inglês' }).click()
+    await expect.poll(clipboard).toBe(sentence.en)
+  })
+
+  test('sem a API de área de transferência, a cópia usa a alternativa e avisa quando falha', async ({ page, request }) => {
+    const { story, pagePath } = await firstStory(request)
+    // É o que acontece em HTTP pela rede local, como no ./run dev --lan.
+    await page.addInitScript(() => {
+      const clipboard = navigator.clipboard
+      Object.defineProperty(navigator, 'clipboard', { value: undefined })
+      Object.assign(window, { readCopied: () => clipboard.readText() })
+    })
+    await page.goto(pagePath)
+    await page.getByRole('heading', { level: 1 }).getByRole('button').click()
+    const copy = page.getByRole('dialog').getByRole('button', { name: 'Copiar título em inglês' })
+    const error = page.getByText('Não foi possível copiar. Selecione o texto e copie.')
+    await copy.press('Enter')
+    await expect.poll(() => page.evaluate(() => (window as unknown as { readCopied(): Promise<string> }).readCopied()))
+      .toBe(story.title)
+    await expect(copy).toBeFocused()
+    await expect(error).toHaveCount(0)
+
+    await page.evaluate(() => { document.execCommand = () => false })
+    await copy.press('Enter')
+    await expect(error).toBeVisible()
+  })
 })
 
 test('a narração só indica espera após 200 ms, sem deslocar o texto nem perder o foco', async ({ page, request }) => {

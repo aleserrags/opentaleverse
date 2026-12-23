@@ -41,11 +41,14 @@ def create(output):
         return save("media", "", "mp3", render_tone(frequency, seconds))
 
     can, build = render_tone(380, 1), render_tone(440, 1)
+    name, heading = render_tone(520, 1), render_tone(640, 1)
     vocabulary = pack_clips({digest(data): data for data in (can, build)}, save)
+    titles = pack_clips({digest(data): data for data in (name, heading)}, save)
 
     scenes = [
         {
             "id": "door", "title": "A Yellow Door", "titlePt": "Uma porta amarela", "image": art(320, 240, "#b6a2d2"),
+            "titleAudio": titles[digest(heading)],
             "narration": {"url": tone(220, 6), "durationMs": 6000, "voice": "fixture: tom de teste"},
             "sentences": [
                 {
@@ -65,7 +68,7 @@ def create(output):
             ],
         },
         {
-            "id": "key", "title": "Uma chave", "image": art(320, 240, "#99b69a"),
+            "id": "key", "title": "Uma chave", "image": art(320, 240, "#99b69a"), "titleAudio": tone(700, 1),
             "narration": {"url": tone(330, 3), "durationMs": 3000, "voice": "fixture: tom de teste"},
             "sentences": [{
                 "id": "key", "en": "Jo has a key.", "pt": "Jo tem uma chave.", "words": [],
@@ -81,6 +84,7 @@ def create(output):
         }
         story = {
             "schemaVersion": 1, "version": "1.0.0", "license": "CC0", **book, "scenes": scenes,
+            "titleAudio": titles[digest(name)],
             "sources": [{"title": "Fixture", "url": "https://example.org/", "license": "CC0"}],
         }
         validate_schema(story, "Story")

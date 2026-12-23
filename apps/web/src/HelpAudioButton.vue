@@ -2,7 +2,7 @@
 import Icon from './Icon.vue'
 
 const props = defineProps<{
-  label: 'trecho' | 'frase'
+  label: 'trecho' | 'frase' | 'título'
   pending: boolean
   loading: boolean
   playing: boolean

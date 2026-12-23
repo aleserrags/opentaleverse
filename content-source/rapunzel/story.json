@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "id": "rapunzel",
   "title": "Rapunzel",
   "titlePt": "Rapunzel",
+  "titleSpeech": "[Rapunzel](/ɹəpˈʌnzᵊl/)",
   "level": "A1",
   "description": "Uma bruxa prende Rapunzel numa torre sem porta, e só sobe quem chama: “Rapunzel, Rapunzel, jogue suas tranças!”. Um dia, um príncipe ouve a canção da moça. Será que os dois vão ficar juntos?",
   "sources": [

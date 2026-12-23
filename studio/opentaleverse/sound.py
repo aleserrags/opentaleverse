@@ -1,7 +1,7 @@
 import json
 import subprocess
 
-from .content import SHA, asset, read_json, require, scene_fingerprint
+from .content import SHA, asset, read_json, require, scene_fingerprint, title_fingerprint
 
 REPO = "hexgrad/Kokoro-82M"
 REVISION = "f3ff3571791e39611d31c381e3a41a3af07b4987"
@@ -10,6 +10,8 @@ VOICES = ("af_heart", "af_bella", "am_michael")
 RATE = 24_000
 GAP_MS = 380
 MAX_PACK_BYTES = 96 * 1024
+# "_" não é permitido em IDs: o registro dos títulos nunca colide com o de uma cena.
+TITLES_RECORD = "_titles.json"
 
 
 def command(*args, input=None):
@@ -61,6 +63,55 @@ def pack_clips(clips, emit):
     return published
 
 
+def check_synthesis(synthesis, record):
+    require(
+        synthesis["engine"] == "kokoro" and synthesis["revision"] == REVISION
+        and synthesis["weightsSha256"] == WEIGHTS_SHA and synthesis["voice"] in VOICES
+        and synthesis["lang"] == "en-US",
+        f"{record}: origem do áudio inválida",
+    )
+
+
+def load_clip(record, checksum, inspect=None):
+    """MP3 referenciado por um registro, guardado na mesma pasta."""
+    require(isinstance(checksum, str) and SHA.fullmatch(checksum), f"{record}: SHA-256 inválido")
+    data = asset(record.parent / f"{checksum}.mp3", checksum)
+    if inspect:
+        inspect(probe, data)
+    return data
+
+
+def publish_clips(record, checksums, emit, vocabulary, inspect=None):
+    """Publica em blocos os clipes que a história ainda não tem; vocabulary acumula os já publicados."""
+    new_clips = {
+        checksum: load_clip(record, checksum, inspect)
+        for checksum in dict.fromkeys(checksums) if checksum not in vocabulary
+    }
+    vocabulary.update(pack_clips(new_clips, emit))
+
+
+def project_titles(folder, story, emit, strict, vocabulary, inspect=None):
+    """Áudio do nome da história (chave None) e dos títulos das cenas (chave: ID da cena)."""
+    record = folder / "media" / "audio" / TITLES_RECORD
+    if not record.exists():
+        require(not strict, f"{folder.name}: áudio dos títulos pendente")
+        return {}
+    info = read_json(record)
+    check_synthesis(info["synthesis"], record)
+    entries = {**info["scenes"], None: info["story"]}
+    checksums = {}
+    for key, item in [(None, story), *((scene["id"], scene) for scene in story["scenes"])]:
+        entry = entries.get(key)
+        name = f"{folder.name}/{key or 'nome da história'}"
+        if not entry or entry["textSha256"] != title_fingerprint(item):
+            require(not strict, f"Regenere o áudio dos títulos: {name}")
+            print(f"Áudio de título desatualizado ignorado: {name}")
+            continue
+        checksums[key] = entry["sha256"]
+    publish_clips(record, checksums.values(), emit, vocabulary, inspect)
+    return {key: vocabulary[checksum] for key, checksum in checksums.items()}
+
+
 def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
     """inspect(função, *argumentos) agenda a análise do MP3; sem ele, só os hashes são conferidos."""
     target = folder / "media" / "audio"
@@ -74,12 +125,7 @@ def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
         print(f"Áudio desatualizado ignorado: {folder.name}/{scene['id']}")
         return None, {}, None
     synthesis = info["synthesis"]
-    require(
-        synthesis["engine"] == "kokoro" and synthesis["revision"] == REVISION
-        and synthesis["weightsSha256"] == WEIGHTS_SHA and synthesis["voice"] in VOICES
-        and synthesis["lang"] == "en-US",
-        f"{record}: origem do áudio inválida",
-    )
+    check_synthesis(synthesis, record)
     cues = info["cues"]
     sentences = scene["sentences"]
     require(cues.keys() == {s["id"] for s in sentences}, f"{record}: frases e marcas de tempo divergentes")
@@ -97,26 +143,16 @@ def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
     pronunciation_checksums = info["words"]
     require(pronunciation_checksums.keys() == cues.keys(), f"{record}: pronúncias e frases divergentes")
 
-    def load(checksum):
-        require(isinstance(checksum, str) and SHA.fullmatch(checksum), f"{record}: SHA-256 inválido")
-        data = asset(target / f"{checksum}.mp3", checksum)
-        if inspect:
-            inspect(probe, data)
-        return data
-
-    narration_data = load(info["sha256"])
+    narration_data = load_clip(record, info["sha256"], inspect)
     narration = {
         "url": emit("media", "", "mp3", narration_data), "durationMs": info["durationMs"], "voice": synthesis["voice"],
     }
-    new_clips = {}
     for sentence in sentences:
         words = pronunciation_checksums[sentence["id"]]
         require(words.keys() == {word["id"] for word in sentence["words"]}, f"{record}: pronúncias e palavras divergentes")
-        for word in sentence["words"]:
-            checksum = words[word["id"]]
-            if checksum not in vocabulary and checksum not in new_clips:
-                new_clips[checksum] = load(checksum)
-    vocabulary.update(pack_clips(new_clips, emit))
+    publish_clips(record, (
+        pronunciation_checksums[sentence["id"]][word["id"]] for sentence in sentences for word in sentence["words"]
+    ), emit, vocabulary, inspect)
     pronunciations = {
         sentence_id: {word_id: vocabulary[checksum] for word_id, checksum in words.items()}
         for sentence_id, words in pronunciation_checksums.items()

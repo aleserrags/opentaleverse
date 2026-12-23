@@ -2,8 +2,8 @@ from importlib.metadata import version
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .content import digest, json_bytes, require, scene_fingerprint, write
-from .sound import GAP_MS, RATE, REPO, REVISION, VOICES, WEIGHTS_SHA, command, probe
+from .content import digest, json_bytes, require, scene_fingerprint, title_fingerprint, write
+from .sound import GAP_MS, RATE, REPO, REVISION, TITLES_RECORD, VOICES, WEIGHTS_SHA, command, probe
 
 SPEED = 0.92
 SAMPLE = "Three little pigs live near a big tree. “I can build a house,” says Pip. Pop has a can of paint. “Let's go!”"
@@ -86,18 +86,40 @@ def samples(folder):
         print(f"{voice}: {pcm.numel() / RATE:.2f} s ({target / f'{voice}.mp3'})")
 
 
-def generate(folder, scenes, voice):
+def save(kokoro, folder, waveform):
+    data = kokoro.mp3(waveform)
+    checksum = digest(data)
+    write(folder / "media" / "audio" / f"{checksum}.mp3", data)
+    return checksum
+
+
+def generate(folder, voice, scenes=(), story=None):
+    """Narra as cenas informadas; com story, grava também o nome da história e os títulos."""
     kokoro = Kokoro()
     kokoro.voice(voice)
+    if scenes:
+        narrate(kokoro, folder, scenes)
+    if story:
+        narrate_titles(kokoro, folder, story)
+
+
+def narrate_titles(kokoro, folder, story):
+    def clip(item):
+        waveform, trace = kokoro.render(item.get("titleSpeech", item["title"]))
+        print(f"{item['title']}: {trace['phonemes']}", flush=True)
+        return {"sha256": save(kokoro, folder, waveform), "textSha256": title_fingerprint(item), "trace": trace}
+
+    info = {
+        "synthesis": kokoro.metadata, "story": clip(story),
+        "scenes": {scene["id"]: clip(scene) for scene in story["scenes"]},
+    }
+    write(folder / "media" / "audio" / TITLES_RECORD, json_bytes(info))
+
+
+def narrate(kokoro, folder, scenes):
     target = folder / "media" / "audio"
     gap = kokoro.torch.zeros(RATE * GAP_MS // 1000)
     pronunciation_clips = {}
-
-    def save(waveform):
-        data = kokoro.mp3(waveform)
-        checksum = digest(data)
-        write(target / f"{checksum}.mp3", data)
-        return checksum
 
     for scene in scenes:
         cursor = 0
@@ -118,13 +140,13 @@ def generate(folder, scenes, voice):
                 pronunciation = (word["match"], word.get("phonemes"))
                 if pronunciation not in pronunciation_clips:
                     audio, details = kokoro.render(*pronunciation)
-                    pronunciation_clips[pronunciation] = (save(audio), details)
+                    pronunciation_clips[pronunciation] = (save(kokoro, folder, audio), details)
                 checksum, details = pronunciation_clips[pronunciation]
                 words[word["id"]] = checksum
                 trace[f"{sentence_id}/{word['id']}"] = details
             pronunciations[sentence_id] = words
         info = {
-            "sha256": save(kokoro.torch.cat(parts)), "textSha256": scene_fingerprint(scene),
+            "sha256": save(kokoro, folder, kokoro.torch.cat(parts)), "textSha256": scene_fingerprint(scene),
             "synthesis": kokoro.metadata, "cues": cues, "words": pronunciations, "trace": trace,
             "durationMs": round(cursor * 1000 / RATE),
         }

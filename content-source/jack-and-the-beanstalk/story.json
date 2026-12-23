@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "id": "jack-and-the-beanstalk",
   "title": "Jack and the Beanstalk",
   "titlePt": "João e o Pé de Feijão",
@@ -244,6 +244,7 @@
       "id": "fee-fi-fo-fum",
       "title": "Fee-Fi-Fo-Fum!",
       "titlePt": "Fi, fá, fó, fum!",
+      "titleSpeech": "[Fee-Fi-Fo-Fum](/fˈi fˈI fˈO fˈʌm/)!",
       "image": "fee-fi-fo-fum",
       "sentences": [
         {

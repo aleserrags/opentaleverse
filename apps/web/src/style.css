@@ -214,7 +214,6 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 }
 .art-label { position: absolute; top: .65rem; left: .65rem; padding: .35rem .6rem; border-radius: var(--control-radius); }
 .art-missing { width: 100%; height: 100%; justify-content: center; }
-.level { display: inline-flex; border-inline-start: 2px solid var(--accent); color: var(--accent); padding: .25rem .65rem; font-size: .82rem; font-weight: 760; }
 .book-cover {
   position: relative;
   border-radius: .28rem .68rem .68rem .28rem;
@@ -230,9 +229,8 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   background: linear-gradient(90deg, #20110a50, #fff3 1.6%, #fff0 3.8%, #25170838 5%, #fff2 5.8%, transparent 7%);
   box-shadow: inset 0 0 0 1px #2920131a, inset -2px 2px 1px #fff2;
 }
-.cover-level {
-  float: right;
-  margin: .94rem 0 .25rem .45rem;
+/* O selo de nível é o mesmo na estante e no leitor. */
+.level-badge {
   padding: .14rem .38rem;
   color: #684213;
   background: #ffe2a0;
@@ -241,8 +239,9 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   font-weight: 900;
   line-height: 1.3;
 }
-.cover-level[data-level^="B"] { color: #194b42; background: #b5e6d3; }
-.cover-level[data-level^="C"] { color: #712e20; background: #ffc4ac; }
+.level-badge[data-level^="B"] { color: #194b42; background: #b5e6d3; }
+.level-badge[data-level^="C"] { color: #712e20; background: #ffc4ac; }
+.book-card .level-badge { float: right; margin: .94rem 0 .25rem .45rem; }
 .book-card h3 { margin-top: .94rem; font: 670 clamp(1.05rem, 1.52vw, 1.27rem)/1.2 var(--display); letter-spacing: -.022em; overflow-wrap: anywhere; text-wrap: pretty; }
 .book-title-pt { margin-top: .26rem; color: var(--muted); font-size: .95rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
 .book-card:is(:hover, :focus-visible) h3 { color: var(--accent); }
@@ -256,9 +255,8 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 
 /* The reader keeps artwork, prose and page turns on a single paper surface. */
 .reading-shell { width: min(calc(100% - 2rem), 56rem); }
-.story-heading { margin-block: .9rem; text-align: center; }
-.story-heading h1 { font: 680 clamp(1.6rem, 4.2vw, 2.35rem)/1.1 var(--display); letter-spacing: -.035em; text-wrap: balance; }
-.story-subtitle { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .25rem .65rem; margin-top: .25rem; color: var(--muted); font-size: .95rem; font-weight: 600; }
+.story-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .65rem; margin-block: .9rem; text-align: center; }
+.story-heading h1 { min-width: 0; font: 680 clamp(1.6rem, 4.2vw, 2.35rem)/1.1 var(--display); letter-spacing: -.035em; text-wrap: balance; }
 .book-page {
   background: var(--paper);
   border: 1px solid var(--page-line);
@@ -272,7 +270,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .scene-text { max-width: 44rem; margin-inline: auto; padding: clamp(1.05rem, 3.4vw, 2rem); padding-top: .9rem; }
 .scene-heading { text-align: center; }
 .scene-heading h2 { font: 650 clamp(1.55rem, 4vw, 2rem)/1.1 var(--display); letter-spacing: -.025em; text-wrap: balance; }
-.scene-title-button {
+.title-button {
   max-inline-size: 100%;
   min-block-size: 2.75rem;
   padding: 0;
@@ -285,8 +283,10 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   text-align: inherit;
   overflow-wrap: anywhere;
 }
-.scene-title-button:hover, .scene-title-button[aria-expanded="true"] { background: var(--accent-soft); }
-.scene-title-button svg { color: var(--accent); font-size: .6em; }
+.title-button:hover, .title-button[aria-expanded="true"] { background: var(--accent-soft); }
+.title-button svg { color: var(--accent); font-size: .6em; }
+/* No cabeçalho, a área de toque cresce sem empurrar o subtítulo. */
+.story-heading .title-button { min-block-size: 0; margin-block: -.5rem; padding-block: .5rem; vertical-align: top; }
 .title-translation { padding-bottom: .3rem; color: var(--accent); font-size: 1.1rem; font-weight: 650; text-wrap: balance; }
 .reading-tools { container-type: inline-size; display: flex; justify-content: center; gap: min(2vw, .625rem); margin-top: .55rem; }
 .narrator {
@@ -470,9 +470,11 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .reading-help[data-placement="above"]::before { bottom: -.32rem; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); }
 .reading-help[data-placement="below"]::before { top: -.32rem; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .help-surface { padding: .6rem .85rem .75rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--surface-radius); overflow: auto; overscroll-behavior: contain; }
-.help-header { display: flex; align-items: center; justify-content: space-between; gap: .45rem; }
-.help-header h3 { color: var(--accent); font: 670 1.3rem/1.2 var(--display); overflow-wrap: anywhere; }
-.help-close { margin-inline-end: -.35rem; border-color: transparent; }
+.help-header { display: flex; align-items: center; gap: .15rem; }
+.help-header h3 { min-width: 0; color: var(--accent); font: 670 1.3rem/1.2 var(--display); overflow-wrap: anywhere; }
+.help-close { margin-inline: auto -.35rem; border-color: transparent; }
+.help-copy { border-color: transparent; background: transparent; }
+.clipboard-field { position: fixed; inset: 0 auto auto 0; opacity: 0; }
 .help-meaning, .help-sentence { font-size: .95rem; line-height: 1.45; overflow-wrap: anywhere; }
 .help-audio { width: min(8.75rem, 100%); margin-top: .4rem; font-size: .9rem; padding: .25rem .65rem; }
 .help-meaning .help-audio:not(.button-primary) { background: var(--accent-soft); }
@@ -494,6 +496,10 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .help-toggle svg:last-child { margin-inline-start: auto; }
 .help-sentence { padding: .55rem .65rem; border-inline-start: 2px solid var(--accent); border-radius: var(--control-radius); background: var(--accent-soft); }
 .help-caption { margin-bottom: .16rem; color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+.help-caption-row { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+/* O botão mantém 44 px de toque sem afastar a legenda da frase. */
+.help-caption-row .help-copy { margin: -.65rem -.45rem -.65rem 0; }
+.help-sentence .help-copy:hover { background: var(--paper); }
 .help-sentence p + .help-caption { margin-top: .55rem; }
 .page-nav { margin-top: 1.15rem; }
 .page-number {
@@ -530,8 +536,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .legal ul { margin: 0; padding-inline-start: 1.25rem; }
 
 @media (min-width: 46rem) {
-  .story-heading { text-align: start; }
-  .story-subtitle { justify-content: start; }
+  .story-heading { justify-content: start; text-align: start; }
 }
 
 @media (min-width: 46rem) and (max-height: 52rem) {
@@ -576,7 +581,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .level-choice select { font-size: .87rem; padding-inline: .75rem 1.85rem; }
   .level-choice svg { right: .6rem; }
   .book-title-pt { font-size: .88rem; }
-  .cover-level { font-size: .72rem; padding-inline: .3rem; }
+  .level-badge { font-size: .72rem; padding-inline: .3rem; }
   .footer-inner { font-size: .82rem; }
 }
 
@@ -676,9 +681,8 @@ span.skeleton { border-radius: .45rem; }
 }
 
 .story-loading :is(h1, h2) .skeleton { display: inline-block; vertical-align: middle; }
-.story-loading h1 .skeleton { width: min(80%, 10em); height: .8em; }
-.story-loading .story-subtitle { min-height: 1.625rem; }
-.story-loading .story-subtitle .skeleton { width: min(64%, 14rem); height: .9rem; }
+.story-loading h1 .skeleton { width: min(62vw, 10em); height: .8em; }
+.story-loading .story-heading > .skeleton { width: 1.6rem; height: 1.2rem; }
 .story-loading h2 { line-height: 2.75rem; }
 .story-loading h2 .skeleton { width: min(80%, 8em); height: .82em; }
 .story-loading .narrator { min-height: 3.23rem; }

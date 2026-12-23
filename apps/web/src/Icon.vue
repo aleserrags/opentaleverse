@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'spinner' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' }>()
+defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'spinner' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' | 'copy' | 'check' }>()
 </script>
 
 <template>
@@ -28,6 +28,11 @@ defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'sp
     <path v-else-if="name === 'down'" d="m6 9 6 6 6-6" />
     <path v-else-if="name === 'translate'" d="M3 6h12m-6-3v3m4 0c-1 6-5 9-10 11m3-8c1 3 3 5 6 7m1 4 4-9 4 9m-6.5-3h5" />
     <path v-else-if="name === 'close'" d="m6 6 12 12M6 18 18 6" />
+    <g v-else-if="name === 'copy'">
+      <rect x="9" y="9" width="11" height="11" rx="2" />
+      <path d="M5 15V6a2 2 0 0 1 2-2h8" />
+    </g>
+    <path v-else-if="name === 'check'" d="m5 12.5 4.5 4.5L19 7.5" />
     <g v-else-if="name === 'search'">
       <circle cx="10.5" cy="10.5" r="6" />
       <path d="m15 15 5 5" />

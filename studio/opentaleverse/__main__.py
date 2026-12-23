@@ -28,9 +28,11 @@ def arguments():
         sub.add_parser(name).add_argument("output")
     sub.add_parser("verify").add_argument("--snapshot")
     sub.add_parser("voice-samples", help="Gera três amostras de voz en-US do Kokoro").add_argument("story")
-    audio = sub.add_parser("audio", help="Gera narração, marcas de tempo e vocabulário em CPU")
+    audio = sub.add_parser("audio", help="Gera narração, marcas de tempo, vocabulário e títulos em CPU")
     audio.add_argument("story")
-    audio.add_argument("--scene", action="append", help="ID da cena; repita para selecionar várias")
+    selection = audio.add_mutually_exclusive_group()
+    selection.add_argument("--scene", action="append", help="ID da cena; repita para selecionar várias")
+    selection.add_argument("--titles", action="store_true", help="Gera só o nome da história e os títulos das cenas")
     audio.add_argument("--voice", choices=VOICES, default=VOICES[0])
     image = sub.add_parser("import-image", help="Otimiza um original PNG e registra os direitos")
     image.add_argument("story")
@@ -82,7 +84,7 @@ def main():
             from .kokoro_audio import generate
             scenes = [scene for scene in story["scenes"] if not args.scene or scene["id"] in args.scene]
             require(not args.scene or set(args.scene) == {scene["id"] for scene in scenes}, "ID de cena desconhecido")
-            generate(folder, scenes, args.voice)
+            generate(folder, args.voice, () if args.titles else scenes, None if args.scene else story)
     return 0
 
 

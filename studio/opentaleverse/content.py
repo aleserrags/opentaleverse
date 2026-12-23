@@ -128,6 +128,11 @@ def scene_fingerprint(scene):
     return digest(json_bytes(scene["sentences"]))
 
 
+def title_fingerprint(item):
+    """item é a história ou uma cena: o áudio do título depende do título e da forma de síntese."""
+    return digest(json_bytes({key: item[key] for key in ("title", "titleSpeech") if key in item}))
+
+
 def asset(path, checksum):
     require(isinstance(checksum, str) and SHA.fullmatch(checksum), f"SHA-256 inválido: {path}")
     require(not path.parent.is_symlink() and not path.is_symlink() and path.is_file(), f"Mídia ausente: {path}")

@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import type { Sentence, Story, Word } from './content.generated'
+import type { Clip, Sentence, Story, Word } from './content.generated'
 import Artwork from './Artwork.vue'
 import Icon from './Icon.vue'
 import ReadingHelp from './ReadingHelp.vue'
+import TitleButton from './TitleButton.vue'
 import { useReaderAudio } from './reader-audio'
 import { readingParts } from './reading-parts'
 
@@ -12,7 +13,7 @@ interface LookupTarget {
   text: string
   word?: Word
   sentence?: Sentence
-  titlePt?: string
+  title?: { pt?: string; audio?: Clip }
 }
 
 interface Lookup extends LookupTarget {
@@ -155,9 +156,10 @@ function toggleNarration() {
 
 function pronounce() {
   const current = lookup.value
-  if (!current?.word?.audio) return
+  const clip = current?.word?.audio ?? current?.title?.audio
+  if (!current || !clip) return
   audioHelpId.value = current.id
-  void play(current.word.audio, 'word')
+  void play(clip, 'word')
 }
 
 function playSentence() {
@@ -183,8 +185,14 @@ function clock(seconds: number) {
 <template>
   <article v-if="scene" class="reader">
     <header class="story-heading">
-      <h1 lang="en-US">{{ story.title }}</h1>
-      <p class="story-subtitle">{{ story.titlePt }} <span class="level">Inglês · {{ story.level }}</span></p>
+      <h1>
+        <TitleButton
+          :text="story.title"
+          :open="lookup?.id === 'story-title'"
+          @open="openHelp($event, { id: 'story-title', text: story.title, title: { pt: story.titlePt, audio: story.titleAudio } })"
+        />
+      </h1>
+      <span class="level-badge" :data-level="story.level"><span class="visually-hidden">Nível de inglês </span>{{ story.level }}</span>
     </header>
     <section ref="scenePage" class="book-page" aria-labelledby="scene-title">
       <figure class="scene-visual">
@@ -193,16 +201,12 @@ function clock(seconds: number) {
       <div class="scene-text">
         <header class="scene-heading">
           <h2 id="scene-title" ref="sceneHeading" tabindex="-1" aria-describedby="page-number">
-            <button
-              v-if="scene.titlePt"
-              class="scene-title-button"
-              type="button"
-              title="Ver tradução do título"
-              aria-haspopup="dialog"
-              :aria-expanded="lookup?.id === 'scene-title'"
-              :aria-controls="lookup?.id === 'scene-title' ? 'reading-help' : undefined"
-              @click="openHelp($event, { id: 'scene-title', text: scene.title, titlePt: scene.titlePt })"
-            ><span lang="en-US">{{ scene.title }}</span> <Icon name="translate" /></button>
+            <TitleButton
+              v-if="scene.titlePt || scene.titleAudio"
+              :text="scene.title"
+              :open="lookup?.id === 'scene-title'"
+              @open="openHelp($event, { id: 'scene-title', text: scene.title, title: { pt: scene.titlePt, audio: scene.titleAudio } })"
+            />
             <template v-else>{{ scene.title }}</template>
           </h2>
           <p v-if="showTranslation && scene.titlePt" class="title-translation" lang="pt-BR">{{ scene.titlePt }}</p>
@@ -278,8 +282,9 @@ function clock(seconds: number) {
           :fragment="lookup.fragment"
           :keyboard="lookup.keyboard"
           :text="lookup.text"
-          :meaning="lookup.word?.meaning ?? lookup.titlePt"
-          :pronunciation="Boolean(lookup.word?.audio)"
+          :label="lookup.title ? 'título' : 'trecho'"
+          :meaning="lookup.word?.meaning ?? lookup.title?.pt"
+          :pronunciation="Boolean(lookup.word?.audio ?? lookup.title?.audio)"
           :sentence="lookup.sentence"
           :sentence-audio="Boolean(lookup.sentence?.cue && scene.narration)"
           :pending="pending"

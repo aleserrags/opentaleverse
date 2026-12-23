@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { Sentence } from './content.generated'
+import CopyButton from './CopyButton.vue'
 import HelpAudioButton from './HelpAudioButton.vue'
 import Icon from './Icon.vue'
 import type { AudioMode } from './reader-audio'
@@ -10,6 +11,7 @@ const props = defineProps<{
   fragment: number
   keyboard: boolean
   text: string
+  label: 'trecho' | 'título'
   meaning?: string
   pronunciation?: boolean
   sentence?: Pick<Sentence, 'en' | 'pt'>
@@ -28,7 +30,12 @@ const emit = defineEmits<{
 const popover = ref<HTMLElement>()
 const surface = ref<HTMLElement>()
 const showSentence = ref(!props.meaning)
+const copyError = ref('')
 let observer: ResizeObserver | undefined
+
+function reportCopy(copied: boolean) {
+  copyError.value = copied ? '' : 'Não foi possível copiar. Selecione o texto e copie.'
+}
 
 function position() {
   const panel = popover.value
@@ -111,13 +118,14 @@ onBeforeUnmount(() => {
     <div ref="surface" class="help-surface">
       <header class="help-header">
         <h3 id="reading-help-label" lang="en-US">{{ text }}</h3>
+        <CopyButton :text="text" :label="`Copiar ${label} em inglês`" @result="reportCopy" />
         <button class="button icon-button help-close" type="button" aria-label="Fechar ajuda" @click="emit('close', true)"><Icon name="close" /></button>
       </header>
-      <div v-if="meaning" class="help-meaning">
-        <p>{{ meaning }}</p>
+      <div v-if="meaning || pronunciation" class="help-meaning">
+        <p v-if="meaning">{{ meaning }}</p>
         <HelpAudioButton
           v-if="pronunciation"
-          label="trecho"
+          :label="label"
           :pending="pending"
           :loading="loading === 'word'"
           :playing="playing === 'word'"
@@ -129,7 +137,10 @@ onBeforeUnmount(() => {
         <Icon name="translate" /> Frase inteira <Icon :name="showSentence ? 'up' : 'down'" />
       </button>
       <div v-if="sentence && showSentence" class="help-sentence">
-        <p class="help-caption">Frase em inglês</p>
+        <div class="help-caption-row">
+          <p class="help-caption">Frase em inglês</p>
+          <CopyButton :text="sentence.en" label="Copiar frase em inglês" @result="reportCopy" />
+        </div>
         <p lang="en-US">{{ sentence.en }}</p>
         <p class="help-caption">Frase em português</p>
         <p lang="pt-BR">{{ sentence.pt }}</p>
@@ -143,7 +154,7 @@ onBeforeUnmount(() => {
           @stop="emit('stop')"
         />
       </div>
-      <p class="audio-status" role="status">{{ status }}</p>
+      <p class="audio-status" role="status">{{ copyError || status }}</p>
     </div>
   </aside>
 </template>

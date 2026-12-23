@@ -33,9 +33,9 @@ Nas adaptações, preserve o conceito geral da história, conforme a regra de [r
 
 ## 3. Gere o áudio e valide
 
-Use `./run studio voice-samples <id>` para comparar as vozes do Kokoro e `./run studio audio <id> --voice <voz>` para gerar a narração e as pronúncias com uma voz consistente. Se o texto ou o vocabulário mudar, regenere as cenas afetadas com `--scene <cena>`.
+Use `./run studio voice-samples <id>` para comparar as vozes do Kokoro e `./run studio audio <id> --voice <voz>` para gerar a narração, as pronúncias e o áudio do nome da história e dos títulos com uma voz consistente. Se o texto ou o vocabulário mudar, regenere as cenas afetadas com `--scene <cena>`; se mudar o nome da história ou um título, use `--titles`. Corrija a pronúncia de um título com `titleSpeech`.
 
-Rode `./run dev` e abra o conto no leitor: confira os títulos traduzíveis, o apoio visual, **Ouvir trecho** e **Frase inteira** com inglês e português. Depois rode `./run check` e use a skill `revisao-editorial` para preparar o parecer.
+Rode `./run dev` e abra o conto no leitor: confira o nome e os títulos, com tradução e **Ouvir título**, o apoio visual, **Ouvir trecho** e **Frase inteira** com inglês e português. Depois rode `./run check` e use a skill `revisao-editorial` para preparar o parecer.
 
 ## 4. Revise e faça o commit
 

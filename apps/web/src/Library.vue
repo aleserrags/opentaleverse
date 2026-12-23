@@ -95,7 +95,7 @@ async function showMore() {
           <div class="book-cover">
             <Artwork :image="book.cover" cover />
           </div>
-          <span :id="`level-${book.id}`" class="cover-level" :data-level="book.level"><span class="visually-hidden">Nível </span>{{ book.level }}</span>
+          <span :id="`level-${book.id}`" class="level-badge" :data-level="book.level"><span class="visually-hidden">Nível </span>{{ book.level }}</span>
           <h3 :id="`title-${book.id}`" lang="en-US">{{ book.title }}</h3>
           <p :id="`pt-${book.id}`" class="book-title-pt">{{ book.titlePt }}</p>
         </a>

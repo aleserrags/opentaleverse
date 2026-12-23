@@ -9,8 +9,8 @@ from PIL import Image, ImageDraw
 
 from opentaleverse.banner import HEIGHT, MAX_BYTES, WIDTH, import_banner, load_banner
 from opentaleverse.content import SOURCE, InvalidContent, annotations, json_bytes, load_story, read_json, write
-from opentaleverse.export import asset_url, export
-from opentaleverse.sound import pack_clips
+from opentaleverse.export import asset_url, export, story_projection
+from opentaleverse.sound import TITLES_RECORD, pack_clips
 from opentaleverse.static import SITE, generated, scan
 
 TEMPLATE = b"<head><!-- page --><title>x</title><!-- /page --></head><!-- loading --><!-- /loading -->"
@@ -105,6 +105,30 @@ class EditorialTests(unittest.TestCase):
                     export(strict=True)
                 catalog, _ = export(strict=False)
             self.assertEqual([book["id"] for book in catalog["books"]], [folder.name])
+
+    def test_titles_need_current_audio_in_the_build_but_not_in_development(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary) / "the-three-little-pigs"
+            shutil.copytree(SOURCE / folder.name, folder, ignore=shutil.ignore_patterns("originals", "voice-samples"))
+            story = story_projection(folder, asset_url, strict=True)
+            self.assertIn("titleAudio", story)
+            self.assertTrue(all("titleAudio" in scene for scene in story["scenes"]))
+
+            draft = read_json(folder / "story.json")
+            draft["scenes"][0]["titleSpeech"] = "Another way to say it"
+            write(folder / "story.json", json_bytes(draft))
+            with self.assertRaisesRegex(InvalidContent, "Regenere o áudio dos títulos"):
+                story_projection(folder, asset_url, strict=True)
+            with patch("opentaleverse.sound.print", create=True):
+                story = story_projection(folder, asset_url, strict=False)
+            self.assertNotIn("titleAudio", story["scenes"][0])
+            self.assertIn("titleAudio", story["scenes"][1])
+            self.assertNotIn(b"titleSpeech", json_bytes(story))
+
+            (folder / "media" / "audio" / TITLES_RECORD).unlink()
+            with self.assertRaisesRegex(InvalidContent, "áudio dos títulos pendente"):
+                story_projection(folder, asset_url, strict=True)
+            self.assertNotIn("titleAudio", story_projection(folder, asset_url, strict=False))
 
     def test_audio_is_inspected_on_export_but_not_when_only_comparing_hashes(self):
         with patch("opentaleverse.export.folders", return_value=[SOURCE / "the-three-little-pigs"]):

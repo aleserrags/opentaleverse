@@ -50,6 +50,7 @@
         "id": {"$ref": "#/$defs/Id"},
         "title": {"$ref": "#/$defs/Text"},
         "titlePt": {"$ref": "#/$defs/Text"},
+        "titleSpeech": {"$ref": "#/$defs/Text"},
         "image": {"$ref": "#/$defs/Id"},
         "sentences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/EditorialSentence"}}
       }
@@ -63,6 +64,7 @@
         "id": {"$ref": "#/$defs/Id"},
         "title": {"$ref": "#/$defs/Text"},
         "titlePt": {"$ref": "#/$defs/Text"},
+        "titleSpeech": {"$ref": "#/$defs/Text"},
         "level": {"$ref": "#/$defs/Level"},
         "description": {"$ref": "#/$defs/Text"},
         "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Source"}},
@@ -93,6 +95,7 @@
         "byteLength": {"type": "integer", "minimum": 1, "maximum": 98304}
       }
     },
+    "Clip": {"oneOf": [{"$ref": "#/$defs/AudioUrl"}, {"$ref": "#/$defs/PackedAudio"}]},
     "Word": {
       "type": "object", "additionalProperties": false,
       "required": ["id", "start", "end", "meaning"],
@@ -101,7 +104,7 @@
         "start": {"type": "integer", "minimum": 0},
         "end": {"type": "integer", "minimum": 1},
         "meaning": {"$ref": "#/$defs/Text"},
-        "audio": {"oneOf": [{"$ref": "#/$defs/AudioUrl"}, {"$ref": "#/$defs/PackedAudio"}]}
+        "audio": {"$ref": "#/$defs/Clip"}
       }
     },
     "Cue": {
@@ -139,6 +142,7 @@
         "id": {"$ref": "#/$defs/Id"},
         "title": {"$ref": "#/$defs/Text"},
         "titlePt": {"$ref": "#/$defs/Text"},
+        "titleAudio": {"$ref": "#/$defs/Clip"},
         "image": {"$ref": "#/$defs/Image"},
         "narration": {"$ref": "#/$defs/Narration"},
         "sentences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Sentence"}}
@@ -153,6 +157,7 @@
         "id": {"$ref": "#/$defs/Id"},
         "title": {"$ref": "#/$defs/Text"},
         "titlePt": {"$ref": "#/$defs/Text"},
+        "titleAudio": {"$ref": "#/$defs/Clip"},
         "level": {"$ref": "#/$defs/Level"},
         "description": {"$ref": "#/$defs/Text"},
         "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/Source"}},

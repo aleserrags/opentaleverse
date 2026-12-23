@@ -5,7 +5,7 @@ from .content import (
     InvalidContent, annotations, digest, folders, json_bytes, load_story, read_json, require, validate_schema, write,
 )
 from .images import project_image
-from .sound import project_audio
+from .sound import project_audio, project_titles
 
 # Detect common credential encodings independently of the export allowlist.
 SECRET = re.compile(
@@ -24,7 +24,7 @@ def asset_url(directory, prefix, extension, data):
 
 def story_projection(folder, emit, strict, inspect=None):
     draft, images = load_story(folder)
-    release = {key: value for key, value in draft.items() if key not in ("cover", "scenes")}
+    release = {key: value for key, value in draft.items() if key not in ("cover", "scenes", "titleSpeech")}
     image_projection = {}
     for image_id, request in images.items():
         image, _ = project_image(folder, image_id, request, emit, strict, cover=image_id == draft["cover"])
@@ -54,6 +54,12 @@ def story_projection(folder, emit, strict, inspect=None):
                 rendered["cue"] = audio_record["cues"][sentence_id]
             sentences.append({**rendered, "words": words})
         scenes.append({**view, "sentences": sentences})
+    titles = project_titles(folder, draft, emit, strict, vocabulary, inspect)
+    if clip := titles.get(None):
+        release["titleAudio"] = clip
+    for scene in scenes:
+        if clip := titles.get(scene["id"]):
+            scene["titleAudio"] = clip
     release["scenes"] = scenes
     validate_schema(release, "Story")
     reject_secrets(json_bytes(release), folder.name)
