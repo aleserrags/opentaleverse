@@ -2,6 +2,10 @@
 
 Este roteiro vale para toda capa e cena gerada pela IA, antes de importar a imagem ou de usá-la como referência, e é o que a skill `revisao-editorial` repete no parecer. As regras curtas estão em [`AGENTS.md`](../AGENTS.md#revisão-editorial-e-publicação); aqui estão o procedimento e os modelos de tabela.
 
+## Antes dos detalhes
+
+Veja a imagem inteira no tamanho do leitor. A ação do texto precisa se entender de relance e parecer natural: a mão que segura, joga ou abraça mostra como faz isso. Uma imagem com a anatomia em ordem e a ação estranha também precisa de correção.
+
 ## Princípios
 
 1. **Descreva antes de julgar.** Escreva o que vê (quantos dígitos, de que lado está o polegar, onde está o bolso) e só depois conclua. “Conferido” ou “ok” sem observação concreta não vale.
@@ -9,12 +13,12 @@ Este roteiro vale para toda capa e cena gerada pela IA, antes de importar a imag
 3. **O defeito mais frequente é o lado da mão oposto ao do braço.** Uma mão direita num braço esquerdo tem cinco dedos, boa textura e continua errada; o polegar é quem a denuncia. Desenho bonito não prova o lado: suspeite de toda mão visível, em especial das estendidas, abertas ou que seguram um objeto.
 4. **Contar não basta.** Cinco dígitos longos em leque, sem polegar reconhecível, também são defeito.
 5. **O primeiro olhar conta.** Se à primeira vista o polegar parece estar do lado errado, ou se há dois dígitos curtos e grossos nas pontas opostas do leque, é defeito, mesmo que uma leitura cuidadosa o absolva: o leitor humano vê a imagem uma vez, de relance.
-6. **Indecidível é defeito.** Se, depois do procedimento, não houver um veredito claro, corrija a imagem: mude a pose ou esconda a mão atrás de um objeto.
+6. **Dúvida não é defeito.** Se, depois do procedimento, não houver defeito claro, não refaça só por isso: mantenha a imagem e mostre a dúvida ao responsável na revisão final.
 7. **Revise por imagem e por conjunto.** Depois de cada imagem, faça as [passadas por conjunto](#passadas-por-conjunto). Uma imagem refeita volta ao início do procedimento.
 
 ## Mãos
 
-Faça isto para cada mão visível, em zoom (recorte de ao menos 100 px de lado, ampliado 400% ou mais).
+Faça isto para cada mão aberta, estendida ou vista de lado, e para qualquer outra que cause dúvida à primeira vista, em zoom (recorte de ao menos 100 px de lado, ampliado 400% ou mais). Numa mão fechada ou que envolve algo (alça, cabo, bicho no colo), basta conferir de que braço ela sai, se os dedos à vista fazem sentido e se a pegada é natural.
 
 1. **Dono do braço.** Siga o braço até o ombro e use a orientação do tronco, não a posição da mão.
    - De frente para quem vê, o braço à esquerda da imagem é o direito; de costas, é o esquerdo.
@@ -26,7 +30,7 @@ Faça isto para cada mão visível, em zoom (recorte de ao menos 100 px de lado,
 5. **Lado do polegar.** Com os dedos para cima e o dorso à vista, a mão direita tem o polegar à esquerda e a mão esquerda o tem à direita; com a palma à vista, o contrário. Compare com a previsão do passo 2.
 6. **Teste do espelho.** Olhe o recorte espelhado. Se só a versão espelhada obedece ao passo 5 para aquele braço, a mão está invertida.
 7. **Primeiro olhar.** Diga qual dígito parece o polegar à primeira vista, sem consultar a previsão. Se não for o que o passo 8 indica, ou se for o oposto da previsão, é defeito.
-8. **Polegar.** Ele precisa existir e ser reconhecível: nasce mais perto do pulso que os outros dedos, é mais curto e mais grosso que o indicador e abre num ângulo próprio. Quatro dedos paralelos de tamanho parecido (“luva”), cinco dedos longos em leque ou **dois dígitos curtos e grossos nas pontas opostas do leque** (nenhum se impõe como polegar) são defeito. Polegar escondido só vale se um objeto ou outro membro o cobre sem dúvida (a mão agarra uma barra e o polegar passa por trás dela; a mão está atrás do corpo ou da cortina; o polegar está do lado de trás de uma maçã). Mãos que apenas repousam, sobre o ombro, o braço ou o colo, mostram o polegar.
+8. **Polegar.** Quando aparece, é reconhecível: nasce mais perto do pulso que os outros dedos, é mais curto e mais grosso que o indicador e abre num ângulo próprio. Numa mão aberta ou apoiada ele precisa aparecer; quatro dedos paralelos de tamanho parecido (“luva”), cinco dedos longos em leque ou **dois dígitos curtos e grossos nas pontas opostas do leque** (nenhum se impõe como polegar) são defeito. **Polegar escondido não é defeito** quando a mão está fechada ou envolve algo e o polegar fica do outro lado (o punho na alça de uma lata, visto pelo dorso), nem quando um objeto ou outro membro o cobre. Mãos que apenas repousam, sobre o ombro, o braço ou o colo, mostram o polegar.
 9. **Dedos.** Conte quatro dedos mais o polegar, com comprimentos coerentes (mindinho o mais curto, médio o mais longo) e ligados à palma.
 10. **Pares.** As duas mãos de um personagem devem ser espelhadas, não cópias. Gire uma delas: se coincide com a outra sem espelhar, têm a mesma lateralidade e uma está errada.
 
@@ -55,23 +59,24 @@ magick mao-girada.png -flop mao-espelho.png  # teste do espelho
 magick mao.png \( +clone -rotate 90 \) \( +clone -flop \) +append folha-da-mao.png
 ```
 
-Registre cada mão numa tabela e só aceite a imagem com todas as linhas resolvidas. A coluna **Polegar esperado** é preenchida antes de abrir o recorte (passo 2) e a **Polegar visto** depois do passo 5; veredito “ok” com as duas iguais e sem ambiguidade no primeiro olhar.
+Registre numa tabela cada mão que passou pelo procedimento. A coluna **Polegar esperado** é preenchida antes de abrir o recorte (passo 2) e a **Polegar visto** depois do passo 5; veredito “ok” com as duas iguais e sem ambiguidade no primeiro olhar.
 
 | Cena | Personagem | Braço (e como soube) | Polegar esperado | Face | Dedos apontam | Polegar visto | Dígitos | Veredito |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### Poses de risco
 
-Pinça fina, mãos entrelaçadas, braços cruzados com as mãos à mostra, mãos agarrando uma manga ou segurando um objeto com o polegar fora de vista costumam sair com polegar errado ou ausente. **Mão estendida e aberta (palma para cima, gesto de oferecer, de pedir ou de convidar) e mão que segura um objeto visto de lado são as que mais saem com o lado trocado**: o gerador desenha uma mão bonita e completa, mas direita num braço esquerdo. Prefira poses que dispensem a mão (escondida atrás de um objeto ou do corpo) ou que a mostrem simples e sem ambiguidade (aperto de mão com o polegar para cima e o dorso à vista; mão que sustenta o objeto com o polegar do lado de trás). Quando a cena exigir uma dessas poses, escreva no prompt de qual braço sai a mão (direito ou esquerdo, e se é o da frente ou o de trás), a face visível da mão e o lado e a visibilidade do polegar, e confira o resultado com redobrada atenção. Nas cenas com braços cruzados, esconda as mãos sob os braços ou deixe só as pontas dos dedos à mostra.
+Pinça fina, mãos entrelaçadas e braços cruzados com as mãos à mostra costumam sair com polegar errado ou ausente. **Mão estendida e aberta (palma para cima, gesto de oferecer, de pedir ou de convidar) e mão que segura um objeto visto de lado são as que mais saem com o lado trocado**: o gerador desenha uma mão bonita e completa, mas direita num braço esquerdo. Prefira poses que mostrem a mão simples e sem ambiguidade (punho fechado numa alça ou num cabo; braço em volta do que se abraça; aperto de mão com o polegar para cima e o dorso à vista). Não esconda a mão que age: uma lata, um balde ou um bicho sem mão que os segure fica estranho. Quando a cena exigir uma dessas poses, escreva no prompt de qual braço sai a mão (direito ou esquerdo, e se é o da frente ou o de trás), a face visível da mão e o lado e a visibilidade do polegar, e confira o resultado com redobrada atenção. Nas cenas com braços cruzados, esconda as mãos sob os braços ou deixe só as pontas dos dedos à mostra.
 
-## Roupas e objetos
+## Roupas, objetos e cenário
 
 Quem confere só imagem por imagem deixa passar a peça que muda de lugar de uma cena para outra.
 
 1. **Ficha de roupas.** No `storyboard.md`, registre para cada peça fixa (colete, bolsos, botões, gola, laços, cinto, bolsa, bengala) onde ela fica no corpo e o que aparece em cada vista. Exemplo: o colete de Hansel tem dois bolsos de remendo na **frente**, na altura do quadril, um de cada lado da linha de botões; de costas, não aparecem bolsos nem botões; de perfil, aparece só o bolso da frente, encurtado junto à borda da frente.
 2. **Vista do corpo.** Para cada personagem em cada cena, anote para onde o tronco está virado e confira se só aparecem os detalhes dessa vista. Bolso nas costas, achatado no flanco, em outra altura, de outro tamanho ou em número diferente é defeito.
 3. **Conteúdo.** O que sai de um bolso (pedrinhas, pérolas, pano) só aparece onde o bolso aparece. De costas, mostre o volume pela lateral ou mude a pose.
-4. **Prompt.** Em cada prompt, diga para cada personagem visível o que se vê na vista daquela cena (por exemplo, “de costas, sem bolsos visíveis”).
+4. **Cenário.** O lugar que se repete mantém móveis, degraus, portas e janelas. Registre-os na ficha e compare as cenas lado a lado.
+5. **Prompt.** Em cada prompt, diga para cada personagem visível o que se vê na vista daquela cena (por exemplo, “de costas, sem bolsos visíveis”).
 
 ## Passadas por conjunto
 
@@ -84,10 +89,12 @@ magick montage capa.png cena02.png cena03.png … -tile 4x -geometry 480x480+6+6
 - **Roupas:** o tronco de cada personagem em todas as cenas, comparado com a capa e com a ficha.
 - **Mãos:** as mãos de cada personagem lado a lado, em busca de cópias e de lateralidades repetidas.
 - **Rostos e proporções:** a mesma altura relativa, o mesmo cabelo, as mesmas cores.
+- **Cenários:** o mesmo lugar em cenas diferentes.
 
 ## Corrigir
 
-- O ChatGPT costuma devolver a mesma mão errada: mude a pose (esconda a mão, mostre o polegar) em vez de repetir o pedido.
+- A correção só vale se a imagem inteira ficar melhor. Compare a versão nova com a anterior no tamanho do leitor; se a troca for duvidosa, fique com a anterior e leve as duas à revisão final.
+- O ChatGPT costuma devolver a mesma mão errada: mude a pose em vez de repetir o pedido, sem esconder a mão que precisa agir.
 - No pedido, diga de qual braço sai a mão (“a mão ESQUERDA, o braço de trás”), a face visível (“o dorso, sem linhas de palma”) e o lado e a visibilidade do polegar (“o polegar fica atrás da maçã, escondido”). Peça uma mão “correta” sem dizer o lado é pedir o palpite do gerador.
 - Um pedido de edição pode refazer a imagem inteira. Depois de qualquer edição, reinspecione a imagem toda, não só o trecho corrigido, e refaça o procedimento das mãos do zero na mão nova.
 - Para peças de roupa, use ordem explícita (“sem bolsos nas costas do colete”) e diga o que o lugar deve mostrar.
