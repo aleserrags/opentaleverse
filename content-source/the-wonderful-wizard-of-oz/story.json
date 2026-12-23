@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-wonderful-wizard-of-oz",
+  "title": "The Wonderful Wizard of Oz",
+  "titlePt": "O Mágico de Oz",
+  "level": "A2",
+  "description": "Um ciclone leva Dorothy e o cachorrinho Toto para a terra de Oz. Para voltar para casa, ela segue a estrada de tijolos amarelos e faz três novos amigos. Será que o grande Mágico pode mesmo ajudar?",
+  "sources": [
+    {
+      "title": "The Wonderful Wizard of Oz — L. Frank Baum (1900), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "license": "Romance de L. Frank Baum (1856–1919), em domínio público; edição digital consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-cyclone",
+      "title": "The Cyclone",
+      "titlePt": "O ciclone",
+      "image": "the-cyclone",
+      "sentences": [
+        {
+          "id": "lived-in-kansas", "en": "Dorothy lived in Kansas with Uncle Henry and Aunt Em.", "pt": "Dorothy morava no Kansas com o tio Henry e a tia Em.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy (nome de menina)"},
+            {"id": "lived", "match": "lived", "meaning": "morava (passado de “live”)"},
+            {"id": "in-kansas", "match": "in Kansas", "meaning": "no Kansas (um estado dos Estados Unidos)"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "uncle-henry", "match": "Uncle Henry", "meaning": "o tio Henry"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "aunt-em", "match": "Aunt Em", "meaning": "a tia Em"}
+          ]
+        },
+        {
+          "id": "all-gray", "en": "Everything there was gray, but her dog Toto made her laugh.", "pt": "Tudo lá era cinza, mas o cachorro dela, Toto, a fazia rir.",
+          "words": [
+            {"id": "everything-there", "match": "Everything there", "meaning": "tudo lá"},
+            {"id": "was-gray", "match": "was gray", "meaning": "era cinza (“was” é o passado de “be”)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "her-dog-toto", "match": "her dog Toto", "meaning": "o cachorro dela, Toto"},
+            {"id": "made-her-laugh", "match": "made her laugh", "meaning": "a fazia rir (passado de “make”)"}
+          ]
+        },
+        {
+          "id": "big-cyclone", "en": "One day, a big cyclone came, and Aunt Em ran to the cellar.", "pt": "Um dia, veio um grande ciclone, e a tia Em correu para o porão.",
+          "words": [
+            {"id": "one-day", "match": "One day", "meaning": "um dia"},
+            {"id": "a-big-cyclone", "match": "a big cyclone", "meaning": "um grande ciclone"},
+            {"id": "came", "match": "came", "meaning": "veio (passado de “come”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "aunt-em", "match": "Aunt Em", "meaning": "a tia Em"},
+            {"id": "ran", "match": "ran", "meaning": "correu (passado de “run”)"},
+            {"id": "to-the-cellar", "match": "to the cellar", "meaning": "para o porão (abrigo debaixo da casa)"}
+          ]
+        },
+        {
+          "id": "toto-hid", "en": "Toto was scared, so he hid under the bed.", "pt": "Toto ficou com medo e se escondeu debaixo da cama.",
+          "words": [
+            {"id": "toto", "match": "Toto", "meaning": "Toto (o cachorro)"},
+            {"id": "was-scared", "match": "was scared", "meaning": "ficou com medo (“was” é o passado de “be”)"},
+            {"id": "so", "match": "so", "meaning": "por isso; então"},
+            {"id": "he", "match": "he", "meaning": "ele (Toto)"},
+            {"id": "hid", "match": "hid", "meaning": "se escondeu (passado de “hide”)"},
+            {"id": "under-the-bed", "match": "under the bed", "meaning": "debaixo da cama"}
+          ]
+        },
+        {
+          "id": "faster-wind", "en": "Dorothy went to get him, but the wind was faster than she was.", "pt": "Dorothy foi pegá-lo, mas o vento foi mais rápido do que ela.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "went", "match": "went", "meaning": "foi (passado de “go”)"},
+            {"id": "to-get-him", "match": "to get him", "meaning": "pegá-lo"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-wind", "match": "the wind", "meaning": "o vento"},
+            {"id": "was-faster-than", "match": "was faster than", "meaning": "foi mais rápido do que (“faster” = mais rápido)"},
+            {"id": "she-was", "match": "she was", "meaning": "ela (literalmente, “ela foi”)"}
+          ]
+        },
+        {
+          "id": "lifted-house", "en": "It lifted the little house, with Dorothy and Toto inside.", "pt": "Ele levantou a casinha, com Dorothy e Toto dentro.",
+          "words": [
+            {"id": "it", "match": "It", "meaning": "ele (o vento)"},
+            {"id": "lifted", "match": "lifted", "meaning": "levantou (passado de “lift”)"},
+            {"id": "the-little-house", "match": "the little house", "meaning": "a casinha"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "toto", "match": "Toto", "meaning": "Toto"},
+            {"id": "inside", "match": "inside", "meaning": "dentro"}
+          ]
+        },
+        {
+          "id": "fell-asleep", "en": "The house flew for hours, and at last Dorothy fell asleep.", "pt": "A casa voou por horas, e por fim Dorothy adormeceu.",
+          "words": [
+            {"id": "the-house", "match": "The house", "meaning": "a casa"},
+            {"id": "flew", "match": "flew", "meaning": "voou (passado de “fly”)"},
+            {"id": "for-hours", "match": "for hours", "meaning": "por horas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "at-last", "match": "at last", "meaning": "por fim"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "fell-asleep", "match": "fell asleep", "meaning": "adormeceu (passado de “fall asleep”)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-land-of-colors",
+      "title": "A Land of Colors",
+      "titlePt": "Uma terra colorida",
+      "image": "a-land-of-colors",
+      "sentences": [
+        {
+          "id": "opened-door", "en": "When Dorothy opened the door, she saw flowers and bright birds.", "pt": "Quando Dorothy abriu a porta, viu flores e pássaros de cores vivas.",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "opened", "match": "opened", "meaning": "abriu (passado de “open”)"},
+            {"id": "the-door", "match": "the door", "meaning": "a porta"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "flowers", "match": "flowers", "meaning": "flores"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "bright-birds", "match": "bright birds", "meaning": "pássaros de cores vivas"}
+          ]
+        },
+        {
+          "id": "good-witch", "en": "“I am the Good Witch of the North,” said a little old woman.", "pt": "“Eu sou a Bruxa Boa do Norte”, disse uma velhinha.",
+          "words": [
+            {"id": "i-am", "match": "I am", "meaning": "eu sou"},
+            {"id": "the-good-witch-of-the-north", "match": "the Good Witch of the North", "meaning": "a Bruxa Boa do Norte"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "a-little-old-woman", "match": "a little old woman", "meaning": "uma velhinha"}
+          ]
+        },
+        {
+          "id": "house-fell", "en": "“Your house fell on the Wicked Witch of the East!”", "pt": "“A sua casa caiu em cima da Bruxa Má do Leste!”",
+          "words": [
+            {"id": "your-house", "match": "Your house", "meaning": "a sua casa"},
+            {"id": "fell-on", "match": "fell on", "meaning": "caiu em cima de (passado de “fall on”)"},
+            {"id": "the-wicked-witch-of-the-east", "match": "the Wicked Witch of the East", "meaning": "a Bruxa Má do Leste"}
+          ]
+        },
+        {
+          "id": "only-shoes", "en": "The bad witch was gone, and only her silver shoes were there.", "pt": "A bruxa má tinha sumido, e só os sapatos prateados dela estavam ali.",
+          "words": [
+            {"id": "the-bad-witch", "match": "The bad witch", "meaning": "a bruxa má"},
+            {"id": "was-gone", "match": "was gone", "meaning": "tinha sumido"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "only", "match": "only", "meaning": "só"},
+            {"id": "her-silver-shoes", "match": "her silver shoes", "meaning": "os sapatos prateados dela"},
+            {"id": "were-there", "match": "were there", "meaning": "estavam ali (“were” é o passado de “be”)"}
+          ]
+        },
+        {
+          "id": "put-on", "en": "Dorothy put them on, but she just wanted to go home.", "pt": "Dorothy os calçou, mas só queria voltar para casa.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "put-them-on", "match": "put them on", "meaning": "os calçou (“put on” = calçar, vestir; o passado é igual)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "just", "match": "just", "meaning": "só"},
+            {"id": "wanted-to", "match": "wanted to", "meaning": "queria (passado de “want to”)"},
+            {"id": "go-home", "match": "go home", "meaning": "voltar para casa"}
+          ]
+        },
+        {
+          "id": "yellow-road", "en": "“Follow the yellow brick road to the Emerald City,” said the woman.", "pt": "“Siga a estrada de tijolos amarelos até a Cidade das Esmeraldas”, disse a mulher.",
+          "words": [
+            {"id": "follow", "match": "Follow", "meaning": "siga"},
+            {"id": "the-yellow-brick-road", "match": "the yellow brick road", "meaning": "a estrada de tijolos amarelos"},
+            {"id": "to-the-emerald-city", "match": "to the Emerald City", "meaning": "até a Cidade das Esmeraldas"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-woman", "match": "the woman", "meaning": "a mulher"}
+          ]
+        },
+        {
+          "id": "ask-oz", "en": "“Ask Oz for help. He is the most powerful wizard of all.”", "pt": "“Peça ajuda a Oz. Ele é o mágico mais poderoso de todos.”",
+          "words": [
+            {"id": "ask", "match": "Ask", "meaning": "peça (“ask for” = pedir)"},
+            {"id": "oz", "match": "Oz", "meaning": "Oz (o nome do Mágico)"},
+            {"id": "for-help", "match": "for help", "meaning": "ajuda"},
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "is", "match": "is", "meaning": "é"},
+            {"id": "the-most-powerful-wizard", "match": "the most powerful wizard", "meaning": "o mágico mais poderoso"},
+            {"id": "of-all", "match": "of all", "meaning": "de todos"}
+          ]
+        },
+        {
+          "id": "kiss", "en": "Then she kissed Dorothy's forehead. “My kiss will keep you safe.”", "pt": "Então ela beijou a testa de Dorothy. “O meu beijo vai proteger você.”",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então; depois"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "kissed", "match": "kissed", "meaning": "beijou (passado de “kiss”)"},
+            {"id": "dorothy-s-forehead", "match": "Dorothy's forehead", "meaning": "a testa de Dorothy"},
+            {"id": "my-kiss", "match": "My kiss", "meaning": "o meu beijo"},
+            {"id": "will-keep-you-safe", "match": "will keep you safe", "meaning": "vai proteger você"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-scarecrow",
+      "title": "The Scarecrow",
+      "titlePt": "O Espantalho",
+      "image": "the-scarecrow",
+      "sentences": [
+        {
+          "id": "saw-scarecrow", "en": "Soon Dorothy saw a scarecrow on a pole in a cornfield.", "pt": "Logo Dorothy viu um espantalho num poste, no meio de um milharal.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "a-scarecrow", "match": "a scarecrow", "meaning": "um espantalho"},
+            {"id": "on-a-pole", "match": "on a pole", "meaning": "num poste"},
+            {"id": "in-a-cornfield", "match": "in a cornfield", "meaning": "num milharal"}
+          ]
+        },
+        {
+          "id": "good-day", "en": "“Good day!” said the Scarecrow, and he winked at her.", "pt": "“Bom dia!”, disse o Espantalho, e piscou para ela.",
+          "words": [
+            {"id": "good-day", "match": "Good day", "meaning": "bom dia"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-scarecrow", "match": "the Scarecrow", "meaning": "o Espantalho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "winked-at-her", "match": "winked at her", "meaning": "piscou para ela (passado de “wink”)"}
+          ]
+        },
+        {
+          "id": "did-not-talk", "en": "Dorothy was surprised, because scarecrows in Kansas did not talk.", "pt": "Dorothy ficou surpresa, porque os espantalhos do Kansas não falavam.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "was-surprised", "match": "was surprised", "meaning": "ficou surpresa (“was” é o passado de “be”)"},
+            {"id": "because", "match": "because", "meaning": "porque"},
+            {"id": "scarecrows", "match": "scarecrows", "meaning": "os espantalhos"},
+            {"id": "in-kansas", "match": "in Kansas", "meaning": "do Kansas"},
+            {"id": "did-not-talk", "match": "did not talk", "meaning": "não falavam (negativa no passado: “did not” + “talk”)"}
+          ]
+        },
+        {
+          "id": "get-down", "en": "She helped him get down from the pole.", "pt": "Ela o ajudou a descer do poste.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "helped-him", "match": "helped him", "meaning": "o ajudou (passado de “help”)"},
+            {"id": "get-down", "match": "get down", "meaning": "descer"},
+            {"id": "from-the-pole", "match": "from the pole", "meaning": "do poste"}
+          ]
+        },
+        {
+          "id": "full-of-straw", "en": "“My head is full of straw, so I don't have a brain,” he said.", "pt": "“Minha cabeça é cheia de palha, por isso não tenho cérebro”, disse ele.",
+          "words": [
+            {"id": "my-head", "match": "My head", "meaning": "minha cabeça"},
+            {"id": "is-full-of-straw", "match": "is full of straw", "meaning": "é cheia de palha"},
+            {"id": "so", "match": "so", "meaning": "por isso"},
+            {"id": "i-don-t-have", "match": "I don't have", "meaning": "eu não tenho"},
+            {"id": "a-brain", "match": "a brain", "meaning": "um cérebro"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"}
+          ]
+        },
+        {
+          "id": "as-smart", "en": "“I want to be as smart as other people.”", "pt": "“Quero ser tão inteligente quanto as outras pessoas.”",
+          "words": [
+            {"id": "i-want-to-be", "match": "I want to be", "meaning": "eu quero ser"},
+            {"id": "as-smart-as", "match": "as smart as", "meaning": "tão inteligente quanto"},
+            {"id": "other-people", "match": "other people", "meaning": "as outras pessoas"}
+          ]
+        },
+        {
+          "id": "come-with-us", "en": "“Come with us!” said Dorothy. “Maybe Oz can give you one.”", "pt": "“Venha com a gente!”, disse Dorothy. “Talvez Oz possa lhe dar um.”",
+          "words": [
+            {"id": "come-with-us", "match": "Come with us", "meaning": "venha com a gente"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "maybe", "match": "Maybe", "meaning": "talvez"},
+            {"id": "oz", "match": "Oz", "meaning": "Oz"},
+            {"id": "can-give-you", "match": "can give you", "meaning": "possa lhe dar"},
+            {"id": "one", "match": "one", "meaning": "um (um cérebro)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tin-woodman",
+      "title": "The Tin Woodman",
+      "titlePt": "O Lenhador de Lata",
+      "image": "the-tin-woodman",
+      "sentences": [
+        {
+          "id": "man-of-tin", "en": "Later, they found a man made of tin in a dark forest.", "pt": "Mais tarde, eles encontraram um homem feito de lata numa floresta escura.",
+          "words": [
+            {"id": "later", "match": "Later", "meaning": "mais tarde"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "found", "match": "found", "meaning": "encontraram (passado de “find”)"},
+            {"id": "a-man-made-of-tin", "match": "a man made of tin", "meaning": "um homem feito de lata"},
+            {"id": "in-a-dark-forest", "match": "in a dark forest", "meaning": "numa floresta escura"}
+          ]
+        },
+        {
+          "id": "rusty", "en": "“The rain made me rusty,” he said. “Please get my oil can!”", "pt": "“A chuva me enferrujou”, disse ele. “Por favor, pegue a minha lata de óleo!”",
+          "words": [
+            {"id": "the-rain", "match": "The rain", "meaning": "a chuva"},
+            {"id": "made-me-rusty", "match": "made me rusty", "meaning": "me enferrujou (“made” é o passado de “make”)"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "get", "match": "get", "meaning": "pegue"},
+            {"id": "my-oil-can", "match": "my oil can", "meaning": "a minha lata de óleo"}
+          ]
+        },
+        {
+          "id": "oil", "en": "Dorothy put oil on his neck, his arms and his legs.", "pt": "Dorothy pôs óleo no pescoço, nos braços e nas pernas dele.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "put-oil-on", "match": "put oil on", "meaning": "pôs óleo em (o passado de “put” é igual)"},
+            {"id": "his-neck", "match": "his neck", "meaning": "o pescoço dele"},
+            {"id": "his-arms", "match": "his arms", "meaning": "os braços dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-legs", "match": "his legs", "meaning": "as pernas dele"}
+          ]
+        },
+        {
+          "id": "move-again", "en": "“Now I can move again!” said the Tin Woodman.", "pt": "“Agora eu consigo me mexer de novo!”, disse o Lenhador de Lata.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "i-can-move", "match": "I can move", "meaning": "eu consigo me mexer"},
+            {"id": "again", "match": "again", "meaning": "de novo"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-tin-woodman", "match": "the Tin Woodman", "meaning": "o Lenhador de Lata"}
+          ]
+        },
+        {
+          "id": "told-him", "en": "Dorothy told him about Oz, and he thought for a moment.", "pt": "Dorothy falou com ele sobre Oz, e ele pensou por um momento.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "told-him", "match": "told him", "meaning": "contou a ele (passado de “tell”)"},
+            {"id": "about-oz", "match": "about Oz", "meaning": "sobre Oz"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "thought", "match": "thought", "meaning": "pensou (passado de “think”)"},
+            {"id": "for-a-moment", "match": "for a moment", "meaning": "por um momento"}
+          ]
+        },
+        {
+          "id": "no-heart", "en": "“I don't have a heart,” he said. “Can Oz give me one?”", "pt": "“Eu não tenho coração”, disse ele. “Oz pode me dar um?”",
+          "words": [
+            {"id": "i-don-t-have", "match": "I don't have", "meaning": "eu não tenho"},
+            {"id": "a-heart", "match": "a heart", "meaning": "um coração"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "can-oz-give-me", "match": "Can Oz give me", "meaning": "Oz pode me dar"},
+            {"id": "one", "match": "one", "meaning": "um (um coração)"}
+          ]
+        },
+        {
+          "id": "went-too", "en": "“I think so,” said Dorothy, so he went with them, too.", "pt": "“Acho que sim”, disse Dorothy, e então ele foi com eles também.",
+          "words": [
+            {"id": "i-think-so", "match": "I think so", "meaning": "acho que sim"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "so", "match": "so", "meaning": "então", "occurrence": 2},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "went", "match": "went", "meaning": "foi (passado de “go”)"},
+            {"id": "with-them", "match": "with them", "meaning": "com eles"},
+            {"id": "too", "match": "too", "meaning": "também"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-cowardly-lion",
+      "title": "The Cowardly Lion",
+      "titlePt": "O Leão Covarde",
+      "image": "the-cowardly-lion",
+      "sentences": [
+        {
+          "id": "lion-jumped", "en": "Suddenly, a big lion jumped onto the road with a loud roar!", "pt": "De repente, um leão enorme pulou na estrada com um rugido alto!",
+          "words": [
+            {"id": "suddenly", "match": "Suddenly", "meaning": "de repente"},
+            {"id": "a-big-lion", "match": "a big lion", "meaning": "um leão enorme"},
+            {"id": "jumped", "match": "jumped", "meaning": "pulou (passado de “jump”)"},
+            {"id": "onto-the-road", "match": "onto the road", "meaning": "para a estrada"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "a-loud-roar", "match": "a loud roar", "meaning": "um rugido alto"}
+          ]
+        },
+        {
+          "id": "knocked-down", "en": "He knocked the Scarecrow down and tried to bite Toto.", "pt": "Ele derrubou o Espantalho e tentou morder Toto.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o Leão)"},
+            {"id": "knocked-the-scarecrow-down", "match": "knocked the Scarecrow down", "meaning": "derrubou o Espantalho (passado de “knock down”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "tried-to-bite", "match": "tried to bite", "meaning": "tentou morder (passado de “try to”)"},
+            {"id": "toto", "match": "Toto", "meaning": "Toto"}
+          ]
+        },
+        {
+          "id": "slapped", "en": "Dorothy got angry and slapped the Lion on the nose.", "pt": "Dorothy ficou brava e deu um tapa no focinho do Leão.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "got-angry", "match": "got angry", "meaning": "ficou brava (“got” é o passado de “get”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "slapped", "match": "slapped", "meaning": "deu um tapa em (passado de “slap”)"},
+            {"id": "the-lion", "match": "the Lion", "meaning": "o Leão"},
+            {"id": "on-the-nose", "match": "on the nose", "meaning": "no focinho"}
+          ]
+        },
+        {
+          "id": "dont-you-dare", "en": "“Don't you dare bite my dog! You're much bigger than he is!”", "pt": "“Não se atreva a morder o meu cachorro! Você é muito maior do que ele!”",
+          "words": [
+            {"id": "don-t-you-dare", "match": "Don't you dare", "meaning": "não se atreva a"},
+            {"id": "bite", "match": "bite", "meaning": "morder"},
+            {"id": "my-dog", "match": "my dog", "meaning": "o meu cachorro"},
+            {"id": "you-re", "match": "You're", "meaning": "você é (“you are”)"},
+            {"id": "much-bigger-than", "match": "much bigger than", "meaning": "muito maior do que"},
+            {"id": "he-is", "match": "he is", "meaning": "ele (literalmente, “ele é”)"}
+          ]
+        },
+        {
+          "id": "dried-tear", "en": "The Lion dried a tear with the end of his tail.", "pt": "O Leão enxugou uma lágrima com a ponta do rabo.",
+          "words": [
+            {"id": "the-lion", "match": "The Lion", "meaning": "o Leão"},
+            {"id": "dried", "match": "dried", "meaning": "enxugou (passado de “dry”)"},
+            {"id": "a-tear", "match": "a tear", "meaning": "uma lágrima"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "the-end-of-his-tail", "match": "the end of his tail", "meaning": "a ponta do rabo dele"}
+          ]
+        },
+        {
+          "id": "i-roar", "en": "“I roar because I'm afraid of everything,” he said.", "pt": "“Eu rujo porque tenho medo de tudo”, disse ele.",
+          "words": [
+            {"id": "i-roar", "match": "I roar", "meaning": "eu rujo"},
+            {"id": "because", "match": "because", "meaning": "porque"},
+            {"id": "i-m-afraid-of", "match": "I'm afraid of", "meaning": "tenho medo de"},
+            {"id": "everything", "match": "everything", "meaning": "tudo"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"}
+          ]
+        },
+        {
+          "id": "no-courage", "en": "“I should be the king of the forest, but I have no courage.”", "pt": "“Eu deveria ser o rei da floresta, mas não tenho coragem.”",
+          "words": [
+            {"id": "i-should-be", "match": "I should be", "meaning": "eu deveria ser"},
+            {"id": "the-king-of-the-forest", "match": "the king of the forest", "meaning": "o rei da floresta"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "i-have-no-courage", "match": "I have no courage", "meaning": "não tenho coragem"}
+          ]
+        },
+        {
+          "id": "ask-for-some", "en": "“Then come with us and ask Oz for some,” said Dorothy.", "pt": "“Então venha com a gente e peça um pouco a Oz”, disse Dorothy.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "come-with-us", "match": "come with us", "meaning": "venha com a gente"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "ask-oz-for-some", "match": "ask Oz for some", "meaning": "peça um pouco (de coragem) a Oz"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-hard-road",
+      "title": "A Hard Road",
+      "titlePt": "Uma estrada difícil",
+      "image": "a-hard-road",
+      "sentences": [
+        {
+          "id": "wide-ditch", "en": "Soon they came to a wide, deep ditch across the road.", "pt": "Logo eles chegaram a uma vala larga e funda que cortava a estrada.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "came-to", "match": "came to", "meaning": "chegaram a (“came” é o passado de “come”)"},
+            {"id": "a-wide-deep-ditch", "match": "a wide, deep ditch", "meaning": "uma vala larga e funda"},
+            {"id": "across-the-road", "match": "across the road", "meaning": "atravessada na estrada"}
+          ]
+        },
+        {
+          "id": "jump-over", "en": "The Scarecrow thought for a moment. “The Lion can jump over it!”", "pt": "O Espantalho pensou um pouco. “O Leão consegue pular por cima dela!”",
+          "words": [
+            {"id": "the-scarecrow", "match": "The Scarecrow", "meaning": "o Espantalho"},
+            {"id": "thought", "match": "thought", "meaning": "pensou (passado de “think”)"},
+            {"id": "for-a-moment", "match": "for a moment", "meaning": "por um momento"},
+            {"id": "the-lion", "match": "The Lion", "meaning": "o Leão"},
+            {"id": "can-jump-over-it", "match": "can jump over it", "meaning": "consegue pular por cima dela"}
+          ]
+        },
+        {
+          "id": "carried-across", "en": "The Lion was afraid, but he carried his friends across, one at a time.", "pt": "O Leão estava com medo, mas levou os amigos para o outro lado, um de cada vez.",
+          "words": [
+            {"id": "the-lion", "match": "The Lion", "meaning": "o Leão"},
+            {"id": "was-afraid", "match": "was afraid", "meaning": "estava com medo (“was” é o passado de “be”)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "carried-his-friends-across", "match": "carried his friends across", "meaning": "levou os amigos para o outro lado (passado de “carry across”)"},
+            {"id": "one-at-a-time", "match": "one at a time", "meaning": "um de cada vez"}
+          ]
+        },
+        {
+          "id": "beetle", "en": "Later, the Tin Woodman stepped on a little beetle by mistake.", "pt": "Mais tarde, o Lenhador de Lata pisou sem querer num besourinho.",
+          "words": [
+            {"id": "later", "match": "Later", "meaning": "mais tarde"},
+            {"id": "the-tin-woodman", "match": "the Tin Woodman", "meaning": "o Lenhador de Lata"},
+            {"id": "stepped-on", "match": "stepped on", "meaning": "pisou em (passado de “step on”)"},
+            {"id": "a-little-beetle", "match": "a little beetle", "meaning": "um besourinho"},
+            {"id": "by-mistake", "match": "by mistake", "meaning": "sem querer"}
+          ]
+        },
+        {
+          "id": "cried-rusty", "en": "He felt so sorry that he cried, and his mouth got rusty.", "pt": "Ele ficou com tanta pena que chorou, e a sua boca enferrujou.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o Lenhador)"},
+            {"id": "felt-so-sorry", "match": "felt so sorry", "meaning": "ficou com tanta pena (“felt” é o passado de “feel”)"},
+            {"id": "that", "match": "that", "meaning": "que"},
+            {"id": "he-2", "match": "he", "meaning": "ele"},
+            {"id": "cried", "match": "cried", "meaning": "chorou (passado de “cry”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "his-mouth", "match": "his mouth", "meaning": "a boca dele"},
+            {"id": "got-rusty", "match": "got rusty", "meaning": "enferrujou (“got” é o passado de “get”)"}
+          ]
+        },
+        {
+          "id": "quick-oil", "en": "The Scarecrow understood the problem and quickly got the oil can.", "pt": "O Espantalho entendeu o problema e pegou depressa a lata de óleo.",
+          "words": [
+            {"id": "the-scarecrow", "match": "The Scarecrow", "meaning": "o Espantalho"},
+            {"id": "understood", "match": "understood", "meaning": "entendeu (passado de “understand”)"},
+            {"id": "the-problem", "match": "the problem", "meaning": "o problema"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "quickly", "match": "quickly", "meaning": "depressa"},
+            {"id": "got", "match": "got", "meaning": "pegou (passado de “get”)"},
+            {"id": "the-oil-can", "match": "the oil can", "meaning": "a lata de óleo"}
+          ]
+        },
+        {
+          "id": "every-step", "en": "After that, the Tin Woodman looked carefully before every step.", "pt": "Depois disso, o Lenhador de Lata passou a olhar com cuidado antes de cada passo.",
+          "words": [
+            {"id": "after-that", "match": "After that", "meaning": "depois disso"},
+            {"id": "the-tin-woodman", "match": "the Tin Woodman", "meaning": "o Lenhador de Lata"},
+            {"id": "looked", "match": "looked", "meaning": "olhou (passado de “look”)"},
+            {"id": "carefully", "match": "carefully", "meaning": "com cuidado"},
+            {"id": "before", "match": "before", "meaning": "antes de"},
+            {"id": "every-step", "match": "every step", "meaning": "cada passo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-great-oz",
+      "title": "The Great Oz",
+      "titlePt": "O grande Oz",
+      "image": "the-great-oz",
+      "sentences": [
+        {
+          "id": "emerald-city", "en": "At last, they arrived at the Emerald City, where everything was green.", "pt": "Por fim, eles chegaram à Cidade das Esmeraldas, onde tudo era verde.",
+          "words": [
+            {"id": "at-last", "match": "At last", "meaning": "por fim"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "arrived-at", "match": "arrived at", "meaning": "chegaram a (passado de “arrive at”)"},
+            {"id": "the-emerald-city", "match": "the Emerald City", "meaning": "a Cidade das Esmeraldas"},
+            {"id": "where", "match": "where", "meaning": "onde"},
+            {"id": "everything", "match": "everything", "meaning": "tudo"},
+            {"id": "was-green", "match": "was green", "meaning": "era verde"}
+          ]
+        },
+        {
+          "id": "enormous-head", "en": "In a big room, Dorothy saw an enormous head without a body!", "pt": "Numa sala grande, Dorothy viu uma cabeça enorme, sem corpo!",
+          "words": [
+            {"id": "in-a-big-room", "match": "In a big room", "meaning": "numa sala grande"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "an-enormous-head", "match": "an enormous head", "meaning": "uma cabeça enorme"},
+            {"id": "without-a-body", "match": "without a body", "meaning": "sem corpo"}
+          ]
+        },
+        {
+          "id": "what-do-you-want", "en": "“I am Oz, the Great and Terrible,” said the head. “What do you want?”", "pt": "“Eu sou Oz, o Grande e Terrível”, disse a cabeça. “O que você quer?”",
+          "words": [
+            {"id": "i-am", "match": "I am", "meaning": "eu sou"},
+            {"id": "oz", "match": "Oz", "meaning": "Oz"},
+            {"id": "the-great-and-terrible", "match": "the Great and Terrible", "meaning": "o Grande e Terrível"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-head", "match": "the head", "meaning": "a cabeça"},
+            {"id": "what-do-you-want", "match": "What do you want", "meaning": "o que você quer"}
+          ]
+        },
+        {
+          "id": "send-me-home", "en": "“Please send me home to Kansas,” said Dorothy.", "pt": "“Por favor, me mande de volta para casa, no Kansas”, disse Dorothy.",
+          "words": [
+            {"id": "please", "match": "Please", "meaning": "por favor"},
+            {"id": "send-me-home", "match": "send me home", "meaning": "me mande para casa"},
+            {"id": "to-kansas", "match": "to Kansas", "meaning": "para o Kansas"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"}
+          ]
+        },
+        {
+          "id": "help-me-first", "en": "“I will help you, but first you have to help me,” said Oz.", "pt": "“Eu vou ajudar você, mas antes você tem que me ajudar”, disse Oz.",
+          "words": [
+            {"id": "i-will-help-you", "match": "I will help you", "meaning": "eu vou ajudar você"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "first", "match": "first", "meaning": "primeiro"},
+            {"id": "you-have-to", "match": "you have to", "meaning": "você tem que"},
+            {"id": "help-me", "match": "help me", "meaning": "me ajudar"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "oz", "match": "Oz", "meaning": "Oz"}
+          ]
+        },
+        {
+          "id": "stop-the-witch", "en": "“Stop the Wicked Witch of the West, and then come back.”", "pt": "“Detenha a Bruxa Má do Oeste e depois volte.”",
+          "words": [
+            {"id": "stop", "match": "Stop", "meaning": "detenha"},
+            {"id": "the-wicked-witch-of-the-west", "match": "the Wicked Witch of the West", "meaning": "a Bruxa Má do Oeste"},
+            {"id": "and-then", "match": "and then", "meaning": "e depois"},
+            {"id": "come-back", "match": "come back", "meaning": "volte"}
+          ]
+        },
+        {
+          "id": "same-thing", "en": "Oz said the same thing to her three friends.", "pt": "Oz disse a mesma coisa aos três amigos dela.",
+          "words": [
+            {"id": "oz", "match": "Oz", "meaning": "Oz"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-same-thing", "match": "the same thing", "meaning": "a mesma coisa"},
+            {"id": "to-her-three-friends", "match": "to her three friends", "meaning": "aos três amigos dela"}
+          ]
+        },
+        {
+          "id": "to-the-west", "en": "Dorothy was scared, but they all went to the West together.", "pt": "Dorothy estava com medo, mas todos foram juntos para o Oeste.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "was-scared", "match": "was scared", "meaning": "estava com medo (“was” é o passado de “be”)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "they-all", "match": "they all", "meaning": "eles todos"},
+            {"id": "went", "match": "went", "meaning": "foram (passado de “go”)"},
+            {"id": "to-the-west", "match": "to the West", "meaning": "para o Oeste"},
+            {"id": "together", "match": "together", "meaning": "juntos"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-wicked-witch",
+      "title": "The Wicked Witch",
+      "titlePt": "A Bruxa Má",
+      "image": "the-wicked-witch",
+      "sentences": [
+        {
+          "id": "saw-them", "en": "The Wicked Witch saw them from her castle and got very angry.", "pt": "A Bruxa Má os viu do seu castelo e ficou muito brava.",
+          "words": [
+            {"id": "the-wicked-witch", "match": "The Wicked Witch", "meaning": "a Bruxa Má"},
+            {"id": "saw-them", "match": "saw them", "meaning": "os viu (“saw” é o passado de “see”)"},
+            {"id": "from-her-castle", "match": "from her castle", "meaning": "do castelo dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "got-very-angry", "match": "got very angry", "meaning": "ficou muito brava (“got” é o passado de “get”)"}
+          ]
+        },
+        {
+          "id": "winged-monkeys", "en": "She sent the Winged Monkeys, strange animals with big wings.", "pt": "Ela mandou os Macacos Alados, bichos estranhos com asas grandes.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "sent", "match": "sent", "meaning": "mandou (passado de “send”)"},
+            {"id": "the-winged-monkeys", "match": "the Winged Monkeys", "meaning": "os Macacos Alados (“winged” = com asas)"},
+            {"id": "strange-animals", "match": "strange animals", "meaning": "animais estranhos"},
+            {"id": "with-big-wings", "match": "with big wings", "meaning": "com asas grandes"}
+          ]
+        },
+        {
+          "id": "monkeys-attack", "en": "They pulled out the Scarecrow's straw and dropped the Tin Woodman on some rocks.", "pt": "Eles arrancaram a palha do Espantalho e largaram o Lenhador de Lata sobre umas pedras.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles (os macacos)"},
+            {"id": "pulled-out", "match": "pulled out", "meaning": "arrancaram (passado de “pull out”)"},
+            {"id": "the-scarecrow-s-straw", "match": "the Scarecrow's straw", "meaning": "a palha do Espantalho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "dropped", "match": "dropped", "meaning": "largaram; deixaram cair (passado de “drop”)"},
+            {"id": "the-tin-woodman", "match": "the Tin Woodman", "meaning": "o Lenhador de Lata"},
+            {"id": "on-some-rocks", "match": "on some rocks", "meaning": "sobre umas pedras"}
+          ]
+        },
+        {
+          "id": "saw-the-kiss", "en": "They saw the kiss on Dorothy's forehead, so they did not hurt her.", "pt": "Eles viram a marca do beijo na testa de Dorothy, então não a machucaram.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles"},
+            {"id": "saw", "match": "saw", "meaning": "viram (passado de “see”)"},
+            {"id": "the-kiss", "match": "the kiss", "meaning": "o beijo (a marca do beijo)"},
+            {"id": "on-dorothy-s-forehead", "match": "on Dorothy's forehead", "meaning": "na testa de Dorothy"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "they-2", "match": "they", "meaning": "eles"},
+            {"id": "did-not-hurt-her", "match": "did not hurt her", "meaning": "não a machucaram (negativa no passado: “did not” + “hurt”)"}
+          ]
+        },
+        {
+          "id": "tied-the-lion", "en": "But they tied up the Lion and took him and Dorothy to the castle.", "pt": "Mas amarraram o Leão e levaram o Leão e Dorothy para o castelo.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "they", "match": "they", "meaning": "eles"},
+            {"id": "tied-up", "match": "tied up", "meaning": "amarraram (passado de “tie up”)"},
+            {"id": "the-lion", "match": "the Lion", "meaning": "o Leão"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 1},
+            {"id": "took", "match": "took", "meaning": "levaram (passado de “take”)"},
+            {"id": "him", "match": "him", "meaning": "ele (o Leão)"},
+            {"id": "and-2", "match": "and", "meaning": "e", "occurrence": 2},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "to-the-castle", "match": "to the castle", "meaning": "para o castelo"}
+          ]
+        },
+        {
+          "id": "had-to-work", "en": "There, Dorothy had to work in the kitchen day after day.", "pt": "Lá, Dorothy teve que trabalhar na cozinha, dia após dia.",
+          "words": [
+            {"id": "there", "match": "There", "meaning": "lá"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "had-to-work", "match": "had to work", "meaning": "teve que trabalhar (passado de “have to”)"},
+            {"id": "in-the-kitchen", "match": "in the kitchen", "meaning": "na cozinha"},
+            {"id": "day-after-day", "match": "day after day", "meaning": "dia após dia"}
+          ]
+        },
+        {
+          "id": "took-a-shoe", "en": "The Witch wanted the silver shoes, and one day she took one.", "pt": "A Bruxa queria os sapatos prateados e, um dia, pegou um deles.",
+          "words": [
+            {"id": "the-witch", "match": "The Witch", "meaning": "a Bruxa"},
+            {"id": "wanted", "match": "wanted", "meaning": "queria (passado de “want”)"},
+            {"id": "the-silver-shoes", "match": "the silver shoes", "meaning": "os sapatos prateados"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "one-day", "match": "one day", "meaning": "um dia"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "took", "match": "took", "meaning": "pegou (passado de “take”)"},
+            {"id": "one", "match": "one", "meaning": "um (um sapato)", "occurrence": 2}
+          ]
+        },
+        {
+          "id": "bucket", "en": "Dorothy was so angry that she threw a bucket of water at her.", "pt": "Dorothy ficou tão brava que jogou um balde de água nela.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "was-so-angry", "match": "was so angry", "meaning": "ficou tão brava (“was” é o passado de “be”)"},
+            {"id": "that", "match": "that", "meaning": "que"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "threw", "match": "threw", "meaning": "jogou (passado de “throw”)"},
+            {"id": "a-bucket-of-water", "match": "a bucket of water", "meaning": "um balde de água"},
+            {"id": "at-her", "match": "at her", "meaning": "nela"}
+          ]
+        },
+        {
+          "id": "melting", "en": "“Oh, no! I'm melting!” cried the Witch, and soon she was gone.", "pt": "“Ah, não! Estou derretendo!”, gritou a Bruxa, e logo ela sumiu.",
+          "words": [
+            {"id": "oh-no", "match": "Oh, no", "meaning": "ah, não"},
+            {"id": "i-m-melting", "match": "I'm melting", "meaning": "estou derretendo"},
+            {"id": "cried", "match": "cried", "meaning": "gritou (passado de “cry”)"},
+            {"id": "the-witch", "match": "the Witch", "meaning": "a Bruxa"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "soon", "match": "soon", "meaning": "logo"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "was-gone", "match": "was gone", "meaning": "sumiu"}
+          ]
+        },
+        {
+          "id": "fixed-friends", "en": "Dorothy set the Lion free, and the people of the castle fixed her other friends.", "pt": "Dorothy soltou o Leão, e o povo do castelo consertou os outros amigos dela.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "set-the-lion-free", "match": "set the Lion free", "meaning": "soltou o Leão (“set free” = libertar; o passado é igual)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-people-of-the-castle", "match": "the people of the castle", "meaning": "o povo do castelo"},
+            {"id": "fixed", "match": "fixed", "meaning": "consertou (passado de “fix”)"},
+            {"id": "her-other-friends", "match": "her other friends", "meaning": "os outros amigos dela"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behind-the-screen",
+      "title": "Behind the Screen",
+      "titlePt": "Atrás do biombo",
+      "image": "behind-the-screen",
+      "sentences": [
+        {
+          "id": "keep-his-promise", "en": "Back in the Emerald City, the friends asked Oz to keep his promise.", "pt": "De volta à Cidade das Esmeraldas, os amigos pediram a Oz que cumprisse a promessa.",
+          "words": [
+            {"id": "back-in-the-emerald-city", "match": "Back in the Emerald City", "meaning": "de volta à Cidade das Esmeraldas"},
+            {"id": "the-friends", "match": "the friends", "meaning": "os amigos"},
+            {"id": "asked", "match": "asked", "meaning": "pediram a (passado de “ask”)"},
+            {"id": "oz", "match": "Oz", "meaning": "Oz"},
+            {"id": "to-keep-his-promise", "match": "to keep his promise", "meaning": "que cumprisse a promessa"}
+          ]
+        },
+        {
+          "id": "knocked-over", "en": "The Lion roared, and Toto jumped and knocked over a screen.", "pt": "O Leão rugiu, e Toto deu um pulo e derrubou um biombo.",
+          "words": [
+            {"id": "the-lion", "match": "The Lion", "meaning": "o Leão"},
+            {"id": "roared", "match": "roared", "meaning": "rugiu (passado de “roar”)"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 1},
+            {"id": "toto", "match": "Toto", "meaning": "Toto"},
+            {"id": "jumped", "match": "jumped", "meaning": "pulou (passado de “jump”)"},
+            {"id": "and-2", "match": "and", "meaning": "e", "occurrence": 2},
+            {"id": "knocked-over", "match": "knocked over", "meaning": "derrubou (passado de “knock over”)"},
+            {"id": "a-screen", "match": "a screen", "meaning": "um biombo"}
+          ]
+        },
+        {
+          "id": "little-old-man", "en": "Behind it, there was a little old man with no hair.", "pt": "Atrás dele, havia um velhinho careca.",
+          "words": [
+            {"id": "behind-it", "match": "Behind it", "meaning": "atrás dele (do biombo)"},
+            {"id": "there-was", "match": "there was", "meaning": "havia (passado de “there is”)"},
+            {"id": "a-little-old-man", "match": "a little old man", "meaning": "um velhinho"},
+            {"id": "with-no-hair", "match": "with no hair", "meaning": "sem cabelo; careca"}
+          ]
+        },
+        {
+          "id": "ordinary-man", "en": "“I'm not a real wizard,” he said. “I'm just an ordinary man.”", "pt": "“Eu não sou um mágico de verdade”, disse ele. “Sou só um homem comum.”",
+          "words": [
+            {"id": "i-m-not", "match": "I'm not", "meaning": "eu não sou"},
+            {"id": "a-real-wizard", "match": "a real wizard", "meaning": "um mágico de verdade"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "i-m", "match": "I'm", "meaning": "eu sou", "occurrence": 2},
+            {"id": "just", "match": "just", "meaning": "só"},
+            {"id": "an-ordinary-man", "match": "an ordinary man", "meaning": "um homem comum"}
+          ]
+        },
+        {
+          "id": "made-of-paper", "en": "The enormous head was only made of paper!", "pt": "A cabeça enorme era só de papel!",
+          "words": [
+            {"id": "the-enormous-head", "match": "The enormous head", "meaning": "a cabeça enorme"},
+            {"id": "was-only-made-of-paper", "match": "was only made of paper", "meaning": "era feita só de papel"}
+          ]
+        },
+        {
+          "id": "you-already-have", "en": "“My friends, you already have brains, a good heart and courage!”", "pt": "“Meus amigos, vocês já têm inteligência, um bom coração e coragem!”",
+          "words": [
+            {"id": "my-friends", "match": "My friends", "meaning": "meus amigos"},
+            {"id": "you", "match": "you", "meaning": "vocês"},
+            {"id": "already", "match": "already", "meaning": "já"},
+            {"id": "have", "match": "have", "meaning": "têm"},
+            {"id": "brains", "match": "brains", "meaning": "cérebro; inteligência"},
+            {"id": "a-good-heart", "match": "a good heart", "meaning": "um bom coração"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "courage", "match": "courage", "meaning": "coragem"}
+          ]
+        },
+        {
+          "id": "pins-and-needles", "en": "Still, he filled the Scarecrow's head with pins and needles.", "pt": "Mesmo assim, ele encheu a cabeça do Espantalho com alfinetes e agulhas.",
+          "words": [
+            {"id": "still", "match": "Still", "meaning": "mesmo assim"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "filled", "match": "filled", "meaning": "encheu (passado de “fill”)"},
+            {"id": "the-scarecrow-s-head", "match": "the Scarecrow's head", "meaning": "a cabeça do Espantalho"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "pins-and-needles", "match": "pins and needles", "meaning": "alfinetes e agulhas"}
+          ]
+        },
+        {
+          "id": "silk-heart", "en": "He gave the Tin Woodman a heart made of silk.", "pt": "Ele deu ao Lenhador de Lata um coração feito de seda.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele"},
+            {"id": "gave", "match": "gave", "meaning": "deu (passado de “give”)"},
+            {"id": "the-tin-woodman", "match": "the Tin Woodman", "meaning": "o Lenhador de Lata"},
+            {"id": "a-heart", "match": "a heart", "meaning": "um coração"},
+            {"id": "made-of-silk", "match": "made of silk", "meaning": "feito de seda"}
+          ]
+        },
+        {
+          "id": "this-is-courage", "en": "Then he gave the Lion a drink and said, “This is courage.”", "pt": "Depois ele deu ao Leão uma bebida e disse: “Isto é coragem”.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "gave", "match": "gave", "meaning": "deu (passado de “give”)"},
+            {"id": "the-lion", "match": "the Lion", "meaning": "o Leão"},
+            {"id": "a-drink", "match": "a drink", "meaning": "uma bebida"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "this-is", "match": "This is", "meaning": "isto é"},
+            {"id": "courage", "match": "courage", "meaning": "coragem"}
+          ]
+        },
+        {
+          "id": "still-wanted-home", "en": "The three friends were very happy, but Dorothy still wanted to go home.", "pt": "Os três amigos ficaram muito felizes, mas Dorothy ainda queria voltar para casa.",
+          "words": [
+            {"id": "the-three-friends", "match": "The three friends", "meaning": "os três amigos"},
+            {"id": "were-very-happy", "match": "were very happy", "meaning": "ficaram muito felizes (“were” é o passado de “be”)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "still", "match": "still", "meaning": "ainda"},
+            {"id": "wanted-to", "match": "wanted to", "meaning": "queria (passado de “want to”)"},
+            {"id": "go-home", "match": "go home", "meaning": "voltar para casa"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Home",
+      "titlePt": "De volta para casa",
+      "image": "home",
+      "sentences": [
+        {
+          "id": "big-balloon", "en": "Oz made a big balloon to take Dorothy back to Kansas.", "pt": "Oz fez um grande balão para levar Dorothy de volta ao Kansas.",
+          "words": [
+            {"id": "oz", "match": "Oz", "meaning": "Oz"},
+            {"id": "made", "match": "made", "meaning": "fez (passado de “make”)"},
+            {"id": "a-big-balloon", "match": "a big balloon", "meaning": "um grande balão"},
+            {"id": "to-take", "match": "to take", "meaning": "para levar"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "back-to-kansas", "match": "back to Kansas", "meaning": "de volta ao Kansas"}
+          ]
+        },
+        {
+          "id": "ran-after-kitten", "en": "But Toto ran after a kitten, and Dorothy went to look for him.", "pt": "Mas Toto correu atrás de um gatinho, e Dorothy foi procurá-lo.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "toto", "match": "Toto", "meaning": "Toto"},
+            {"id": "ran-after", "match": "ran after", "meaning": "correu atrás de (“ran” é o passado de “run”)"},
+            {"id": "a-kitten", "match": "a kitten", "meaning": "um gatinho"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "went", "match": "went", "meaning": "foi (passado de “go”)"},
+            {"id": "to-look-for-him", "match": "to look for him", "meaning": "procurá-lo"}
+          ]
+        },
+        {
+          "id": "balloon-gone", "en": "When she found him, the balloon was already high in the sky!", "pt": "Quando ela o encontrou, o balão já estava alto no céu!",
+          "words": [
+            {"id": "when", "match": "When", "meaning": "quando"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "found-him", "match": "found him", "meaning": "o encontrou (passado de “find”)"},
+            {"id": "the-balloon", "match": "the balloon", "meaning": "o balão"},
+            {"id": "was-already", "match": "was already", "meaning": "já estava (“was” é o passado de “be”)"},
+            {"id": "high-in-the-sky", "match": "high in the sky", "meaning": "alto no céu"}
+          ]
+        },
+        {
+          "id": "see-glinda", "en": "So the friends walked south to see Glinda, another Good Witch.", "pt": "Então os amigos caminharam para o sul para ver Glinda, outra Bruxa Boa.",
+          "words": [
+            {"id": "so", "match": "So", "meaning": "então"},
+            {"id": "the-friends", "match": "the friends", "meaning": "os amigos"},
+            {"id": "walked-south", "match": "walked south", "meaning": "caminharam para o sul (passado de “walk”)"},
+            {"id": "to-see", "match": "to see", "meaning": "para ver"},
+            {"id": "glinda", "match": "Glinda", "meaning": "Glinda (a Bruxa Boa do Sul)"},
+            {"id": "another-good-witch", "match": "another Good Witch", "meaning": "outra Bruxa Boa"}
+          ]
+        },
+        {
+          "id": "magic-from-first-day", "en": "“Your shoes were magic from the very first day,” said Glinda.", "pt": "“Os seus sapatos eram mágicos desde o primeiro dia”, disse Glinda.",
+          "words": [
+            {"id": "your-shoes", "match": "Your shoes", "meaning": "os seus sapatos"},
+            {"id": "were-magic", "match": "were magic", "meaning": "eram mágicos (“were” é o passado de “be”)"},
+            {"id": "from-the-very-first-day", "match": "from the very first day", "meaning": "desde o primeiro dia"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "glinda", "match": "Glinda", "meaning": "Glinda"}
+          ]
+        },
+        {
+          "id": "knock-your-heels", "en": "“If you knock your heels together three times, they will take you home.”", "pt": "“Se você bater os calcanhares três vezes, eles vão levar você para casa.”",
+          "words": [
+            {"id": "if", "match": "If", "meaning": "se"},
+            {"id": "you", "match": "you", "meaning": "você", "occurrence": 1},
+            {"id": "knock-your-heels-together", "match": "knock your heels together", "meaning": "bater os calcanhares um no outro"},
+            {"id": "three-times", "match": "three times", "meaning": "três vezes"},
+            {"id": "they", "match": "they", "meaning": "eles (os sapatos)"},
+            {"id": "will-take-you-home", "match": "will take you home", "meaning": "vão levar você para casa"}
+          ]
+        },
+        {
+          "id": "hugged-friends", "en": "Dorothy hugged her friends, who were going to stay and rule in Oz.", "pt": "Dorothy abraçou os amigos, que iam ficar e governar em Oz.",
+          "words": [
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"},
+            {"id": "hugged", "match": "hugged", "meaning": "abraçou (passado de “hug”)"},
+            {"id": "her-friends", "match": "her friends", "meaning": "os amigos dela"},
+            {"id": "who", "match": "who", "meaning": "que"},
+            {"id": "were-going-to", "match": "were going to", "meaning": "iam (passado de “be going to”)"},
+            {"id": "stay", "match": "stay", "meaning": "ficar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "rule", "match": "rule", "meaning": "governar"},
+            {"id": "in-oz", "match": "in Oz", "meaning": "em Oz"}
+          ]
+        },
+        {
+          "id": "take-me-home", "en": "Then she knocked her heels together and said, “Take me home to Aunt Em!”", "pt": "Então ela bateu os calcanhares e disse: “Leve-me para casa, para a tia Em!”",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "knocked-her-heels-together", "match": "knocked her heels together", "meaning": "bateu os calcanhares (passado de “knock”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "take-me-home", "match": "Take me home", "meaning": "leve-me para casa"},
+            {"id": "to-aunt-em", "match": "to Aunt Em", "meaning": "para a tia Em"}
+          ]
+        },
+        {
+          "id": "back-in-kansas", "en": "In a moment, she was in Kansas, and Aunt Em ran to hug her.", "pt": "Num instante, ela estava no Kansas, e a tia Em correu para abraçá-la.",
+          "words": [
+            {"id": "in-a-moment", "match": "In a moment", "meaning": "num instante"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "was-in-kansas", "match": "was in Kansas", "meaning": "estava no Kansas (“was” é o passado de “be”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "aunt-em", "match": "Aunt Em", "meaning": "a tia Em"},
+            {"id": "ran", "match": "ran", "meaning": "correu (passado de “run”)"},
+            {"id": "to-hug-her", "match": "to hug her", "meaning": "para abraçá-la"}
+          ]
+        },
+        {
+          "id": "so-glad", "en": "“I'm so glad to be home again!” said Dorothy.", "pt": "“Estou tão feliz de estar em casa de novo!”, disse Dorothy.",
+          "words": [
+            {"id": "i-m-so-glad", "match": "I'm so glad", "meaning": "estou tão feliz"},
+            {"id": "to-be-home", "match": "to be home", "meaning": "por estar em casa"},
+            {"id": "again", "match": "again", "meaning": "de novo"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "dorothy", "match": "Dorothy", "meaning": "Dorothy"}
+          ]
+        }
+      ]
+    }
+  ]
+}
