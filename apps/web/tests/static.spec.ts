@@ -422,6 +422,37 @@ test('tema acompanha o sistema e guarda a escolha entre biblioteca e leitor', as
   await expect(root).toHaveCSS('color-scheme', 'dark')
 })
 
+test('o selo acompanha o ícone na última linha do nome do livro', async ({ page, request }) => {
+  const { catalog, story, pagePath } = await firstStory(request)
+  const title = 'The Little Fox and the Friendly Rabbit'
+  await page.route(catalog.books[0]!.story, route => route.fulfill({ json: { ...story, title } }))
+  await page.goto(pagePath)
+  const heading = page.getByRole('heading', { level: 1, name: title, exact: true })
+  await expect(heading.getByRole('button')).toHaveAccessibleDescription(`Nível de inglês ${story.level}`)
+
+  for (const width of [320, 360, 768]) {
+    await page.setViewportSize({ width, height: 780 })
+    const layout = await heading.evaluate(async element => {
+      await document.fonts.ready
+      const lines = element.querySelector('[lang="en-US"]')!.getClientRects()
+      const last = lines[lines.length - 1]!
+      const icon = element.querySelector('svg')!.getBoundingClientRect()
+      const badge = element.querySelector('.level-badge')!.getBoundingClientRect()
+      return {
+        lines: lines.length,
+        together: icon.top < last.bottom && badge.top < icon.bottom && badge.bottom > icon.top,
+        gap: badge.left - icon.right,
+        centered: Math.abs(last.left + badge.right - document.documentElement.clientWidth) < 2,
+      }
+    })
+    expect(layout.lines).toBe(width < 768 ? 2 : 1)
+    expect(layout.together).toBe(true)
+    expect(layout.gap).toBeGreaterThan(0)
+    expect(layout.gap).toBeLessThan(16)
+    expect(layout.centered).toBe(true)
+  }
+})
+
 test('título e controles centralizados, texto logo abaixo e numeração junto à navegação', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   await page.goto(pagePath)

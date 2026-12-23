@@ -188,11 +188,14 @@ function clock(seconds: number) {
       <h1>
         <TitleButton
           :text="story.title"
+          :aria-label="story.title"
+          aria-describedby="story-level"
           :open="lookup?.id === 'story-title'"
           @open="openHelp($event, { id: 'story-title', text: story.title, title: { pt: story.titlePt, audio: story.titleAudio } })"
-        />
+        >
+          <span id="story-level" class="level-badge" :data-level="story.level"><span class="visually-hidden">Nível de inglês </span>{{ story.level }}</span>
+        </TitleButton>
       </h1>
-      <span class="level-badge" :data-level="story.level"><span class="visually-hidden">Nível de inglês </span>{{ story.level }}</span>
     </header>
     <section ref="scenePage" class="book-page" aria-labelledby="scene-title">
       <figure class="scene-visual">

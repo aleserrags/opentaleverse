@@ -14,5 +14,7 @@ const emit = defineEmits<{ open: [event: MouseEvent] }>()
     :aria-expanded="open"
     :aria-controls="open ? 'reading-help' : undefined"
     @click="emit('open', $event)"
-  ><span lang="en-US">{{ text }}</span> <Icon name="translate" /></button>
+  >
+    <span lang="en-US">{{ text }}</span><span class="title-details">&nbsp;<Icon name="translate" /><slot /></span>
+  </button>
 </template>

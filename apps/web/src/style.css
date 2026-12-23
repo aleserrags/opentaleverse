@@ -255,8 +255,9 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 
 /* The reader keeps artwork, prose and page turns on a single paper surface. */
 .reading-shell { width: min(calc(100% - 2rem), 56rem); }
-.story-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .65rem; margin-block: .9rem; text-align: center; }
-.story-heading h1 { min-width: 0; font: 680 clamp(1.6rem, 4.2vw, 2.35rem)/1.1 var(--display); letter-spacing: -.035em; text-wrap: balance; }
+.story-heading { display: flex; align-items: center; justify-content: center; gap: .65rem; margin-block: clamp(1rem, 2.5vw, 1.25rem); text-align: center; }
+.story-heading h1 { min-width: 0; color: var(--muted); font: 600 1.25rem/1.4 var(--display); letter-spacing: -.015em; text-wrap: balance; }
+.story-heading .level-badge { display: inline-block; margin-inline-start: .65rem; vertical-align: middle; font-family: var(--sans); letter-spacing: normal; }
 .book-page {
   background: var(--paper);
   border: 1px solid var(--page-line);
@@ -269,7 +270,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .scene-visual .art-label { top: auto; bottom: .75rem; left: .75rem; }
 .scene-text { max-width: 44rem; margin-inline: auto; padding: clamp(1.05rem, 3.4vw, 2rem); padding-top: .9rem; }
 .scene-heading { text-align: center; }
-.scene-heading h2 { font: 650 clamp(1.55rem, 4vw, 2rem)/1.1 var(--display); letter-spacing: -.025em; text-wrap: balance; }
+.scene-heading h2 { font: 700 clamp(1.55rem, 4vw, 1.875rem)/1.1 var(--display); letter-spacing: -.025em; text-wrap: balance; }
 .title-button {
   max-inline-size: 100%;
   min-block-size: 2.75rem;
@@ -284,9 +285,10 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   overflow-wrap: anywhere;
 }
 .title-button:hover, .title-button[aria-expanded="true"] { background: var(--accent-soft); }
-.title-button svg { color: var(--accent); font-size: .6em; }
-/* No cabeçalho, a área de toque cresce sem empurrar o subtítulo. */
-.story-heading .title-button { min-block-size: 0; margin-block: -.5rem; padding-block: .5rem; vertical-align: top; }
+.title-details { white-space: nowrap; }
+.title-button svg { color: var(--accent); font-size: max(.6em, .875rem); }
+/* A área de toque do nome do livro se estende pelas margens do cabeçalho. */
+.story-heading .title-button { margin-block: -.5rem; padding-block: .5rem; vertical-align: top; }
 .title-translation { padding-bottom: .3rem; color: var(--accent); font-size: 1.1rem; font-weight: 650; text-wrap: balance; }
 .reading-tools { container-type: inline-size; display: flex; justify-content: center; gap: min(2vw, .625rem); margin-top: .55rem; }
 .narrator {
@@ -535,14 +537,9 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .legal p + p { margin-top: .75rem; }
 .legal ul { margin: 0; padding-inline-start: 1.25rem; }
 
-@media (min-width: 46rem) {
-  .story-heading { justify-content: start; text-align: start; }
-}
-
 @media (min-width: 46rem) and (max-height: 52rem) {
   .scene-visual .artwork { max-block-size: 52svh; }
-  .story-heading { margin-block: .65rem; }
-  .story-heading h1 { font-size: 1.85rem; }
+  .story-heading { margin-block: .875rem; }
 }
 
 @media (max-width: 54rem) {
@@ -581,6 +578,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   .level-choice select { font-size: .87rem; padding-inline: .75rem 1.85rem; }
   .level-choice svg { right: .6rem; }
   .book-title-pt { font-size: .88rem; }
+  .story-heading h1 { font-size: 1.125rem; }
   .level-badge { font-size: .72rem; padding-inline: .3rem; }
   .footer-inner { font-size: .82rem; }
 }
