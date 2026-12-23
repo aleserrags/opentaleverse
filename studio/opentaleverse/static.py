@@ -123,6 +123,9 @@ def generated(output):
     # Os mesmos fragmentos são usados pelo Vue enquanto aguarda os dados.
     loading = SITE.parent / "loading"
     shelf_loading = (loading / "shelf.html").read_text()
+    if len({book["level"] for book in books}) < 2:
+        # O filtro de nível só aparece na estante com dois níveis ou mais.
+        shelf_loading = shelf_loading.replace('    <span class="level-choice skeleton"></span>\n', "")
     story_loading = (loading / "story.html").read_text()
     # A home e a privacidade levam a imagem do site; cada história mantém a própria capa.
     pages = [("/", texts["library"], share, shelf_loading)]

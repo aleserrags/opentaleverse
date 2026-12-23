@@ -650,6 +650,7 @@ span.skeleton { border-radius: .45rem; }
 .shelf-loading h2 .skeleton { width: 4.75em; height: .84em; }
 .shelf-loading .muted { width: 5em; height: .8em; }
 .shelf-loading .search { height: 2.75rem; border-radius: 2rem; }
+.shelf-loading .level-choice { width: 9rem; height: 2.75rem; border-radius: 2rem; }
 .shelf-loading .book-grid > div { display: flex; flex-direction: column; }
 .shelf-loading .book-cover { aspect-ratio: 4 / 5; order: -1; }
 .shelf-loading .book-grid > div::before, .shelf-loading .book-grid > div::after {
