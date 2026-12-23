@@ -183,7 +183,7 @@ function clock(seconds: number) {
 </script>
 
 <template>
-  <article v-if="scene" class="reader">
+  <article v-if="scene" class="shell reading-shell reader">
     <header class="story-heading">
       <h1>
         <TitleButton

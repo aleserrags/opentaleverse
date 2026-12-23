@@ -680,6 +680,8 @@ span.skeleton { border-radius: .45rem; }
   box-shadow: 0 1.18rem var(--placeholder);
 }
 
+/* Mantém o rodapé abaixo da tela até a história ocupar o espaço do carregamento. */
+.story-loading { min-height: 100svh; }
 .story-loading :is(h1, h2) .skeleton { display: inline-block; vertical-align: middle; }
 .story-loading h1 .skeleton { width: min(62vw, 10em); height: .8em; }
 .story-loading .story-heading > .skeleton { width: 1.6rem; height: 1.2rem; }

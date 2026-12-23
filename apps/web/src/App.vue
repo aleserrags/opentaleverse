@@ -82,7 +82,7 @@ onMounted(load)
       </div>
     </div>
   </header>
-  <main id="principal" :class="{ shell: privacy || story || error, 'reading-shell': story }" tabindex="-1">
+  <main id="principal" :class="{ shell: privacy || error }" tabindex="-1">
     <section v-if="library && !error" class="hero">
       <StoryValley />
       <h1 lang="en-US">Once upon a time…</h1>

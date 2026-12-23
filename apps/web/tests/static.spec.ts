@@ -184,6 +184,37 @@ test('história lenta respeita movimento reduzido e libera a leitura antes da il
   }
 })
 
+for (const [width, height] of [[320, 640], [390, 844], [768, 1024], [1366, 768]] as const) {
+  test(`a página permanece estável ao abrir uma história em ${width}×${height}`, async ({ page, request }) => {
+    const { catalog, pagePath } = await firstStory(request)
+    await page.setViewportSize({ width, height })
+    const sendStory = await holdRequest(page, catalog.books[0]!.story)
+    try {
+      await page.goto(pagePath, { waitUntil: 'domcontentloaded' })
+      await expect(page.locator('main .story-loading')).toBeVisible()
+      const main = page.getByRole('main')
+      const before = await main.boundingBox()
+      await expect(page.getByRole('contentinfo')).not.toBeInViewport()
+      sendStory()
+      await expect(page.locator('#scene-prose')).toBeVisible()
+      await expect(page.locator('.scene-visual img')).toHaveCSS('opacity', '1')
+      expect(await main.boundingBox()).toMatchObject({ x: before!.x, width: before!.width })
+
+      // Sem interação, a soma de todos os deslocamentos na abertura é um limite superior para o CLS.
+      const shifts = await page.evaluate(() => {
+        const observer = new PerformanceObserver(() => {})
+        observer.observe({ type: 'layout-shift', buffered: true })
+        const entries = observer.takeRecords() as (PerformanceEntry & { value: number })[]
+        observer.disconnect()
+        return entries.reduce((sum, entry) => sum + entry.value, 0)
+      })
+      expect(shifts).toBeLessThanOrEqual(0.1)
+    } finally {
+      sendStory()
+    }
+  })
+}
+
 test('estante com 300 histórias carrega capas e cartões em etapas', async ({ page, request }) => {
   const { catalog } = await firstStory(request)
   const book = catalog.books[0]!
