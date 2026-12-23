@@ -1,0 +1,2921 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "beauty-and-the-beast",
+  "title": "Beauty and the Beast",
+  "titlePt": "A Bela e a Fera",
+  "level": "A2",
+  "description": "Para salvar o pai, Bela vai morar no palácio de uma Fera. Aos poucos, ela descobre que por trás daquela juba há um bom coração. Será que ela vai voltar a tempo?",
+  "sources": [
+    {
+      "title": "La Belle et la Bête — Jeanne-Marie Leprince de Beaumont (1756), Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Contes_moraux_pour_l%E2%80%99instruction_de_la_jeunesse/La_Belle_et_la_B%C3%AAte",
+      "license": "Conto de Jeanne-Marie Leprince de Beaumont (1711–1780), em domínio público; edição histórica consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-rose-for-beauty",
+      "title": "A Rose for Beauty",
+      "titlePt": "Uma rosa para Bela",
+      "image": "a-rose-for-beauty",
+      "sentences": [
+        {
+          "id": "a-rich-merchant-lived",
+          "en": "A rich merchant lived in a big city with his three daughters.",
+          "pt": "Um rico comerciante morava numa cidade grande com as três filhas.",
+          "words": [
+            {
+              "id": "a-rich-merchant",
+              "match": "A rich merchant",
+              "meaning": "um rico comerciante"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "morava (passado de “live”)"
+            },
+            {
+              "id": "in-a-big-city",
+              "match": "in a big city",
+              "meaning": "numa cidade grande"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "his-three-daughters",
+              "match": "his three daughters",
+              "meaning": "as três filhas dele"
+            }
+          ]
+        },
+        {
+          "id": "the-youngest-was-so",
+          "en": "The youngest was so kind and lovely that everyone called her Beauty.",
+          "pt": "A mais nova era tão bondosa e encantadora que todos a chamavam de Bela.",
+          "words": [
+            {
+              "id": "the-youngest",
+              "match": "The youngest",
+              "meaning": "a mais nova"
+            },
+            {
+              "id": "was-so-kind",
+              "match": "was so kind",
+              "meaning": "era tão bondosa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "lovely",
+              "match": "lovely",
+              "meaning": "encantadora"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "called-her",
+              "match": "called her",
+              "meaning": "a chamavam de (passado de “call”)"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (o nome dela; “beauty” quer dizer “beleza”)"
+            }
+          ]
+        },
+        {
+          "id": "beauty-loved-books-but",
+          "en": "Beauty loved books, but her two sisters only loved parties and fine clothes.",
+          "pt": "Bela adorava livros, mas as duas irmãs só gostavam de festas e roupas elegantes.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "loved-books",
+              "match": "loved books",
+              "meaning": "adorava livros"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "her-two-sisters",
+              "match": "her two sisters",
+              "meaning": "as duas irmãs dela"
+            },
+            {
+              "id": "only-loved",
+              "match": "only loved",
+              "meaning": "só gostavam de"
+            },
+            {
+              "id": "parties",
+              "match": "parties",
+              "meaning": "festas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fine-clothes",
+              "match": "fine clothes",
+              "meaning": "roupas elegantes"
+            }
+          ]
+        },
+        {
+          "id": "one-day-the-merchant",
+          "en": "One day, the merchant lost all his money.",
+          "pt": "Um dia, o comerciante perdeu todo o dinheiro.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "the-merchant",
+              "match": "the merchant",
+              "meaning": "o comerciante"
+            },
+            {
+              "id": "lost",
+              "match": "lost",
+              "meaning": "perdeu (passado de “lose”)"
+            },
+            {
+              "id": "all-his-money",
+              "match": "all his money",
+              "meaning": "todo o dinheiro dele"
+            }
+          ]
+        },
+        {
+          "id": "the-family-had-to",
+          "en": "The family had to move to a small house in the country.",
+          "pt": "A família teve de se mudar para uma casinha no campo.",
+          "words": [
+            {
+              "id": "the-family",
+              "match": "The family",
+              "meaning": "a família"
+            },
+            {
+              "id": "had-to-move",
+              "match": "had to move",
+              "meaning": "teve de se mudar (passado de “have to”)"
+            },
+            {
+              "id": "to-a-small-house",
+              "match": "to a small house",
+              "meaning": "para uma casinha"
+            },
+            {
+              "id": "in-the-country",
+              "match": "in the country",
+              "meaning": "no campo"
+            }
+          ]
+        },
+        {
+          "id": "beauty-got-up-early",
+          "en": "Beauty got up early to cook and clean, while her sisters only complained.",
+          "pt": "Bela acordava cedo para cozinhar e limpar, enquanto as irmãs só reclamavam.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "got-up-early",
+              "match": "got up early",
+              "meaning": "acordava cedo (passado de “get up”)"
+            },
+            {
+              "id": "to-cook",
+              "match": "to cook",
+              "meaning": "para cozinhar"
+            },
+            {
+              "id": "and-clean",
+              "match": "and clean",
+              "meaning": "e limpar"
+            },
+            {
+              "id": "while",
+              "match": "while",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "her-sisters",
+              "match": "her sisters",
+              "meaning": "as irmãs dela"
+            },
+            {
+              "id": "only-complained",
+              "match": "only complained",
+              "meaning": "só reclamavam"
+            }
+          ]
+        },
+        {
+          "id": "a-year-later-her",
+          "en": "A year later, her father heard good news about one of his ships.",
+          "pt": "Um ano depois, o pai dela recebeu uma boa notícia sobre um dos seus navios.",
+          "words": [
+            {
+              "id": "a-year-later",
+              "match": "A year later",
+              "meaning": "um ano depois"
+            },
+            {
+              "id": "her-father",
+              "match": "her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "heard",
+              "match": "heard",
+              "meaning": "ouviu, recebeu (passado de “hear”)"
+            },
+            {
+              "id": "good-news",
+              "match": "good news",
+              "meaning": "uma boa notícia"
+            },
+            {
+              "id": "about",
+              "match": "about",
+              "meaning": "sobre"
+            },
+            {
+              "id": "one-of-his-ships",
+              "match": "one of his ships",
+              "meaning": "um dos navios dele"
+            }
+          ]
+        },
+        {
+          "id": "before-he-left-the",
+          "en": "Before he left, the older sisters asked for new dresses and jewels.",
+          "pt": "Antes de ele partir, as irmãs mais velhas pediram vestidos novos e joias.",
+          "words": [
+            {
+              "id": "before-he-left",
+              "match": "Before he left",
+              "meaning": "antes de ele partir (passado de “leave”)"
+            },
+            {
+              "id": "the-older-sisters",
+              "match": "the older sisters",
+              "meaning": "as irmãs mais velhas"
+            },
+            {
+              "id": "asked-for",
+              "match": "asked for",
+              "meaning": "pediram (passado de “ask for”)"
+            },
+            {
+              "id": "new-dresses",
+              "match": "new dresses",
+              "meaning": "vestidos novos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "jewels",
+              "match": "jewels",
+              "meaning": "joias"
+            }
+          ]
+        },
+        {
+          "id": "what-would-you-like",
+          "en": "“What would you like, Beauty?” he asked.",
+          "pt": "“O que você quer, Bela?”, perguntou ele.",
+          "words": [
+            {
+              "id": "what-would-you-like",
+              "match": "What would you like",
+              "meaning": "o que você quer (o que você gostaria)"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "perguntou ele"
+            }
+          ]
+        },
+        {
+          "id": "only-a-rose-father",
+          "en": "“Only a rose, Father,” she said. “There are no roses here.”",
+          "pt": "“Só uma rosa, papai”, disse ela. “Aqui não há rosas.”",
+          "words": [
+            {
+              "id": "only-a-rose",
+              "match": "Only a rose",
+              "meaning": "só uma rosa"
+            },
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "there-are-no-roses",
+              "match": "There are no roses",
+              "meaning": "não há rosas"
+            },
+            {
+              "id": "here",
+              "match": "here",
+              "meaning": "aqui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-empty-palace",
+      "title": "The Empty Palace",
+      "titlePt": "O palácio vazio",
+      "image": "the-empty-palace",
+      "sentences": [
+        {
+          "id": "but-when-he-arrived",
+          "en": "But when he arrived, there was no money for him.",
+          "pt": "Mas, quando ele chegou, não havia dinheiro nenhum para ele.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "when-he-arrived",
+              "match": "when he arrived",
+              "meaning": "quando ele chegou"
+            },
+            {
+              "id": "there-was-no-money",
+              "match": "there was no money",
+              "meaning": "não havia dinheiro nenhum"
+            },
+            {
+              "id": "for-him",
+              "match": "for him",
+              "meaning": "para ele"
+            }
+          ]
+        },
+        {
+          "id": "he-started-for-home",
+          "en": "He started for home, tired and sad.",
+          "pt": "Ele pegou o caminho de casa, cansado e triste.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "started-for-home",
+              "match": "started for home",
+              "meaning": "pegou o caminho de casa"
+            },
+            {
+              "id": "tired",
+              "match": "tired",
+              "meaning": "cansado"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sad",
+              "match": "sad",
+              "meaning": "triste"
+            }
+          ]
+        },
+        {
+          "id": "on-the-way-it",
+          "en": "On the way, it began to snow, and he got lost in a dark forest.",
+          "pt": "No caminho, começou a nevar, e ele se perdeu numa floresta escura.",
+          "words": [
+            {
+              "id": "on-the-way",
+              "match": "On the way",
+              "meaning": "no caminho"
+            },
+            {
+              "id": "it-began-to-snow",
+              "match": "it began to snow",
+              "meaning": "começou a nevar (passado de “begin”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-got-lost",
+              "match": "he got lost",
+              "meaning": "ele se perdeu (passado de “get lost”)"
+            },
+            {
+              "id": "in-a-dark-forest",
+              "match": "in a dark forest",
+              "meaning": "numa floresta escura"
+            }
+          ]
+        },
+        {
+          "id": "it-was-very-cold",
+          "en": "It was very cold, and he couldn't see the road.",
+          "pt": "Fazia muito frio, e ele não conseguia ver a estrada.",
+          "words": [
+            {
+              "id": "it-was-very-cold",
+              "match": "It was very cold",
+              "meaning": "fazia muito frio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-couldnt-see",
+              "match": "he couldn't see",
+              "meaning": "ele não conseguia ver"
+            },
+            {
+              "id": "the-road",
+              "match": "the road",
+              "meaning": "a estrada"
+            }
+          ]
+        },
+        {
+          "id": "then-he-saw-a",
+          "en": "Then he saw a light between the trees.",
+          "pt": "Então ele viu uma luz entre as árvores.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu (passado de “see”)"
+            },
+            {
+              "id": "a-light",
+              "match": "a light",
+              "meaning": "uma luz"
+            },
+            {
+              "id": "between-the-trees",
+              "match": "between the trees",
+              "meaning": "entre as árvores"
+            }
+          ]
+        },
+        {
+          "id": "it-came-from-a",
+          "en": "It came from a beautiful palace, and the door was open.",
+          "pt": "Ela vinha de um belo palácio, e a porta estava aberta.",
+          "words": [
+            {
+              "id": "it-came-from",
+              "match": "It came from",
+              "meaning": "ela vinha de (passado de “come from”)"
+            },
+            {
+              "id": "a-beautiful-palace",
+              "match": "a beautiful palace",
+              "meaning": "um belo palácio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "was-open",
+              "match": "was open",
+              "meaning": "estava aberta"
+            }
+          ]
+        },
+        {
+          "id": "inside-there-was-a",
+          "en": "Inside, there was a warm fire and a table full of food.",
+          "pt": "Lá dentro, havia uma lareira quentinha e uma mesa cheia de comida.",
+          "words": [
+            {
+              "id": "inside",
+              "match": "Inside",
+              "meaning": "lá dentro"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-warm-fire",
+              "match": "a warm fire",
+              "meaning": "uma lareira quentinha (um fogo quente)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-table-full-of-food",
+              "match": "a table full of food",
+              "meaning": "uma mesa cheia de comida"
+            }
+          ]
+        },
+        {
+          "id": "hello-is-anyone-here",
+          "en": "“Hello? Is anyone here?” he called, but nobody answered.",
+          "pt": "“Olá? Tem alguém aqui?”, chamou ele, mas ninguém respondeu.",
+          "words": [
+            {
+              "id": "hello",
+              "match": "Hello",
+              "meaning": "olá"
+            },
+            {
+              "id": "is-anyone-here",
+              "match": "Is anyone here",
+              "meaning": "tem alguém aqui?"
+            },
+            {
+              "id": "he-called",
+              "match": "he called",
+              "meaning": "chamou ele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "nobody-answered",
+              "match": "nobody answered",
+              "meaning": "ninguém respondeu"
+            }
+          ]
+        },
+        {
+          "id": "he-ate-the-dinner",
+          "en": "He ate the dinner and fell asleep in a soft bed.",
+          "pt": "Ele comeu o jantar e adormeceu numa cama macia.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "ate-the-dinner",
+              "match": "ate the dinner",
+              "meaning": "comeu o jantar (passado de “eat”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fell-asleep",
+              "match": "fell asleep",
+              "meaning": "adormeceu (passado de “fall asleep”)"
+            },
+            {
+              "id": "in-a-soft-bed",
+              "match": "in a soft bed",
+              "meaning": "numa cama macia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-angry-beast",
+      "title": "The Angry Beast",
+      "titlePt": "A Fera zangada",
+      "image": "the-angry-beast",
+      "sentences": [
+        {
+          "id": "in-the-morning-the",
+          "en": "In the morning, the snow was gone, and the garden was full of flowers.",
+          "pt": "De manhã, a neve tinha sumido, e o jardim estava cheio de flores.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "the-snow",
+              "match": "the snow",
+              "meaning": "a neve"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha sumido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-garden",
+              "match": "the garden",
+              "meaning": "o jardim"
+            },
+            {
+              "id": "was-full-of-flowers",
+              "match": "was full of flowers",
+              "meaning": "estava cheio de flores"
+            }
+          ]
+        },
+        {
+          "id": "the-merchant-saw-some",
+          "en": "The merchant saw some red roses and remembered Beauty.",
+          "pt": "O comerciante viu umas rosas vermelhas e se lembrou de Bela.",
+          "words": [
+            {
+              "id": "the-merchant",
+              "match": "The merchant",
+              "meaning": "o comerciante"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "some-red-roses",
+              "match": "some red roses",
+              "meaning": "umas rosas vermelhas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "remembered",
+              "match": "remembered",
+              "meaning": "se lembrou de"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (a filha dele)"
+            }
+          ]
+        },
+        {
+          "id": "he-picked-only-one",
+          "en": "He picked only one, but then he heard a loud roar.",
+          "pt": "Ele colheu só uma, mas então ouviu um rugido bem alto.",
+          "words": [
+            {
+              "id": "he-picked",
+              "match": "He picked",
+              "meaning": "ele colheu (passado de “pick”)"
+            },
+            {
+              "id": "only-one",
+              "match": "only one",
+              "meaning": "só uma"
+            },
+            {
+              "id": "but-then",
+              "match": "but then",
+              "meaning": "mas então"
+            },
+            {
+              "id": "he-heard",
+              "match": "he heard",
+              "meaning": "ele ouviu (passado de “hear”)"
+            },
+            {
+              "id": "a-loud-roar",
+              "match": "a loud roar",
+              "meaning": "um rugido bem alto"
+            }
+          ]
+        },
+        {
+          "id": "a-huge-beast-with",
+          "en": "A huge Beast, with a mane like a lion's, stood in front of him.",
+          "pt": "Uma Fera enorme, com uma juba de leão, estava parada na frente dele.",
+          "words": [
+            {
+              "id": "a-huge-beast",
+              "match": "A huge Beast",
+              "meaning": "uma Fera enorme"
+            },
+            {
+              "id": "with-a-mane",
+              "match": "with a mane",
+              "meaning": "com uma juba"
+            },
+            {
+              "id": "like-a-lions",
+              "match": "like a lion's",
+              "meaning": "como a de um leão"
+            },
+            {
+              "id": "stood",
+              "match": "stood",
+              "meaning": "estava parada (passado de “stand”)"
+            },
+            {
+              "id": "in-front-of-him",
+              "match": "in front of him",
+              "meaning": "na frente dele"
+            }
+          ]
+        },
+        {
+          "id": "i-gave-you-food",
+          "en": "“I gave you food and a bed,” said the Beast, “and you take my roses!”",
+          "pt": "“Eu lhe dei comida e uma cama”, disse a Fera, “e você pega as minhas rosas!”",
+          "words": [
+            {
+              "id": "i-gave-you",
+              "match": "I gave you",
+              "meaning": "eu lhe dei (passado de “give”)"
+            },
+            {
+              "id": "food",
+              "match": "food",
+              "meaning": "comida"
+            },
+            {
+              "id": "and-a-bed",
+              "match": "and a bed",
+              "meaning": "e uma cama"
+            },
+            {
+              "id": "said-the-beast",
+              "match": "said the Beast",
+              "meaning": "disse a Fera"
+            },
+            {
+              "id": "and-you-take",
+              "match": "and you take",
+              "meaning": "e você pega"
+            },
+            {
+              "id": "my-roses",
+              "match": "my roses",
+              "meaning": "as minhas rosas"
+            }
+          ]
+        },
+        {
+          "id": "im-very-sorry-said",
+          "en": "“I'm very sorry!” said the merchant. “It's a present for my daughter.”",
+          "pt": "“Me desculpe!”, disse o comerciante. “É um presente para a minha filha.”",
+          "words": [
+            {
+              "id": "im-very-sorry",
+              "match": "I'm very sorry",
+              "meaning": "me desculpe (sinto muito)"
+            },
+            {
+              "id": "said-the-merchant",
+              "match": "said the merchant",
+              "meaning": "disse o comerciante"
+            },
+            {
+              "id": "its-a-present",
+              "match": "It's a present",
+              "meaning": "é um presente"
+            },
+            {
+              "id": "for-my-daughter",
+              "match": "for my daughter",
+              "meaning": "para a minha filha"
+            }
+          ]
+        },
+        {
+          "id": "you-must-live-here",
+          "en": "“You must live here with me forever,” said the Beast.",
+          "pt": "“Você vai ter que morar aqui comigo para sempre”, disse a Fera.",
+          "words": [
+            {
+              "id": "you-must-live-here",
+              "match": "You must live here",
+              "meaning": "você tem que morar aqui"
+            },
+            {
+              "id": "with-me",
+              "match": "with me",
+              "meaning": "comigo"
+            },
+            {
+              "id": "forever",
+              "match": "forever",
+              "meaning": "para sempre"
+            },
+            {
+              "id": "said-the-beast",
+              "match": "said the Beast",
+              "meaning": "disse a Fera"
+            }
+          ]
+        },
+        {
+          "id": "or-one-of-your",
+          "en": "“Or one of your daughters can live here in your place.”",
+          "pt": "“Ou uma das suas filhas pode morar aqui no seu lugar.”",
+          "words": [
+            {
+              "id": "or",
+              "match": "Or",
+              "meaning": "ou"
+            },
+            {
+              "id": "one-of-your-daughters",
+              "match": "one of your daughters",
+              "meaning": "uma das suas filhas"
+            },
+            {
+              "id": "can-live-here",
+              "match": "can live here",
+              "meaning": "pode morar aqui"
+            },
+            {
+              "id": "in-your-place",
+              "match": "in your place",
+              "meaning": "no seu lugar"
+            }
+          ]
+        },
+        {
+          "id": "but-she-must-choose",
+          "en": "“But she must choose to come. Now go home and say goodbye.”",
+          "pt": "“Mas ela tem que vir porque quer. Agora vá para casa e se despeça.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-must-choose-to-come",
+              "match": "she must choose to come",
+              "meaning": "ela tem que vir porque quer (escolher vir)"
+            },
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "go-home",
+              "match": "go home",
+              "meaning": "vá para casa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "say-goodbye",
+              "match": "say goodbye",
+              "meaning": "se despeça (diga adeus)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beautys-choice",
+      "title": "Beauty's Choice",
+      "titlePt": "A escolha de Bela",
+      "image": "beautys-choice",
+      "sentences": [
+        {
+          "id": "at-home-the-merchant",
+          "en": "At home, the merchant gave Beauty the rose.",
+          "pt": "Em casa, o comerciante deu a rosa a Bela.",
+          "words": [
+            {
+              "id": "at-home",
+              "match": "At home",
+              "meaning": "em casa"
+            },
+            {
+              "id": "the-merchant",
+              "match": "the merchant",
+              "meaning": "o comerciante"
+            },
+            {
+              "id": "gave",
+              "match": "gave",
+              "meaning": "deu (passado de “give”)"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "the-rose",
+              "match": "the rose",
+              "meaning": "a rosa"
+            }
+          ]
+        },
+        {
+          "id": "this-rose-cost-me",
+          "en": "“This rose cost me very much,” he said, and he told them everything.",
+          "pt": "“Esta rosa me custou muito caro”, disse ele, e contou tudo a elas.",
+          "words": [
+            {
+              "id": "this-rose",
+              "match": "This rose",
+              "meaning": "esta rosa"
+            },
+            {
+              "id": "cost-me-very-much",
+              "match": "cost me very much",
+              "meaning": "me custou muito caro (“cost” fica igual no passado)"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-told-them-everything",
+              "match": "he told them everything",
+              "meaning": "ele contou tudo a elas (passado de “tell”)"
+            }
+          ]
+        },
+        {
+          "id": "its-all-beautys-fault",
+          "en": "“It's all Beauty's fault!” cried her sisters. “She wanted a rose!”",
+          "pt": "“A culpa é toda da Bela!”, gritaram as irmãs. “Ela quis uma rosa!”",
+          "words": [
+            {
+              "id": "its-all-beautys-fault",
+              "match": "It's all Beauty's fault",
+              "meaning": "a culpa é toda da Bela"
+            },
+            {
+              "id": "cried-her-sisters",
+              "match": "cried her sisters",
+              "meaning": "gritaram as irmãs dela"
+            },
+            {
+              "id": "she-wanted-a-rose",
+              "match": "She wanted a rose",
+              "meaning": "ela quis uma rosa"
+            }
+          ]
+        },
+        {
+          "id": "then-i-will-go",
+          "en": "“Then I will go to the palace,” said Beauty.",
+          "pt": "“Então eu vou para o palácio”, disse Bela.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "i-will-go",
+              "match": "I will go",
+              "meaning": "eu vou"
+            },
+            {
+              "id": "to-the-palace",
+              "match": "to the palace",
+              "meaning": "para o palácio"
+            },
+            {
+              "id": "said-beauty",
+              "match": "said Beauty",
+              "meaning": "disse Bela"
+            }
+          ]
+        },
+        {
+          "id": "no-my-child-said",
+          "en": "“No, my child,” said her father. “I am old. I will go back.”",
+          "pt": "“Não, minha filha”, disse o pai. “Eu já sou velho. Eu é que vou voltar.”",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "my-child",
+              "match": "my child",
+              "meaning": "minha filha"
+            },
+            {
+              "id": "said-her-father",
+              "match": "said her father",
+              "meaning": "disse o pai dela"
+            },
+            {
+              "id": "i-am-old",
+              "match": "I am old",
+              "meaning": "eu já sou velho"
+            },
+            {
+              "id": "i-will-go-back",
+              "match": "I will go back",
+              "meaning": "eu vou voltar"
+            }
+          ]
+        },
+        {
+          "id": "you-cant-stop-me",
+          "en": "“You can't stop me, Father. I asked for the rose, and I love you.”",
+          "pt": "“O senhor não pode me impedir, papai. Fui eu que pedi a rosa, e eu amo o senhor.”",
+          "words": [
+            {
+              "id": "you-cant-stop-me",
+              "match": "You can't stop me",
+              "meaning": "o senhor não pode me impedir"
+            },
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "i-asked-for",
+              "match": "I asked for",
+              "meaning": "eu pedi"
+            },
+            {
+              "id": "the-rose",
+              "match": "the rose",
+              "meaning": "a rosa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-love-you",
+              "match": "I love you",
+              "meaning": "eu amo o senhor"
+            }
+          ]
+        },
+        {
+          "id": "beauty-was-afraid-but",
+          "en": "Beauty was afraid, but she didn't cry in front of him.",
+          "pt": "Bela estava com medo, mas não chorou na frente dele.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "was-afraid",
+              "match": "was afraid",
+              "meaning": "estava com medo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-didnt-cry",
+              "match": "she didn't cry",
+              "meaning": "ela não chorou"
+            },
+            {
+              "id": "in-front-of-him",
+              "match": "in front of him",
+              "meaning": "na frente dele"
+            }
+          ]
+        },
+        {
+          "id": "she-didnt-want-to",
+          "en": "She didn't want to make him even sadder.",
+          "pt": "Ela não queria deixá-lo ainda mais triste.",
+          "words": [
+            {
+              "id": "she-didnt-want",
+              "match": "She didn't want",
+              "meaning": "ela não queria"
+            },
+            {
+              "id": "to-make-him-even-sadder",
+              "match": "to make him even sadder",
+              "meaning": "deixá-lo ainda mais triste"
+            }
+          ]
+        },
+        {
+          "id": "the-next-morning-she",
+          "en": "The next morning, she took her rose and left with her father.",
+          "pt": "Na manhã seguinte, ela pegou a rosa e partiu com o pai.",
+          "words": [
+            {
+              "id": "the-next-morning",
+              "match": "The next morning",
+              "meaning": "na manhã seguinte"
+            },
+            {
+              "id": "she-took-her-rose",
+              "match": "she took her rose",
+              "meaning": "ela pegou a rosa (passado de “take”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "left",
+              "match": "left",
+              "meaning": "partiu (passado de “leave”)"
+            },
+            {
+              "id": "with-her-father",
+              "match": "with her father",
+              "meaning": "com o pai dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-room-full-of-books",
+      "title": "A Room Full of Books",
+      "titlePt": "Um quarto cheio de livros",
+      "image": "a-room-full-of-books",
+      "sentences": [
+        {
+          "id": "when-they-arrived-the",
+          "en": "When they arrived, the Beast asked, “Did you choose to come?”",
+          "pt": "Quando eles chegaram, a Fera perguntou: “Você veio porque quis?”",
+          "words": [
+            {
+              "id": "when-they-arrived",
+              "match": "When they arrived",
+              "meaning": "quando eles chegaram"
+            },
+            {
+              "id": "the-beast-asked",
+              "match": "the Beast asked",
+              "meaning": "a Fera perguntou"
+            },
+            {
+              "id": "did-you-choose-to-come",
+              "match": "Did you choose to come",
+              "meaning": "você veio porque quis? (escolheu vir)"
+            }
+          ]
+        },
+        {
+          "id": "yes-said-beauty-but",
+          "en": "“Yes,” said Beauty, but her voice was shaking.",
+          "pt": "“Sim”, disse Bela, mas a voz dela tremia.",
+          "words": [
+            {
+              "id": "yes",
+              "match": "Yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "said-beauty",
+              "match": "said Beauty",
+              "meaning": "disse Bela"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "her-voice",
+              "match": "her voice",
+              "meaning": "a voz dela"
+            },
+            {
+              "id": "was-shaking",
+              "match": "was shaking",
+              "meaning": "estava tremendo"
+            }
+          ]
+        },
+        {
+          "id": "her-father-had-to",
+          "en": "Her father had to go home, and she was alone in the great palace.",
+          "pt": "O pai teve de voltar para casa, e ela ficou sozinha no grande palácio.",
+          "words": [
+            {
+              "id": "her-father",
+              "match": "Her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "had-to-go-home",
+              "match": "had to go home",
+              "meaning": "teve de voltar para casa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-was-alone",
+              "match": "she was alone",
+              "meaning": "ela ficou sozinha"
+            },
+            {
+              "id": "in-the-great-palace",
+              "match": "in the great palace",
+              "meaning": "no grande palácio"
+            }
+          ]
+        },
+        {
+          "id": "then-she-found-a",
+          "en": "Then she found a door with her name on it.",
+          "pt": "Então ela achou uma porta com o nome dela.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-found",
+              "match": "she found",
+              "meaning": "ela achou (passado de “find”)"
+            },
+            {
+              "id": "a-door",
+              "match": "a door",
+              "meaning": "uma porta"
+            },
+            {
+              "id": "with-her-name-on-it",
+              "match": "with her name on it",
+              "meaning": "com o nome dela escrito"
+            }
+          ]
+        },
+        {
+          "id": "inside-there-were-books",
+          "en": "Inside, there were books from the floor to the ceiling.",
+          "pt": "Lá dentro, havia livros do chão até o teto.",
+          "words": [
+            {
+              "id": "inside",
+              "match": "Inside",
+              "meaning": "lá dentro"
+            },
+            {
+              "id": "there-were-books",
+              "match": "there were books",
+              "meaning": "havia livros"
+            },
+            {
+              "id": "from-the-floor-to-the-ceiling",
+              "match": "from the floor to the ceiling",
+              "meaning": "do chão até o teto"
+            }
+          ]
+        },
+        {
+          "id": "on-a-table-a",
+          "en": "On a table, a golden book said, “You are the queen here.”",
+          "pt": "Numa mesa, um livro dourado dizia: “Aqui você é a rainha.”",
+          "words": [
+            {
+              "id": "on-a-table",
+              "match": "On a table",
+              "meaning": "numa mesa"
+            },
+            {
+              "id": "a-golden-book",
+              "match": "a golden book",
+              "meaning": "um livro dourado"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "dizia"
+            },
+            {
+              "id": "you-are-the-queen",
+              "match": "You are the queen",
+              "meaning": "você é a rainha"
+            },
+            {
+              "id": "here",
+              "match": "here",
+              "meaning": "aqui"
+            }
+          ]
+        },
+        {
+          "id": "i-only-want-to",
+          "en": "“I only want to see my father,” said Beauty sadly.",
+          "pt": "“Eu só quero ver o meu pai”, disse Bela com tristeza.",
+          "words": [
+            {
+              "id": "i-only-want-to-see",
+              "match": "I only want to see",
+              "meaning": "eu só quero ver"
+            },
+            {
+              "id": "my-father",
+              "match": "my father",
+              "meaning": "o meu pai"
+            },
+            {
+              "id": "said-beauty",
+              "match": "said Beauty",
+              "meaning": "disse Bela"
+            },
+            {
+              "id": "sadly",
+              "match": "sadly",
+              "meaning": "com tristeza"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-the-big-mirror",
+          "en": "Suddenly, the big mirror on the wall showed her little house.",
+          "pt": "De repente, o grande espelho da parede mostrou a casinha dela.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "the-big-mirror",
+              "match": "the big mirror",
+              "meaning": "o grande espelho"
+            },
+            {
+              "id": "on-the-wall",
+              "match": "on the wall",
+              "meaning": "na parede"
+            },
+            {
+              "id": "showed",
+              "match": "showed",
+              "meaning": "mostrou"
+            },
+            {
+              "id": "her-little-house",
+              "match": "her little house",
+              "meaning": "a casinha dela"
+            }
+          ]
+        },
+        {
+          "id": "it-was-a-magic",
+          "en": "It was a magic mirror! “The Beast wants me to be happy,” she thought.",
+          "pt": "Era um espelho mágico! “A Fera quer que eu seja feliz”, pensou ela.",
+          "words": [
+            {
+              "id": "it-was-a-magic-mirror",
+              "match": "It was a magic mirror",
+              "meaning": "era um espelho mágico"
+            },
+            {
+              "id": "the-beast-wants-me-to-be-happy",
+              "match": "The Beast wants me to be happy",
+              "meaning": "a Fera quer que eu seja feliz"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "pensou ela (passado de “think”)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinner-with-the-beast",
+      "title": "Dinner with the Beast",
+      "titlePt": "O jantar com a Fera",
+      "image": "dinner-with-the-beast",
+      "sentences": [
+        {
+          "id": "that-evening-at-nine",
+          "en": "That evening, at nine o'clock, the Beast came to dinner.",
+          "pt": "Naquela noite, às nove horas, a Fera veio para o jantar.",
+          "words": [
+            {
+              "id": "that-evening",
+              "match": "That evening",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "at-nine-oclock",
+              "match": "at nine o'clock",
+              "meaning": "às nove horas"
+            },
+            {
+              "id": "the-beast",
+              "match": "the Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "came-to-dinner",
+              "match": "came to dinner",
+              "meaning": "veio para o jantar"
+            }
+          ]
+        },
+        {
+          "id": "beauty-was-afraid-of",
+          "en": "Beauty was afraid of his big paws and his deep voice.",
+          "pt": "Bela tinha medo das patas grandes e da voz grossa dele.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "was-afraid-of",
+              "match": "was afraid of",
+              "meaning": "tinha medo de"
+            },
+            {
+              "id": "his-big-paws",
+              "match": "his big paws",
+              "meaning": "as patas grandes dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "his-deep-voice",
+              "match": "his deep voice",
+              "meaning": "a voz grossa dele"
+            }
+          ]
+        },
+        {
+          "id": "do-you-think-i",
+          "en": "“Do you think I am very ugly?” he asked.",
+          "pt": "“Você me acha muito feio?”, perguntou ele.",
+          "words": [
+            {
+              "id": "do-you-think",
+              "match": "Do you think",
+              "meaning": "você acha que"
+            },
+            {
+              "id": "i-am-very-ugly",
+              "match": "I am very ugly",
+              "meaning": "eu sou muito feio"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "perguntou ele"
+            }
+          ]
+        },
+        {
+          "id": "yes-she-said-because",
+          "en": "“Yes,” she said, “because I can't lie. But I think you are very kind.”",
+          "pt": "“Acho”, disse ela, “porque não sei mentir. Mas acho que você é muito bondoso.”",
+          "words": [
+            {
+              "id": "yes",
+              "match": "Yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "i-cant-lie",
+              "match": "I can't lie",
+              "meaning": "não sei mentir"
+            },
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-think",
+              "match": "I think",
+              "meaning": "eu acho que"
+            },
+            {
+              "id": "you-are-very-kind",
+              "match": "you are very kind",
+              "meaning": "você é muito bondoso"
+            }
+          ]
+        },
+        {
+          "id": "the-beast-listened-happily",
+          "en": "The Beast listened happily while she talked about her books.",
+          "pt": "A Fera ouvia contente enquanto ela falava dos seus livros.",
+          "words": [
+            {
+              "id": "the-beast",
+              "match": "The Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "listened-happily",
+              "match": "listened happily",
+              "meaning": "ouvia contente"
+            },
+            {
+              "id": "while",
+              "match": "while",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "she-talked-about",
+              "match": "she talked about",
+              "meaning": "ela falava sobre"
+            },
+            {
+              "id": "her-books",
+              "match": "her books",
+              "meaning": "os livros dela"
+            }
+          ]
+        },
+        {
+          "id": "after-dinner-he-asked",
+          "en": "After dinner, he asked, “Beauty, will you marry me?”",
+          "pt": "Depois do jantar, ele perguntou: “Bela, quer se casar comigo?”",
+          "words": [
+            {
+              "id": "after-dinner",
+              "match": "After dinner",
+              "meaning": "depois do jantar"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "will-you-marry-me",
+              "match": "will you marry me",
+              "meaning": "quer se casar comigo?"
+            }
+          ]
+        },
+        {
+          "id": "no-beast-she-answered",
+          "en": "“No, Beast,” she answered softly.",
+          "pt": "“Não, Fera”, respondeu ela baixinho.",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "beast",
+              "match": "Beast",
+              "meaning": "Fera"
+            },
+            {
+              "id": "she-answered-softly",
+              "match": "she answered softly",
+              "meaning": "respondeu ela baixinho"
+            }
+          ]
+        },
+        {
+          "id": "he-looked-sad-said",
+          "en": "He looked sad, said good night and walked away.",
+          "pt": "Ele ficou triste, deu boa-noite e foi embora.",
+          "words": [
+            {
+              "id": "he-looked-sad",
+              "match": "He looked sad",
+              "meaning": "ele ficou triste (parecia triste)"
+            },
+            {
+              "id": "said-good-night",
+              "match": "said good night",
+              "meaning": "deu boa-noite"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "walked-away",
+              "match": "walked away",
+              "meaning": "foi embora"
+            }
+          ]
+        },
+        {
+          "id": "every-night-he-asked",
+          "en": "Every night, he asked the same question, and they became good friends.",
+          "pt": "Toda noite, ele fazia a mesma pergunta, e os dois ficaram bons amigos.",
+          "words": [
+            {
+              "id": "every-night",
+              "match": "Every night",
+              "meaning": "toda noite"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele fazia (perguntava)"
+            },
+            {
+              "id": "the-same-question",
+              "match": "the same question",
+              "meaning": "a mesma pergunta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-became-good-friends",
+              "match": "they became good friends",
+              "meaning": "os dois ficaram bons amigos (passado de “become”)"
+            }
+          ]
+        },
+        {
+          "id": "soon-beauty-was-waiting",
+          "en": "Soon, Beauty was waiting happily for nine o'clock.",
+          "pt": "Logo, Bela já esperava contente pelas nove horas.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "was-waiting-happily",
+              "match": "was waiting happily",
+              "meaning": "esperava contente"
+            },
+            {
+              "id": "for-nine-oclock",
+              "match": "for nine o'clock",
+              "meaning": "pelas nove horas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-magic-mirror",
+      "title": "The Magic Mirror",
+      "titlePt": "O espelho mágico",
+      "image": "the-magic-mirror",
+      "sentences": [
+        {
+          "id": "three-months-later-beauty",
+          "en": "Three months later, Beauty looked in the mirror again.",
+          "pt": "Três meses depois, Bela olhou no espelho outra vez.",
+          "words": [
+            {
+              "id": "three-months-later",
+              "match": "Three months later",
+              "meaning": "três meses depois"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "looked-in-the-mirror",
+              "match": "looked in the mirror",
+              "meaning": "olhou no espelho"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "outra vez"
+            }
+          ]
+        },
+        {
+          "id": "she-saw-her-father",
+          "en": "She saw her father in bed. He was ill because he missed her.",
+          "pt": "Ela viu o pai na cama. Ele estava doente de saudade dela.",
+          "words": [
+            {
+              "id": "she-saw",
+              "match": "She saw",
+              "meaning": "ela viu (passado de “see”)"
+            },
+            {
+              "id": "her-father",
+              "match": "her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "in-bed",
+              "match": "in bed",
+              "meaning": "na cama"
+            },
+            {
+              "id": "he-was-ill",
+              "match": "He was ill",
+              "meaning": "ele estava doente"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "he-missed-her",
+              "match": "he missed her",
+              "meaning": "ele sentia saudade dela"
+            }
+          ]
+        },
+        {
+          "id": "please-let-me-visit",
+          "en": "“Please let me visit him,” she said to the Beast.",
+          "pt": "“Por favor, me deixe visitá-lo”, disse ela à Fera.",
+          "words": [
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "let-me-visit-him",
+              "match": "let me visit him",
+              "meaning": "me deixe visitá-lo"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "to-the-beast",
+              "match": "to the Beast",
+              "meaning": "à Fera"
+            }
+          ]
+        },
+        {
+          "id": "if-you-go-maybe",
+          "en": "“If you go, maybe you will never come back,” he said.",
+          "pt": "“Se você for, talvez nunca mais volte”, disse ele.",
+          "words": [
+            {
+              "id": "if-you-go",
+              "match": "If you go",
+              "meaning": "se você for"
+            },
+            {
+              "id": "maybe",
+              "match": "maybe",
+              "meaning": "talvez"
+            },
+            {
+              "id": "you-will-never-come-back",
+              "match": "you will never come back",
+              "meaning": "você nunca mais vai voltar"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "i-will-come-back",
+          "en": "“I will come back in one week. I promise,” said Beauty.",
+          "pt": "“Eu volto em uma semana. Prometo”, disse Bela.",
+          "words": [
+            {
+              "id": "i-will-come-back",
+              "match": "I will come back",
+              "meaning": "eu vou voltar"
+            },
+            {
+              "id": "in-one-week",
+              "match": "in one week",
+              "meaning": "em uma semana"
+            },
+            {
+              "id": "i-promise",
+              "match": "I promise",
+              "meaning": "eu prometo"
+            },
+            {
+              "id": "said-beauty",
+              "match": "said Beauty",
+              "meaning": "disse Bela"
+            }
+          ]
+        },
+        {
+          "id": "the-beast-didnt-want",
+          "en": "The Beast didn't want her to be unhappy, so he said yes.",
+          "pt": "A Fera não queria que ela ficasse infeliz, então disse que sim.",
+          "words": [
+            {
+              "id": "the-beast",
+              "match": "The Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "didnt-want-her-to-be-unhappy",
+              "match": "didn't want her to be unhappy",
+              "meaning": "não queria que ela ficasse infeliz"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-said-yes",
+              "match": "he said yes",
+              "meaning": "disse que sim"
+            }
+          ]
+        },
+        {
+          "id": "he-gave-her-a",
+          "en": "He gave her a little gold ring.",
+          "pt": "Ele deu a ela um anelzinho de ouro.",
+          "words": [
+            {
+              "id": "he-gave-her",
+              "match": "He gave her",
+              "meaning": "ele deu a ela (passado de “give”)"
+            },
+            {
+              "id": "a-little-gold-ring",
+              "match": "a little gold ring",
+              "meaning": "um anelzinho de ouro"
+            }
+          ]
+        },
+        {
+          "id": "to-come-back-put",
+          "en": "“To come back, put this ring on the table before you sleep.”",
+          "pt": "“Para voltar, ponha este anel na mesa antes de dormir.”",
+          "words": [
+            {
+              "id": "to-come-back",
+              "match": "To come back",
+              "meaning": "para voltar"
+            },
+            {
+              "id": "put-this-ring",
+              "match": "put this ring",
+              "meaning": "ponha este anel"
+            },
+            {
+              "id": "on-the-table",
+              "match": "on the table",
+              "meaning": "na mesa"
+            },
+            {
+              "id": "before-you-sleep",
+              "match": "before you sleep",
+              "meaning": "antes de dormir"
+            }
+          ]
+        },
+        {
+          "id": "dont-forget-your-promise",
+          "en": "“Don't forget your promise,” he said. “I will be very lonely without you.”",
+          "pt": "“Não esqueça a sua promessa”, disse ele. “Vou me sentir muito sozinho sem você.”",
+          "words": [
+            {
+              "id": "dont-forget",
+              "match": "Don't forget",
+              "meaning": "não esqueça"
+            },
+            {
+              "id": "your-promise",
+              "match": "your promise",
+              "meaning": "a sua promessa"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "i-will-be-very-lonely",
+              "match": "I will be very lonely",
+              "meaning": "vou me sentir muito sozinho"
+            },
+            {
+              "id": "without-you",
+              "match": "without you",
+              "meaning": "sem você"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-again",
+      "title": "Home Again",
+      "titlePt": "De volta à casa",
+      "image": "home-again",
+      "sentences": [
+        {
+          "id": "the-next-morning-beauty",
+          "en": "The next morning, Beauty woke up in her father's house.",
+          "pt": "Na manhã seguinte, Bela acordou na casa do pai.",
+          "words": [
+            {
+              "id": "the-next-morning",
+              "match": "The next morning",
+              "meaning": "na manhã seguinte"
+            },
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou (passado de “wake up”)"
+            },
+            {
+              "id": "in-her-fathers-house",
+              "match": "in her father's house",
+              "meaning": "na casa do pai dela"
+            }
+          ]
+        },
+        {
+          "id": "her-father-was-so",
+          "en": "Her father was so happy that he soon got better.",
+          "pt": "O pai ficou tão feliz que logo melhorou.",
+          "words": [
+            {
+              "id": "her-father",
+              "match": "Her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "was-so-happy",
+              "match": "was so happy",
+              "meaning": "ficou tão feliz"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-soon-got-better",
+              "match": "he soon got better",
+              "meaning": "ele logo melhorou"
+            }
+          ]
+        },
+        {
+          "id": "her-sisters-were-not",
+          "en": "Her sisters were not happy at all.",
+          "pt": "As irmãs não ficaram nem um pouco felizes.",
+          "words": [
+            {
+              "id": "her-sisters",
+              "match": "Her sisters",
+              "meaning": "as irmãs dela"
+            },
+            {
+              "id": "were-not-happy-at-all",
+              "match": "were not happy at all",
+              "meaning": "não ficaram nem um pouco felizes"
+            }
+          ]
+        },
+        {
+          "id": "they-were-jealous-of",
+          "en": "They were jealous of her beautiful dress and her happy face.",
+          "pt": "Elas tinham inveja do vestido bonito e do rosto feliz dela.",
+          "words": [
+            {
+              "id": "they",
+              "match": "They",
+              "meaning": "elas"
+            },
+            {
+              "id": "were-jealous-of",
+              "match": "were jealous of",
+              "meaning": "tinham inveja de"
+            },
+            {
+              "id": "her-beautiful-dress",
+              "match": "her beautiful dress",
+              "meaning": "o vestido bonito dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-happy-face",
+              "match": "her happy face",
+              "meaning": "o rosto feliz dela"
+            }
+          ]
+        },
+        {
+          "id": "lets-keep-her-here",
+          "en": "“Let's keep her here,” said one. “Then the Beast will be angry with her!”",
+          "pt": "“Vamos segurá-la aqui”, disse uma. “Aí a Fera vai ficar zangada com ela!”",
+          "words": [
+            {
+              "id": "lets-keep-her-here",
+              "match": "Let's keep her here",
+              "meaning": "vamos segurá-la aqui"
+            },
+            {
+              "id": "said-one",
+              "match": "said one",
+              "meaning": "disse uma"
+            },
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "aí, então"
+            },
+            {
+              "id": "the-beast",
+              "match": "the Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "will-be-angry",
+              "match": "will be angry",
+              "meaning": "vai ficar zangada"
+            },
+            {
+              "id": "with-her",
+              "match": "with her",
+              "meaning": "com ela"
+            }
+          ]
+        },
+        {
+          "id": "they-cut-an-onion",
+          "en": "They cut an onion to make tears and cried, “Please don't leave us!”",
+          "pt": "Elas cortaram uma cebola para fazer lágrimas e choraram: “Por favor, não nos deixe!”",
+          "words": [
+            {
+              "id": "they",
+              "match": "They",
+              "meaning": "elas"
+            },
+            {
+              "id": "cut-an-onion",
+              "match": "cut an onion",
+              "meaning": "cortaram uma cebola (“cut” fica igual no passado)"
+            },
+            {
+              "id": "to-make-tears",
+              "match": "to make tears",
+              "meaning": "para fazer lágrimas"
+            },
+            {
+              "id": "and-cried",
+              "match": "and cried",
+              "meaning": "e choraram"
+            },
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "dont-leave-us",
+              "match": "don't leave us",
+              "meaning": "não nos deixe"
+            }
+          ]
+        },
+        {
+          "id": "beauty-believed-them-so",
+          "en": "Beauty believed them, so she stayed more than a week.",
+          "pt": "Bela acreditou nelas, então ficou mais de uma semana.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "believed-them",
+              "match": "believed them",
+              "meaning": "acreditou nelas"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "she-stayed",
+              "match": "she stayed",
+              "meaning": "ela ficou"
+            },
+            {
+              "id": "more-than-a-week",
+              "match": "more than a week",
+              "meaning": "mais de uma semana"
+            }
+          ]
+        },
+        {
+          "id": "on-the-tenth-night",
+          "en": "On the tenth night, she had a bad dream.",
+          "pt": "Na décima noite, ela teve um sonho ruim.",
+          "words": [
+            {
+              "id": "on-the-tenth-night",
+              "match": "On the tenth night",
+              "meaning": "na décima noite"
+            },
+            {
+              "id": "she-had",
+              "match": "she had",
+              "meaning": "ela teve"
+            },
+            {
+              "id": "a-bad-dream",
+              "match": "a bad dream",
+              "meaning": "um sonho ruim"
+            }
+          ]
+        },
+        {
+          "id": "she-saw-the-beast",
+          "en": "She saw the Beast lying alone in the garden, very weak.",
+          "pt": "Ela viu a Fera caída, sozinha, no jardim, muito fraca.",
+          "words": [
+            {
+              "id": "she-saw",
+              "match": "She saw",
+              "meaning": "ela viu"
+            },
+            {
+              "id": "the-beast",
+              "match": "the Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "lying",
+              "match": "lying",
+              "meaning": "caída, deitada"
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinha"
+            },
+            {
+              "id": "in-the-garden",
+              "match": "in the garden",
+              "meaning": "no jardim"
+            },
+            {
+              "id": "very-weak",
+              "match": "very weak",
+              "meaning": "muito fraca"
+            }
+          ]
+        },
+        {
+          "id": "beauty-woke-up-and",
+          "en": "Beauty woke up and put the ring on the table right away.",
+          "pt": "Bela acordou e pôs o anel na mesa na mesma hora.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "put-the-ring",
+              "match": "put the ring",
+              "meaning": "pôs o anel (“put” fica igual no passado)"
+            },
+            {
+              "id": "on-the-table",
+              "match": "on the table",
+              "meaning": "na mesa"
+            },
+            {
+              "id": "right-away",
+              "match": "right away",
+              "meaning": "na mesma hora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-the-water",
+      "title": "By the Water",
+      "titlePt": "À beira da água",
+      "image": "by-the-water",
+      "sentences": [
+        {
+          "id": "when-she-opened-her",
+          "en": "When she opened her eyes again, she was in the palace.",
+          "pt": "Quando abriu os olhos de novo, ela estava no palácio.",
+          "words": [
+            {
+              "id": "when-she-opened-her-eyes",
+              "match": "When she opened her eyes",
+              "meaning": "quando ela abriu os olhos"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "she-was",
+              "match": "she was",
+              "meaning": "ela estava"
+            },
+            {
+              "id": "in-the-palace",
+              "match": "in the palace",
+              "meaning": "no palácio"
+            }
+          ]
+        },
+        {
+          "id": "she-waited-for-nine",
+          "en": "She waited for nine o'clock, but the Beast didn't come.",
+          "pt": "Ela esperou dar nove horas, mas a Fera não veio.",
+          "words": [
+            {
+              "id": "she-waited-for",
+              "match": "She waited for",
+              "meaning": "ela esperou"
+            },
+            {
+              "id": "nine-oclock",
+              "match": "nine o'clock",
+              "meaning": "nove horas"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-beast",
+              "match": "the Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "didnt-come",
+              "match": "didn't come",
+              "meaning": "não veio"
+            }
+          ]
+        },
+        {
+          "id": "beauty-ran-from-room",
+          "en": "Beauty ran from room to room and called for him.",
+          "pt": "Bela correu de sala em sala e chamou por ele.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "correu (passado de “run”)"
+            },
+            {
+              "id": "from-room-to-room",
+              "match": "from room to room",
+              "meaning": "de sala em sala"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "called-for-him",
+              "match": "called for him",
+              "meaning": "chamou por ele"
+            }
+          ]
+        },
+        {
+          "id": "at-last-she-found",
+          "en": "At last, she found him lying on the grass, near the water.",
+          "pt": "Por fim, ela o encontrou deitado na grama, perto da água.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "she-found-him",
+              "match": "she found him",
+              "meaning": "ela o encontrou (passado de “find”)"
+            },
+            {
+              "id": "lying",
+              "match": "lying",
+              "meaning": "deitado"
+            },
+            {
+              "id": "on-the-grass",
+              "match": "on the grass",
+              "meaning": "na grama"
+            },
+            {
+              "id": "near-the-water",
+              "match": "near the water",
+              "meaning": "perto da água"
+            }
+          ]
+        },
+        {
+          "id": "his-eyes-were-closed",
+          "en": "His eyes were closed, and he didn't move.",
+          "pt": "Os olhos dele estavam fechados, e ele não se mexia.",
+          "words": [
+            {
+              "id": "his-eyes",
+              "match": "His eyes",
+              "meaning": "os olhos dele"
+            },
+            {
+              "id": "were-closed",
+              "match": "were closed",
+              "meaning": "estavam fechados"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-didnt-move",
+              "match": "he didn't move",
+              "meaning": "ele não se mexia"
+            }
+          ]
+        },
+        {
+          "id": "dear-beast-please-dont",
+          "en": "“Dear Beast, please don't die!” she cried.",
+          "pt": "“Minha querida Fera, por favor, não morra!”, disse ela, chorando.",
+          "words": [
+            {
+              "id": "dear-beast",
+              "match": "Dear Beast",
+              "meaning": "minha querida Fera"
+            },
+            {
+              "id": "please",
+              "match": "please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "dont-die",
+              "match": "don't die",
+              "meaning": "não morra"
+            },
+            {
+              "id": "she-cried",
+              "match": "she cried",
+              "meaning": "disse ela chorando"
+            }
+          ]
+        },
+        {
+          "id": "he-opened-his-eyes",
+          "en": "He opened his eyes slowly. “I thought you forgot me,” he said.",
+          "pt": "Ele abriu os olhos devagar. “Achei que você tinha me esquecido”, disse.",
+          "words": [
+            {
+              "id": "he-opened-his-eyes",
+              "match": "He opened his eyes",
+              "meaning": "ele abriu os olhos"
+            },
+            {
+              "id": "slowly",
+              "match": "slowly",
+              "meaning": "devagar"
+            },
+            {
+              "id": "i-thought",
+              "match": "I thought",
+              "meaning": "eu achei que (passado de “think”)"
+            },
+            {
+              "id": "you-forgot-me",
+              "match": "you forgot me",
+              "meaning": "você tinha me esquecido (passado de “forget”)"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "i-was-too-sad",
+          "en": "“I was too sad to eat. But now I can see you one more time.”",
+          "pt": "“Eu estava triste demais para comer. Mas agora posso ver você mais uma vez.”",
+          "words": [
+            {
+              "id": "i-was-too-sad-to-eat",
+              "match": "I was too sad to eat",
+              "meaning": "eu estava triste demais para comer"
+            },
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "i-can-see-you",
+              "match": "I can see you",
+              "meaning": "eu posso ver você"
+            },
+            {
+              "id": "one-more-time",
+              "match": "one more time",
+              "meaning": "mais uma vez"
+            }
+          ]
+        },
+        {
+          "id": "no-you-must-live",
+          "en": "“No, you must live!” said Beauty. “I love you, and I want to marry you.”",
+          "pt": "“Não, você tem que viver!”, disse Bela. “Eu amo você e quero me casar com você.”",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "you-must-live",
+              "match": "you must live",
+              "meaning": "você tem que viver"
+            },
+            {
+              "id": "said-beauty",
+              "match": "said Beauty",
+              "meaning": "disse Bela"
+            },
+            {
+              "id": "i-love-you",
+              "match": "I love you",
+              "meaning": "eu amo você"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-want-to-marry-you",
+              "match": "I want to marry you",
+              "meaning": "quero me casar com você"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-prince",
+      "title": "The Prince",
+      "titlePt": "O príncipe",
+      "image": "the-prince",
+      "sentences": [
+        {
+          "id": "suddenly-the-whole-palace",
+          "en": "Suddenly, the whole palace was full of light and music.",
+          "pt": "De repente, o palácio inteiro se encheu de luz e música.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "the-whole-palace",
+              "match": "the whole palace",
+              "meaning": "o palácio inteiro"
+            },
+            {
+              "id": "was-full-of",
+              "match": "was full of",
+              "meaning": "se encheu de (estava cheio de)"
+            },
+            {
+              "id": "light-and-music",
+              "match": "light and music",
+              "meaning": "luz e música"
+            }
+          ]
+        },
+        {
+          "id": "the-beast-was-gone",
+          "en": "The Beast was gone, and a young prince was next to her.",
+          "pt": "A Fera tinha sumido, e um jovem príncipe estava ao lado dela.",
+          "words": [
+            {
+              "id": "the-beast",
+              "match": "The Beast",
+              "meaning": "a Fera"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha sumido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-young-prince",
+              "match": "a young prince",
+              "meaning": "um jovem príncipe"
+            },
+            {
+              "id": "was-next-to-her",
+              "match": "was next to her",
+              "meaning": "estava ao lado dela"
+            }
+          ]
+        },
+        {
+          "id": "where-is-my-beast",
+          "en": "“Where is my Beast?” asked Beauty.",
+          "pt": "“Onde está a minha Fera?”, perguntou Bela.",
+          "words": [
+            {
+              "id": "where-is",
+              "match": "Where is",
+              "meaning": "onde está"
+            },
+            {
+              "id": "my-beast",
+              "match": "my Beast",
+              "meaning": "a minha Fera"
+            },
+            {
+              "id": "asked-beauty",
+              "match": "asked Beauty",
+              "meaning": "perguntou Bela"
+            }
+          ]
+        },
+        {
+          "id": "i-am-here-said",
+          "en": "“I am here,” said the prince, and she knew those kind eyes.",
+          "pt": "“Estou aqui”, disse o príncipe, e ela reconheceu aqueles olhos bondosos.",
+          "words": [
+            {
+              "id": "i-am-here",
+              "match": "I am here",
+              "meaning": "estou aqui"
+            },
+            {
+              "id": "said-the-prince",
+              "match": "said the prince",
+              "meaning": "disse o príncipe"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-knew",
+              "match": "she knew",
+              "meaning": "ela reconheceu (passado de “know”)"
+            },
+            {
+              "id": "those-kind-eyes",
+              "match": "those kind eyes",
+              "meaning": "aqueles olhos bondosos"
+            }
+          ]
+        },
+        {
+          "id": "a-bad-fairy-turned",
+          "en": "“A bad fairy turned me into a beast. Only love could break the spell.”",
+          "pt": "“Uma fada má me transformou em fera. Só o amor podia quebrar o feitiço.”",
+          "words": [
+            {
+              "id": "a-bad-fairy",
+              "match": "A bad fairy",
+              "meaning": "uma fada má"
+            },
+            {
+              "id": "turned-me-into-a-beast",
+              "match": "turned me into a beast",
+              "meaning": "me transformou em fera"
+            },
+            {
+              "id": "only-love",
+              "match": "Only love",
+              "meaning": "só o amor"
+            },
+            {
+              "id": "could-break-the-spell",
+              "match": "could break the spell",
+              "meaning": "podia quebrar o feitiço"
+            }
+          ]
+        },
+        {
+          "id": "then-a-good-fairy",
+          "en": "Then a good fairy brought Beauty's family to the palace.",
+          "pt": "Então uma fada boa trouxe a família de Bela ao palácio.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "a-good-fairy",
+              "match": "a good fairy",
+              "meaning": "uma fada boa"
+            },
+            {
+              "id": "brought",
+              "match": "brought",
+              "meaning": "trouxe (passado de “bring”)"
+            },
+            {
+              "id": "beautys-family",
+              "match": "Beauty's family",
+              "meaning": "a família da Bela"
+            },
+            {
+              "id": "to-the-palace",
+              "match": "to the palace",
+              "meaning": "ao palácio"
+            }
+          ]
+        },
+        {
+          "id": "you-will-be-statues",
+          "en": "“You will be statues until you learn to be kind,” she told the sisters.",
+          "pt": "“Vocês vão ser estátuas até aprenderem a ser bondosas”, disse ela às irmãs.",
+          "words": [
+            {
+              "id": "you-will-be-statues",
+              "match": "You will be statues",
+              "meaning": "vocês vão ser estátuas"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até"
+            },
+            {
+              "id": "you-learn-to-be-kind",
+              "match": "you learn to be kind",
+              "meaning": "vocês aprenderem a ser bondosas"
+            },
+            {
+              "id": "she-told-the-sisters",
+              "match": "she told the sisters",
+              "meaning": "disse ela às irmãs"
+            }
+          ]
+        },
+        {
+          "id": "beauty-married-the-prince",
+          "en": "Beauty married the prince, and her father lived happily with them.",
+          "pt": "Bela se casou com o príncipe, e o pai dela viveu feliz com eles.",
+          "words": [
+            {
+              "id": "beauty",
+              "match": "Beauty",
+              "meaning": "Bela (nome da moça)"
+            },
+            {
+              "id": "married-the-prince",
+              "match": "married the prince",
+              "meaning": "se casou com o príncipe"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-father",
+              "match": "her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "lived-happily",
+              "match": "lived happily",
+              "meaning": "viveu feliz"
+            },
+            {
+              "id": "with-them",
+              "match": "with them",
+              "meaning": "com eles"
+            }
+          ]
+        },
+        {
+          "id": "a-beautiful-face-is",
+          "en": "A beautiful face is nice, but a good heart is much better.",
+          "pt": "Um rosto bonito é bom, mas um bom coração é muito melhor.",
+          "words": [
+            {
+              "id": "a-beautiful-face",
+              "match": "A beautiful face",
+              "meaning": "um rosto bonito"
+            },
+            {
+              "id": "is-nice",
+              "match": "is nice",
+              "meaning": "é bom"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "a-good-heart",
+              "match": "a good heart",
+              "meaning": "um bom coração"
+            },
+            {
+              "id": "is-much-better",
+              "match": "is much better",
+              "meaning": "é muito melhor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
