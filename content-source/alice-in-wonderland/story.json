@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "alice-in-wonderland",
+  "title": "Alice in Wonderland",
+  "titlePt": "Alice no País das Maravilhas",
+  "level": "A2",
+  "description": "Alice segue um coelho de colete até um mundo onde ela encolhe, cresce e conhece um gato que sorri. Será que ela vai ter coragem de enfrentar a Rainha de Copas?",
+  "sources": [
+    {
+      "title": "Alice's Adventures in Wonderland — Lewis Carroll (1865), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "license": "Romance de Lewis Carroll (1832–1898), em domínio público; edição digital consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações de John Tenniel ou de outras edições."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-white-rabbit",
+      "title": "The White Rabbit",
+      "titlePt": "O Coelho Branco",
+      "image": "the-white-rabbit",
+      "sentences": [
+        {
+          "id": "by-the-river", "en": "Alice was sitting next to her sister by the river.", "pt": "Alice estava sentada ao lado da irmã, na beira do rio.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice (nome de menina)"},
+            {"id": "was-sitting", "match": "was sitting", "meaning": "estava sentada (“was” é o passado de “be”)"},
+            {"id": "next-to", "match": "next to", "meaning": "ao lado de"},
+            {"id": "her-sister", "match": "her sister", "meaning": "a irmã dela"},
+            {"id": "by-the-river", "match": "by the river", "meaning": "na beira do rio"}
+          ]
+        },
+        {
+          "id": "very-bored", "en": "Her sister was reading a book with no pictures, and Alice was very bored.", "pt": "A irmã lia um livro sem figuras, e Alice estava muito entediada.",
+          "words": [
+            {"id": "her-sister", "match": "Her sister", "meaning": "a irmã dela"},
+            {"id": "was-reading", "match": "was reading", "meaning": "lia; estava lendo"},
+            {"id": "a-book", "match": "a book", "meaning": "um livro"},
+            {"id": "with-no-pictures", "match": "with no pictures", "meaning": "sem figuras"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "was-very-bored", "match": "was very bored", "meaning": "estava muito entediada"}
+          ]
+        },
+        {
+          "id": "rabbit-ran", "en": "Suddenly, a White Rabbit with pink eyes ran past her.", "pt": "De repente, um Coelho Branco de olhos cor-de-rosa passou correndo por ela.",
+          "words": [
+            {"id": "suddenly", "match": "Suddenly", "meaning": "de repente"},
+            {"id": "a-white-rabbit", "match": "a White Rabbit", "meaning": "um Coelho Branco"},
+            {"id": "with-pink-eyes", "match": "with pink eyes", "meaning": "de olhos cor-de-rosa"},
+            {"id": "ran-past", "match": "ran past", "meaning": "passou correndo por (“ran” é o passado de “run”)"},
+            {"id": "her", "match": "her", "meaning": "ela (Alice)"}
+          ]
+        },
+        {
+          "id": "took-watch", "en": "He took a watch out of his vest pocket and looked at it.", "pt": "Ele tirou um relógio do bolso do colete e olhou para ele.",
+          "words": [
+            {"id": "he", "match": "He", "meaning": "ele (o Coelho)"},
+            {"id": "took-a-watch-out-of", "match": "took a watch out of", "meaning": "tirou um relógio de (“took” é o passado de “take”)"},
+            {"id": "his-vest-pocket", "match": "his vest pocket", "meaning": "o bolso do colete dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "looked-at-it", "match": "looked at it", "meaning": "olhou para ele (o relógio)"}
+          ]
+        },
+        {
+          "id": "going-to-be-late", "en": "“Oh dear! Oh dear! I'm going to be late!” he said.", "pt": "“Ai, ai! Ai, ai! Vou chegar atrasado!”, disse ele.",
+          "words": [
+            {"id": "oh-dear", "match": "Oh dear", "meaning": "ai, ai! (susto ou preocupação)", "occurrence": 1},
+            {"id": "oh-dear-2", "match": "Oh dear", "meaning": "ai, ai! (susto ou preocupação)", "occurrence": 2},
+            {"id": "i-m-going-to", "match": "I'm going to", "meaning": "eu vou (“I'm” é “I am”)"},
+            {"id": "be-late", "match": "be late", "meaning": "chegar atrasado"},
+            {"id": "he-said", "match": "he said", "meaning": "disse ele (“said” é o passado de “say”)"}
+          ]
+        },
+        {
+          "id": "strange-rabbit", "en": "A rabbit with a watch was very strange!", "pt": "Um coelho com um relógio era muito estranho!",
+          "words": [
+            {"id": "a-rabbit", "match": "A rabbit", "meaning": "um coelho"},
+            {"id": "with-a-watch", "match": "with a watch", "meaning": "com um relógio"},
+            {"id": "was-very-strange", "match": "was very strange", "meaning": "era muito estranho"}
+          ]
+        },
+        {
+          "id": "followed-him", "en": "Alice jumped up and followed him down a big rabbit hole.", "pt": "Alice se levantou num pulo e o seguiu por uma grande toca de coelho.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "jumped-up", "match": "jumped up", "meaning": "levantou-se num pulo (passado de “jump up”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "followed-him", "match": "followed him", "meaning": "o seguiu (passado de “follow”)"},
+            {"id": "down", "match": "down", "meaning": "para dentro, descendo por"},
+            {"id": "a-big-rabbit-hole", "match": "a big rabbit hole", "meaning": "uma grande toca de coelho"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "down-the-rabbit-hole",
+      "title": "Down the Rabbit Hole",
+      "titlePt": "Pela toca do coelho",
+      "image": "down-the-rabbit-hole",
+      "sentences": [
+        {
+          "id": "went-down", "en": "The hole went down, down, down.", "pt": "O buraco descia, descia, descia.",
+          "words": [
+            {"id": "the-hole", "match": "The hole", "meaning": "o buraco; a toca"},
+            {"id": "went-down", "match": "went down", "meaning": "descia (passado de “go down”)"},
+            {"id": "down", "match": "down", "meaning": "para baixo", "occurrence": 2},
+            {"id": "down-2", "match": "down", "meaning": "para baixo", "occurrence": 3}
+          ]
+        },
+        {
+          "id": "fell-slowly", "en": "Alice fell very slowly, so she had time to look around.", "pt": "Alice caía bem devagar, por isso teve tempo de olhar em volta.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "fell", "match": "fell", "meaning": "caía (passado de “fall”)"},
+            {"id": "very-slowly", "match": "very slowly", "meaning": "bem devagar"},
+            {"id": "so", "match": "so", "meaning": "por isso"},
+            {"id": "she-had", "match": "she had", "meaning": "ela teve (passado de “have”)"},
+            {"id": "time", "match": "time", "meaning": "tempo"},
+            {"id": "to-look-around", "match": "to look around", "meaning": "de olhar em volta"}
+          ]
+        },
+        {
+          "id": "shelves", "en": "There were shelves full of books, maps, and pictures on the walls.", "pt": "Nas paredes havia prateleiras cheias de livros, mapas e quadros.",
+          "words": [
+            {"id": "there-were", "match": "There were", "meaning": "havia (passado de “there are”)"},
+            {"id": "shelves", "match": "shelves", "meaning": "prateleiras (plural de “shelf”)"},
+            {"id": "full-of", "match": "full of", "meaning": "cheias de"},
+            {"id": "books", "match": "books", "meaning": "livros"},
+            {"id": "maps", "match": "maps", "meaning": "mapas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "pictures", "match": "pictures", "meaning": "quadros"},
+            {"id": "on-the-walls", "match": "on the walls", "meaning": "nas paredes"}
+          ]
+        },
+        {
+          "id": "empty-jar", "en": "She took a jar that said “Orange Marmalade,” but it was empty.", "pt": "Ela pegou um pote que dizia “Geleia de Laranja”, mas ele estava vazio.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "took", "match": "took", "meaning": "pegou (passado de “take”)"},
+            {"id": "a-jar", "match": "a jar", "meaning": "um pote"},
+            {"id": "that-said", "match": "that said", "meaning": "que dizia (“said” é o passado de “say”)"},
+            {"id": "orange-marmalade", "match": "Orange Marmalade", "meaning": "geleia de laranja"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "it-was-empty", "match": "it was empty", "meaning": "ele estava vazio"}
+          ]
+        },
+        {
+          "id": "stop-falling", "en": "“Will I ever stop falling?” she said.", "pt": "“Será que um dia vou parar de cair?”, disse ela.",
+          "words": [
+            {"id": "will-i-ever", "match": "Will I ever", "meaning": "será que um dia eu vou"},
+            {"id": "stop-falling", "match": "stop falling", "meaning": "parar de cair"},
+            {"id": "she-said", "match": "she said", "meaning": "disse ela"}
+          ]
+        },
+        {
+          "id": "through-earth", "en": "“Maybe I'll go right through the Earth!”", "pt": "“Talvez eu atravesse a Terra inteira!”",
+          "words": [
+            {"id": "maybe", "match": "Maybe", "meaning": "talvez"},
+            {"id": "i-ll-go", "match": "I'll go", "meaning": "eu vá (“I'll” é “I will”)"},
+            {"id": "right-through", "match": "right through", "meaning": "de um lado até o outro, atravessando"},
+            {"id": "the-earth", "match": "the Earth", "meaning": "a Terra (o planeta)"}
+          ]
+        },
+        {
+          "id": "dinah", "en": "She thought about Dinah, her cat at home.", "pt": "Ela pensou em Dinah, a gata que tinha ficado em casa.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "thought-about", "match": "thought about", "meaning": "pensou em (passado de “think about”)"},
+            {"id": "dinah", "match": "Dinah", "meaning": "Dinah (o nome da gata)"},
+            {"id": "her-cat", "match": "her cat", "meaning": "a gata dela"},
+            {"id": "at-home", "match": "at home", "meaning": "em casa"}
+          ]
+        },
+        {
+          "id": "landed", "en": "Then, thump! She landed on a pile of sticks and dry leaves.", "pt": "Então, pof! Ela caiu sobre um monte de gravetos e folhas secas.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "thump", "match": "thump", "meaning": "pof! (o barulho da queda)"},
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "landed-on", "match": "landed on", "meaning": "caiu sobre (passado de “land on”)"},
+            {"id": "a-pile-of", "match": "a pile of", "meaning": "um monte de"},
+            {"id": "sticks", "match": "sticks", "meaning": "gravetos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "dry-leaves", "match": "dry leaves", "meaning": "folhas secas (“leaves” é o plural de “leaf”)"}
+          ]
+        },
+        {
+          "id": "not-hurt", "en": "She wasn't hurt at all, and she got up quickly.", "pt": "Não se machucou nem um pouco e se levantou depressa.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "wasn-t-hurt", "match": "wasn't hurt", "meaning": "não se machucou (“wasn't” é “was not”)"},
+            {"id": "at-all", "match": "at all", "meaning": "nem um pouco"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she-2", "match": "she", "meaning": "ela"},
+            {"id": "got-up", "match": "got up", "meaning": "levantou-se (passado de “get up”)"},
+            {"id": "quickly", "match": "quickly", "meaning": "depressa"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drink-me",
+      "title": "Drink Me",
+      "titlePt": "Beba-me",
+      "image": "drink-me",
+      "sentences": [
+        {
+          "id": "long-hall", "en": "Alice was now in a long hall with many doors, but they were all locked.", "pt": "Agora Alice estava num salão comprido com muitas portas, mas todas estavam trancadas.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "was-now", "match": "was now", "meaning": "agora estava"},
+            {"id": "in-a-long-hall", "match": "in a long hall", "meaning": "num salão comprido"},
+            {"id": "with-many-doors", "match": "with many doors", "meaning": "com muitas portas"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "they-were-all-locked", "match": "they were all locked", "meaning": "elas estavam todas trancadas"}
+          ]
+        },
+        {
+          "id": "golden-key", "en": "On a glass table, she found a tiny golden key.", "pt": "Em cima de uma mesa de vidro, ela achou uma chavinha dourada.",
+          "words": [
+            {"id": "on-a-glass-table", "match": "On a glass table", "meaning": "em cima de uma mesa de vidro"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "found", "match": "found", "meaning": "achou (passado de “find”)"},
+            {"id": "a-tiny-golden-key", "match": "a tiny golden key", "meaning": "uma chavinha dourada"}
+          ]
+        },
+        {
+          "id": "small-door", "en": "The key opened a very small door behind a curtain.", "pt": "A chave abria uma porta bem pequena atrás de uma cortina.",
+          "words": [
+            {"id": "the-key", "match": "The key", "meaning": "a chave"},
+            {"id": "opened", "match": "opened", "meaning": "abria (passado de “open”)"},
+            {"id": "a-very-small-door", "match": "a very small door", "meaning": "uma porta bem pequena"},
+            {"id": "behind-a-curtain", "match": "behind a curtain", "meaning": "atrás de uma cortina"}
+          ]
+        },
+        {
+          "id": "saw-garden", "en": "Through the door, Alice saw a beautiful garden full of flowers.", "pt": "Pela porta, Alice viu um lindo jardim cheio de flores.",
+          "words": [
+            {"id": "through-the-door", "match": "Through the door", "meaning": "pela porta"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "a-beautiful-garden", "match": "a beautiful garden", "meaning": "um lindo jardim"},
+            {"id": "full-of-flowers", "match": "full of flowers", "meaning": "cheio de flores"}
+          ]
+        },
+        {
+          "id": "too-big", "en": "But she was too big to get through!", "pt": "Mas ela era grande demais para passar!",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "she-was", "match": "she was", "meaning": "ela era (passado de “be”)"},
+            {"id": "too-big", "match": "too big", "meaning": "grande demais"},
+            {"id": "to-get-through", "match": "to get through", "meaning": "para passar (por ali)"}
+          ]
+        },
+        {
+          "id": "little-bottle", "en": "Then she saw a little bottle with a label that said “DRINK ME.”", "pt": "Então viu um frasquinho com um rótulo que dizia “BEBA-ME”.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então; depois"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "a-little-bottle", "match": "a little bottle", "meaning": "um frasquinho"},
+            {"id": "with-a-label", "match": "with a label", "meaning": "com um rótulo"},
+            {"id": "that-said", "match": "that said", "meaning": "que dizia"},
+            {"id": "drink-me", "match": "DRINK ME", "meaning": "BEBA-ME"}
+          ]
+        },
+        {
+          "id": "checked-it", "en": "She checked it first, and it did not say “poison,” so she drank it.", "pt": "Antes, ela conferiu: não estava escrito “veneno”, então bebeu.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "checked-it", "match": "checked it", "meaning": "conferiu o frasco (passado de “check”)"},
+            {"id": "first", "match": "first", "meaning": "antes; primeiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "it-did-not-say", "match": "it did not say", "meaning": "nele não estava escrito"},
+            {"id": "poison", "match": "poison", "meaning": "veneno"},
+            {"id": "so", "match": "so", "meaning": "então"},
+            {"id": "she-2", "match": "she", "meaning": "ela"},
+            {"id": "drank-it", "match": "drank it", "meaning": "bebeu (passado de “drink”)"}
+          ]
+        },
+        {
+          "id": "strange-feeling", "en": "“What a strange feeling!” said Alice, as she got smaller and smaller.", "pt": "“Que sensação estranha!”, disse Alice, enquanto ficava cada vez menor.",
+          "words": [
+            {"id": "what-a-strange-feeling", "match": "What a strange feeling", "meaning": "que sensação estranha"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "as", "match": "as", "meaning": "enquanto"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "got-smaller-and-smaller", "match": "got smaller and smaller", "meaning": "ficava cada vez menor (passado de “get”)"}
+          ]
+        },
+        {
+          "id": "right-size", "en": "Now she was the right size for the door, but the key was still on top of the table!", "pt": "Agora ela tinha o tamanho certo para a porta, mas a chave tinha ficado em cima da mesa!",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "she-was", "match": "she was", "meaning": "ela estava com"},
+            {"id": "the-right-size", "match": "the right size", "meaning": "o tamanho certo"},
+            {"id": "for-the-door", "match": "for the door", "meaning": "para a porta"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-key", "match": "the key", "meaning": "a chave"},
+            {"id": "was-still", "match": "was still", "meaning": "continuava"},
+            {"id": "on-top-of-the-table", "match": "on top of the table", "meaning": "em cima da mesa"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eat-me",
+      "title": "Eat Me",
+      "titlePt": "Coma-me",
+      "image": "eat-me",
+      "sentences": [
+        {
+          "id": "little-cake", "en": "Under the table, Alice found a little cake with the words “EAT ME.”", "pt": "Debaixo da mesa, Alice achou um bolinho com as palavras “COMA-ME”.",
+          "words": [
+            {"id": "under-the-table", "match": "Under the table", "meaning": "debaixo da mesa"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "found", "match": "found", "meaning": "achou (passado de “find”)"},
+            {"id": "a-little-cake", "match": "a little cake", "meaning": "um bolinho"},
+            {"id": "with-the-words", "match": "with the words", "meaning": "com as palavras"},
+            {"id": "eat-me", "match": "EAT ME", "meaning": "COMA-ME"}
+          ]
+        },
+        {
+          "id": "grew-and-grew", "en": "She ate it all, and she grew and grew until her head hit the ceiling.", "pt": "Ela comeu tudo e cresceu, cresceu, até bater a cabeça no teto.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "ate-it-all", "match": "ate it all", "meaning": "comeu tudo (passado de “eat”)"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 1},
+            {"id": "she-2", "match": "she", "meaning": "ela"},
+            {"id": "grew-and-grew", "match": "grew and grew", "meaning": "cresceu, cresceu (passado de “grow”)"},
+            {"id": "until", "match": "until", "meaning": "até"},
+            {"id": "her-head", "match": "her head", "meaning": "a cabeça dela"},
+            {"id": "hit-the-ceiling", "match": "hit the ceiling", "meaning": "bater no teto"}
+          ]
+        },
+        {
+          "id": "could-take-key", "en": "Now she could take the key, but she was much too big for the door.", "pt": "Agora podia pegar a chave, mas era grande demais para a porta.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "she-could", "match": "she could", "meaning": "ela podia (passado de “can”)"},
+            {"id": "take", "match": "take", "meaning": "pegar"},
+            {"id": "the-key", "match": "the key", "meaning": "a chave"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "she-was", "match": "she was", "meaning": "ela era"},
+            {"id": "much-too-big", "match": "much too big", "meaning": "grande demais"},
+            {"id": "for-the-door", "match": "for the door", "meaning": "para a porta"}
+          ]
+        },
+        {
+          "id": "pool-of-tears", "en": "She sat down and cried, and her tears made a big pool on the floor.", "pt": "Ela se sentou e chorou, e suas lágrimas formaram uma grande poça no chão.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "sat-down", "match": "sat down", "meaning": "sentou-se (passado de “sit down”)"},
+            {"id": "and", "match": "and", "meaning": "e", "occurrence": 1},
+            {"id": "cried", "match": "cried", "meaning": "chorou (passado de “cry”)"},
+            {"id": "and-2", "match": "and", "meaning": "e", "occurrence": 2},
+            {"id": "her-tears", "match": "her tears", "meaning": "as lágrimas dela", "phonemes": "hɜɹ tˈɪɹz"},
+            {"id": "made", "match": "made", "meaning": "formaram (passado de “make”)"},
+            {"id": "a-big-pool", "match": "a big pool", "meaning": "uma grande poça"},
+            {"id": "on-the-floor", "match": "on the floor", "meaning": "no chão"}
+          ]
+        },
+        {
+          "id": "rabbit-came-back", "en": "Soon the White Rabbit came back, carrying white gloves and a fan.", "pt": "Logo o Coelho Branco voltou, trazendo luvas brancas e um leque.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "the-white-rabbit", "match": "the White Rabbit", "meaning": "o Coelho Branco"},
+            {"id": "came-back", "match": "came back", "meaning": "voltou (passado de “come back”)"},
+            {"id": "carrying", "match": "carrying", "meaning": "trazendo"},
+            {"id": "white-gloves", "match": "white gloves", "meaning": "luvas brancas"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-fan", "match": "a fan", "meaning": "um leque"}
+          ]
+        },
+        {
+          "id": "excuse-me", "en": "“Excuse me, sir,” said Alice.", "pt": "“Com licença, senhor”, disse Alice.",
+          "words": [
+            {"id": "excuse-me", "match": "Excuse me", "meaning": "com licença"},
+            {"id": "sir", "match": "sir", "meaning": "senhor (jeito educado de falar com um homem)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "rabbit-ran-away", "en": "The Rabbit was so scared that he dropped everything and ran away.", "pt": "O Coelho levou um susto tão grande que largou tudo e fugiu.",
+          "words": [
+            {"id": "the-rabbit", "match": "The Rabbit", "meaning": "o Coelho"},
+            {"id": "was-so-scared-that", "match": "was so scared that", "meaning": "ficou tão assustado que"},
+            {"id": "he", "match": "he", "meaning": "ele"},
+            {"id": "dropped-everything", "match": "dropped everything", "meaning": "largou tudo (passado de “drop”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "ran-away", "match": "ran away", "meaning": "fugiu (passado de “run away”)"}
+          ]
+        },
+        {
+          "id": "small-again", "en": "Alice picked up the fan and started to get small again.", "pt": "Alice pegou o leque e começou a encolher de novo.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "picked-up", "match": "picked up", "meaning": "pegou do chão (passado de “pick up”)"},
+            {"id": "the-fan", "match": "the fan", "meaning": "o leque"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "started-to", "match": "started to", "meaning": "começou a"},
+            {"id": "get-small", "match": "get small", "meaning": "ficar pequena; encolher"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "splash", "en": "Splash! She was swimming in her own tears!", "pt": "Tchibum! Ela estava nadando nas próprias lágrimas!",
+          "words": [
+            {"id": "splash", "match": "Splash", "meaning": "tchibum! (barulho na água)"},
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "was-swimming", "match": "was swimming", "meaning": "estava nadando"},
+            {"id": "in-her-own-tears", "match": "in her own tears", "meaning": "nas próprias lágrimas", "phonemes": "ɪn hɜɹ ˈOn tˈɪɹz"}
+          ]
+        },
+        {
+          "id": "dry-land", "en": "“I cried too much!” she said, and she swam until she got to dry land.", "pt": "“Chorei demais!”, disse ela, e nadou até chegar à terra firme.",
+          "words": [
+            {"id": "i-cried", "match": "I cried", "meaning": "eu chorei"},
+            {"id": "too-much", "match": "too much", "meaning": "demais"},
+            {"id": "she-said", "match": "she said", "meaning": "disse ela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela", "occurrence": 2},
+            {"id": "swam", "match": "swam", "meaning": "nadou (passado de “swim”)"},
+            {"id": "until", "match": "until", "meaning": "até"},
+            {"id": "she-2", "match": "she", "meaning": "ela", "occurrence": 3},
+            {"id": "got-to", "match": "got to", "meaning": "chegar a (passado de “get to”)"},
+            {"id": "dry-land", "match": "dry land", "meaning": "terra firme"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-caterpillar",
+      "title": "The Caterpillar",
+      "titlePt": "A Lagarta",
+      "image": "the-caterpillar",
+      "sentences": [
+        {
+          "id": "mushroom", "en": "In a forest, Alice found a mushroom as tall as she was.", "pt": "Numa floresta, Alice encontrou um cogumelo do tamanho dela.",
+          "words": [
+            {"id": "in-a-forest", "match": "In a forest", "meaning": "numa floresta"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "found", "match": "found", "meaning": "encontrou (passado de “find”)"},
+            {"id": "a-mushroom", "match": "a mushroom", "meaning": "um cogumelo"},
+            {"id": "as-tall-as-she-was", "match": "as tall as she was", "meaning": "tão alto quanto ela"}
+          ]
+        },
+        {
+          "id": "blue-caterpillar", "en": "On top of it sat a blue Caterpillar, blowing soap bubbles.", "pt": "Em cima dele estava uma Lagarta azul, soltando bolhas de sabão.",
+          "words": [
+            {"id": "on-top-of-it", "match": "On top of it", "meaning": "em cima dele (do cogumelo)"},
+            {"id": "sat", "match": "sat", "meaning": "estava sentada (passado de “sit”)"},
+            {"id": "a-blue-caterpillar", "match": "a blue Caterpillar", "meaning": "uma Lagarta azul"},
+            {"id": "blowing", "match": "blowing", "meaning": "soltando; soprando"},
+            {"id": "soap-bubbles", "match": "soap bubbles", "meaning": "bolhas de sabão"}
+          ]
+        },
+        {
+          "id": "who-are-you", "en": "“Who are you?” asked the Caterpillar in a slow, sleepy voice.", "pt": "“Quem é você?”, perguntou a Lagarta, com uma voz lenta e sonolenta.",
+          "words": [
+            {"id": "who-are-you", "match": "Who are you", "meaning": "quem é você?"},
+            {"id": "asked", "match": "asked", "meaning": "perguntou (passado de “ask”)"},
+            {"id": "the-caterpillar", "match": "the Caterpillar", "meaning": "a Lagarta"},
+            {"id": "in-a-slow-sleepy-voice", "match": "in a slow, sleepy voice", "meaning": "com uma voz lenta e sonolenta"}
+          ]
+        },
+        {
+          "id": "not-sure", "en": "“I'm not sure, sir,” said Alice.", "pt": "“Não tenho certeza, senhora”, disse Alice.",
+          "words": [
+            {"id": "i-m-not-sure", "match": "I'm not sure", "meaning": "não tenho certeza (“I'm” é “I am”)"},
+            {"id": "sir", "match": "sir", "meaning": "senhor, um jeito educado de falar com um homem. Em português, a frase usa “senhora” porque “lagarta” é uma palavra feminina"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "changed", "en": "“I knew who I was this morning, but I've changed many times since then.”", "pt": "“Hoje de manhã eu sabia quem era, mas já mudei muitas vezes desde então.”",
+          "words": [
+            {"id": "i-knew", "match": "I knew", "meaning": "eu sabia (passado de “know”)"},
+            {"id": "who-i-was", "match": "who I was", "meaning": "quem eu era"},
+            {"id": "this-morning", "match": "this morning", "meaning": "hoje de manhã"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "i-ve-changed", "match": "I've changed", "meaning": "eu mudei (“I've” é “I have”)"},
+            {"id": "many-times", "match": "many times", "meaning": "muitas vezes"},
+            {"id": "since-then", "match": "since then", "meaning": "desde então"}
+          ]
+        },
+        {
+          "id": "what-size", "en": "“What size do you want to be?” asked the Caterpillar.", "pt": "“De que tamanho você quer ser?”, perguntou a Lagarta.",
+          "words": [
+            {"id": "what-size", "match": "What size", "meaning": "que tamanho"},
+            {"id": "do-you-want-to-be", "match": "do you want to be", "meaning": "você quer ter"},
+            {"id": "asked", "match": "asked", "meaning": "perguntou (passado de “ask”)"},
+            {"id": "the-caterpillar", "match": "the Caterpillar", "meaning": "a Lagarta"}
+          ]
+        },
+        {
+          "id": "little-bigger", "en": "“A little bigger, please,” said Alice.", "pt": "“Um pouco maior, por favor”, disse Alice.",
+          "words": [
+            {"id": "a-little-bigger", "match": "A little bigger", "meaning": "um pouco maior"},
+            {"id": "please", "match": "please", "meaning": "por favor"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "two-sides", "en": "“One side of the mushroom will make you taller, and the other side will make you shorter,” said the Caterpillar.", "pt": "“Um lado do cogumelo vai fazer você crescer, e o outro vai fazer você encolher”, disse a Lagarta.",
+          "words": [
+            {"id": "one-side", "match": "One side", "meaning": "um lado"},
+            {"id": "of-the-mushroom", "match": "of the mushroom", "meaning": "do cogumelo"},
+            {"id": "will-make-you-taller", "match": "will make you taller", "meaning": "vai deixar você mais alta (“taller” = mais alto)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-other-side", "match": "the other side", "meaning": "o outro lado"},
+            {"id": "will-make-you-shorter", "match": "will make you shorter", "meaning": "vai deixar você mais baixa (“shorter” = mais baixo)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-caterpillar", "match": "the Caterpillar", "meaning": "a Lagarta"}
+          ]
+        },
+        {
+          "id": "tasted", "en": "Alice broke off a piece from each side and tasted them carefully.", "pt": "Alice tirou um pedaço de cada lado e provou com cuidado.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "broke-off", "match": "broke off", "meaning": "arrancou (passado de “break off”)"},
+            {"id": "a-piece", "match": "a piece", "meaning": "um pedaço"},
+            {"id": "from-each-side", "match": "from each side", "meaning": "de cada lado"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "tasted-them", "match": "tasted them", "meaning": "provou os dois (passado de “taste”)"},
+            {"id": "carefully", "match": "carefully", "meaning": "com cuidado"}
+          ]
+        },
+        {
+          "id": "right-size-again", "en": "After a few tries, she was just the right size again.", "pt": "Depois de algumas tentativas, ela voltou ao tamanho certo.",
+          "words": [
+            {"id": "after", "match": "After", "meaning": "depois de"},
+            {"id": "a-few-tries", "match": "a few tries", "meaning": "algumas tentativas"},
+            {"id": "she-was", "match": "she was", "meaning": "ela estava com"},
+            {"id": "just-the-right-size", "match": "just the right size", "meaning": "o tamanho certinho"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-cheshire-cat",
+      "title": "The Cheshire Cat",
+      "titlePt": "O Gato de Cheshire",
+      "image": "the-cheshire-cat",
+      "sentences": [
+        {
+          "id": "cat-in-tree", "en": "Soon, Alice saw a big cat sitting in a tree.", "pt": "Pouco depois, Alice viu um gato grande sentado numa árvore.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "pouco depois"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "saw", "match": "saw", "meaning": "viu (passado de “see”)"},
+            {"id": "a-big-cat", "match": "a big cat", "meaning": "um gato grande"},
+            {"id": "sitting", "match": "sitting", "meaning": "sentado"},
+            {"id": "in-a-tree", "match": "in a tree", "meaning": "numa árvore"}
+          ]
+        },
+        {
+          "id": "wide-smile", "en": "It was the Cheshire Cat, and it had a very wide smile.", "pt": "Era o Gato de Cheshire, que tinha um sorriso bem largo.",
+          "words": [
+            {"id": "it-was", "match": "It was", "meaning": "era"},
+            {"id": "the-cheshire-cat", "match": "the Cheshire Cat", "meaning": "o Gato de Cheshire (Cheshire é um lugar da Inglaterra)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "it-had", "match": "it had", "meaning": "ele tinha (passado de “have”)"},
+            {"id": "a-very-wide-smile", "match": "a very wide smile", "meaning": "um sorriso bem largo"}
+          ]
+        },
+        {
+          "id": "which-way", "en": "“Which way should I go from here?” asked Alice.", "pt": "“Que caminho devo seguir daqui?”, perguntou Alice.",
+          "words": [
+            {"id": "which-way", "match": "Which way", "meaning": "que caminho"},
+            {"id": "should-i-go", "match": "should I go", "meaning": "devo seguir"},
+            {"id": "from-here", "match": "from here", "meaning": "daqui"},
+            {"id": "asked", "match": "asked", "meaning": "perguntou (passado de “ask”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "depends", "en": "“That depends on where you want to go,” said the Cat.", "pt": "“Isso depende de onde você quer ir”, disse o Gato.",
+          "words": [
+            {"id": "that-depends-on", "match": "That depends on", "meaning": "isso depende de"},
+            {"id": "where", "match": "where", "meaning": "onde"},
+            {"id": "you-want-to-go", "match": "you want to go", "meaning": "você quer ir"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-cat", "match": "the Cat", "meaning": "o Gato"}
+          ]
+        },
+        {
+          "id": "dont-care", "en": "“I don't really care where,” said Alice.", "pt": "“Para mim, tanto faz o lugar”, disse Alice.",
+          "words": [
+            {"id": "i-don-t-really-care", "match": "I don't really care", "meaning": "para mim, tanto faz (“don't care” = não se importar)"},
+            {"id": "where", "match": "where", "meaning": "aonde"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "doesnt-matter", "en": "“Then it doesn't matter which way you go,” said the Cat.", "pt": "“Então não importa que caminho você pegar”, disse o Gato.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "então"},
+            {"id": "it-doesn-t-matter", "match": "it doesn't matter", "meaning": "não importa"},
+            {"id": "which-way", "match": "which way", "meaning": "que caminho"},
+            {"id": "you-go", "match": "you go", "meaning": "você pegar"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-cat", "match": "the Cat", "meaning": "o Gato"}
+          ]
+        },
+        {
+          "id": "two-sides-of-road", "en": "“On that side lives the Hatter, and on this side lives the March Hare.”", "pt": "“Para aquele lado mora o Chapeleiro, e para este lado mora a Lebre de Março.”",
+          "words": [
+            {"id": "on-that-side", "match": "On that side", "meaning": "para aquele lado"},
+            {"id": "lives", "match": "lives", "meaning": "mora", "occurrence": 1, "phonemes": "lˈɪvz"},
+            {"id": "the-hatter", "match": "the Hatter", "meaning": "o Chapeleiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "on-this-side", "match": "on this side", "meaning": "para este lado"},
+            {"id": "lives-2", "match": "lives", "meaning": "mora", "occurrence": 2, "phonemes": "lˈɪvz"},
+            {"id": "the-march-hare", "match": "the March Hare", "meaning": "a Lebre de Março"}
+          ]
+        },
+        {
+          "id": "mad-people", "en": "“But I don't want to meet mad people,” said Alice.", "pt": "“Mas eu não quero conhecer gente maluca”, disse Alice.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "i-don-t-want-to-meet", "match": "I don't want to meet", "meaning": "eu não quero conhecer"},
+            {"id": "mad-people", "match": "mad people", "meaning": "gente maluca (“mad” aqui é “maluco”)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "all-mad", "en": "“We're all mad here,” said the Cat.", "pt": "“Aqui somos todos malucos”, disse o Gato.",
+          "words": [
+            {"id": "we-re-all-mad", "match": "We're all mad", "meaning": "somos todos malucos (“We're” é “We are”)"},
+            {"id": "here", "match": "here", "meaning": "aqui"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-cat", "match": "the Cat", "meaning": "o Gato"}
+          ]
+        },
+        {
+          "id": "only-smile", "en": "Then it disappeared slowly, and only its smile was left in the air.", "pt": "Depois ele foi sumindo devagar, e só o sorriso ficou no ar.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "it-disappeared", "match": "it disappeared", "meaning": "ele sumiu (passado de “disappear”)"},
+            {"id": "slowly", "match": "slowly", "meaning": "devagar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "only-its-smile", "match": "only its smile", "meaning": "só o sorriso dele"},
+            {"id": "was-left", "match": "was left", "meaning": "ficou"},
+            {"id": "in-the-air", "match": "in the air", "meaning": "no ar"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-mad-tea-party",
+      "title": "A Mad Tea Party",
+      "titlePt": "Um chá maluco",
+      "image": "a-mad-tea-party",
+      "sentences": [
+        {
+          "id": "having-tea", "en": "The March Hare, the Hatter, and a sleepy Dormouse were having tea at a long table.", "pt": "A Lebre de Março, o Chapeleiro e um Arganaz dorminhoco tomavam chá numa mesa comprida.",
+          "words": [
+            {"id": "the-march-hare", "match": "The March Hare", "meaning": "a Lebre de Março"},
+            {"id": "the-hatter", "match": "the Hatter", "meaning": "o Chapeleiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-sleepy-dormouse", "match": "a sleepy Dormouse", "meaning": "um Arganaz dorminhoco (um bichinho parecido com um ratinho)"},
+            {"id": "were-having-tea", "match": "were having tea", "meaning": "estavam tomando chá"},
+            {"id": "at-a-long-table", "match": "at a long table", "meaning": "numa mesa comprida"}
+          ]
+        },
+        {
+          "id": "no-room", "en": "“No room! No room!” they shouted when they saw Alice.", "pt": "“Não tem lugar! Não tem lugar!”, gritaram quando viram Alice.",
+          "words": [
+            {"id": "no-room", "match": "No room", "meaning": "não tem lugar (“room” aqui é espaço)", "occurrence": 1},
+            {"id": "no-room-2", "match": "No room", "meaning": "não tem lugar (“room” aqui é espaço)", "occurrence": 2},
+            {"id": "they-shouted", "match": "they shouted", "meaning": "eles gritaram (passado de “shout”)"},
+            {"id": "when", "match": "when", "meaning": "quando"},
+            {"id": "they-saw", "match": "they saw", "meaning": "eles viram (passado de “see”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "plenty-of-room", "en": "“There's plenty of room!” said Alice, and she sat down in a big chair.", "pt": "“Tem muito lugar!”, disse Alice, e se sentou numa cadeira grande.",
+          "words": [
+            {"id": "there-s-plenty-of-room", "match": "There's plenty of room", "meaning": "tem muito lugar (“plenty of” = bastante)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "sat-down", "match": "sat down", "meaning": "sentou-se (passado de “sit down”)"},
+            {"id": "in-a-big-chair", "match": "in a big chair", "meaning": "numa cadeira grande"}
+          ]
+        },
+        {
+          "id": "raven", "en": "“Why is a raven like a writing desk?” asked the Hatter.", "pt": "“Por que um corvo é parecido com uma escrivaninha?”, perguntou o Chapeleiro.",
+          "words": [
+            {"id": "why-is", "match": "Why is", "meaning": "por que é"},
+            {"id": "a-raven", "match": "a raven", "meaning": "um corvo"},
+            {"id": "like", "match": "like", "meaning": "parecido com"},
+            {"id": "a-writing-desk", "match": "a writing desk", "meaning": "uma escrivaninha"},
+            {"id": "asked", "match": "asked", "meaning": "perguntou (passado de “ask”)"},
+            {"id": "the-hatter", "match": "the Hatter", "meaning": "o Chapeleiro"}
+          ]
+        },
+        {
+          "id": "thought", "en": "Alice thought and thought, but she couldn't find the answer.", "pt": "Alice pensou e pensou, mas não encontrou a resposta.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "thought-and-thought", "match": "thought and thought", "meaning": "pensou e pensou (passado de “think”)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "she-couldn-t-find", "match": "she couldn't find", "meaning": "ela não conseguiu encontrar (“couldn't” é “could not”)"},
+            {"id": "the-answer", "match": "the answer", "meaning": "a resposta"}
+          ]
+        },
+        {
+          "id": "whats-answer", "en": "“What's the answer?” she asked.", "pt": "“Qual é a resposta?”, perguntou ela.",
+          "words": [
+            {"id": "what-s", "match": "What's", "meaning": "qual é (“What's” é “What is”)"},
+            {"id": "the-answer", "match": "the answer", "meaning": "a resposta"},
+            {"id": "she-asked", "match": "she asked", "meaning": "perguntou ela"}
+          ]
+        },
+        {
+          "id": "no-idea", "en": "“I have no idea,” said the Hatter.", "pt": "“Não faço a menor ideia”, disse o Chapeleiro.",
+          "words": [
+            {"id": "i-have-no-idea", "match": "I have no idea", "meaning": "não faço a menor ideia"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-hatter", "match": "the Hatter", "meaning": "o Chapeleiro"}
+          ]
+        },
+        {
+          "id": "six-oclock", "en": "For them, it was always six o'clock, so it was always tea time.", "pt": "Para eles, eram sempre seis horas, por isso era sempre hora do chá.",
+          "words": [
+            {"id": "for-them", "match": "For them", "meaning": "para eles"},
+            {"id": "it-was", "match": "it was", "meaning": "eram", "occurrence": 1},
+            {"id": "always", "match": "always", "meaning": "sempre", "occurrence": 1},
+            {"id": "six-o-clock", "match": "six o'clock", "meaning": "seis horas"},
+            {"id": "so", "match": "so", "meaning": "por isso"},
+            {"id": "it-was-2", "match": "it was", "meaning": "era", "occurrence": 2},
+            {"id": "always-2", "match": "always", "meaning": "sempre", "occurrence": 2},
+            {"id": "tea-time", "match": "tea time", "meaning": "hora do chá"}
+          ]
+        },
+        {
+          "id": "chair-to-chair", "en": "They moved from chair to chair and never washed the cups.", "pt": "Eles mudavam de cadeira em cadeira e nunca lavavam as xícaras.",
+          "words": [
+            {"id": "they", "match": "They", "meaning": "eles", "phonemes": "ðˈA."},
+            {"id": "moved", "match": "moved", "meaning": "mudavam (passado de “move”)"},
+            {"id": "from-chair-to-chair", "match": "from chair to chair", "meaning": "de cadeira em cadeira"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "never", "match": "never", "meaning": "nunca"},
+            {"id": "washed", "match": "washed", "meaning": "lavavam (passado de “wash”)"},
+            {"id": "the-cups", "match": "the cups", "meaning": "as xícaras"}
+          ]
+        },
+        {
+          "id": "silliest", "en": "“This is the silliest tea party ever!” said Alice, and she left.", "pt": "“Este é o chá mais bobo de todos!”, disse Alice, e foi embora.",
+          "words": [
+            {"id": "this-is", "match": "This is", "meaning": "este é"},
+            {"id": "the-silliest", "match": "the silliest", "meaning": "o mais bobo (de “silly”, bobo)"},
+            {"id": "tea-party", "match": "tea party", "meaning": "chá (encontro para tomar chá)"},
+            {"id": "ever", "match": "ever", "meaning": "de todos os tempos"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she-left", "match": "she left", "meaning": "ela foi embora (passado de “leave”)"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-queens-garden",
+      "title": "The Queen's Garden",
+      "titlePt": "O jardim da Rainha",
+      "image": "the-queens-garden",
+      "sentences": [
+        {
+          "id": "door-in-tree", "en": "Then Alice found a door in a tree, and it took her back to the long hall.", "pt": "Depois Alice achou uma porta numa árvore, que a levou de volta ao salão comprido.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "found", "match": "found", "meaning": "achou (passado de “find”)"},
+            {"id": "a-door", "match": "a door", "meaning": "uma porta"},
+            {"id": "in-a-tree", "match": "in a tree", "meaning": "numa árvore"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "it-took-her-back", "match": "it took her back", "meaning": "ela a levou de volta (“took” é o passado de “take”)"},
+            {"id": "to-the-long-hall", "match": "to the long hall", "meaning": "para o salão comprido"}
+          ]
+        },
+        {
+          "id": "this-time", "en": "This time, she took the key first and then ate a little mushroom.", "pt": "Desta vez, pegou primeiro a chave e depois comeu um pouco de cogumelo.",
+          "words": [
+            {"id": "this-time", "match": "This time", "meaning": "desta vez"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "took", "match": "took", "meaning": "pegou (passado de “take”)"},
+            {"id": "the-key", "match": "the key", "meaning": "a chave"},
+            {"id": "first", "match": "first", "meaning": "primeiro"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "then", "match": "then", "meaning": "depois"},
+            {"id": "ate", "match": "ate", "meaning": "comeu (passado de “eat”)"},
+            {"id": "a-little-mushroom", "match": "a little mushroom", "meaning": "um pouco de cogumelo"}
+          ]
+        },
+        {
+          "id": "at-last", "en": "At last, she walked into the beautiful garden.", "pt": "Finalmente, ela entrou no lindo jardim.",
+          "words": [
+            {"id": "at-last", "match": "At last", "meaning": "finalmente"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "walked-into", "match": "walked into", "meaning": "entrou em (passado de “walk into”)"},
+            {"id": "the-beautiful-garden", "match": "the beautiful garden", "meaning": "o lindo jardim"}
+          ]
+        },
+        {
+          "id": "painting-roses", "en": "Some gardeners were painting white roses red.", "pt": "Alguns jardineiros estavam pintando rosas brancas de vermelho.",
+          "words": [
+            {"id": "some", "match": "Some", "meaning": "alguns"},
+            {"id": "gardeners", "match": "gardeners", "meaning": "jardineiros"},
+            {"id": "were-painting", "match": "were painting", "meaning": "estavam pintando"},
+            {"id": "white-roses", "match": "white roses", "meaning": "rosas brancas"},
+            {"id": "red", "match": "red", "meaning": "de vermelho"}
+          ]
+        },
+        {
+          "id": "playing-cards", "en": "The gardeners were playing cards, with arms and legs!", "pt": "Os jardineiros eram cartas de baralho, com braços e pernas!",
+          "words": [
+            {"id": "the-gardeners", "match": "The gardeners", "meaning": "os jardineiros"},
+            {"id": "were", "match": "were", "meaning": "eram (passado de “be”)"},
+            {"id": "playing-cards", "match": "playing cards", "meaning": "cartas de baralho"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "arms", "match": "arms", "meaning": "braços"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "legs", "match": "legs", "meaning": "pernas"}
+          ]
+        },
+        {
+          "id": "queen-arrived", "en": "Soon the Queen of Hearts arrived with the King.", "pt": "Logo a Rainha de Copas chegou com o Rei.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "the-queen-of-hearts", "match": "the Queen of Hearts", "meaning": "a Rainha de Copas"},
+            {"id": "arrived", "match": "arrived", "meaning": "chegou (passado de “arrive”)"},
+            {"id": "with", "match": "with", "meaning": "com"},
+            {"id": "the-king", "match": "the King", "meaning": "o Rei"}
+          ]
+        },
+        {
+          "id": "croquet", "en": "They all played croquet, but the mallets were flamingos and the balls were hedgehogs.", "pt": "Todos jogaram croqué, mas os tacos eram flamingos e as bolas eram ouriços.",
+          "words": [
+            {"id": "they-all", "match": "They all", "meaning": "todos eles"},
+            {"id": "played-croquet", "match": "played croquet", "meaning": "jogaram croqué (um jogo de bater na bola com um taco)"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "the-mallets", "match": "the mallets", "meaning": "os tacos (parecidos com martelos de madeira)"},
+            {"id": "were-flamingos", "match": "were flamingos", "meaning": "eram flamingos"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-balls", "match": "the balls", "meaning": "as bolas"},
+            {"id": "were-hedgehogs", "match": "were hedgehogs", "meaning": "eram ouriços"}
+          ]
+        },
+        {
+          "id": "kept-turning", "en": "The flamingo kept turning its head, and the hedgehog kept walking away.", "pt": "O flamingo virava a cabeça toda hora, e o ouriço vivia saindo andando.",
+          "words": [
+            {"id": "the-flamingo", "match": "The flamingo", "meaning": "o flamingo"},
+            {"id": "kept-turning", "match": "kept turning", "meaning": "virava toda hora (passado de “keep”)"},
+            {"id": "its-head", "match": "its head", "meaning": "a cabeça dele"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-hedgehog", "match": "the hedgehog", "meaning": "o ouriço"},
+            {"id": "kept-walking-away", "match": "kept walking away", "meaning": "vivia indo embora andando"}
+          ]
+        },
+        {
+          "id": "off-with-head", "en": "“Off with his head! Off with her head!” shouted the Queen again and again.", "pt": "“Cortem a cabeça dele! Cortem a cabeça dela!”, gritava a Rainha sem parar.",
+          "words": [
+            {"id": "off-with-his-head", "match": "Off with his head", "meaning": "cortem a cabeça dele!"},
+            {"id": "off-with-her-head", "match": "Off with her head", "meaning": "cortem a cabeça dela!"},
+            {"id": "shouted", "match": "shouted", "meaning": "gritava (passado de “shout”)"},
+            {"id": "the-queen", "match": "the Queen", "meaning": "a Rainha"},
+            {"id": "again-and-again", "match": "again and again", "meaning": "sem parar; muitas vezes"}
+          ]
+        },
+        {
+          "id": "pardoned", "en": "But behind her back, the King said quietly, “You are all pardoned.”", "pt": "Mas, sem ela ver, o Rei dizia baixinho: “Estão todos perdoados”.",
+          "words": [
+            {"id": "but", "match": "But", "meaning": "mas"},
+            {"id": "behind-her-back", "match": "behind her back", "meaning": "sem ela ver (literalmente, “pelas costas dela”)"},
+            {"id": "the-king", "match": "the King", "meaning": "o Rei"},
+            {"id": "said", "match": "said", "meaning": "dizia (passado de “say”)"},
+            {"id": "quietly", "match": "quietly", "meaning": "baixinho"},
+            {"id": "you-are-all-pardoned", "match": "You are all pardoned", "meaning": "vocês estão todos perdoados"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-trial",
+      "title": "The Trial",
+      "titlePt": "O julgamento",
+      "image": "the-trial",
+      "sentences": [
+        {
+          "id": "a-trial", "en": "Later, there was a trial.", "pt": "Mais tarde, houve um julgamento.",
+          "words": [
+            {"id": "later", "match": "Later", "meaning": "mais tarde"},
+            {"id": "there-was", "match": "there was", "meaning": "houve"},
+            {"id": "a-trial", "match": "a trial", "meaning": "um julgamento"}
+          ]
+        },
+        {
+          "id": "tarts", "en": "People said that the Knave of Hearts stole the Queen's tarts.", "pt": "Diziam que o Valete de Copas tinha roubado as tortas da Rainha.",
+          "words": [
+            {"id": "people-said-that", "match": "People said that", "meaning": "as pessoas diziam que"},
+            {"id": "the-knave-of-hearts", "match": "the Knave of Hearts", "meaning": "o Valete de Copas"},
+            {"id": "stole", "match": "stole", "meaning": "roubou (passado de “steal”)"},
+            {"id": "the-queen-s-tarts", "match": "the Queen's tarts", "meaning": "as tortas da Rainha"}
+          ]
+        },
+        {
+          "id": "grow-again", "en": "While Alice was watching, she began to grow again.", "pt": "Enquanto assistia, Alice começou a crescer de novo.",
+          "words": [
+            {"id": "while", "match": "While", "meaning": "enquanto"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "was-watching", "match": "was watching", "meaning": "estava assistindo"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "began-to-grow", "match": "began to grow", "meaning": "começou a crescer (passado de “begin”)"},
+            {"id": "again", "match": "again", "meaning": "de novo"}
+          ]
+        },
+        {
+          "id": "called-her", "en": "The King called her to speak.", "pt": "O Rei a chamou para depor.",
+          "words": [
+            {"id": "the-king", "match": "The King", "meaning": "o Rei"},
+            {"id": "called-her", "match": "called her", "meaning": "a chamou (passado de “call”)"},
+            {"id": "to-speak", "match": "to speak", "meaning": "para falar no julgamento"}
+          ]
+        },
+        {
+          "id": "what-do-you-know", "en": "“What do you know about the tarts?” he asked.", "pt": "“O que você sabe sobre as tortas?”, perguntou ele.",
+          "words": [
+            {"id": "what-do-you-know", "match": "What do you know", "meaning": "o que você sabe"},
+            {"id": "about-the-tarts", "match": "about the tarts", "meaning": "sobre as tortas"},
+            {"id": "he-asked", "match": "he asked", "meaning": "perguntou ele"}
+          ]
+        },
+        {
+          "id": "nothing", "en": "“Nothing,” said Alice.", "pt": "“Nada”, disse Alice.",
+          "words": [
+            {"id": "nothing", "match": "Nothing", "meaning": "nada"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "sentence-first", "en": "“Sentence first, verdict later!” said the Queen.", "pt": "“Primeiro a sentença, depois o veredito!”, disse a Rainha.",
+          "words": [
+            {"id": "sentence-first", "match": "Sentence first", "meaning": "primeiro a sentença (o castigo)"},
+            {"id": "verdict-later", "match": "verdict later", "meaning": "depois o veredito (a decisão se é culpado)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "the-queen", "match": "the Queen", "meaning": "a Rainha"}
+          ]
+        },
+        {
+          "id": "nonsense", "en": "“That's nonsense!” said Alice loudly.", "pt": "“Que absurdo!”, disse Alice em voz alta.",
+          "words": [
+            {"id": "that-s-nonsense", "match": "That's nonsense", "meaning": "que absurdo! (“That's” é “That is”)"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "loudly", "match": "loudly", "meaning": "em voz alta"}
+          ]
+        },
+        {
+          "id": "nobody-moved", "en": "“Off with her head!” shouted the Queen, but nobody moved.", "pt": "“Cortem a cabeça dela!”, gritou a Rainha, mas ninguém se mexeu.",
+          "words": [
+            {"id": "off-with-her-head", "match": "Off with her head", "meaning": "cortem a cabeça dela!"},
+            {"id": "shouted", "match": "shouted", "meaning": "gritou (passado de “shout”)"},
+            {"id": "the-queen", "match": "the Queen", "meaning": "a Rainha"},
+            {"id": "but", "match": "but", "meaning": "mas"},
+            {"id": "nobody", "match": "nobody", "meaning": "ninguém"},
+            {"id": "moved", "match": "moved", "meaning": "se mexeu (passado de “move”)"}
+          ]
+        },
+        {
+          "id": "full-size", "en": "Soon Alice was back to her full size, and she wasn't afraid anymore.", "pt": "Logo Alice voltou ao tamanho normal e não teve mais medo.",
+          "words": [
+            {"id": "soon", "match": "Soon", "meaning": "logo"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "was-back-to", "match": "was back to", "meaning": "voltou a"},
+            {"id": "her-full-size", "match": "her full size", "meaning": "o tamanho normal dela"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "wasn-t-afraid", "match": "wasn't afraid", "meaning": "não estava com medo"},
+            {"id": "anymore", "match": "anymore", "meaning": "mais"}
+          ]
+        },
+        {
+          "id": "pack-of-cards", "en": "“You're nothing but a pack of cards!” she said.", "pt": "“Vocês não passam de um baralho!”, disse ela.",
+          "words": [
+            {"id": "you-re-nothing-but", "match": "You're nothing but", "meaning": "vocês não passam de (“You're” é “You are”)"},
+            {"id": "a-pack-of-cards", "match": "a pack of cards", "meaning": "um baralho"},
+            {"id": "she-said", "match": "she said", "meaning": "disse ela"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-strange-dream",
+      "title": "A Strange Dream",
+      "titlePt": "Um sonho estranho",
+      "image": "a-strange-dream",
+      "sentences": [
+        {
+          "id": "cards-flew", "en": "Suddenly, all the cards flew up into the air and came down on her.", "pt": "De repente, todas as cartas voaram pelo ar e caíram em cima dela.",
+          "words": [
+            {"id": "suddenly", "match": "Suddenly", "meaning": "de repente"},
+            {"id": "all-the-cards", "match": "all the cards", "meaning": "todas as cartas"},
+            {"id": "flew-up", "match": "flew up", "meaning": "voaram para o alto (passado de “fly”)"},
+            {"id": "into-the-air", "match": "into the air", "meaning": "pelo ar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "came-down-on-her", "match": "came down on her", "meaning": "caíram em cima dela"}
+          ]
+        },
+        {
+          "id": "screamed", "en": "Alice screamed and tried to push them away.", "pt": "Alice gritou e tentou afastá-las.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "screamed", "match": "screamed", "meaning": "gritou (passado de “scream”)"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "tried-to", "match": "tried to", "meaning": "tentou (passado de “try”)"},
+            {"id": "push-them-away", "match": "push them away", "meaning": "afastá-las"}
+          ]
+        },
+        {
+          "id": "wake-up", "en": "“Wake up, Alice!” said her sister.", "pt": "“Acorde, Alice!”, disse a irmã.",
+          "words": [
+            {"id": "wake-up", "match": "Wake up", "meaning": "acorde!"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "her-sister", "match": "her sister", "meaning": "a irmã dela"}
+          ]
+        },
+        {
+          "id": "in-lap", "en": "Alice was lying by the river, with her head in her sister's lap.", "pt": "Alice estava deitada na beira do rio, com a cabeça no colo da irmã.",
+          "words": [
+            {"id": "alice", "match": "Alice", "meaning": "Alice"},
+            {"id": "was-lying", "match": "was lying", "meaning": "estava deitada"},
+            {"id": "by-the-river", "match": "by the river", "meaning": "na beira do rio"},
+            {"id": "with-her-head", "match": "with her head", "meaning": "com a cabeça"},
+            {"id": "in-her-sister-s-lap", "match": "in her sister's lap", "meaning": "no colo da irmã"}
+          ]
+        },
+        {
+          "id": "leaves", "en": "Some dry leaves were falling on her face.", "pt": "Algumas folhas secas caíam no rosto dela.",
+          "words": [
+            {"id": "some", "match": "Some", "meaning": "algumas"},
+            {"id": "dry-leaves", "match": "dry leaves", "meaning": "folhas secas"},
+            {"id": "were-falling", "match": "were falling", "meaning": "estavam caindo"},
+            {"id": "on-her-face", "match": "on her face", "meaning": "no rosto dela"}
+          ]
+        },
+        {
+          "id": "such-a-dream", "en": "“Oh, I had such a strange dream!” said Alice.", "pt": "“Ah, tive um sonho tão estranho!”, disse Alice.",
+          "words": [
+            {"id": "oh", "match": "Oh", "meaning": "ah"},
+            {"id": "i-had", "match": "I had", "meaning": "eu tive (passado de “have”)"},
+            {"id": "such-a-strange-dream", "match": "such a strange dream", "meaning": "um sonho tão estranho"},
+            {"id": "said", "match": "said", "meaning": "disse (passado de “say”)"},
+            {"id": "alice", "match": "Alice", "meaning": "Alice"}
+          ]
+        },
+        {
+          "id": "told-sister", "en": "She told her sister all about the Rabbit, the Cat, and the Queen.", "pt": "Ela contou à irmã tudo sobre o Coelho, o Gato e a Rainha.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela"},
+            {"id": "told-her-sister", "match": "told her sister", "meaning": "contou à irmã (passado de “tell”)"},
+            {"id": "all-about", "match": "all about", "meaning": "tudo sobre"},
+            {"id": "the-rabbit", "match": "the Rabbit", "meaning": "o Coelho"},
+            {"id": "the-cat", "match": "the Cat", "meaning": "o Gato"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "the-queen", "match": "the Queen", "meaning": "a Rainha"}
+          ]
+        },
+        {
+          "id": "ran-home", "en": "Then she ran home for tea, thinking about her wonderful adventures.", "pt": "Depois correu para casa para tomar chá, pensando em suas aventuras maravilhosas.",
+          "words": [
+            {"id": "then", "match": "Then", "meaning": "depois"},
+            {"id": "she", "match": "she", "meaning": "ela"},
+            {"id": "ran-home", "match": "ran home", "meaning": "correu para casa (passado de “run”)"},
+            {"id": "for-tea", "match": "for tea", "meaning": "para o chá"},
+            {"id": "thinking-about", "match": "thinking about", "meaning": "pensando em"},
+            {"id": "her-wonderful-adventures", "match": "her wonderful adventures", "meaning": "suas aventuras maravilhosas"}
+          ]
+        }
+      ]
+    }
+  ]
+}
