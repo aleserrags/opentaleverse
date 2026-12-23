@@ -36,13 +36,12 @@ const tipOpen = ref(true)
 const tipVisible = computed(() => tipOpen.value && chapter.value === 0)
 const verb = matchMedia('(pointer: coarse)').matches ? 'Toque' : 'Clique'
 let tipObserver: ResizeObserver | undefined
-const { mode, playing, pending, position, spokenTime, message, play, pause, seek, reset } = useReaderAudio()
+const { mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset } = useReaderAudio()
 
 const prose = computed(() => (scene.value?.sentences ?? []).map(sentence => ({ sentence, parts: readingParts(sentence) })))
 const wordKeys = computed(() => prose.value.flatMap(({ parts }) => parts.flatMap(part => part.lookup ? [part.lookup.id] : [])))
 const narrating = computed(() => playing.value && mode.value === 'narration')
 const narrationLabel = computed(() => narrating.value ? 'Pausar narração' : 'Ouvir página')
-const audioStatus = computed(() => pending.value ? 'Carregando áudio…' : message.value)
 const isLookupStatus = computed(() => Boolean(lookup.value && audioHelpId.value === lookup.value.id))
 const activeSentence = computed(() => {
   const time = spokenTime.value
@@ -210,9 +209,15 @@ function clock(seconds: number) {
         </header>
         <div class="reading-tools">
           <div v-if="scene.narration" class="narrator">
-            <button class="narrator-play" type="button" :aria-label="narrationLabel" :disabled="pending" @click="toggleNarration">
-              <span class="play-disc"><Icon :name="narrating ? 'pause' : 'play'" /></span>
-              <span class="narrator-label">{{ narrationLabel }}</span>
+            <button
+              class="narrator-play"
+              type="button"
+              :aria-label="narrationLabel"
+              :aria-disabled="pending"
+              :aria-busy="loading === 'narration'"
+              @click="!pending && toggleNarration()"
+            >
+              <span class="play-disc"><Icon :name="loading === 'narration' ? 'spinner' : narrating ? 'pause' : 'play'" /></span>
             </button>
             <div class="narrator-timeline">
               <input type="range" aria-label="Posição da narração" :aria-valuetext="`${clock(position)} de ${clock(scene.narration.durationMs / 1000)}`" min="0" :max="scene.narration.durationMs / 1000" step="0.01" :value="position" @input="skip">
@@ -233,7 +238,8 @@ function clock(seconds: number) {
             <span v-else>Traduzir<span class="translation-detail"> página</span></span>
           </button>
         </div>
-        <p role="status" class="audio-status">{{ isLookupStatus ? '' : audioStatus }}</p>
+        <p role="status" class="visually-hidden">{{ loading ? 'Carregando áudio…' : '' }}</p>
+        <p role="status" class="audio-status">{{ isLookupStatus ? '' : message }}</p>
         <p id="word-help" class="visually-hidden">Use as setas para escolher uma palavra e pressione Enter para ver a tradução.</p>
         <div v-if="tipVisible" class="word-tip-slot">
           <div ref="tip" class="word-tip" role="note">
@@ -277,10 +283,13 @@ function clock(seconds: number) {
           :sentence="lookup.sentence"
           :sentence-audio="Boolean(lookup.sentence?.cue && scene.narration)"
           :pending="pending"
-          :status="isLookupStatus ? audioStatus : ''"
+          :loading="isLookupStatus ? loading : undefined"
+          :playing="isLookupStatus && playing ? mode : undefined"
+          :status="isLookupStatus ? message : ''"
           @close="closeHelp"
           @pronounce="pronounce"
           @listen="playSentence"
+          @stop="stop"
         />
         <nav class="page-nav" aria-label="Páginas do livro">
           <p id="page-number" class="page-number">Página {{ chapter + 1 }} de {{ story.scenes.length }}</p>

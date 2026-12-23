@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { Sentence } from './content.generated'
+import HelpAudioButton from './HelpAudioButton.vue'
 import Icon from './Icon.vue'
+import type { AudioMode } from './reader-audio'
 
 const props = defineProps<{
   anchor: HTMLElement
@@ -13,12 +15,15 @@ const props = defineProps<{
   sentence?: Pick<Sentence, 'en' | 'pt'>
   sentenceAudio: boolean
   pending: boolean
+  loading?: AudioMode
+  playing?: AudioMode
   status: string
 }>()
 const emit = defineEmits<{
   close: [restoreFocus: boolean]
   pronounce: []
   listen: []
+  stop: []
 }>()
 const popover = ref<HTMLElement>()
 const surface = ref<HTMLElement>()
@@ -110,7 +115,15 @@ onBeforeUnmount(() => {
       </header>
       <div v-if="meaning" class="help-meaning">
         <p>{{ meaning }}</p>
-        <button v-if="pronunciation" class="button help-audio" type="button" :disabled="pending" @click="emit('pronounce')"><Icon name="sound" /> Ouvir trecho</button>
+        <HelpAudioButton
+          v-if="pronunciation"
+          label="trecho"
+          :pending="pending"
+          :loading="loading === 'word'"
+          :playing="playing === 'word'"
+          @play="emit('pronounce')"
+          @stop="emit('stop')"
+        />
       </div>
       <button v-if="meaning && sentence" class="help-toggle" type="button" :aria-expanded="showSentence" @click="showSentence = !showSentence">
         <Icon name="translate" /> Frase inteira <Icon :name="showSentence ? 'up' : 'down'" />
@@ -120,7 +133,15 @@ onBeforeUnmount(() => {
         <p lang="en-US">{{ sentence.en }}</p>
         <p class="help-caption">Frase em português</p>
         <p lang="pt-BR">{{ sentence.pt }}</p>
-        <button v-if="sentenceAudio" class="button help-audio" type="button" :disabled="pending" @click="emit('listen')"><Icon name="sound" /> Ouvir frase</button>
+        <HelpAudioButton
+          v-if="sentenceAudio"
+          label="frase"
+          :pending="pending"
+          :loading="loading === 'sentence'"
+          :playing="playing === 'sentence'"
+          @play="emit('listen')"
+          @stop="emit('stop')"
+        />
       </div>
       <p class="audio-status" role="status">{{ status }}</p>
     </div>

@@ -400,6 +400,7 @@ test('título e controles centralizados, texto logo abaixo e numeração junto �
   await expect(page.locator('#scene-title')).toHaveCSS('text-align', 'center')
   await expect(page.locator('.page-nav .page-number')).toHaveText(number)
   await expect(page.locator('.narrator-play')).toHaveAccessibleName('Ouvir página')
+  await expect(page.locator('.narrator-play')).toHaveText('')
   await expect(page.locator('.word').first()).toHaveAccessibleDescription(/setas.*Enter/)
   await expect(page.getByText(/numa palavra.*para ver a ajuda/)).toHaveCount(0)
 
@@ -423,7 +424,6 @@ test('título e controles centralizados, texto logo abaixo e numeração junto �
         singleRow: play.right <= slider.left && slider.right <= box('.narrator-timeline span').left,
         height: Math.max(audio.height, translation.height),
         playWidth: play.width,
-        playLabel: box('.narrator-label').width > 0,
         slider: slider.width,
         label: scene.querySelector<HTMLElement>('.translation-toggle')!.innerText.trim(),
       }
@@ -436,8 +436,7 @@ test('título e controles centralizados, texto logo abaixo e numeração junto �
     expect(layout.singleRow).toBe(true)
     expect(layout.height).toBeLessThanOrEqual(53)
     expect(layout.playWidth).toBeGreaterThanOrEqual(44)
-    expect(layout.playLabel).toBe(width >= 540)
-    expect(layout.slider).toBeGreaterThan(60)
+    expect(layout.slider).toBeGreaterThan(width >= 768 ? 180 : 60)
     expect(layout.label).toBe(width <= 540 ? 'Traduzir' : 'Traduzir página')
   }
 })
@@ -585,6 +584,124 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   }
 })
 
+test('a narração só indica espera após 200 ms, sem deslocar o texto nem perder o foco', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const release = await holdRequest(page, story.scenes[0]!.narration!.url)
+  const play = page.locator('.narrator-play')
+  const spinner = play.locator('.audio-spinner')
+  const announcement = page.getByRole('status').filter({ hasText: 'Carregando áudio…' })
+  const textTop = () => page.locator('#scene-prose').evaluate(el => el.getBoundingClientRect().top + scrollY)
+  try {
+    await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') })
+    await page.goto(pagePath)
+    await play.focus()
+    await page.evaluate(() => document.fonts.ready)
+    await page.clock.pauseAt(new Date('2026-01-01T00:01:00Z'))
+    const top = await textTop()
+    await play.press('Enter')
+    await expect(play).toBeDisabled()
+    await page.clock.runFor(199)
+    await expect(spinner).toHaveCount(0)
+    await expect(announcement).toHaveCount(0)
+    expect(await textTop()).toBe(top)
+
+    await page.clock.runFor(1)
+    await expect(spinner).toBeVisible()
+    await expect(spinner).toHaveCSS('animation-name', 'audio-spin')
+    await expect(announcement).toHaveClass('visually-hidden')
+    await expect(play).toBeFocused()
+    expect(await textTop()).toBe(top)
+    release()
+    await expect(play).toHaveAccessibleName('Pausar narração')
+    await expect(play).toHaveText('')
+    await expect(spinner).toHaveCount(0)
+    await expect(announcement).toHaveCount(0)
+    expect(await textTop()).toBe(top)
+
+    // A retomada usa o áudio em memória e cancela o temporizador antes dos 200 ms.
+    await play.press('Enter')
+    await expect(play).toHaveAccessibleName('Ouvir página')
+    await play.press('Enter')
+    await expect(play).toHaveAccessibleName('Pausar narração')
+    await page.clock.runFor(300)
+    await expect(spinner).toHaveCount(0)
+    await expect(announcement).toHaveCount(0)
+  } finally {
+    release()
+  }
+})
+
+test('carregar, ouvir e parar mantêm o foco, o tamanho dos botões e a posição do balão', async ({ page }) => {
+  test.skip(process.env.OTV_FIXTURE !== 'yes', 'Usa os áudios da fixture editorial')
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto(bookPath('yellow-door'))
+  await page.locator('[data-sentence="ability"]').getByRole('button', { name: 'can', exact: true }).click()
+  const help = page.getByRole('dialog')
+  await help.getByRole('button', { name: 'Frase inteira' }).click()
+  for (const [label, url] of [['trecho', '**/media/*.bin'], ['frase', '**/media/*.mp3']] as const) {
+    const release = await holdRequest(page, url)
+    const button = help.getByRole('button', { name: `Ouvir ${label}` })
+    const stop = help.getByRole('button', { name: `Parar ${label}` })
+    try {
+      await button.focus()
+      const before = await help.boundingBox()
+      const size = await button.boundingBox()
+      await button.press('Enter')
+      await expect(button.locator('.audio-spinner')).toHaveCSS('animation-name', 'none')
+      await expect(page.locator('.audio-spinner')).toHaveCount(1)
+      await expect(button).toBeFocused()
+      expect(await button.boundingBox()).toEqual(size)
+      expect(await help.boundingBox()).toEqual(before)
+      release()
+      await expect(stop).toBeFocused()
+      await expect(stop).toBeEnabled()
+      await expect(stop).toHaveClass(/button-primary/)
+      await expect(help.locator('.button-primary')).toHaveCount(1)
+      await expect(page.locator('.audio-spinner')).toHaveCount(0)
+      expect(await stop.boundingBox()).toEqual(size)
+      expect(await help.boundingBox()).toEqual(before)
+
+      await stop.press('Space')
+      await expect(button).toBeFocused()
+      await expect(help.locator('.button-primary')).toHaveCount(0)
+      await expect(page.locator('.is-spoken')).toHaveCount(0)
+      expect(await help.boundingBox()).toEqual(before)
+    } finally {
+      release()
+    }
+  }
+})
+
+test('o destaque acompanha o áudio do balão e some ao terminar, sem alterar a posição da página', async ({ page }) => {
+  test.skip(process.env.OTV_FIXTURE !== 'yes', 'Usa as durações da fixture editorial')
+  await page.setViewportSize({ width: 1280, height: 850 })
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto(bookPath('yellow-door'))
+  const slider = page.getByRole('slider')
+  await slider.press('End')
+  const position = await slider.inputValue()
+  const sentence = page.locator('[data-sentence="ability"]')
+  await sentence.getByRole('button', { name: 'can', exact: true }).click()
+  const help = page.getByRole('dialog')
+  await help.getByRole('button', { name: 'Frase inteira' }).click()
+  const wordButton = help.locator('.help-meaning .help-audio')
+  const sentenceButton = help.locator('.help-sentence .help-audio')
+  await sentenceButton.click()
+  await expect(sentenceButton).toHaveAccessibleName('Parar frase')
+  await expect(sentence).toHaveClass(/is-spoken/)
+  await wordButton.click()
+  await expect(wordButton).toHaveAccessibleName('Parar trecho')
+  await expect(sentenceButton).toHaveAccessibleName('Ouvir frase')
+  await expect(sentence).not.toHaveClass(/is-spoken/)
+  await expect(wordButton).toHaveAccessibleName('Ouvir trecho')
+
+  await sentenceButton.click()
+  await expect(sentenceButton).toHaveAccessibleName('Parar frase')
+  await expect(sentenceButton).toHaveAccessibleName('Ouvir frase')
+  await expect(page.locator('.is-spoken')).toHaveCount(0)
+  await expect(slider).toHaveValue(position)
+})
+
 test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   await page.route('**/media/*', route => route.fulfill({ status: 404, body: 'Ausente' }))
@@ -592,6 +709,8 @@ test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, r
   await expect(page.getByText('Imagem indisponível')).toBeVisible()
   await page.getByRole('button', { name: 'Ouvir página' }).click()
   await expect(page.getByText('O áudio está indisponível. Tente novamente.')).toBeVisible()
+  await expect(page.locator('.audio-spinner')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: 'Ouvir página' })).toBeEnabled()
   await expect(page.getByText(story.scenes[0]!.sentences[0]!.en, { exact: true })).toBeVisible()
 })
 

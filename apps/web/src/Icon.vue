@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' }>()
+defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'spinner' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' }>()
 </script>
 
 <template>
@@ -17,6 +17,11 @@ defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'left' | 'ri
     <path v-else-if="name === 'sound'" d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2.7-8.7a8 8 0 0 1 0 11.4" />
     <path v-else-if="name === 'play'" d="m9 5 11 7-11 7z" fill="currentColor" />
     <path v-else-if="name === 'pause'" d="M9 5v14m6-14v14" stroke-width="3" />
+    <rect v-else-if="name === 'stop'" x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none" />
+    <g v-else-if="name === 'spinner'" class="audio-spinner" stroke-width="3">
+      <circle cx="12" cy="12" r="9" opacity=".25" />
+      <path d="M12 3a9 9 0 1 1-9 9" />
+    </g>
     <path v-else-if="name === 'left'" d="M19 12H5m0 0 6 6m-6-6 6-6" />
     <path v-else-if="name === 'right'" d="M5 12h14m0 0-6-6m6 6-6 6" />
     <path v-else-if="name === 'up'" d="m6 15 6-6 6 6" />
