@@ -30,10 +30,11 @@ Gere uma imagem por pedido, na ordem abaixo. Use apenas versões revisadas como 
 
 **Roupas e objetos (vistas):** nenhuma roupa tem bolsos. A touca rosa fica nas costas de Dorothy, com as fitas num lacinho sob o queixo, da cena 04 em diante e na capa (não na 02 nem na 03). Os sapatos são marrons nas cenas 02 e 03 (na 03, os prateados estão na grama); prateados a partir da 04; na 09, um prateado num pé, só meia no outro e o segundo sapato no chão; prateados de novo nas cenas 10 e 11. A ferrugem aparece no Lenhador só na cena 05. O machado aparece só na 05, encostado numa árvore. O biombo verde de três folhas e a cabeça de papel são os mesmos nas cenas 08 e 10.
 
-**Mãos:** as únicas mãos humanas visíveis são as de Dorothy: as duas na 04 e a direita na alça da lata (05), em volta de Toto (06 e 07) e no balde (09). As outras de Dorothy e as de Oz ficam atrás do corpo, de um objeto ou de Toto, as das bruxas ficam nas mangas, e o Espantalho e o Lenhador não têm dedos.
+**Mãos:** as únicas mãos humanas visíveis são as de Dorothy: a direita na capa, as duas na 04 e a direita na alça da lata (05), em volta de Toto (06 e 07) e no balde (09). As outras de Dorothy e as de Oz ficam atrás do corpo, de um objeto ou de Toto, as das bruxas ficam nas mangas, e o Espantalho e o Lenhador não têm dedos.
 
 **Registro da arte (gerada pela IA no ChatGPT; a confirmar na revisão final):** a capa nativa tem 1122 × 1402 px (`originals/cover-nativa-1122x1402.png`); `originals/cover.png` é o recorte de 1120 × 1400, porque o importador exige 4:5 exato. As cenas vêm em 1448 × 1086, já em 4:3 exato. As versões anteriores ficam nos originais com o sufixo `-v1` ou `-v2`.
 
+- **Capa:** gerada de novo com o braço direito de Dorothy solto ao lado da saia, porque o braço para trás ficava estranho (pedido do responsável). A versão anterior serviu de referência.
 - **04:** gerada de novo com as duas mãos à vista, porque as mãos atrás das costas ficavam estranhas (pedido do responsável).
 - **05:** vale a geração original: a mão direita de Dorothy segura a alça da lata, com o polegar do outro lado da alça. A edição que escondia a mão atrás da lata foi desfeita a pedido do responsável.
 - **06:** gerada de novo, com um braço só e a mão direita segurando Toto, porque os braços estavam fundidos um no outro, sem mãos.
@@ -45,7 +46,8 @@ A cena 10 passou por edição pedida ao ChatGPT.
 
 | Cena | Personagem | Onde estariam as mãos | Mão visível | Veredito |
 | --- | --- | --- | --- | --- |
-| Capa, 03 | Dorothy | Atrás das costas | Nenhuma | Aceito |
+| Capa | Dorothy | Direita solta ao lado da saia; esquerda na juba do Leão | Direita: dorso à vista, dedos para baixo, polegar do lado da saia | Aceito |
+| 03 | Dorothy | Atrás das costas | Nenhuma | Aceito |
 | 04 | Dorothy | Direita solta ao lado do vestido; esquerda perto do queixo | Direita: dorso à vista, dedos para baixo, polegar à frente, 4 dedos e polegar. Esquerda: fechada, polegar do outro lado | Aceito |
 | 02 | Dorothy | Abaixo da janela | Nenhuma | Aceito |
 | 03, 09 | Bruxas | Dentro das mangas | Nenhuma | Aceito |
