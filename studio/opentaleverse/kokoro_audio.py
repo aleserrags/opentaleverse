@@ -6,6 +6,7 @@ from .content import digest, json_bytes, require, scene_fingerprint, title_finge
 from .sound import GAP_MS, RATE, REPO, REVISION, TITLES_RECORD, VOICES, WEIGHTS_SHA, command, probe
 
 SPEED = 0.92
+BITRATE_KBPS = 48
 SAMPLE = "Three little pigs live near a big tree. “I can build a house,” says Pip. Pop has a can of paint. “Let's go!”"
 
 
@@ -34,7 +35,7 @@ class Kokoro:
             "voice": voice, "voiceSha256": digest(Path(path).read_bytes()), "lang": "en-US",
             "speed": SPEED, "device": "cpu", "rate": RATE, "gapMs": GAP_MS,
             "kokoro": version("kokoro"), "misaki": version("misaki"), "torch": version("torch"),
-            "enCoreWebSm": version("en-core-web-sm"), "seed": 0, "bitrateKbps": 64,
+            "enCoreWebSm": version("en-core-web-sm"), "seed": 0, "bitrateKbps": BITRATE_KBPS,
             "ffmpeg": command("ffmpeg", "-version").decode().splitlines()[0],
         }
         self.voice_path = path
@@ -61,7 +62,7 @@ class Kokoro:
             output = Path(temporary) / "clip.mp3"
             command(
                 "ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(RATE), "-ac", "1",
-                "-i", "pipe:0", "-map_metadata", "-1", "-c:a", "libmp3lame", "-b:a", "64k", str(output),
+                "-i", "pipe:0", "-map_metadata", "-1", "-c:a", "libmp3lame", "-b:a", f"{BITRATE_KBPS}k", str(output),
                 input=waveform.float().numpy().tobytes(),
             )
             data = output.read_bytes()
