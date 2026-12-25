@@ -1,0 +1,3683 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "aladdin-and-the-wonderful-lamp",
+  "title": "Aladdin and the Wonderful Lamp",
+  "titlePt": "Aladim e a Lâmpada Maravilhosa",
+  "level": "A2",
+  "description": "Aladim só quer saber de brincar, até que um falso tio o leva em busca de uma velha lâmpada. Que segredo ela esconde?",
+  "sources": [
+    {
+      "title": "Aladdin and the Wonderful Lamp — Andrew Lang, The Blue Fairy Book (1889), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/503",
+      "license": "Conto das Mil e Uma Noites incluído por Antoine Galland (1646–1715) na sua tradução francesa, na versão publicada por Andrew Lang (1844–1912), em domínio público; edição digital consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-stranger",
+      "title": "The Stranger",
+      "titlePt": "O estranho",
+      "image": "the-stranger",
+      "sentences": [
+        {
+          "id": "long-ago-a-young",
+          "en": "Long ago, a young man named Aladdin lived in a busy city with his mother.",
+          "pt": "Há muito tempo, um jovem chamado Aladim morava com a mãe numa cidade movimentada.",
+          "words": [
+            {
+              "id": "long-ago",
+              "match": "Long ago",
+              "meaning": "há muito tempo"
+            },
+            {
+              "id": "a-young-man",
+              "match": "a young man",
+              "meaning": "um jovem"
+            },
+            {
+              "id": "named",
+              "match": "named",
+              "meaning": "chamado"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim (nome do rapaz)"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "morava (passado de “live”)"
+            },
+            {
+              "id": "in-a-busy-city",
+              "match": "in a busy city",
+              "meaning": "numa cidade movimentada"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "his-mother",
+              "match": "his mother",
+              "meaning": "a mãe dele"
+            }
+          ]
+        },
+        {
+          "id": "his-father-was-dead",
+          "en": "His father was dead, and they were very poor.",
+          "pt": "O pai dele tinha morrido, e os dois eram muito pobres.",
+          "words": [
+            {
+              "id": "his-father",
+              "match": "His father",
+              "meaning": "o pai dele"
+            },
+            {
+              "id": "was-dead",
+              "match": "was dead",
+              "meaning": "tinha morrido (estava morto)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-were",
+              "match": "they were",
+              "meaning": "eles eram"
+            },
+            {
+              "id": "very-poor",
+              "match": "very poor",
+              "meaning": "muito pobres"
+            }
+          ]
+        },
+        {
+          "id": "his-mother-worked-hard",
+          "en": "His mother worked hard, but Aladdin didn't want to work.",
+          "pt": "A mãe trabalhava muito, mas Aladim não queria trabalhar.",
+          "words": [
+            {
+              "id": "his-mother",
+              "match": "His mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "worked-hard",
+              "match": "worked hard",
+              "meaning": "trabalhava muito"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "didnt-want",
+              "match": "didn't want",
+              "meaning": "não queria"
+            },
+            {
+              "id": "to-work",
+              "match": "to work",
+              "meaning": "trabalhar"
+            }
+          ]
+        },
+        {
+          "id": "he-only-wanted-to",
+          "en": "He only wanted to play ball in the street with his friends.",
+          "pt": "Ele só queria jogar bola na rua com os amigos.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "only-wanted",
+              "match": "only wanted",
+              "meaning": "só queria"
+            },
+            {
+              "id": "to-play-ball",
+              "match": "to play ball",
+              "meaning": "jogar bola"
+            },
+            {
+              "id": "in-the-street",
+              "match": "in the street",
+              "meaning": "na rua"
+            },
+            {
+              "id": "with-his-friends",
+              "match": "with his friends",
+              "meaning": "com os amigos dele"
+            }
+          ]
+        },
+        {
+          "id": "one-day-a-stranger",
+          "en": "One day, a stranger stopped him in the market.",
+          "pt": "Um dia, um estranho o parou no mercado.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "a-stranger",
+              "match": "a stranger",
+              "meaning": "um estranho (um desconhecido)"
+            },
+            {
+              "id": "stopped-him",
+              "match": "stopped him",
+              "meaning": "o parou (passado de “stop”)"
+            },
+            {
+              "id": "in-the-market",
+              "match": "in the market",
+              "meaning": "no mercado"
+            }
+          ]
+        },
+        {
+          "id": "arent-you-the-tailors",
+          "en": "“Aren't you the tailor's son?” the man asked.",
+          "pt": "“Você não é o filho do alfaiate?”, perguntou o homem.",
+          "words": [
+            {
+              "id": "arent-you",
+              "match": "Aren't you",
+              "meaning": "você não é"
+            },
+            {
+              "id": "the-tailors-son",
+              "match": "the tailor's son",
+              "meaning": "o filho do alfaiate"
+            },
+            {
+              "id": "the-man-asked",
+              "match": "the man asked",
+              "meaning": "perguntou o homem"
+            }
+          ]
+        },
+        {
+          "id": "i-am-your-uncle",
+          "en": "“I am your uncle! I looked for you everywhere.”",
+          "pt": "“Eu sou o seu tio! Procurei você por toda parte.”",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "your-uncle",
+              "match": "your uncle",
+              "meaning": "o seu tio"
+            },
+            {
+              "id": "i-looked-for-you",
+              "match": "I looked for you",
+              "meaning": "procurei você (passado de “look for”)"
+            },
+            {
+              "id": "everywhere",
+              "match": "everywhere",
+              "meaning": "por toda parte"
+            }
+          ]
+        },
+        {
+          "id": "but-it-was-not",
+          "en": "But it was not true: the man was a magician.",
+          "pt": "Mas não era verdade: o homem era um mágico.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-was-not-true",
+              "match": "it was not true",
+              "meaning": "não era verdade"
+            },
+            {
+              "id": "the-man",
+              "match": "the man",
+              "meaning": "o homem"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era (passado de “be”)",
+              "occurrence": 2
+            },
+            {
+              "id": "a-magician",
+              "match": "a magician",
+              "meaning": "um mágico (alguém que faz magia)"
+            }
+          ]
+        },
+        {
+          "id": "he-bought-sweet-cakes",
+          "en": "He bought sweet cakes for Aladdin, and Aladdin believed him.",
+          "pt": "Ele comprou bolos doces para Aladim, e Aladim acreditou nele.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "bought",
+              "match": "bought",
+              "meaning": "comprou (passado de “buy”)"
+            },
+            {
+              "id": "sweet-cakes",
+              "match": "sweet cakes",
+              "meaning": "bolos doces"
+            },
+            {
+              "id": "for-aladdin",
+              "match": "for Aladdin",
+              "meaning": "para Aladim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim",
+              "occurrence": 2
+            },
+            {
+              "id": "believed-him",
+              "match": "believed him",
+              "meaning": "acreditou nele"
+            }
+          ]
+        },
+        {
+          "id": "come-with-me-tomorrow",
+          "en": "“Come with me tomorrow,” said the man. “I will show you something wonderful.”",
+          "pt": "“Venha comigo amanhã”, disse o homem. “Vou mostrar a você uma coisa maravilhosa.”",
+          "words": [
+            {
+              "id": "come-with-me",
+              "match": "Come with me",
+              "meaning": "venha comigo"
+            },
+            {
+              "id": "tomorrow",
+              "match": "tomorrow",
+              "meaning": "amanhã"
+            },
+            {
+              "id": "said-the-man",
+              "match": "said the man",
+              "meaning": "disse o homem (passado de “say”)"
+            },
+            {
+              "id": "i-will-show-you",
+              "match": "I will show you",
+              "meaning": "vou mostrar a você"
+            },
+            {
+              "id": "something-wonderful",
+              "match": "something wonderful",
+              "meaning": "uma coisa maravilhosa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-door-in-the-ground",
+      "title": "The Door in the Ground",
+      "titlePt": "A porta no chão",
+      "image": "the-door-in-the-ground",
+      "sentences": [
+        {
+          "id": "the-next-morning-they",
+          "en": "The next morning, they walked out of the city and up into the mountains.",
+          "pt": "Na manhã seguinte, eles saíram da cidade a pé e subiram as montanhas.",
+          "words": [
+            {
+              "id": "the-next-morning",
+              "match": "The next morning",
+              "meaning": "na manhã seguinte"
+            },
+            {
+              "id": "they-walked",
+              "match": "they walked",
+              "meaning": "eles andaram"
+            },
+            {
+              "id": "out-of-the-city",
+              "match": "out of the city",
+              "meaning": "para fora da cidade"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "up-into-the-mountains",
+              "match": "up into the mountains",
+              "meaning": "subindo as montanhas"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-was-tired-but",
+          "en": "Aladdin was tired, but the man did not let him go home.",
+          "pt": "Aladim estava cansado, mas o homem não o deixou voltar para casa.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "was-tired",
+              "match": "was tired",
+              "meaning": "estava cansado"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-man",
+              "match": "the man",
+              "meaning": "o homem"
+            },
+            {
+              "id": "did-not-let-him",
+              "match": "did not let him",
+              "meaning": "não o deixou (passado de “let”)"
+            },
+            {
+              "id": "go-home",
+              "match": "go home",
+              "meaning": "ir para casa"
+            }
+          ]
+        },
+        {
+          "id": "at-last-they-stopped",
+          "en": "At last, they stopped between two big rocks and made a fire.",
+          "pt": "Por fim, pararam entre duas grandes rochas e fizeram uma fogueira.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "they-stopped",
+              "match": "they stopped",
+              "meaning": "eles pararam"
+            },
+            {
+              "id": "between",
+              "match": "between",
+              "meaning": "entre"
+            },
+            {
+              "id": "two-big-rocks",
+              "match": "two big rocks",
+              "meaning": "duas grandes rochas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "made-a-fire",
+              "match": "made a fire",
+              "meaning": "fizeram uma fogueira (passado de “make”)"
+            }
+          ]
+        },
+        {
+          "id": "the-magician-threw-some",
+          "en": "The magician threw some powder into the fire and said strange words.",
+          "pt": "O mágico jogou um pó no fogo e disse palavras estranhas.",
+          "words": [
+            {
+              "id": "the-magician",
+              "match": "The magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "threw",
+              "match": "threw",
+              "meaning": "jogou (passado de “throw”)"
+            },
+            {
+              "id": "some-powder",
+              "match": "some powder",
+              "meaning": "um pouco de pó"
+            },
+            {
+              "id": "into-the-fire",
+              "match": "into the fire",
+              "meaning": "no fogo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse (passado de “say”)"
+            },
+            {
+              "id": "strange-words",
+              "match": "strange words",
+              "meaning": "palavras estranhas"
+            }
+          ]
+        },
+        {
+          "id": "the-ground-shook-and",
+          "en": "The ground shook and opened!",
+          "pt": "O chão tremeu e se abriu!",
+          "words": [
+            {
+              "id": "the-ground",
+              "match": "The ground",
+              "meaning": "o chão"
+            },
+            {
+              "id": "shook",
+              "match": "shook",
+              "meaning": "tremeu (passado de “shake”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "opened",
+              "match": "opened",
+              "meaning": "se abriu"
+            }
+          ]
+        },
+        {
+          "id": "at-their-feet-there",
+          "en": "At their feet, there was a stone door with an iron handle.",
+          "pt": "Aos pés deles, havia uma porta de pedra com uma argola de ferro.",
+          "words": [
+            {
+              "id": "at-their-feet",
+              "match": "At their feet",
+              "meaning": "aos pés deles"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-stone-door",
+              "match": "a stone door",
+              "meaning": "uma porta de pedra"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "an-iron-handle",
+              "match": "an iron handle",
+              "meaning": "uma argola de ferro (um puxador)"
+            }
+          ]
+        },
+        {
+          "id": "there-is-an-old",
+          "en": "“There is an old lamp under this door,” said the man. “Bring it to me.”",
+          "pt": "“Há uma lâmpada velha embaixo desta porta”, disse o homem. “Traga-a para mim.”",
+          "words": [
+            {
+              "id": "there-is",
+              "match": "There is",
+              "meaning": "há"
+            },
+            {
+              "id": "an-old-lamp",
+              "match": "an old lamp",
+              "meaning": "uma lâmpada velha"
+            },
+            {
+              "id": "under-this-door",
+              "match": "under this door",
+              "meaning": "embaixo desta porta"
+            },
+            {
+              "id": "said-the-man",
+              "match": "said the man",
+              "meaning": "disse o homem"
+            },
+            {
+              "id": "bring-it",
+              "match": "Bring it",
+              "meaning": "traga-a"
+            },
+            {
+              "id": "to-me",
+              "match": "to me",
+              "meaning": "para mim"
+            }
+          ]
+        },
+        {
+          "id": "be-quick-and-come",
+          "en": "“Be quick, and come straight back!”",
+          "pt": "“Seja rápido e volte direto!”",
+          "words": [
+            {
+              "id": "be-quick",
+              "match": "Be quick",
+              "meaning": "seja rápido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "come-straight-back",
+              "match": "come straight back",
+              "meaning": "volte direto"
+            }
+          ]
+        },
+        {
+          "id": "then-he-put-a",
+          "en": "Then he put a ring on Aladdin's finger.",
+          "pt": "Então ele colocou um anel no dedo de Aladim.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-put",
+              "match": "he put",
+              "meaning": "ele colocou (passado de “put”)"
+            },
+            {
+              "id": "a-ring",
+              "match": "a ring",
+              "meaning": "um anel"
+            },
+            {
+              "id": "on-aladdins-finger",
+              "match": "on Aladdin's finger",
+              "meaning": "no dedo de Aladim"
+            }
+          ]
+        },
+        {
+          "id": "this-ring-will-protect",
+          "en": "“This ring will protect you,” he said.",
+          "pt": "“Este anel vai proteger você”, disse ele.",
+          "words": [
+            {
+              "id": "this-ring",
+              "match": "This ring",
+              "meaning": "este anel"
+            },
+            {
+              "id": "will-protect-you",
+              "match": "will protect you",
+              "meaning": "vai proteger você"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-old-lamp",
+      "title": "The Old Lamp",
+      "titlePt": "A lâmpada velha",
+      "image": "the-old-lamp",
+      "sentences": [
+        {
+          "id": "aladdin-went-down-the",
+          "en": "Aladdin went down the dark stairs.",
+          "pt": "Aladim desceu a escada escura.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "went-down",
+              "match": "went down",
+              "meaning": "desceu (passado de “go down”)"
+            },
+            {
+              "id": "the-dark-stairs",
+              "match": "the dark stairs",
+              "meaning": "a escada escura"
+            }
+          ]
+        },
+        {
+          "id": "at-the-bottom-he",
+          "en": "At the bottom, he found a beautiful garden under the ground.",
+          "pt": "Lá embaixo, ele encontrou um belo jardim debaixo da terra.",
+          "words": [
+            {
+              "id": "at-the-bottom",
+              "match": "At the bottom",
+              "meaning": "lá embaixo"
+            },
+            {
+              "id": "he-found",
+              "match": "he found",
+              "meaning": "ele encontrou (passado de “find”)"
+            },
+            {
+              "id": "a-beautiful-garden",
+              "match": "a beautiful garden",
+              "meaning": "um belo jardim"
+            },
+            {
+              "id": "under-the-ground",
+              "match": "under the ground",
+              "meaning": "debaixo da terra"
+            }
+          ]
+        },
+        {
+          "id": "the-trees-had-red",
+          "en": "The trees had red, green, and blue fruit.",
+          "pt": "As árvores tinham frutas vermelhas, verdes e azuis.",
+          "words": [
+            {
+              "id": "the-trees",
+              "match": "The trees",
+              "meaning": "as árvores"
+            },
+            {
+              "id": "had",
+              "match": "had",
+              "meaning": "tinham (passado de “have”)"
+            },
+            {
+              "id": "red",
+              "match": "red",
+              "meaning": "vermelhas"
+            },
+            {
+              "id": "green",
+              "match": "green",
+              "meaning": "verdes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "blue",
+              "match": "blue",
+              "meaning": "azuis"
+            },
+            {
+              "id": "fruit",
+              "match": "fruit",
+              "meaning": "frutas"
+            }
+          ]
+        },
+        {
+          "id": "the-fruit-was-made",
+          "en": "The fruit was made of precious stones, but Aladdin thought it was colored glass.",
+          "pt": "As frutas eram feitas de pedras preciosas, mas Aladim achou que eram de vidro colorido.",
+          "words": [
+            {
+              "id": "the-fruit",
+              "match": "The fruit",
+              "meaning": "as frutas"
+            },
+            {
+              "id": "was-made-of",
+              "match": "was made of",
+              "meaning": "eram feitas de"
+            },
+            {
+              "id": "precious-stones",
+              "match": "precious stones",
+              "meaning": "pedras preciosas"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "achou (passado de “think”)"
+            },
+            {
+              "id": "it-was",
+              "match": "it was",
+              "meaning": "era"
+            },
+            {
+              "id": "colored-glass",
+              "match": "colored glass",
+              "meaning": "vidro colorido"
+            }
+          ]
+        },
+        {
+          "id": "he-wrapped-some-of",
+          "en": "He wrapped some of it in a cloth to take home.",
+          "pt": "Ele embrulhou algumas num pano para levar para casa.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "wrapped",
+              "match": "wrapped",
+              "meaning": "embrulhou"
+            },
+            {
+              "id": "some-of-it",
+              "match": "some of it",
+              "meaning": "algumas delas"
+            },
+            {
+              "id": "in-a-cloth",
+              "match": "in a cloth",
+              "meaning": "num pano"
+            },
+            {
+              "id": "to-take-home",
+              "match": "to take home",
+              "meaning": "para levar para casa"
+            }
+          ]
+        },
+        {
+          "id": "then-he-found-the",
+          "en": "Then he found the old lamp and walked back to the stairs.",
+          "pt": "Depois achou a lâmpada velha e voltou até a escada.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "he-found",
+              "match": "he found",
+              "meaning": "ele achou (passado de “find”)"
+            },
+            {
+              "id": "the-old-lamp",
+              "match": "the old lamp",
+              "meaning": "a lâmpada velha"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "walked-back",
+              "match": "walked back",
+              "meaning": "voltou andando"
+            },
+            {
+              "id": "to-the-stairs",
+              "match": "to the stairs",
+              "meaning": "até a escada"
+            }
+          ]
+        },
+        {
+          "id": "quick-give-me-the",
+          "en": "“Quick! Give me the lamp!” the magician shouted from above.",
+          "pt": "“Depressa! Me dê a lâmpada!”, gritou o mágico lá de cima.",
+          "words": [
+            {
+              "id": "quick",
+              "match": "Quick",
+              "meaning": "depressa"
+            },
+            {
+              "id": "give-me",
+              "match": "Give me",
+              "meaning": "me dê"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "the-magician-shouted",
+              "match": "the magician shouted",
+              "meaning": "gritou o mágico"
+            },
+            {
+              "id": "from-above",
+              "match": "from above",
+              "meaning": "lá de cima"
+            }
+          ]
+        },
+        {
+          "id": "help-me-out-first",
+          "en": "“Help me out first,” said Aladdin.",
+          "pt": "“Primeiro me ajude a sair”, disse Aladim.",
+          "words": [
+            {
+              "id": "help-me-out",
+              "match": "Help me out",
+              "meaning": "me ajude a sair"
+            },
+            {
+              "id": "first",
+              "match": "first",
+              "meaning": "primeiro"
+            },
+            {
+              "id": "said-aladdin",
+              "match": "said Aladdin",
+              "meaning": "disse Aladim"
+            }
+          ]
+        },
+        {
+          "id": "the-magician-became-very",
+          "en": "The magician became very angry.",
+          "pt": "O mágico ficou muito bravo.",
+          "words": [
+            {
+              "id": "the-magician",
+              "match": "The magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "ficou (passado de “become”)"
+            },
+            {
+              "id": "very-angry",
+              "match": "very angry",
+              "meaning": "muito bravo"
+            }
+          ]
+        },
+        {
+          "id": "he-shouted-more-magic",
+          "en": "He shouted more magic words, and the stone door closed with a loud bang.",
+          "pt": "Ele gritou mais palavras mágicas, e a porta de pedra se fechou com um grande estrondo.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "shouted",
+              "match": "shouted",
+              "meaning": "gritou"
+            },
+            {
+              "id": "more-magic-words",
+              "match": "more magic words",
+              "meaning": "mais palavras mágicas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-stone-door",
+              "match": "the stone door",
+              "meaning": "a porta de pedra"
+            },
+            {
+              "id": "closed",
+              "match": "closed",
+              "meaning": "se fechou"
+            },
+            {
+              "id": "with-a-loud-bang",
+              "match": "with a loud bang",
+              "meaning": "com um grande estrondo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-genie-of-the-ring",
+      "title": "The Genie of the Ring",
+      "titlePt": "O gênio do anel",
+      "image": "the-genie-of-the-ring",
+      "sentences": [
+        {
+          "id": "it-was-completely-dark",
+          "en": "It was completely dark.",
+          "pt": "Estava tudo escuro.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "estava"
+            },
+            {
+              "id": "completely-dark",
+              "match": "completely dark",
+              "meaning": "completamente escuro"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-pushed-the-door",
+          "en": "Aladdin pushed the door, but it did not move.",
+          "pt": "Aladim empurrou a porta, mas ela não se mexeu.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "pushed",
+              "match": "pushed",
+              "meaning": "empurrou"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-did-not-move",
+              "match": "it did not move",
+              "meaning": "ela não se mexeu"
+            }
+          ]
+        },
+        {
+          "id": "the-false-uncle-was",
+          "en": "The false uncle was gone.",
+          "pt": "O falso tio tinha ido embora.",
+          "words": [
+            {
+              "id": "the-false-uncle",
+              "match": "The false uncle",
+              "meaning": "o falso tio"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha ido embora"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-waited-for-two",
+          "en": "Aladdin waited for two days with no food and no water.",
+          "pt": "Aladim esperou dois dias sem comida nem água.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "waited",
+              "match": "waited",
+              "meaning": "esperou"
+            },
+            {
+              "id": "for-two-days",
+              "match": "for two days",
+              "meaning": "por dois dias"
+            },
+            {
+              "id": "with-no-food",
+              "match": "with no food",
+              "meaning": "sem comida"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "no-water",
+              "match": "no water",
+              "meaning": "sem água"
+            }
+          ]
+        },
+        {
+          "id": "he-sat-down-and",
+          "en": "He sat down and cried. “I want to see my mother again,” he said.",
+          "pt": "Ele se sentou e chorou. “Quero ver a minha mãe de novo”, disse.",
+          "words": [
+            {
+              "id": "he-sat-down",
+              "match": "He sat down",
+              "meaning": "ele se sentou (passado de “sit down”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "chorou"
+            },
+            {
+              "id": "i-want-to-see",
+              "match": "I want to see",
+              "meaning": "quero ver"
+            },
+            {
+              "id": "my-mother",
+              "match": "my mother",
+              "meaning": "a minha mãe"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "he-pressed-his-hands",
+          "en": "He pressed his hands together and rubbed the ring by accident.",
+          "pt": "Ele juntou as mãos e, sem querer, esfregou o anel.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "pressed-his-hands-together",
+              "match": "pressed his hands together",
+              "meaning": "juntou as mãos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "rubbed",
+              "match": "rubbed",
+              "meaning": "esfregou"
+            },
+            {
+              "id": "the-ring",
+              "match": "the ring",
+              "meaning": "o anel"
+            },
+            {
+              "id": "by-accident",
+              "match": "by accident",
+              "meaning": "sem querer"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-green-smoke-came",
+          "en": "Suddenly, green smoke came out of the ring, and a genie appeared!",
+          "pt": "De repente, uma fumaça verde saiu do anel, e apareceu um gênio!",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "green-smoke",
+              "match": "green smoke",
+              "meaning": "uma fumaça verde"
+            },
+            {
+              "id": "came-out-of",
+              "match": "came out of",
+              "meaning": "saiu de (passado de “come out”)"
+            },
+            {
+              "id": "the-ring",
+              "match": "the ring",
+              "meaning": "o anel"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-genie",
+              "match": "a genie",
+              "meaning": "um gênio"
+            },
+            {
+              "id": "appeared",
+              "match": "appeared",
+              "meaning": "apareceu"
+            }
+          ]
+        },
+        {
+          "id": "i-am-the-servant",
+          "en": "“I am the servant of the ring,” said the genie. “What do you wish?”",
+          "pt": "“Sou o servo do anel”, disse o gênio. “O que você deseja?”",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "the-servant",
+              "match": "the servant",
+              "meaning": "o servo"
+            },
+            {
+              "id": "of-the-ring",
+              "match": "of the ring",
+              "meaning": "do anel"
+            },
+            {
+              "id": "said-the-genie",
+              "match": "said the genie",
+              "meaning": "disse o gênio"
+            },
+            {
+              "id": "what-do-you-wish",
+              "match": "What do you wish",
+              "meaning": "o que você deseja"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-was-afraid-but",
+          "en": "Aladdin was afraid, but he answered, “Please take me home!”",
+          "pt": "Aladim ficou com medo, mas respondeu: “Por favor, me leve para casa!”",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "was-afraid",
+              "match": "was afraid",
+              "meaning": "ficou com medo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-answered",
+              "match": "he answered",
+              "meaning": "ele respondeu"
+            },
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "take-me-home",
+              "match": "take me home",
+              "meaning": "me leve para casa"
+            }
+          ]
+        },
+        {
+          "id": "a-moment-later-he",
+          "en": "A moment later, he was standing at his mother's door.",
+          "pt": "No instante seguinte, ele estava diante da porta da mãe.",
+          "words": [
+            {
+              "id": "a-moment-later",
+              "match": "A moment later",
+              "meaning": "um instante depois"
+            },
+            {
+              "id": "he-was-standing",
+              "match": "he was standing",
+              "meaning": "ele estava (de pé)"
+            },
+            {
+              "id": "at-his-mothers-door",
+              "match": "at his mother's door",
+              "meaning": "à porta da mãe dele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-genie-of-the-lamp",
+      "title": "The Genie of the Lamp",
+      "titlePt": "O gênio da lâmpada",
+      "image": "the-genie-of-the-lamp",
+      "sentences": [
+        {
+          "id": "his-mother-was-very",
+          "en": "His mother was very happy to see him.",
+          "pt": "A mãe ficou muito feliz ao vê-lo.",
+          "words": [
+            {
+              "id": "his-mother",
+              "match": "His mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "was-very-happy",
+              "match": "was very happy",
+              "meaning": "ficou muito feliz"
+            },
+            {
+              "id": "to-see-him",
+              "match": "to see him",
+              "meaning": "ao vê-lo"
+            }
+          ]
+        },
+        {
+          "id": "he-told-her-everything",
+          "en": "He told her everything, but there was no food in the house.",
+          "pt": "Ele contou tudo a ela, mas não havia comida em casa.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "told-her",
+              "match": "told her",
+              "meaning": "contou a ela (passado de “tell”)"
+            },
+            {
+              "id": "everything",
+              "match": "everything",
+              "meaning": "tudo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "there-was-no-food",
+              "match": "there was no food",
+              "meaning": "não havia comida"
+            },
+            {
+              "id": "in-the-house",
+              "match": "in the house",
+              "meaning": "em casa"
+            }
+          ]
+        },
+        {
+          "id": "we-can-sell-the",
+          "en": "“We can sell the old lamp,” said Aladdin.",
+          "pt": "“Podemos vender a lâmpada velha”, disse Aladim.",
+          "words": [
+            {
+              "id": "we-can-sell",
+              "match": "We can sell",
+              "meaning": "podemos vender"
+            },
+            {
+              "id": "the-old-lamp",
+              "match": "the old lamp",
+              "meaning": "a lâmpada velha"
+            },
+            {
+              "id": "said-aladdin",
+              "match": "said Aladdin",
+              "meaning": "disse Aladim"
+            }
+          ]
+        },
+        {
+          "id": "it-is-too-dirty",
+          "en": "“It is too dirty,” said his mother, and she started to clean it.",
+          "pt": "“Está suja demais”, disse a mãe, e começou a limpá-la.",
+          "words": [
+            {
+              "id": "it-is",
+              "match": "It is",
+              "meaning": "ela está"
+            },
+            {
+              "id": "too-dirty",
+              "match": "too dirty",
+              "meaning": "suja demais"
+            },
+            {
+              "id": "said-his-mother",
+              "match": "said his mother",
+              "meaning": "disse a mãe dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-started",
+              "match": "she started",
+              "meaning": "ela começou"
+            },
+            {
+              "id": "to-clean-it",
+              "match": "to clean it",
+              "meaning": "a limpá-la"
+            }
+          ]
+        },
+        {
+          "id": "when-she-rubbed-it",
+          "en": "When she rubbed it, a huge genie rose up in a cloud of golden smoke.",
+          "pt": "Quando ela a esfregou, surgiu um gênio enorme numa nuvem de fumaça dourada.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "she-rubbed-it",
+              "match": "she rubbed it",
+              "meaning": "ela a esfregou"
+            },
+            {
+              "id": "a-huge-genie",
+              "match": "a huge genie",
+              "meaning": "um gênio enorme"
+            },
+            {
+              "id": "rose-up",
+              "match": "rose up",
+              "meaning": "surgiu, subiu (passado de “rise up”)"
+            },
+            {
+              "id": "in-a-cloud",
+              "match": "in a cloud",
+              "meaning": "numa nuvem"
+            },
+            {
+              "id": "of-golden-smoke",
+              "match": "of golden smoke",
+              "meaning": "de fumaça dourada"
+            }
+          ]
+        },
+        {
+          "id": "i-am-the-servant",
+          "en": "“I am the servant of the lamp,” he said in a deep voice.",
+          "pt": "“Sou o servo da lâmpada”, disse ele com uma voz grossa.",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "the-servant",
+              "match": "the servant",
+              "meaning": "o servo"
+            },
+            {
+              "id": "of-the-lamp",
+              "match": "of the lamp",
+              "meaning": "da lâmpada"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "in-a-deep-voice",
+              "match": "in a deep voice",
+              "meaning": "com uma voz grossa"
+            }
+          ]
+        },
+        {
+          "id": "his-mother-was-so",
+          "en": "His mother was so scared that she could not say a word.",
+          "pt": "A mãe ficou tão assustada que não conseguiu dizer nada.",
+          "words": [
+            {
+              "id": "his-mother",
+              "match": "His mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "was-so-scared",
+              "match": "was so scared",
+              "meaning": "ficou tão assustada"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "she-could-not-say",
+              "match": "she could not say",
+              "meaning": "ela não conseguiu dizer"
+            },
+            {
+              "id": "a-word",
+              "match": "a word",
+              "meaning": "uma palavra"
+            }
+          ]
+        },
+        {
+          "id": "but-aladdin-took-the",
+          "en": "But Aladdin took the lamp and said, “We are hungry. Bring us food!”",
+          "pt": "Mas Aladim pegou a lâmpada e disse: “Estamos com fome. Traga comida para nós!”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "pegou (passado de “take”)"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "we-are-hungry",
+              "match": "We are hungry",
+              "meaning": "estamos com fome"
+            },
+            {
+              "id": "bring-us",
+              "match": "Bring us",
+              "meaning": "traga para nós"
+            },
+            {
+              "id": "food",
+              "match": "food",
+              "meaning": "comida"
+            }
+          ]
+        },
+        {
+          "id": "at-once-the-genie",
+          "en": "At once, the genie came back with bread, meat, fruit, and silver plates.",
+          "pt": "Na mesma hora, o gênio voltou com pão, carne, frutas e pratos de prata.",
+          "words": [
+            {
+              "id": "at-once",
+              "match": "At once",
+              "meaning": "na mesma hora"
+            },
+            {
+              "id": "the-genie",
+              "match": "the genie",
+              "meaning": "o gênio"
+            },
+            {
+              "id": "came-back",
+              "match": "came back",
+              "meaning": "voltou (passado de “come back”)"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "bread",
+              "match": "bread",
+              "meaning": "pão"
+            },
+            {
+              "id": "meat",
+              "match": "meat",
+              "meaning": "carne"
+            },
+            {
+              "id": "fruit",
+              "match": "fruit",
+              "meaning": "frutas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "silver-plates",
+              "match": "silver plates",
+              "meaning": "pratos de prata"
+            }
+          ]
+        },
+        {
+          "id": "from-that-day-they",
+          "en": "From that day, they sold the silver plates one by one and always had food.",
+          "pt": "A partir daquele dia, venderam os pratos de prata um a um e sempre tiveram comida.",
+          "words": [
+            {
+              "id": "from-that-day",
+              "match": "From that day",
+              "meaning": "a partir daquele dia"
+            },
+            {
+              "id": "they-sold",
+              "match": "they sold",
+              "meaning": "eles venderam (passado de “sell”)"
+            },
+            {
+              "id": "the-silver-plates",
+              "match": "the silver plates",
+              "meaning": "os pratos de prata"
+            },
+            {
+              "id": "one-by-one",
+              "match": "one by one",
+              "meaning": "um a um"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "always-had-food",
+              "match": "always had food",
+              "meaning": "sempre tiveram comida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "princess-badr",
+      "title": "Princess Badr",
+      "titleSpeech": "Princess [Badr](/bˈɑdəɹ/)",
+      "titlePt": "A princesa Badr",
+      "image": "princess-badr",
+      "sentences": [
+        {
+          "id": "time-passed-and-aladdin",
+          "en": "Time passed, and Aladdin started to work in the market.",
+          "pt": "O tempo passou, e Aladim começou a trabalhar no mercado.",
+          "words": [
+            {
+              "id": "time-passed",
+              "match": "Time passed",
+              "meaning": "o tempo passou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "started-to-work",
+              "match": "started to work",
+              "meaning": "começou a trabalhar"
+            },
+            {
+              "id": "in-the-market",
+              "match": "in the market",
+              "meaning": "no mercado"
+            }
+          ]
+        },
+        {
+          "id": "there-he-learned-that",
+          "en": "There, he learned that his “colored glass” was really precious jewels.",
+          "pt": "Lá, ele descobriu que os seus “vidros coloridos” eram, na verdade, joias preciosas.",
+          "words": [
+            {
+              "id": "there",
+              "match": "There",
+              "meaning": "lá"
+            },
+            {
+              "id": "he-learned",
+              "match": "he learned",
+              "meaning": "ele descobriu (passado de “learn”)"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "his",
+              "match": "his",
+              "meaning": "os seus"
+            },
+            {
+              "id": "colored-glass",
+              "match": "colored glass",
+              "meaning": "vidro colorido"
+            },
+            {
+              "id": "was-really",
+              "match": "was really",
+              "meaning": "era, na verdade"
+            },
+            {
+              "id": "precious-jewels",
+              "match": "precious jewels",
+              "meaning": "joias preciosas"
+            }
+          ]
+        },
+        {
+          "id": "one-morning-princess-badr",
+          "en": "One morning, Princess Badr, the Sultan's daughter, passed through the market.",
+          "speech": "One morning, Princess [Badr](/bˈɑdəɹ/), the Sultan's daughter, passed through the market.",
+          "pt": "Certa manhã, a princesa Badr, filha do sultão, passou pelo mercado.",
+          "words": [
+            {
+              "id": "one-morning",
+              "match": "One morning",
+              "meaning": "certa manhã"
+            },
+            {
+              "id": "princess-badr",
+              "match": "Princess Badr",
+              "meaning": "a princesa Badr",
+              "phonemes": "pɹˈɪnsɛs bˈɑdəɹ"
+            },
+            {
+              "id": "the-sultans-daughter",
+              "match": "the Sultan's daughter",
+              "meaning": "a filha do sultão"
+            },
+            {
+              "id": "passed-through",
+              "match": "passed through",
+              "meaning": "passou por"
+            },
+            {
+              "id": "the-market",
+              "match": "the market",
+              "meaning": "o mercado"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-saw-her-face",
+          "en": "Aladdin saw her face for only a moment, and he fell in love.",
+          "pt": "Aladim viu o rosto dela por um só instante e se apaixonou.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "her-face",
+              "match": "her face",
+              "meaning": "o rosto dela"
+            },
+            {
+              "id": "for-only-a-moment",
+              "match": "for only a moment",
+              "meaning": "por apenas um instante"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-fell-in-love",
+              "match": "he fell in love",
+              "meaning": "ele se apaixonou (passado de “fall in love”)"
+            }
+          ]
+        },
+        {
+          "id": "mother-he-said-i",
+          "en": "“Mother,” he said, “I want to marry the princess.”",
+          "pt": "“Mãe”, disse ele, “quero me casar com a princesa.”",
+          "words": [
+            {
+              "id": "mother",
+              "match": "Mother",
+              "meaning": "mãe"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "i-want",
+              "match": "I want",
+              "meaning": "eu quero"
+            },
+            {
+              "id": "to-marry",
+              "match": "to marry",
+              "meaning": "me casar com"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            }
+          ]
+        },
+        {
+          "id": "his-mother-laughed-a",
+          "en": "His mother laughed. “A tailor's son and a princess?”",
+          "pt": "A mãe riu. “O filho de um alfaiate e uma princesa?”",
+          "words": [
+            {
+              "id": "his-mother",
+              "match": "His mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "laughed",
+              "match": "laughed",
+              "meaning": "riu"
+            },
+            {
+              "id": "a-tailors-son",
+              "match": "A tailor's son",
+              "meaning": "o filho de um alfaiate"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-princess",
+              "match": "a princess",
+              "meaning": "uma princesa"
+            }
+          ]
+        },
+        {
+          "id": "but-aladdin-did-not",
+          "en": "But Aladdin did not give up, and at last she agreed to help him.",
+          "pt": "Mas Aladim não desistiu, e por fim ela aceitou ajudá-lo.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "did-not-give-up",
+              "match": "did not give up",
+              "meaning": "não desistiu (de “give up”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "at-last",
+              "match": "at last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "she-agreed",
+              "match": "she agreed",
+              "meaning": "ela aceitou"
+            },
+            {
+              "id": "to-help-him",
+              "match": "to help him",
+              "meaning": "ajudá-lo"
+            }
+          ]
+        },
+        {
+          "id": "she-took-the-jewels",
+          "en": "She took the jewels to the palace and showed them to the Sultan.",
+          "pt": "Ela levou as joias ao palácio e as mostrou ao sultão.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "levou (passado de “take”)"
+            },
+            {
+              "id": "the-jewels",
+              "match": "the jewels",
+              "meaning": "as joias"
+            },
+            {
+              "id": "to-the-palace",
+              "match": "to the palace",
+              "meaning": "ao palácio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "showed-them",
+              "match": "showed them",
+              "meaning": "as mostrou"
+            },
+            {
+              "id": "to-the-sultan",
+              "match": "to the Sultan",
+              "meaning": "ao sultão"
+            }
+          ]
+        },
+        {
+          "id": "these-are-wonderful-he",
+          "en": "“These are wonderful!” he said with wide eyes.",
+          "pt": "“São maravilhosas!”, disse ele, de olhos arregalados.",
+          "words": [
+            {
+              "id": "these-are",
+              "match": "These are",
+              "meaning": "estas são"
+            },
+            {
+              "id": "wonderful",
+              "match": "wonderful",
+              "meaning": "maravilhosas"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "with-wide-eyes",
+              "match": "with wide eyes",
+              "meaning": "de olhos arregalados"
+            }
+          ]
+        },
+        {
+          "id": "your-son-can-marry",
+          "en": "“Your son can marry my daughter if he sends me forty golden bowls full of jewels, carried by forty servants.”",
+          "pt": "“Seu filho pode se casar com a minha filha se me enviar quarenta tigelas de ouro cheias de joias, carregadas por quarenta servos.”",
+          "words": [
+            {
+              "id": "your-son",
+              "match": "Your son",
+              "meaning": "o seu filho"
+            },
+            {
+              "id": "can-marry",
+              "match": "can marry",
+              "meaning": "pode se casar com"
+            },
+            {
+              "id": "my-daughter",
+              "match": "my daughter",
+              "meaning": "a minha filha"
+            },
+            {
+              "id": "if-he-sends-me",
+              "match": "if he sends me",
+              "meaning": "se ele me enviar"
+            },
+            {
+              "id": "forty-golden-bowls",
+              "match": "forty golden bowls",
+              "meaning": "quarenta tigelas de ouro"
+            },
+            {
+              "id": "full-of-jewels",
+              "match": "full of jewels",
+              "meaning": "cheias de joias"
+            },
+            {
+              "id": "carried-by",
+              "match": "carried by",
+              "meaning": "carregadas por"
+            },
+            {
+              "id": "forty-servants",
+              "match": "forty servants",
+              "meaning": "quarenta servos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-palace-in-one-night",
+      "title": "A Palace in One Night",
+      "titlePt": "Um palácio em uma noite",
+      "image": "a-palace-in-one-night",
+      "sentences": [
+        {
+          "id": "aladdin-rubbed-the-lamp",
+          "en": "Aladdin rubbed the lamp and told the genie what he needed.",
+          "pt": "Aladim esfregou a lâmpada e disse ao gênio do que precisava.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "rubbed",
+              "match": "rubbed",
+              "meaning": "esfregou"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "told-the-genie",
+              "match": "told the genie",
+              "meaning": "disse ao gênio (passado de “tell”)"
+            },
+            {
+              "id": "what-he-needed",
+              "match": "what he needed",
+              "meaning": "do que ele precisava"
+            }
+          ]
+        },
+        {
+          "id": "soon-forty-servants-walked",
+          "en": "Soon, forty servants walked through the city with forty golden bowls on their heads.",
+          "pt": "Logo, quarenta servos atravessaram a cidade com quarenta tigelas de ouro na cabeça.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "forty-servants",
+              "match": "forty servants",
+              "meaning": "quarenta servos"
+            },
+            {
+              "id": "walked-through",
+              "match": "walked through",
+              "meaning": "atravessaram (andando)"
+            },
+            {
+              "id": "the-city",
+              "match": "the city",
+              "meaning": "a cidade"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "forty-golden-bowls",
+              "match": "forty golden bowls",
+              "meaning": "quarenta tigelas de ouro"
+            },
+            {
+              "id": "on-their-heads",
+              "match": "on their heads",
+              "meaning": "na cabeça"
+            }
+          ]
+        },
+        {
+          "id": "everyone-ran-to-watch",
+          "en": "Everyone ran to watch them.",
+          "pt": "Todos correram para vê-los.",
+          "words": [
+            {
+              "id": "everyone",
+              "match": "Everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "correram (passado de “run”)"
+            },
+            {
+              "id": "to-watch-them",
+              "match": "to watch them",
+              "meaning": "para vê-los"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-put-on-fine",
+          "en": "Aladdin put on fine clothes and rode to the Sultan on a white horse.",
+          "pt": "Aladim vestiu roupas elegantes e foi até o sultão num cavalo branco.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "put-on",
+              "match": "put on",
+              "meaning": "vestiu (passado de “put on”)"
+            },
+            {
+              "id": "fine-clothes",
+              "match": "fine clothes",
+              "meaning": "roupas elegantes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "rode",
+              "match": "rode",
+              "meaning": "foi a cavalo (passado de “ride”)"
+            },
+            {
+              "id": "to-the-sultan",
+              "match": "to the Sultan",
+              "meaning": "até o sultão"
+            },
+            {
+              "id": "on-a-white-horse",
+              "match": "on a white horse",
+              "meaning": "num cavalo branco"
+            }
+          ]
+        },
+        {
+          "id": "on-the-way-he",
+          "en": "On the way, he gave gold coins to the poor, and the people loved him for it.",
+          "pt": "No caminho, ele deu moedas de ouro aos pobres, e o povo passou a amá-lo por isso.",
+          "words": [
+            {
+              "id": "on-the-way",
+              "match": "On the way",
+              "meaning": "no caminho"
+            },
+            {
+              "id": "he-gave",
+              "match": "he gave",
+              "meaning": "ele deu (passado de “give”)"
+            },
+            {
+              "id": "gold-coins",
+              "match": "gold coins",
+              "meaning": "moedas de ouro"
+            },
+            {
+              "id": "to-the-poor",
+              "match": "to the poor",
+              "meaning": "aos pobres"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-people",
+              "match": "the people",
+              "meaning": "o povo"
+            },
+            {
+              "id": "loved-him",
+              "match": "loved him",
+              "meaning": "passou a amá-lo"
+            },
+            {
+              "id": "for-it",
+              "match": "for it",
+              "meaning": "por isso"
+            }
+          ]
+        },
+        {
+          "id": "that-night-the-genie",
+          "en": "That night, the genie built a palace of white marble with green domes.",
+          "pt": "Naquela noite, o gênio construiu um palácio de mármore branco com cúpulas verdes.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "the-genie",
+              "match": "the genie",
+              "meaning": "o gênio"
+            },
+            {
+              "id": "built",
+              "match": "built",
+              "meaning": "construiu (passado de “build”)"
+            },
+            {
+              "id": "a-palace-of-white-marble",
+              "match": "a palace of white marble",
+              "meaning": "um palácio de mármore branco"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "green-domes",
+              "match": "green domes",
+              "meaning": "cúpulas verdes"
+            }
+          ]
+        },
+        {
+          "id": "in-the-morning-the",
+          "en": "In the morning, the Sultan could not believe his eyes.",
+          "pt": "De manhã, o sultão não acreditou no que via.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "the-sultan",
+              "match": "the Sultan",
+              "meaning": "o sultão"
+            },
+            {
+              "id": "could-not-believe-his-eyes",
+              "match": "could not believe his eyes",
+              "meaning": "não acreditava no que via"
+            }
+          ]
+        },
+        {
+          "id": "princess-badr-talked-with",
+          "en": "Princess Badr talked with Aladdin, and she liked him very much.",
+          "speech": "Princess [Badr](/bˈɑdəɹ/) talked with Aladdin, and she liked him very much.",
+          "pt": "A princesa Badr conversou com Aladim e gostou muito dele.",
+          "words": [
+            {
+              "id": "princess-badr",
+              "match": "Princess Badr",
+              "meaning": "a princesa Badr",
+              "phonemes": "pɹˈɪnsɛs bˈɑdəɹ"
+            },
+            {
+              "id": "talked-with",
+              "match": "talked with",
+              "meaning": "conversou com"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-liked-him",
+              "match": "she liked him",
+              "meaning": "ela gostou dele"
+            },
+            {
+              "id": "very-much",
+              "match": "very much",
+              "meaning": "muito"
+            }
+          ]
+        },
+        {
+          "id": "soon-they-got-married",
+          "en": "Soon they got married, and there was music and dancing all night.",
+          "pt": "Logo eles se casaram, e houve música e dança a noite toda.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "they-got-married",
+              "match": "they got married",
+              "meaning": "eles se casaram (passado de “get married”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "houve"
+            },
+            {
+              "id": "music",
+              "match": "music",
+              "meaning": "música"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "dancing",
+              "match": "dancing",
+              "meaning": "dança"
+            },
+            {
+              "id": "all-night",
+              "match": "all night",
+              "meaning": "a noite toda"
+            }
+          ]
+        },
+        {
+          "id": "in-the-new-palace",
+          "en": "In the new palace, Aladdin kept the old lamp on a high shelf.",
+          "pt": "No palácio novo, Aladim guardava a lâmpada velha numa prateleira alta.",
+          "words": [
+            {
+              "id": "in-the-new-palace",
+              "match": "In the new palace",
+              "meaning": "no palácio novo"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "kept",
+              "match": "kept",
+              "meaning": "guardava (passado de “keep”)"
+            },
+            {
+              "id": "the-old-lamp",
+              "match": "the old lamp",
+              "meaning": "a lâmpada velha"
+            },
+            {
+              "id": "on-a-high-shelf",
+              "match": "on a high shelf",
+              "meaning": "numa prateleira alta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lamps-for-old",
+      "title": "New Lamps for Old",
+      "titlePt": "Lâmpadas novas por velhas",
+      "image": "new-lamps-for-old",
+      "sentences": [
+        {
+          "id": "but-far-away-the",
+          "en": "But far away, the magician looked into his crystal ball.",
+          "pt": "Mas, muito longe dali, o mágico olhou na sua bola de cristal.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "muito longe"
+            },
+            {
+              "id": "the-magician",
+              "match": "the magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "looked-into",
+              "match": "looked into",
+              "meaning": "olhou dentro de"
+            },
+            {
+              "id": "his-crystal-ball",
+              "match": "his crystal ball",
+              "meaning": "a bola de cristal dele"
+            }
+          ]
+        },
+        {
+          "id": "he-saw-that-aladdin",
+          "en": "He saw that Aladdin was alive and very rich.",
+          "pt": "Ele viu que Aladim estava vivo e muito rico.",
+          "words": [
+            {
+              "id": "he-saw",
+              "match": "He saw",
+              "meaning": "ele viu (passado de “see”)"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "was-alive",
+              "match": "was alive",
+              "meaning": "estava vivo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "very-rich",
+              "match": "very rich",
+              "meaning": "muito rico"
+            }
+          ]
+        },
+        {
+          "id": "the-lamp-he-shouted",
+          "en": "“The lamp!” he shouted. “He has my lamp!”",
+          "pt": "“A lâmpada!”, gritou ele. “Ele está com a minha lâmpada!”",
+          "words": [
+            {
+              "id": "the-lamp",
+              "match": "The lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "he-shouted",
+              "match": "he shouted",
+              "meaning": "gritou ele"
+            },
+            {
+              "id": "he-has",
+              "match": "He has",
+              "meaning": "ele está com (ele tem)"
+            },
+            {
+              "id": "my-lamp",
+              "match": "my lamp",
+              "meaning": "a minha lâmpada"
+            }
+          ]
+        },
+        {
+          "id": "he-traveled-to-the",
+          "en": "He traveled to the city and waited until Aladdin went away on a trip.",
+          "pt": "Ele viajou até a cidade e esperou até Aladim sair em viagem.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "traveled",
+              "match": "traveled",
+              "meaning": "viajou"
+            },
+            {
+              "id": "to-the-city",
+              "match": "to the city",
+              "meaning": "até a cidade"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "waited",
+              "match": "waited",
+              "meaning": "esperou"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "went-away",
+              "match": "went away",
+              "meaning": "saiu (passado de “go away”)"
+            },
+            {
+              "id": "on-a-trip",
+              "match": "on a trip",
+              "meaning": "em viagem"
+            }
+          ]
+        },
+        {
+          "id": "then-he-put-some",
+          "en": "Then he put some new lamps in a basket and walked under the palace windows.",
+          "pt": "Então pôs algumas lâmpadas novas num cesto e foi andar embaixo das janelas do palácio.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-put",
+              "match": "he put",
+              "meaning": "ele pôs (passado de “put”)"
+            },
+            {
+              "id": "some-new-lamps",
+              "match": "some new lamps",
+              "meaning": "algumas lâmpadas novas"
+            },
+            {
+              "id": "in-a-basket",
+              "match": "in a basket",
+              "meaning": "num cesto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "walked",
+              "match": "walked",
+              "meaning": "andou"
+            },
+            {
+              "id": "under-the-palace-windows",
+              "match": "under the palace windows",
+              "meaning": "embaixo das janelas do palácio"
+            }
+          ]
+        },
+        {
+          "id": "new-lamps-for-old",
+          "en": "“New lamps for old!” he shouted. “New lamps for old!”",
+          "pt": "“Lâmpadas novas por velhas!”, gritava ele. “Lâmpadas novas por velhas!”",
+          "words": [
+            {
+              "id": "new-lamps-for-old",
+              "match": "New lamps for old",
+              "meaning": "lâmpadas novas em troca de velhas",
+              "occurrence": 1
+            },
+            {
+              "id": "he-shouted",
+              "match": "he shouted",
+              "meaning": "gritava ele"
+            },
+            {
+              "id": "new-lamps-for-old-2",
+              "match": "New lamps for old",
+              "meaning": "lâmpadas novas em troca de velhas",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "people-in-the-street",
+          "en": "People in the street laughed at him.",
+          "pt": "As pessoas na rua riam dele.",
+          "words": [
+            {
+              "id": "people",
+              "match": "People",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "in-the-street",
+              "match": "in the street",
+              "meaning": "na rua"
+            },
+            {
+              "id": "laughed-at-him",
+              "match": "laughed at him",
+              "meaning": "riam dele (de “laugh at”)"
+            }
+          ]
+        },
+        {
+          "id": "princess-badr-did-not",
+          "en": "Princess Badr did not know the secret of the lamp.",
+          "speech": "Princess [Badr](/bˈɑdəɹ/) did not know the secret of the lamp.",
+          "pt": "A princesa Badr não sabia o segredo da lâmpada.",
+          "words": [
+            {
+              "id": "princess-badr",
+              "match": "Princess Badr",
+              "meaning": "a princesa Badr",
+              "phonemes": "pɹˈɪnsɛs bˈɑdəɹ"
+            },
+            {
+              "id": "did-not-know",
+              "match": "did not know",
+              "meaning": "não sabia"
+            },
+            {
+              "id": "the-secret",
+              "match": "the secret",
+              "meaning": "o segredo"
+            },
+            {
+              "id": "of-the-lamp",
+              "match": "of the lamp",
+              "meaning": "da lâmpada"
+            }
+          ]
+        },
+        {
+          "id": "give-him-that-dirty",
+          "en": "“Give him that dirty old lamp,” she told her maid with a smile.",
+          "pt": "“Dê a ele aquela lâmpada velha e suja”, disse ela à criada, sorrindo.",
+          "words": [
+            {
+              "id": "give-him",
+              "match": "Give him",
+              "meaning": "dê a ele"
+            },
+            {
+              "id": "that-dirty-old-lamp",
+              "match": "that dirty old lamp",
+              "meaning": "aquela lâmpada velha e suja"
+            },
+            {
+              "id": "she-told-her-maid",
+              "match": "she told her maid",
+              "meaning": "disse ela à criada dela"
+            },
+            {
+              "id": "with-a-smile",
+              "match": "with a smile",
+              "meaning": "com um sorriso"
+            }
+          ]
+        },
+        {
+          "id": "the-magician-took-the",
+          "en": "The magician took the lamp and ran away to a quiet place.",
+          "pt": "O mágico pegou a lâmpada e correu para um lugar sossegado.",
+          "words": [
+            {
+              "id": "the-magician",
+              "match": "The magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "pegou (passado de “take”)"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "ran-away",
+              "match": "ran away",
+              "meaning": "fugiu correndo (passado de “run away”)"
+            },
+            {
+              "id": "to-a-quiet-place",
+              "match": "to a quiet place",
+              "meaning": "para um lugar sossegado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-palace-is-gone",
+      "title": "The Palace Is Gone",
+      "titlePt": "O palácio sumiu",
+      "image": "the-palace-is-gone",
+      "sentences": [
+        {
+          "id": "that-evening-the-magician",
+          "en": "That evening, the magician rubbed the lamp.",
+          "pt": "Naquela noite, o mágico esfregou a lâmpada.",
+          "words": [
+            {
+              "id": "that-evening",
+              "match": "That evening",
+              "meaning": "naquela noite (no começo da noite)"
+            },
+            {
+              "id": "the-magician",
+              "match": "the magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "rubbed",
+              "match": "rubbed",
+              "meaning": "esfregou"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            }
+          ]
+        },
+        {
+          "id": "take-this-palace-and",
+          "en": "“Take this palace and the princess to a faraway desert!” he said.",
+          "pt": "“Leve este palácio e a princesa para um deserto distante!”, disse ele.",
+          "words": [
+            {
+              "id": "take",
+              "match": "Take",
+              "meaning": "leve"
+            },
+            {
+              "id": "this-palace",
+              "match": "this palace",
+              "meaning": "este palácio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "to-a-faraway-desert",
+              "match": "to a faraway desert",
+              "meaning": "para um deserto distante"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "the-genie-had-to",
+          "en": "The genie had to obey the person who held the lamp.",
+          "pt": "O gênio tinha de obedecer a quem estivesse segurando a lâmpada.",
+          "words": [
+            {
+              "id": "the-genie",
+              "match": "The genie",
+              "meaning": "o gênio"
+            },
+            {
+              "id": "had-to-obey",
+              "match": "had to obey",
+              "meaning": "tinha de obedecer (passado de “have to”)"
+            },
+            {
+              "id": "the-person",
+              "match": "the person",
+              "meaning": "a pessoa"
+            },
+            {
+              "id": "who-held",
+              "match": "who held",
+              "meaning": "que segurava (passado de “hold”)"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            }
+          ]
+        },
+        {
+          "id": "in-the-morning-the",
+          "en": "In the morning, the palace was gone.",
+          "pt": "De manhã, o palácio tinha sumido.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "the-palace",
+              "match": "the palace",
+              "meaning": "o palácio"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha sumido"
+            }
+          ]
+        },
+        {
+          "id": "the-sultan-was-angry",
+          "en": "The Sultan was angry, and he was very worried about his daughter.",
+          "pt": "O sultão ficou furioso e muito preocupado com a filha.",
+          "words": [
+            {
+              "id": "the-sultan",
+              "match": "The Sultan",
+              "meaning": "o sultão"
+            },
+            {
+              "id": "was-angry",
+              "match": "was angry",
+              "meaning": "ficou furioso"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-was",
+              "match": "he was",
+              "meaning": "ele estava"
+            },
+            {
+              "id": "very-worried",
+              "match": "very worried",
+              "meaning": "muito preocupado"
+            },
+            {
+              "id": "about-his-daughter",
+              "match": "about his daughter",
+              "meaning": "com a filha dele"
+            }
+          ]
+        },
+        {
+          "id": "when-aladdin-came-back",
+          "en": "When Aladdin came back, the Sultan told him, “Find her in forty days, or you will go to prison!”",
+          "pt": "Quando Aladim voltou, o sultão lhe disse: “Encontre-a em quarenta dias, ou você vai para a prisão!”",
+          "words": [
+            {
+              "id": "when-aladdin-came-back",
+              "match": "When Aladdin came back",
+              "meaning": "quando Aladim voltou"
+            },
+            {
+              "id": "the-sultan-told-him",
+              "match": "the Sultan told him",
+              "meaning": "o sultão disse a ele (passado de “tell”)"
+            },
+            {
+              "id": "find-her",
+              "match": "Find her",
+              "meaning": "encontre-a"
+            },
+            {
+              "id": "in-forty-days",
+              "match": "in forty days",
+              "meaning": "em quarenta dias"
+            },
+            {
+              "id": "or",
+              "match": "or",
+              "meaning": "ou"
+            },
+            {
+              "id": "you-will-go",
+              "match": "you will go",
+              "meaning": "você vai"
+            },
+            {
+              "id": "to-prison",
+              "match": "to prison",
+              "meaning": "para a prisão"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-looked-everywhere-but",
+          "en": "Aladdin looked everywhere, but nobody could help him.",
+          "pt": "Aladim procurou em todo lugar, mas ninguém conseguia ajudá-lo.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "looked-everywhere",
+              "match": "looked everywhere",
+              "meaning": "procurou em todo lugar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "nobody",
+              "match": "nobody",
+              "meaning": "ninguém"
+            },
+            {
+              "id": "could-help-him",
+              "match": "could help him",
+              "meaning": "conseguia ajudá-lo"
+            }
+          ]
+        },
+        {
+          "id": "he-sat-by-a",
+          "en": "He sat by a river, very sad, and then he saw the ring on his finger.",
+          "pt": "Ele se sentou à beira de um rio, muito triste, e então viu o anel no dedo.",
+          "words": [
+            {
+              "id": "he-sat",
+              "match": "He sat",
+              "meaning": "ele se sentou (passado de “sit”)"
+            },
+            {
+              "id": "by-a-river",
+              "match": "by a river",
+              "meaning": "à beira de um rio"
+            },
+            {
+              "id": "very-sad",
+              "match": "very sad",
+              "meaning": "muito triste"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "then",
+              "match": "then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu"
+            },
+            {
+              "id": "the-ring",
+              "match": "the ring",
+              "meaning": "o anel"
+            },
+            {
+              "id": "on-his-finger",
+              "match": "on his finger",
+              "meaning": "no dedo dele"
+            }
+          ]
+        },
+        {
+          "id": "he-rubbed-it-and",
+          "en": "He rubbed it, and the green genie appeared again.",
+          "pt": "Ele o esfregou, e o gênio verde apareceu de novo.",
+          "words": [
+            {
+              "id": "he-rubbed-it",
+              "match": "He rubbed it",
+              "meaning": "ele o esfregou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-green-genie",
+              "match": "the green genie",
+              "meaning": "o gênio verde"
+            },
+            {
+              "id": "appeared",
+              "match": "appeared",
+              "meaning": "apareceu"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "i-cannot-bring-the",
+          "en": "“I cannot bring the palace back,” said the genie, “but I can take you there.”",
+          "pt": "“Não posso trazer o palácio de volta”, disse o gênio, “mas posso levar você até lá.”",
+          "words": [
+            {
+              "id": "i-cannot-bring",
+              "match": "I cannot bring",
+              "meaning": "não posso trazer"
+            },
+            {
+              "id": "the-palace",
+              "match": "the palace",
+              "meaning": "o palácio"
+            },
+            {
+              "id": "back",
+              "match": "back",
+              "meaning": "de volta"
+            },
+            {
+              "id": "said-the-genie",
+              "match": "said the genie",
+              "meaning": "disse o gênio"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-can-take-you",
+              "match": "I can take you",
+              "meaning": "posso levar você"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "até lá"
+            }
+          ]
+        },
+        {
+          "id": "soon-aladdin-was-under",
+          "en": "Soon Aladdin was under a window of his own palace, far away in the desert.",
+          "pt": "Num instante, Aladim estava embaixo de uma janela do próprio palácio, lá longe no deserto.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "estava"
+            },
+            {
+              "id": "under-a-window",
+              "match": "under a window",
+              "meaning": "embaixo de uma janela"
+            },
+            {
+              "id": "of-his-own-palace",
+              "match": "of his own palace",
+              "meaning": "do próprio palácio dele"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "muito longe"
+            },
+            {
+              "id": "in-the-desert",
+              "match": "in the desert",
+              "meaning": "no deserto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-princess-plan",
+      "title": "The Princess's Plan",
+      "titlePt": "O plano da princesa",
+      "image": "the-princess-plan",
+      "sentences": [
+        {
+          "id": "the-princess-saw-aladdin",
+          "en": "The princess saw Aladdin and let him in by a small door.",
+          "pt": "A princesa viu Aladim e o deixou entrar por uma portinha.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "let-him-in",
+              "match": "let him in",
+              "meaning": "o deixou entrar"
+            },
+            {
+              "id": "by-a-small-door",
+              "match": "by a small door",
+              "meaning": "por uma portinha"
+            }
+          ]
+        },
+        {
+          "id": "the-magician-keeps-the",
+          "en": "“The magician keeps the lamp inside his robe,” she said.",
+          "pt": "“O mágico guarda a lâmpada dentro do manto”, disse ela.",
+          "words": [
+            {
+              "id": "the-magician",
+              "match": "The magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "keeps",
+              "match": "keeps",
+              "meaning": "guarda"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "inside-his-robe",
+              "match": "inside his robe",
+              "meaning": "dentro do manto dele"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            }
+          ]
+        },
+        {
+          "id": "aladdin-gave-her-a",
+          "en": "Aladdin gave her a powder that makes people sleep.",
+          "pt": "Aladim deu a ela um pó que faz dormir.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "gave-her",
+              "match": "gave her",
+              "meaning": "deu a ela (passado de “give”)"
+            },
+            {
+              "id": "a-powder",
+              "match": "a powder",
+              "meaning": "um pó"
+            },
+            {
+              "id": "that-makes-people-sleep",
+              "match": "that makes people sleep",
+              "meaning": "que faz as pessoas dormirem"
+            }
+          ]
+        },
+        {
+          "id": "put-it-in-his",
+          "en": "“Put it in his drink,” he said. “Leave it to me,” she answered.",
+          "pt": "“Coloque na bebida dele”, disse ele. “Deixe comigo”, respondeu ela.",
+          "words": [
+            {
+              "id": "put-it",
+              "match": "Put it",
+              "meaning": "coloque-o"
+            },
+            {
+              "id": "in-his-drink",
+              "match": "in his drink",
+              "meaning": "na bebida dele"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "leave-it-to-me",
+              "match": "Leave it to me",
+              "meaning": "deixe comigo"
+            },
+            {
+              "id": "she-answered",
+              "match": "she answered",
+              "meaning": "respondeu ela"
+            }
+          ]
+        },
+        {
+          "id": "that-evening-badr-smiled",
+          "en": "That evening, Badr smiled and invited the magician to dinner.",
+          "speech": "That evening, [Badr](/bˈɑdəɹ/) smiled and invited the magician to dinner.",
+          "pt": "Naquela noite, Badr sorriu e convidou o mágico para jantar.",
+          "words": [
+            {
+              "id": "that-evening",
+              "match": "That evening",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "badr",
+              "match": "Badr",
+              "meaning": "Badr (a princesa)",
+              "phonemes": "bˈɑdəɹ"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "invited",
+              "match": "invited",
+              "meaning": "convidou"
+            },
+            {
+              "id": "the-magician",
+              "match": "the magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "to-dinner",
+              "match": "to dinner",
+              "meaning": "para jantar"
+            }
+          ]
+        },
+        {
+          "id": "lets-drink-to-our",
+          "en": "“Let's drink to our friendship,” she said, and she gave him the cup.",
+          "pt": "“Vamos brindar à nossa amizade”, disse ela, e lhe entregou a taça.",
+          "words": [
+            {
+              "id": "lets-drink-to",
+              "match": "Let's drink to",
+              "meaning": "vamos brindar a"
+            },
+            {
+              "id": "our-friendship",
+              "match": "our friendship",
+              "meaning": "nossa amizade"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-gave-him",
+              "match": "she gave him",
+              "meaning": "ela deu a ele"
+            },
+            {
+              "id": "the-cup",
+              "match": "the cup",
+              "meaning": "a taça"
+            }
+          ]
+        },
+        {
+          "id": "the-magician-drank-it",
+          "en": "The magician drank it all and fell fast asleep.",
+          "pt": "O mágico bebeu tudo e caiu num sono profundo.",
+          "words": [
+            {
+              "id": "the-magician",
+              "match": "The magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "drank",
+              "match": "drank",
+              "meaning": "bebeu (passado de “drink”)"
+            },
+            {
+              "id": "it-all",
+              "match": "it all",
+              "meaning": "tudo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fell-fast-asleep",
+              "match": "fell fast asleep",
+              "meaning": "caiu num sono profundo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-again",
+      "title": "Home Again",
+      "titlePt": "De volta para casa",
+      "image": "home-again",
+      "sentences": [
+        {
+          "id": "aladdin-ran-in-took",
+          "en": "Aladdin ran in, took the lamp, and rubbed it.",
+          "pt": "Aladim entrou correndo, pegou a lâmpada e a esfregou.",
+          "words": [
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "ran-in",
+              "match": "ran in",
+              "meaning": "entrou correndo (passado de “run in”)"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "pegou"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "rubbed-it",
+              "match": "rubbed it",
+              "meaning": "a esfregou"
+            }
+          ]
+        },
+        {
+          "id": "take-this-man-far",
+          "en": "“Take this man far away,” he said, “and take us home!”",
+          "pt": "“Leve este homem para bem longe”, disse ele, “e nos leve para casa!”",
+          "words": [
+            {
+              "id": "take-this-man",
+              "match": "Take this man",
+              "meaning": "leve este homem"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "para bem longe"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "take-us-home",
+              "match": "take us home",
+              "meaning": "leve-nos para casa"
+            }
+          ]
+        },
+        {
+          "id": "the-genie-obeyed-and",
+          "en": "The genie obeyed, and the magician never came back.",
+          "pt": "O gênio obedeceu, e o mágico nunca mais voltou.",
+          "words": [
+            {
+              "id": "the-genie",
+              "match": "The genie",
+              "meaning": "o gênio"
+            },
+            {
+              "id": "obeyed",
+              "match": "obeyed",
+              "meaning": "obedeceu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-magician",
+              "match": "the magician",
+              "meaning": "o mágico"
+            },
+            {
+              "id": "never-came-back",
+              "match": "never came back",
+              "meaning": "nunca mais voltou"
+            }
+          ]
+        },
+        {
+          "id": "when-the-sultan-saw",
+          "en": "When the Sultan saw the palace again, he cried with joy.",
+          "pt": "Quando o sultão viu o palácio de novo, chorou de alegria.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-sultan",
+              "match": "the Sultan",
+              "meaning": "o sultão"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu"
+            },
+            {
+              "id": "the-palace",
+              "match": "the palace",
+              "meaning": "o palácio"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "ele chorou"
+            },
+            {
+              "id": "with-joy",
+              "match": "with joy",
+              "meaning": "de alegria"
+            }
+          ]
+        },
+        {
+          "id": "from-then-on-aladdin",
+          "en": "From then on, Aladdin and Badr took good care of the lamp.",
+          "speech": "From then on, Aladdin and [Badr](/bˈɑdəɹ/) took good care of the lamp.",
+          "pt": "Dali em diante, Aladim e Badr cuidaram muito bem da lâmpada.",
+          "words": [
+            {
+              "id": "from-then-on",
+              "match": "From then on",
+              "meaning": "dali em diante"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "badr",
+              "match": "Badr",
+              "meaning": "Badr (a princesa)",
+              "phonemes": "bˈɑdəɹ"
+            },
+            {
+              "id": "took-good-care-of",
+              "match": "took good care of",
+              "meaning": "cuidaram bem de"
+            },
+            {
+              "id": "the-lamp",
+              "match": "the lamp",
+              "meaning": "a lâmpada"
+            }
+          ]
+        },
+        {
+          "id": "years-later-aladdin-became",
+          "en": "Years later, Aladdin became a wise and kind Sultan.",
+          "pt": "Anos depois, Aladim se tornou um sultão sábio e bondoso.",
+          "words": [
+            {
+              "id": "years-later",
+              "match": "Years later",
+              "meaning": "anos depois"
+            },
+            {
+              "id": "aladdin",
+              "match": "Aladdin",
+              "meaning": "Aladim"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "se tornou (passado de “become”)"
+            },
+            {
+              "id": "a-wise",
+              "match": "a wise",
+              "meaning": "um (sultão) sábio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "kind",
+              "match": "kind",
+              "meaning": "bondoso"
+            },
+            {
+              "id": "sultan",
+              "match": "Sultan",
+              "meaning": "sultão"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
