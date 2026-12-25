@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.1",
+  "version": "1.2.0",
   "id": "snow-white",
   "title": "Snow White",
   "titlePt": "Branca de Neve",
@@ -554,7 +554,15 @@
             {"id": "with-me", "match": "with me", "meaning": "comigo"},
             {"id": "says-the-prince", "match": "says the prince", "meaning": "diz o príncipe"}
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "the-party",
+      "title": "The Party",
+      "titlePt": "A festa",
+      "image": "the-party",
+      "sentences": [
         {
           "id": "big-party", "en": "Soon, there is a big party for Snow White at the prince's castle.", "pt": "Logo, há uma grande festa para Branca de Neve no castelo do príncipe.",
           "words": [
