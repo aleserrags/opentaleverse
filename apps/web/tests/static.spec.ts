@@ -639,6 +639,7 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   const nextScene = story.scenes[1]
   if (nextScene) {
     await page.getByRole('button', { name: 'Próxima página' }).click()
+    await expect(help).toHaveCount(0)
     const heading = page.getByRole('heading', { name: nextScene.title, exact: true })
     await expect(heading).toBeFocused()
     await expect(heading.getByRole('button')).toHaveCount(nextScene.titlePt || nextScene.titleAudio ? 1 : 0)
@@ -856,10 +857,107 @@ test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, r
 test.describe('leitor com tela sensível ao toque', () => {
   test.use({ hasTouch: true, isMobile: true })
 
-  test('a dica diz Toque e os atalhos abrem e fecham por toque, sem abrir os créditos', async ({ page, request }) => {
+  test('só a dica e a tradução aberta realçam a palavra, mesmo durante o toque que fecha o balão', async ({ page, request }) => {
+    const { pagePath } = await firstStory(request)
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await page.goto(pagePath)
+    const words = page.locator('.english .word')
+    const first = words.first()
+    const next = words.nth(1)
+    await expect(first).toHaveClass(/is-pointed/)
+    await expect(first).not.toHaveCSS('box-shadow', 'none')
+    await first.tap()
+    await expect(first).toHaveAttribute('aria-expanded', 'true')
+    await expect(first).toHaveCSS('text-decoration-line', 'underline')
+
+    // No click, o balão já pode ter fechado enquanto o navegador ainda aplica :active.
+    // Medir só depois do tap() deixaria passar um realce de poucos milissegundos.
+    const samples = await next.evaluateHandle(word => {
+      const styles: string[][] = []
+      function sample() {
+        const { backgroundColor, boxShadow } = getComputedStyle(word)
+        styles.push([backgroundColor, boxShadow])
+      }
+      word.addEventListener('pointerdown', sample, { once: true })
+      document.addEventListener('click', sample, { once: true })
+      return styles
+    })
+    await next.tap()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    const clear = 'rgba(0, 0, 0, 0)'
+    expect(await samples.jsonValue()).toEqual([[clear, 'none'], [clear, 'none']])
+    await expect(next).toHaveCSS('-webkit-tap-highlight-color', clear)
+    await expect(next).toHaveCSS('box-shadow', 'none')
+    await next.tap()
+    await expect(next).toHaveAttribute('aria-expanded', 'true')
+    await expect(next).not.toHaveCSS('box-shadow', 'none')
+  })
+
+  test('o primeiro toque em outra palavra ou título só fecha a tradução aberta', async ({ page, request }) => {
+    const { pagePath } = await firstStory(request)
+    const bookTitle = page.getByRole('heading', { level: 1 }).getByRole('button')
+    const sceneTitle = page.getByRole('heading', { level: 2 }).getByRole('button')
+    const words = page.locator('.english .word')
+    const help = page.getByRole('dialog')
+    for (const width of [320, 768]) {
+      await page.setViewportSize({ width, height: 844 })
+      await page.goto(pagePath)
+      await bookTitle.tap()
+      await expect(bookTitle).toHaveAttribute('aria-expanded', 'true')
+      await sceneTitle.tap()
+      await expect(help).toHaveCount(0)
+      await sceneTitle.tap()
+      await expect(sceneTitle).toHaveAttribute('aria-expanded', 'true')
+      await words.first().tap()
+      await expect(help).toHaveCount(0)
+
+      await words.first().tap()
+      await expect(words.first()).toHaveAttribute('aria-expanded', 'true')
+      const scroll = await page.evaluate(() => window.scrollY)
+      await words.nth(1).tap()
+      await expect(help).toHaveCount(0)
+      await expect(page.locator('.word[aria-expanded="true"]')).toHaveCount(0)
+      expect(await page.evaluate(() => window.scrollY)).toBe(scroll)
+      await words.nth(1).tap()
+      await expect(words.nth(1)).toHaveAttribute('aria-expanded', 'true')
+      await words.nth(1).tap()
+      await expect(help).toHaveCount(0)
+    }
+  })
+
+  test('com o balão aberto, os controles da página funcionam no primeiro toque', async ({ page, request }) => {
     const { pagePath } = await firstStory(request)
     await page.goto(pagePath)
-    await expect(page.getByRole('note')).toHaveText('Toque numa palavra para traduzir.')
+    const title = page.getByRole('heading', { level: 1 }).getByRole('button')
+    const help = page.getByRole('dialog')
+    await title.tap()
+    await expect(help).toBeVisible()
+    await page.getByRole('button', { name: 'Traduzir página' }).tap()
+    await expect(help).toHaveCount(0)
+    await expect(page.locator('.sentence-translation').first()).toBeVisible()
+    await title.tap()
+    await expect(help).toBeVisible()
+    await page.getByRole('button', { name: 'Ouvir página' }).tap()
+    await expect(help).toHaveCount(0)
+    await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
+  })
+
+  test('a dica mostra o ícone de tradução e diz Toque mesmo em telas estreitas', async ({ page, request }) => {
+    const { pagePath } = await firstStory(request)
+    await page.goto(pagePath)
+    const tip = page.getByRole('note')
+    await expect(tip).toHaveText('Toque numa palavra para traduzir.')
+    for (const width of [320, 360, 390, 412]) {
+      await page.setViewportSize({ width, height: 800 })
+      await expect(tip.locator(':scope > svg')).toBeVisible()
+      await expect(tip.getByRole('button', { name: 'Fechar dica' })).toHaveCSS('width', '44px')
+      expect(await tip.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
+    }
+  })
+
+  test('os atalhos abrem e fecham por toque, sem abrir os créditos', async ({ page, request }) => {
+    const { pagePath } = await firstStory(request)
+    await page.goto(pagePath)
     const shortcuts = page.locator('.shortcuts')
     const toggle = shortcuts.getByText('Atalhos de teclado', { exact: true })
     for (const width of [320, 768]) {
@@ -1068,7 +1166,12 @@ test('balão contextual sem reflow em celular, tablet e desktop', async ({ page 
     const bubble = (await help.boundingBox())!
     expect(bubble.x).toBeGreaterThanOrEqual(0)
     expect(bubble.x + bubble.width).toBeLessThanOrEqual(width)
-    await page.locator('[data-sentence="object"]').getByRole('button', { name: 'can', exact: true }).click()
+    const noun = page.locator('[data-sentence="object"]').getByRole('button', { name: 'can', exact: true })
+    await noun.hover()
+    await expect(noun).toHaveCSS('box-shadow', 'none')
+    await noun.click()
+    await expect(help).toHaveCount(0)
+    await noun.click()
     await expect(help.getByText('lata', { exact: true })).toBeVisible()
     await expect(help.getByText('Jo tem uma lata de tinta.', { exact: true })).toHaveCount(0)
     await help.getByRole('button', { name: 'Fechar ajuda' }).click()

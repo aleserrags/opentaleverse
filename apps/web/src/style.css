@@ -284,7 +284,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   text-align: inherit;
   overflow-wrap: anywhere;
 }
-.title-button:hover, .title-button[aria-expanded="true"] { background: var(--accent-soft); }
+.title-button[aria-expanded="true"] { background: var(--accent-soft); }
 .title-details { white-space: nowrap; }
 .title-button svg { color: var(--accent); font-size: max(.6em, .875rem); }
 /* A área de toque do nome do livro se estende pelas margens do cabeçalho. */
@@ -401,7 +401,7 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
   transform: rotate(45deg);
 }
 .word-tip svg { inline-size: 1.2em; block-size: 1.2em; }
-.word-tip p { min-inline-size: 0; padding-block: .4rem; }
+.word-tip p { min-inline-size: 0; padding-block: .4rem; text-wrap: balance; }
 .word-tip-close {
   display: grid;
   place-items: center;
@@ -416,14 +416,13 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 }
 .word-tip-close:hover { background: color-mix(in srgb, currentColor 18%, transparent); }
 .word-tip-close:focus-visible { outline: 3px solid currentColor; outline-offset: -4px; }
-/* A dica cabe numa linha no celular, com a mesma área de toque para fechar. */
+/* Em telas estreitas, a dica pode ocupar duas linhas sem reduzir a área de toque para fechar. */
 @media (max-width: 48rem) {
   .word-tip { margin-top: -.125rem; box-shadow: 0 4px 12px -8px var(--shadow); }
   .word-tip-close { margin-block: -.2rem; }
 }
 @media (max-width: 25rem) {
-  .word-tip { gap: .125rem; padding: 0 0 0 .6rem; font-size: .85rem; margin-inline: -.4rem; max-inline-size: calc(100% + .8rem); }
-  .word-tip > svg { display: none; }
+  .word-tip { gap: .375rem; padding: 0 0 0 .6rem; font-size: .85rem; margin-inline: -.4rem; max-inline-size: calc(100% + .8rem); }
 }
 @keyframes word-tip-in {
   from { opacity: 0; transform: translateY(-.4rem) scale(.96); }
@@ -433,21 +432,23 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 }
 .reading-sentence.is-spoken { border-radius: .18rem; background: var(--gold); box-decoration-break: clone; }
 .is-bilingual .reading-sentence.is-spoken { box-shadow: 0 0 0 .4rem var(--gold); }
+/* O toque que só fecha o balão não deve realçar outra palavra ou título. */
+.word, .title-button { -webkit-tap-highlight-color: transparent; }
 /* O realce cresce além do texto com box-shadow, que não altera a quebra de linha. */
 .word {
   cursor: pointer;
   border-radius: .4em;
   box-decoration-break: clone;
   user-select: text;
-  transition: background-color .12s ease, box-shadow .12s ease;
 }
-.word:active, .word.is-pointed, .word[aria-expanded="true"] { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
+.word.is-pointed, .word[aria-expanded="true"] { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
 .word[aria-expanded="true"] { text-decoration: underline .1em var(--accent); text-underline-offset: .18em; }
 @media (hover: hover) {
-  .word:hover { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
+  .reader:not(.help-open) .title-button:hover { background: var(--accent-soft); }
+  .reader:not(.help-open) .word:hover { background: var(--wash-strong); box-shadow: 0 0 0 .16em var(--wash-strong); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .word { transition: none; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .word { transition: background-color .12s ease, box-shadow .12s ease; }
 }
 .word:focus-visible { outline-offset: 2px; }
 .reading-help {

@@ -75,9 +75,9 @@ function position() {
   panel.dataset.placement = compact ? 'compact' : aboveTarget ? 'above' : 'below'
 }
 
-function dismissOutside(event: PointerEvent) {
-  if (!(event.target instanceof Node)) return
-  if (popover.value?.contains(event.target) || props.anchor.contains(event.target)) return
+function dismissOutside(event: MouseEvent) {
+  const path = event.composedPath()
+  if (!popover.value || path.includes(popover.value) || path.includes(props.anchor)) return
   emit('close', false)
 }
 
@@ -92,7 +92,8 @@ watch(showSentence, position, { flush: 'post' })
 onMounted(() => {
   position()
   if (props.keyboard) popover.value?.focus({ preventScroll: true })
-  document.addEventListener('pointerdown', dismissOutside)
+  // Fechar no pointerdown faria o clique do mesmo gesto abrir outra tradução.
+  document.addEventListener('click', dismissOutside)
   document.addEventListener('keydown', dismissOnEscape)
   window.addEventListener('scroll', position, { capture: true, passive: true })
   window.addEventListener('resize', position)
@@ -104,7 +105,7 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   observer?.disconnect()
-  document.removeEventListener('pointerdown', dismissOutside)
+  document.removeEventListener('click', dismissOutside)
   document.removeEventListener('keydown', dismissOnEscape)
   window.removeEventListener('scroll', position, true)
   window.removeEventListener('resize', position)

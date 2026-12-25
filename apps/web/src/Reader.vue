@@ -101,8 +101,9 @@ function openHelp(event: MouseEvent | KeyboardEvent, target: LookupTarget) {
   const keyboard = !(event instanceof MouseEvent) || event.detail === 0
   if (!keyboard && window.getSelection()?.isCollapsed === false) return
   dismissTip()
-  if (lookup.value?.id === target.id) {
-    closeHelp(true)
+  const sameTarget = lookup.value?.id === target.id
+  if (sameTarget || (lookup.value && !keyboard)) {
+    closeHelp(sameTarget)
     return
   }
   const anchor = event.currentTarget
@@ -210,7 +211,7 @@ function clock(seconds: number) {
 </script>
 
 <template>
-  <article v-if="scene" class="shell reading-shell reader">
+  <article v-if="scene" class="shell reading-shell reader" :class="{ 'help-open': lookup }">
     <header class="story-heading">
       <h1>
         <TitleButton
