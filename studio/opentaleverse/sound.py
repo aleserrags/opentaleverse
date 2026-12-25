@@ -10,6 +10,10 @@ VOICES = ("af_heart", "af_bella", "am_michael")
 RATE = 24_000
 GAP_MS = 380
 MAX_PACK_BYTES = 96 * 1024
+# Histórias com arquivos demais usam blocos maiores nas cenas depois da primeira.
+ADAPTIVE_PACK_BYTES = (128 * 1024, 160 * 1024, 192 * 1024, 224 * 1024)
+# 300 histórias neste teto, mais os arquivos fixos do site, cabem nos 18.000 do dist.
+STORY_MAX_FILES = 59
 # "_" não é permitido em IDs: o registro dos títulos nunca colide com o de uma cena.
 TITLES_RECORD = "_titles.json"
 
@@ -37,29 +41,30 @@ def check_duration(source, duration_ms, record):
     require(abs(len(decoded) / 2 / RATE * 1000 - duration_ms) <= 1, f"{record}: duração não corresponde ao MP3")
 
 
-def pack_clips(clips, emit):
-    published = {}
-    pack = bytearray()
-    ranges = {}
-
-    def flush():
-        if not pack:
-            return
-        url = emit("media", "", "bin", bytes(pack))
-        for checksum, (start, length) in ranges.items():
-            published[checksum] = {"url": url, "startByte": start, "byteLength": length}
-        pack.clear()
-        ranges.clear()
-
+def split_clips(clips, capacity):
+    """Separa, em ordem, os blocos de até capacity bytes e os clipes grandes, publicados sozinhos."""
+    blocks, alone, size = [], [], 0
     for checksum, data in clips.items():
         if len(data) > MAX_PACK_BYTES:
-            published[checksum] = emit("media", "", "mp3", data)
+            alone.append(checksum)
             continue
-        if len(pack) + len(data) > MAX_PACK_BYTES:
-            flush()
-        ranges[checksum] = (len(pack), len(data))
-        pack.extend(data)
-    flush()
+        if not blocks or size + len(data) > capacity:
+            blocks.append([])
+            size = 0
+        blocks[-1].append(checksum)
+        size += len(data)
+    return blocks, alone
+
+
+def pack_clips(clips, emit, capacity=None):
+    blocks, alone = split_clips(clips, capacity or MAX_PACK_BYTES)
+    published = {checksum: emit("media", "", "mp3", clips[checksum]) for checksum in alone}
+    for block in blocks:
+        url = emit("media", "", "bin", b"".join(clips[checksum] for checksum in block))
+        start = 0
+        for checksum in block:
+            published[checksum] = {"url": url, "startByte": start, "byteLength": len(clips[checksum])}
+            start += len(clips[checksum])
     return published
 
 
@@ -81,16 +86,37 @@ def load_clip(record, checksum, inspect=None):
     return data
 
 
-def publish_clips(record, checksums, emit, vocabulary, inspect=None):
-    """Publica em blocos os clipes que a história ainda não tem; vocabulary acumula os já publicados."""
-    new_clips = {
+def add_clips(record, checksums, groups, inspect=None):
+    """Acrescenta a groups os clipes que a história ainda não tem, na ordem em que aparecem."""
+    groups.append({
         checksum: load_clip(record, checksum, inspect)
-        for checksum in dict.fromkeys(checksums) if checksum not in vocabulary
-    }
-    vocabulary.update(pack_clips(new_clips, emit))
+        for checksum in dict.fromkeys(checksums) if not any(checksum in group for group in groups)
+    })
 
 
-def project_titles(folder, story, emit, strict, vocabulary, inspect=None):
+def publish_vocabulary(groups, emit, other_files, name):
+    """Publica em blocos os clipes de uma história.
+
+    groups tem uma entrada por cena e, por último, a dos títulos; other_files conta os demais
+    arquivos da história. Só as cenas depois da primeira crescem para caber em STORY_MAX_FILES.
+    """
+    for limit in (MAX_PACK_BYTES, *ADAPTIVE_PACK_BYTES):
+        capacities = [MAX_PACK_BYTES if index in (0, len(groups) - 1) else limit for index in range(len(groups))]
+        plans = map(split_clips, groups, capacities)
+        files = other_files + sum(len(blocks) + len(alone) for blocks, alone in plans)
+        if files <= STORY_MAX_FILES:
+            break
+    if files > STORY_MAX_FILES:
+        print(f"Aviso: {name} usa {files} arquivos, acima de {STORY_MAX_FILES} mesmo com blocos de {limit // 1024} KiB")
+    elif limit > MAX_PACK_BYTES:
+        print(f"{name}: blocos de áudio de até {limit // 1024} KiB ({files} arquivos)")
+    published = {}
+    for group, capacity in zip(groups, capacities):
+        published.update(pack_clips(group, emit, capacity))
+    return published
+
+
+def project_titles(folder, story, strict, groups, inspect=None):
     """Áudio do nome da história (chave None) e dos títulos das cenas (chave: ID da cena)."""
     record = folder / "media" / "audio" / TITLES_RECORD
     if not record.exists():
@@ -108,11 +134,11 @@ def project_titles(folder, story, emit, strict, vocabulary, inspect=None):
             print(f"Áudio de título desatualizado ignorado: {name}")
             continue
         checksums[key] = entry["sha256"]
-    publish_clips(record, checksums.values(), emit, vocabulary, inspect)
-    return {key: vocabulary[checksum] for key, checksum in checksums.items()}
+    add_clips(record, checksums.values(), groups, inspect)
+    return checksums
 
 
-def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
+def project_audio(folder, scene, emit, strict, groups, inspect=None):
     """inspect(função, *argumentos) agenda a análise do MP3; sem ele, só os hashes são conferidos."""
     target = folder / "media" / "audio"
     record = target / f"{scene['id']}.json"
@@ -150,13 +176,9 @@ def project_audio(folder, scene, emit, strict, vocabulary, inspect=None):
     for sentence in sentences:
         words = pronunciation_checksums[sentence["id"]]
         require(words.keys() == {word["id"] for word in sentence["words"]}, f"{record}: pronúncias e palavras divergentes")
-    publish_clips(record, (
+    add_clips(record, (
         pronunciation_checksums[sentence["id"]][word["id"]] for sentence in sentences for word in sentence["words"]
-    ), emit, vocabulary, inspect)
-    pronunciations = {
-        sentence_id: {word_id: vocabulary[checksum] for word_id, checksum in words.items()}
-        for sentence_id, words in pronunciation_checksums.items()
-    }
+    ), groups, inspect)
     if inspect:
         inspect(check_duration, target / f"{info['sha256']}.mp3", info["durationMs"], record)
-    return narration, pronunciations, info
+    return narration, pronunciation_checksums, info

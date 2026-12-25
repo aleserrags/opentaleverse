@@ -5,7 +5,7 @@ from .content import (
     InvalidContent, annotations, digest, folders, json_bytes, load_story, read_json, require, validate_schema, write,
 )
 from .images import project_image
-from .sound import project_audio, project_titles
+from .sound import project_audio, project_titles, publish_vocabulary
 
 # Detect common credential encodings independently of the export allowlist.
 SECRET = re.compile(
@@ -32,14 +32,15 @@ def story_projection(folder, emit, strict, inspect=None):
     if cover := image_projection[draft["cover"]]:
         release["cover"] = cover
     scenes = []
-    vocabulary = {}
+    groups = []
+    spoken = []
     for scene in draft["scenes"]:
         view = {key: scene[key] for key in ("id", "title")}
         if "titlePt" in scene:
             view["titlePt"] = scene["titlePt"]
         if image := image_projection[scene["image"]]:
             view["image"] = image
-        narration, pronunciations, audio_record = project_audio(folder, scene, emit, strict, vocabulary, inspect)
+        narration, pronunciations, audio_record = project_audio(folder, scene, emit, strict, groups, inspect)
         if narration:
             view["narration"] = narration
         sentences = []
@@ -47,19 +48,25 @@ def story_projection(folder, emit, strict, inspect=None):
             sentence_id = sentence["id"]
             words = annotations(sentence, full_coverage=strict)
             for word in words:
-                if audio := pronunciations.get(sentence_id, {}).get(word["id"]):
-                    word["audio"] = audio
+                if checksum := pronunciations.get(sentence_id, {}).get(word["id"]):
+                    spoken.append((word, checksum))
             rendered = {key: sentence[key] for key in ("id", "en", "pt")}
             if audio_record:
                 rendered["cue"] = audio_record["cues"][sentence_id]
             sentences.append({**rendered, "words": words})
         scenes.append({**view, "sentences": sentences})
-    titles = project_titles(folder, draft, emit, strict, vocabulary, inspect)
-    if clip := titles.get(None):
-        release["titleAudio"] = clip
+    titles = project_titles(folder, draft, strict, groups, inspect)
+    # Fora os blocos, a história ocupa as ilustrações, as narrações, o próprio JSON e a página.
+    other_files = (len({image["url"] for image in image_projection.values() if image})
+                   + sum("narration" in scene for scene in scenes) + 2)
+    vocabulary = publish_vocabulary(groups, emit, other_files, folder.name)
+    for word, checksum in spoken:
+        word["audio"] = vocabulary[checksum]
+    if checksum := titles.get(None):
+        release["titleAudio"] = vocabulary[checksum]
     for scene in scenes:
-        if clip := titles.get(scene["id"]):
-            scene["titleAudio"] = clip
+        if checksum := titles.get(scene["id"]):
+            scene["titleAudio"] = vocabulary[checksum]
     release["scenes"] = scenes
     validate_schema(release, "Story")
     reject_secrets(json_bytes(release), folder.name)

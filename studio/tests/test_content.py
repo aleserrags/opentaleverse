@@ -2,6 +2,7 @@ import io
 import shutil
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -10,7 +11,7 @@ from PIL import Image, ImageDraw
 from opentaleverse.banner import HEIGHT, MAX_BYTES, WIDTH, import_banner, load_banner
 from opentaleverse.content import SOURCE, InvalidContent, annotations, json_bytes, load_story, read_json, write
 from opentaleverse.export import asset_url, export, story_projection
-from opentaleverse.sound import TITLES_RECORD, pack_clips
+from opentaleverse.sound import TITLES_RECORD, pack_clips, publish_vocabulary
 from opentaleverse.static import SITE, generated, scan
 
 TEMPLATE = b"<head><!-- page --><title>x</title><!-- /page --></head><!-- loading --><!-- /loading -->"
@@ -95,6 +96,30 @@ class EditorialTests(unittest.TestCase):
             self.assertEqual(files[part["url"]][start:start + part["byteLength"]], clips[key])
         self.assertTrue(packed["large"].endswith(".mp3"))
         self.assertEqual(files[packed["large"]], clips["large"])
+
+    def test_audio_packs_grow_only_after_the_first_scene_to_fit_the_story_budget(self):
+        groups = [{f"{group}-{index}": b"abcd" for index in range(4)} for group in ("first", "later", "titles")]
+        # Com 10 arquivos fora dos blocos: 16 com blocos de 8 ou 12 bytes e 15 com blocos de 16.
+        cases = ((16, [8] * 6, ""), (15, [8, 8, 16, 8, 8], "blocos de áudio"), (14, [8, 8, 16, 8, 8], "Aviso:"))
+        for budget, sizes, message in cases:
+            with self.subTest(budget=budget):
+                blocks = []
+
+                def emit(_directory, _prefix, _extension, data):
+                    blocks.append(data)
+                    return str(len(blocks))
+
+                with (patch("opentaleverse.sound.MAX_PACK_BYTES", 8),
+                      patch("opentaleverse.sound.ADAPTIVE_PACK_BYTES", (12, 16)),
+                      patch("opentaleverse.sound.STORY_MAX_FILES", budget),
+                      redirect_stdout(io.StringIO()) as output):
+                    published = publish_vocabulary(groups, emit, 10, "story")
+                self.assertEqual([len(block) for block in blocks], sizes)
+                self.assertEqual(published.keys(), {key for group in groups for key in group})
+                if message:
+                    self.assertIn(message, output.getvalue())
+                else:
+                    self.assertEqual(output.getvalue(), "")
 
     def test_build_requires_complete_media_and_development_does_not(self):
         with tempfile.TemporaryDirectory() as temporary:
