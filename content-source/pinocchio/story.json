@@ -1,0 +1,3486 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "pinocchio",
+  "title": "Pinocchio",
+  "titlePt": "Pinóquio",
+  "level": "A2",
+  "description": "Um boneco de madeira fala, corre e não ouve ninguém. Quando mente, o nariz cresce! Será que um dia ele vai virar um menino de verdade?",
+  "sources": [
+    {
+      "title": "Le avventure di Pinocchio — Carlo Collodi (1883), Wikisource",
+      "url": "https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio",
+      "license": "Romance de Carlo Collodi (1826–1890), em domínio público; consultado como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-piece-of-wood",
+      "title": "A Piece of Wood",
+      "titlePt": "Um pedaço de madeira",
+      "image": "a-piece-of-wood",
+      "sentences": [
+        {
+          "id": "once-upon-a-time",
+          "en": "Once upon a time, there was a poor old woodcarver named Geppetto.",
+          "pt": "Era uma vez um velho entalhador muito pobre chamado Gepeto.",
+          "words": [
+            {
+              "id": "once-upon-a-time",
+              "match": "Once upon a time",
+              "meaning": "era uma vez"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-poor-old-woodcarver",
+              "match": "a poor old woodcarver",
+              "meaning": "um velho entalhador pobre"
+            },
+            {
+              "id": "named",
+              "match": "named",
+              "meaning": "chamado"
+            },
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto (nome do entalhador)"
+            }
+          ]
+        },
+        {
+          "id": "one-winter-day-a",
+          "en": "One winter day, a friend gave him a very strange piece of wood.",
+          "pt": "Num dia de inverno, um amigo lhe deu um pedaço de madeira muito esquisito.",
+          "words": [
+            {
+              "id": "one-winter-day",
+              "match": "One winter day",
+              "meaning": "num dia de inverno"
+            },
+            {
+              "id": "a-friend",
+              "match": "a friend",
+              "meaning": "um amigo"
+            },
+            {
+              "id": "gave-him",
+              "match": "gave him",
+              "meaning": "deu a ele (passado de “give”)"
+            },
+            {
+              "id": "a-very-strange-piece-of-wood",
+              "match": "a very strange piece of wood",
+              "meaning": "um pedaço de madeira muito esquisito"
+            }
+          ]
+        },
+        {
+          "id": "i-will-make-a",
+          "en": "“I will make a puppet,” said Geppetto, “and I will call him Pinocchio.”",
+          "pt": "“Vou fazer um boneco”, disse Gepeto, “e vou chamá-lo de Pinóquio.”",
+          "words": [
+            {
+              "id": "i-will-make",
+              "match": "I will make",
+              "meaning": "vou fazer"
+            },
+            {
+              "id": "a-puppet",
+              "match": "a puppet",
+              "meaning": "um boneco"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse (passado de “say”)"
+            },
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-will-call-him",
+              "match": "I will call him",
+              "meaning": "vou chamá-lo de"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            }
+          ],
+          "speech": "“I will make a puppet,” said Geppetto, “and I will call him [Pinocchio](/pɪnˈOkiˌO/).”"
+        },
+        {
+          "id": "first-he-made-the",
+          "en": "First he made the hair, and then he made the eyes.",
+          "pt": "Primeiro ele fez o cabelo e depois fez os olhos.",
+          "words": [
+            {
+              "id": "first",
+              "match": "First",
+              "meaning": "primeiro"
+            },
+            {
+              "id": "he-made",
+              "match": "he made",
+              "meaning": "ele fez (passado de “make”)",
+              "occurrence": 1
+            },
+            {
+              "id": "the-hair",
+              "match": "the hair",
+              "meaning": "o cabelo"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e depois"
+            },
+            {
+              "id": "he-made-2",
+              "match": "he made",
+              "meaning": "ele fez",
+              "occurrence": 2
+            },
+            {
+              "id": "the-eyes",
+              "match": "the eyes",
+              "meaning": "os olhos"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-the-eyes-moved",
+          "en": "Suddenly, the eyes moved and looked at him!",
+          "pt": "De repente, os olhos se mexeram e olharam para ele!",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "the-eyes",
+              "match": "the eyes",
+              "meaning": "os olhos"
+            },
+            {
+              "id": "moved",
+              "match": "moved",
+              "meaning": "se mexeram"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "looked-at-him",
+              "match": "looked at him",
+              "meaning": "olharam para ele"
+            }
+          ]
+        },
+        {
+          "id": "the-new-mouth-laughed",
+          "en": "The new mouth laughed at him and stuck out its tongue.",
+          "pt": "A boca novinha riu dele e mostrou a língua.",
+          "words": [
+            {
+              "id": "the-new-mouth",
+              "match": "The new mouth",
+              "meaning": "a boca novinha"
+            },
+            {
+              "id": "laughed-at-him",
+              "match": "laughed at him",
+              "meaning": "riu dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "stuck-out-its-tongue",
+              "match": "stuck out its tongue",
+              "meaning": "mostrou a língua"
+            }
+          ]
+        },
+        {
+          "id": "when-the-legs-were",
+          "en": "When the legs were ready, Pinocchio jumped up and ran out the door.",
+          "pt": "Quando as pernas ficaram prontas, Pinóquio deu um pulo e saiu correndo pela porta.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-legs",
+              "match": "the legs",
+              "meaning": "as pernas"
+            },
+            {
+              "id": "were-ready",
+              "match": "were ready",
+              "meaning": "ficaram prontas"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "jumped-up",
+              "match": "jumped up",
+              "meaning": "deu um pulo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "ran-out-the-door",
+              "match": "ran out the door",
+              "meaning": "saiu correndo pela porta"
+            }
+          ],
+          "speech": "When the legs were ready, [Pinocchio](/pɪnˈOkiˌO/) jumped up and ran out the door."
+        },
+        {
+          "id": "stop-come-back-my",
+          "en": "“Stop! Come back, my son!” shouted Geppetto, and he ran after him.",
+          "pt": "“Pare! Volte, meu filho!”, gritou Gepeto, e saiu correndo atrás dele.",
+          "words": [
+            {
+              "id": "stop",
+              "match": "Stop",
+              "meaning": "pare!"
+            },
+            {
+              "id": "come-back",
+              "match": "Come back",
+              "meaning": "volte"
+            },
+            {
+              "id": "my-son",
+              "match": "my son",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "shouted",
+              "match": "shouted",
+              "meaning": "gritou"
+            },
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-ran-after-him",
+              "match": "he ran after him",
+              "meaning": "ele correu atrás dele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-talking-cricket",
+      "title": "The Talking Cricket",
+      "titlePt": "O Grilo Falante",
+      "image": "the-talking-cricket",
+      "sentences": [
+        {
+          "id": "pinocchio-ran-all-around",
+          "en": "Pinocchio ran all around town and got home before his father.",
+          "pt": "Pinóquio correu pela cidade toda e chegou em casa antes do pai.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "ran-all-around-town",
+              "match": "ran all around town",
+              "meaning": "correu pela cidade toda"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "got-home",
+              "match": "got home",
+              "meaning": "chegou em casa"
+            },
+            {
+              "id": "before-his-father",
+              "match": "before his father",
+              "meaning": "antes do pai dele"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) ran all around town and got home before his father."
+        },
+        {
+          "id": "cri-cri-said-a",
+          "en": "“Cri-cri,” said a voice. It was a little cricket at the window.",
+          "pt": "“Cri-cri”, disse uma voz. Era um grilinho na janela.",
+          "words": [
+            {
+              "id": "cri-cri",
+              "match": "Cri-cri",
+              "meaning": "cri-cri (o som do grilo)",
+              "phonemes": "kɹˈikɹˈi"
+            },
+            {
+              "id": "said-a-voice",
+              "match": "said a voice",
+              "meaning": "disse uma voz"
+            },
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-little-cricket",
+              "match": "a little cricket",
+              "meaning": "um grilinho"
+            },
+            {
+              "id": "at-the-window",
+              "match": "at the window",
+              "meaning": "na janela"
+            }
+          ],
+          "speech": "“[Cri-cri](/kɹˈikɹˈi/),” said a voice. It was a little cricket at the window."
+        },
+        {
+          "id": "i-have-lived-in",
+          "en": "“I have lived in this room for a hundred years,” he said.",
+          "pt": "“Moro neste quarto há cem anos”, disse ele.",
+          "words": [
+            {
+              "id": "i-have-lived",
+              "match": "I have lived",
+              "meaning": "eu moro (há muito tempo)"
+            },
+            {
+              "id": "in-this-room",
+              "match": "in this room",
+              "meaning": "neste quarto"
+            },
+            {
+              "id": "for-a-hundred-years",
+              "match": "for a hundred years",
+              "meaning": "há cem anos"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "bad-things-happen-to",
+          "en": "“Bad things happen to boys who don't listen to their fathers.”",
+          "pt": "“Coisas ruins acontecem com os meninos que não ouvem o pai.”",
+          "words": [
+            {
+              "id": "bad-things",
+              "match": "Bad things",
+              "meaning": "coisas ruins"
+            },
+            {
+              "id": "happen",
+              "match": "happen",
+              "meaning": "acontecem"
+            },
+            {
+              "id": "to-boys",
+              "match": "to boys",
+              "meaning": "com os meninos"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "dont-listen-to",
+              "match": "don't listen to",
+              "meaning": "não ouvem"
+            },
+            {
+              "id": "their-fathers",
+              "match": "their fathers",
+              "meaning": "o pai deles"
+            }
+          ]
+        },
+        {
+          "id": "you-should-go-to",
+          "en": "“You should go to school or learn a job.”",
+          "pt": "“Você devia ir à escola ou aprender um ofício.”",
+          "words": [
+            {
+              "id": "you-should-go",
+              "match": "You should go",
+              "meaning": "você devia ir"
+            },
+            {
+              "id": "to-school",
+              "match": "to school",
+              "meaning": "à escola"
+            },
+            {
+              "id": "or",
+              "match": "or",
+              "meaning": "ou"
+            },
+            {
+              "id": "learn-a-job",
+              "match": "learn a job",
+              "meaning": "aprender um ofício"
+            }
+          ]
+        },
+        {
+          "id": "i-dont-want-to",
+          "en": "“I don't want to study!” said Pinocchio.",
+          "pt": "“Eu não quero estudar!”, disse Pinóquio.",
+          "words": [
+            {
+              "id": "i-dont-want-to-study",
+              "match": "I don't want to study",
+              "meaning": "eu não quero estudar"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            }
+          ],
+          "speech": "“I don't want to study!” said [Pinocchio](/pɪnˈOkiˌO/)."
+        },
+        {
+          "id": "i-only-want-to",
+          "en": "“I only want to eat, sleep, and play all day.”",
+          "pt": "“Só quero comer, dormir e brincar o dia inteiro.”",
+          "words": [
+            {
+              "id": "i-only-want",
+              "match": "I only want",
+              "meaning": "eu só quero"
+            },
+            {
+              "id": "to-eat",
+              "match": "to eat",
+              "meaning": "comer"
+            },
+            {
+              "id": "sleep",
+              "match": "sleep",
+              "meaning": "dormir"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "play",
+              "match": "play",
+              "meaning": "brincar"
+            },
+            {
+              "id": "all-day",
+              "match": "all day",
+              "meaning": "o dia inteiro"
+            }
+          ]
+        },
+        {
+          "id": "poor-pinocchio-said-the",
+          "en": "“Poor Pinocchio,” said the cricket. “You really have a wooden head!”",
+          "pt": "“Coitado do Pinóquio”, disse o grilo. “Você tem mesmo a cabeça de madeira!”",
+          "words": [
+            {
+              "id": "poor-pinocchio",
+              "match": "Poor Pinocchio",
+              "meaning": "coitado do Pinóquio",
+              "phonemes": "pˈʊɹ pɪnˈOkiˌO"
+            },
+            {
+              "id": "said-the-cricket",
+              "match": "said the cricket",
+              "meaning": "disse o grilo"
+            },
+            {
+              "id": "you-really-have",
+              "match": "You really have",
+              "meaning": "você tem mesmo"
+            },
+            {
+              "id": "a-wooden-head",
+              "match": "a wooden head",
+              "meaning": "uma cabeça de madeira (cabeça dura)"
+            }
+          ],
+          "speech": "“Poor [Pinocchio](/pɪnˈOkiˌO/),” said the cricket. “You really have a wooden head!”"
+        },
+        {
+          "id": "pinocchio-got-very-angry",
+          "en": "Pinocchio got very angry and threw a hammer at him.",
+          "pt": "Pinóquio ficou muito bravo e jogou um martelo nele.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "got-very-angry",
+              "match": "got very angry",
+              "meaning": "ficou muito bravo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "threw",
+              "match": "threw",
+              "meaning": "jogou (passado de “throw”)"
+            },
+            {
+              "id": "a-hammer",
+              "match": "a hammer",
+              "meaning": "um martelo"
+            },
+            {
+              "id": "at-him",
+              "match": "at him",
+              "meaning": "nele"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) got very angry and threw a hammer at him."
+        },
+        {
+          "id": "but-the-cricket-was",
+          "en": "But the cricket was quick and jumped out of the window just in time.",
+          "pt": "Mas o grilo foi rápido e pulou pela janela bem a tempo.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-cricket",
+              "match": "the cricket",
+              "meaning": "o grilo"
+            },
+            {
+              "id": "was-quick",
+              "match": "was quick",
+              "meaning": "foi rápido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "jumped-out-of-the-window",
+              "match": "jumped out of the window",
+              "meaning": "pulou pela janela"
+            },
+            {
+              "id": "just-in-time",
+              "match": "just in time",
+              "meaning": "bem a tempo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geppettos-coat",
+      "title": "Geppetto's Coat",
+      "titlePt": "O casaco de Gepeto",
+      "image": "geppettos-coat",
+      "sentences": [
+        {
+          "id": "that-evening-pinocchio-said",
+          "en": "That evening, Pinocchio said, “Father, I want to go to school.”",
+          "pt": "Naquela noite, Pinóquio disse: “Papai, eu quero ir à escola.”",
+          "words": [
+            {
+              "id": "that-evening",
+              "match": "That evening",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "i-want-to-go",
+              "match": "I want to go",
+              "meaning": "eu quero ir"
+            },
+            {
+              "id": "to-school",
+              "match": "to school",
+              "meaning": "à escola"
+            }
+          ],
+          "speech": "That evening, [Pinocchio](/pɪnˈOkiˌO/) said, “Father, I want to go to school.”"
+        },
+        {
+          "id": "geppetto-made-him-a",
+          "en": "Geppetto made him a suit of flowery paper and shoes of tree bark.",
+          "pt": "Gepeto fez para ele uma roupa de papel florido e sapatos de casca de árvore.",
+          "words": [
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "made-him",
+              "match": "made him",
+              "meaning": "fez para ele"
+            },
+            {
+              "id": "a-suit",
+              "match": "a suit",
+              "meaning": "uma roupa"
+            },
+            {
+              "id": "of-flowery-paper",
+              "match": "of flowery paper",
+              "meaning": "de papel florido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "shoes",
+              "match": "shoes",
+              "meaning": "sapatos"
+            },
+            {
+              "id": "of-tree-bark",
+              "match": "of tree bark",
+              "meaning": "de casca de árvore"
+            }
+          ]
+        },
+        {
+          "id": "he-also-made-him",
+          "en": "He also made him a little hat out of soft bread.",
+          "pt": "Também fez um chapeuzinho de miolo de pão.",
+          "words": [
+            {
+              "id": "he-also-made-him",
+              "match": "He also made him",
+              "meaning": "ele também fez para ele"
+            },
+            {
+              "id": "a-little-hat",
+              "match": "a little hat",
+              "meaning": "um chapeuzinho"
+            },
+            {
+              "id": "out-of-soft-bread",
+              "match": "out of soft bread",
+              "meaning": "de miolo de pão"
+            }
+          ]
+        },
+        {
+          "id": "but-pinocchio-needed-a",
+          "en": "But Pinocchio needed a school book, and Geppetto had no money.",
+          "pt": "Mas Pinóquio precisava de um livro para a escola, e Gepeto não tinha dinheiro.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "needed",
+              "match": "needed",
+              "meaning": "precisava de"
+            },
+            {
+              "id": "a-school-book",
+              "match": "a school book",
+              "meaning": "um livro escolar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "had-no-money",
+              "match": "had no money",
+              "meaning": "não tinha dinheiro"
+            }
+          ],
+          "speech": "But [Pinocchio](/pɪnˈOkiˌO/) needed a school book, and Geppetto had no money."
+        },
+        {
+          "id": "the-old-man-put",
+          "en": "The old man put on his coat and went out into the snow.",
+          "pt": "O velho vestiu o casaco e saiu na neve.",
+          "words": [
+            {
+              "id": "the-old-man",
+              "match": "The old man",
+              "meaning": "o velho"
+            },
+            {
+              "id": "put-on",
+              "match": "put on",
+              "meaning": "vestiu"
+            },
+            {
+              "id": "his-coat",
+              "match": "his coat",
+              "meaning": "o casaco dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "went-out",
+              "match": "went out",
+              "meaning": "saiu"
+            },
+            {
+              "id": "into-the-snow",
+              "match": "into the snow",
+              "meaning": "para a neve"
+            }
+          ]
+        },
+        {
+          "id": "when-he-came-back",
+          "en": "When he came back, he had a book, but he didn't have his coat.",
+          "pt": "Quando voltou, trazia um livro, mas estava sem o casaco.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "he-came-back",
+              "match": "he came back",
+              "meaning": "ele voltou"
+            },
+            {
+              "id": "he-had-a-book",
+              "match": "he had a book",
+              "meaning": "ele tinha um livro"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-didnt-have",
+              "match": "he didn't have",
+              "meaning": "ele não tinha"
+            },
+            {
+              "id": "his-coat",
+              "match": "his coat",
+              "meaning": "o casaco dele"
+            }
+          ]
+        },
+        {
+          "id": "i-sold-it-he",
+          "en": "“I sold it,” he said with a smile. “I was too hot anyway.”",
+          "pt": "“Eu o vendi”, disse com um sorriso. “Eu estava mesmo com calor.”",
+          "words": [
+            {
+              "id": "i-sold-it",
+              "match": "I sold it",
+              "meaning": "eu o vendi (passado de “sell”)"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "with-a-smile",
+              "match": "with a smile",
+              "meaning": "com um sorriso"
+            },
+            {
+              "id": "i-was-too-hot",
+              "match": "I was too hot",
+              "meaning": "eu estava com muito calor"
+            },
+            {
+              "id": "anyway",
+              "match": "anyway",
+              "meaning": "mesmo, de qualquer jeito"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-understood-and-he",
+          "en": "Pinocchio understood, and he hugged his father very tightly.",
+          "pt": "Pinóquio entendeu e abraçou o pai bem forte.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "understood",
+              "match": "understood",
+              "meaning": "entendeu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-hugged",
+              "match": "he hugged",
+              "meaning": "ele abraçou"
+            },
+            {
+              "id": "his-father",
+              "match": "his father",
+              "meaning": "o pai dele"
+            },
+            {
+              "id": "very-tightly",
+              "match": "very tightly",
+              "meaning": "bem forte"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) understood, and he hugged his father very tightly."
+        }
+      ]
+    },
+    {
+      "id": "the-puppet-theater",
+      "title": "The Puppet Theater",
+      "titlePt": "O teatro de bonecos",
+      "image": "the-puppet-theater",
+      "sentences": [
+        {
+          "id": "one-morning-in-spring",
+          "en": "One morning in spring, Pinocchio walked to school with his new book.",
+          "pt": "Numa manhã de primavera, Pinóquio foi para a escola com o livro novo.",
+          "words": [
+            {
+              "id": "one-morning-in-spring",
+              "match": "One morning in spring",
+              "meaning": "numa manhã de primavera"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "walked",
+              "match": "walked",
+              "meaning": "foi a pé"
+            },
+            {
+              "id": "to-school",
+              "match": "to school",
+              "meaning": "para a escola"
+            },
+            {
+              "id": "with-his-new-book",
+              "match": "with his new book",
+              "meaning": "com o livro novo dele"
+            }
+          ],
+          "speech": "One morning in spring, [Pinocchio](/pɪnˈOkiˌO/) walked to school with his new book."
+        },
+        {
+          "id": "on-the-way-he",
+          "en": "On the way, he heard drums and happy music.",
+          "pt": "No caminho, ouviu tambores e uma música alegre.",
+          "words": [
+            {
+              "id": "on-the-way",
+              "match": "On the way",
+              "meaning": "no caminho"
+            },
+            {
+              "id": "he-heard",
+              "match": "he heard",
+              "meaning": "ele ouviu (passado de “hear”)"
+            },
+            {
+              "id": "drums",
+              "match": "drums",
+              "meaning": "tambores"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "happy-music",
+              "match": "happy music",
+              "meaning": "uma música alegre"
+            }
+          ]
+        },
+        {
+          "id": "it-was-a-puppet",
+          "en": "It was a puppet theater, and he wanted to see the show very much.",
+          "pt": "Era um teatro de bonecos, e ele queria muito ver o espetáculo.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-puppet-theater",
+              "match": "a puppet theater",
+              "meaning": "um teatro de bonecos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-wanted-to-see",
+              "match": "he wanted to see",
+              "meaning": "ele queria ver"
+            },
+            {
+              "id": "the-show",
+              "match": "the show",
+              "meaning": "o espetáculo"
+            },
+            {
+              "id": "very-much",
+              "match": "very much",
+              "meaning": "muito"
+            }
+          ]
+        },
+        {
+          "id": "he-forgot-about-school",
+          "en": "He forgot about school and sold his new book to buy a ticket.",
+          "pt": "Ele se esqueceu da escola e vendeu o livro novo para comprar um ingresso.",
+          "words": [
+            {
+              "id": "he-forgot-about",
+              "match": "He forgot about",
+              "meaning": "ele se esqueceu de"
+            },
+            {
+              "id": "school",
+              "match": "school",
+              "meaning": "escola"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sold",
+              "match": "sold",
+              "meaning": "vendeu"
+            },
+            {
+              "id": "his-new-book",
+              "match": "his new book",
+              "meaning": "o livro novo dele"
+            },
+            {
+              "id": "to-buy",
+              "match": "to buy",
+              "meaning": "para comprar"
+            },
+            {
+              "id": "a-ticket",
+              "match": "a ticket",
+              "meaning": "um ingresso"
+            }
+          ]
+        },
+        {
+          "id": "inside-the-other-puppets",
+          "en": "Inside, the other puppets saw him and shouted, “It's our brother!”",
+          "pt": "Lá dentro, os outros bonecos o viram e gritaram: “É o nosso irmão!”",
+          "words": [
+            {
+              "id": "inside",
+              "match": "Inside",
+              "meaning": "lá dentro"
+            },
+            {
+              "id": "the-other-puppets",
+              "match": "the other puppets",
+              "meaning": "os outros bonecos"
+            },
+            {
+              "id": "saw-him",
+              "match": "saw him",
+              "meaning": "o viram"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "shouted",
+              "match": "shouted",
+              "meaning": "gritaram"
+            },
+            {
+              "id": "its",
+              "match": "It's",
+              "meaning": "é"
+            },
+            {
+              "id": "our-brother",
+              "match": "our brother",
+              "meaning": "o nosso irmão"
+            }
+          ]
+        },
+        {
+          "id": "then-the-owner-of",
+          "en": "Then the owner of the theater, Fire-Eater, came out with his long black beard.",
+          "pt": "Então o dono do teatro, Come-Fogo, apareceu com sua longa barba preta.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-owner-of-the-theater",
+              "match": "the owner of the theater",
+              "meaning": "o dono do teatro"
+            },
+            {
+              "id": "fire-eater",
+              "match": "Fire-Eater",
+              "meaning": "Come-Fogo (nome do dono)"
+            },
+            {
+              "id": "came-out",
+              "match": "came out",
+              "meaning": "apareceu, saiu"
+            },
+            {
+              "id": "with-his-long-black-beard",
+              "match": "with his long black beard",
+              "meaning": "com sua longa barba preta"
+            }
+          ]
+        },
+        {
+          "id": "he-looked-very-frightening",
+          "en": "He looked very frightening, but he had a soft heart.",
+          "pt": "Ele dava muito medo, mas tinha um coração mole.",
+          "words": [
+            {
+              "id": "he-looked",
+              "match": "He looked",
+              "meaning": "ele parecia"
+            },
+            {
+              "id": "very-frightening",
+              "match": "very frightening",
+              "meaning": "muito assustador"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-had-a-soft-heart",
+              "match": "he had a soft heart",
+              "meaning": "ele tinha um coração mole"
+            }
+          ]
+        },
+        {
+          "id": "when-pinocchio-told-him",
+          "en": "When Pinocchio told him about his poor father, Fire-Eater began to sneeze.",
+          "pt": "Quando Pinóquio lhe falou do pai pobre, Come-Fogo começou a espirrar.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "told-him",
+              "match": "told him",
+              "meaning": "contou a ele"
+            },
+            {
+              "id": "about-his-poor-father",
+              "match": "about his poor father",
+              "meaning": "sobre o pai pobre dele"
+            },
+            {
+              "id": "fire-eater",
+              "match": "Fire-Eater",
+              "meaning": "Come-Fogo"
+            },
+            {
+              "id": "began-to-sneeze",
+              "match": "began to sneeze",
+              "meaning": "começou a espirrar"
+            }
+          ],
+          "speech": "When [Pinocchio](/pɪnˈOkiˌO/) told him about his poor father, Fire-Eater began to sneeze."
+        },
+        {
+          "id": "achoo-take-these-five",
+          "en": "“Achoo! Take these five gold coins to your father,” he said.",
+          "pt": "“Atchim! Leve estas cinco moedas de ouro para o seu pai”, disse ele.",
+          "words": [
+            {
+              "id": "achoo",
+              "match": "Achoo",
+              "meaning": "atchim!"
+            },
+            {
+              "id": "take",
+              "match": "Take",
+              "meaning": "leve"
+            },
+            {
+              "id": "these-five-gold-coins",
+              "match": "these five gold coins",
+              "meaning": "estas cinco moedas de ouro"
+            },
+            {
+              "id": "to-your-father",
+              "match": "to your father",
+              "meaning": "para o seu pai"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-fox-and-the-cat",
+      "title": "The Fox and the Cat",
+      "titlePt": "A Raposa e o Gato",
+      "image": "the-fox-and-the-cat",
+      "sentences": [
+        {
+          "id": "pinocchio-started-for-home",
+          "en": "Pinocchio started for home with the coins in his pocket.",
+          "pt": "Pinóquio pegou o caminho de casa com as moedas no bolso.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "started-for-home",
+              "match": "started for home",
+              "meaning": "pegou o caminho de casa"
+            },
+            {
+              "id": "with-the-coins",
+              "match": "with the coins",
+              "meaning": "com as moedas"
+            },
+            {
+              "id": "in-his-pocket",
+              "match": "in his pocket",
+              "meaning": "no bolso"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) started for home with the coins in his pocket."
+        },
+        {
+          "id": "soon-he-met-a",
+          "en": "Soon he met a Fox and a Cat with big smiles.",
+          "pt": "Logo ele encontrou uma Raposa e um Gato com grandes sorrisos.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "he-met",
+              "match": "he met",
+              "meaning": "ele encontrou (passado de “meet”)"
+            },
+            {
+              "id": "a-fox",
+              "match": "a Fox",
+              "meaning": "uma Raposa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-cat",
+              "match": "a Cat",
+              "meaning": "um Gato"
+            },
+            {
+              "id": "with-big-smiles",
+              "match": "with big smiles",
+              "meaning": "com grandes sorrisos"
+            }
+          ]
+        },
+        {
+          "id": "where-are-you-going",
+          "en": "“Where are you going with all that money?” asked the Fox.",
+          "pt": "“Aonde você vai com todo esse dinheiro?”, perguntou a Raposa.",
+          "words": [
+            {
+              "id": "where",
+              "match": "Where",
+              "meaning": "aonde"
+            },
+            {
+              "id": "are-you-going",
+              "match": "are you going",
+              "meaning": "você vai"
+            },
+            {
+              "id": "with-all-that-money",
+              "match": "with all that money",
+              "meaning": "com todo esse dinheiro"
+            },
+            {
+              "id": "asked-the-fox",
+              "match": "asked the Fox",
+              "meaning": "perguntou a Raposa"
+            }
+          ]
+        },
+        {
+          "id": "im-going-to-buy",
+          "en": "“I'm going to buy my father a new coat,” said Pinocchio proudly.",
+          "pt": "“Vou comprar um casaco novo para o meu pai”, disse Pinóquio, orgulhoso.",
+          "words": [
+            {
+              "id": "im-going-to-buy",
+              "match": "I'm going to buy",
+              "meaning": "eu vou comprar"
+            },
+            {
+              "id": "my-father",
+              "match": "my father",
+              "meaning": "para o meu pai"
+            },
+            {
+              "id": "a-new-coat",
+              "match": "a new coat",
+              "meaning": "um casaco novo"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "proudly",
+              "match": "proudly",
+              "meaning": "orgulhoso"
+            }
+          ],
+          "speech": "“I'm going to buy my father a new coat,” said [Pinocchio](/pɪnˈOkiˌO/) proudly."
+        },
+        {
+          "id": "only-one-coat-you",
+          "en": "“Only one coat? You could buy a hundred coats!” said the Fox.",
+          "pt": "“Só um casaco? Você poderia comprar cem casacos!”, disse a Raposa.",
+          "words": [
+            {
+              "id": "only-one-coat",
+              "match": "Only one coat",
+              "meaning": "só um casaco"
+            },
+            {
+              "id": "you-could-buy",
+              "match": "You could buy",
+              "meaning": "você poderia comprar"
+            },
+            {
+              "id": "a-hundred-coats",
+              "match": "a hundred coats",
+              "meaning": "cem casacos"
+            },
+            {
+              "id": "said-the-fox",
+              "match": "said the Fox",
+              "meaning": "disse a Raposa"
+            }
+          ]
+        },
+        {
+          "id": "plant-your-coins-in",
+          "en": "“Plant your coins in the Field of Miracles,” said the Cat.",
+          "pt": "“Plante suas moedas no Campo dos Milagres”, disse o Gato.",
+          "words": [
+            {
+              "id": "plant",
+              "match": "Plant",
+              "meaning": "plante"
+            },
+            {
+              "id": "your-coins",
+              "match": "your coins",
+              "meaning": "suas moedas"
+            },
+            {
+              "id": "in-the-field-of-miracles",
+              "match": "in the Field of Miracles",
+              "meaning": "no Campo dos Milagres"
+            },
+            {
+              "id": "said-the-cat",
+              "match": "said the Cat",
+              "meaning": "disse o Gato"
+            }
+          ]
+        },
+        {
+          "id": "in-the-morning-you",
+          "en": "“In the morning, you will find a tree full of gold!”",
+          "pt": "“De manhã, você vai encontrar uma árvore cheia de ouro!”",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "you-will-find",
+              "match": "you will find",
+              "meaning": "você vai encontrar"
+            },
+            {
+              "id": "a-tree",
+              "match": "a tree",
+              "meaning": "uma árvore"
+            },
+            {
+              "id": "full-of-gold",
+              "match": "full of gold",
+              "meaning": "cheia de ouro"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-knew-that-he",
+          "en": "Pinocchio knew that he should go home, but he went with them.",
+          "pt": "Pinóquio sabia que devia ir para casa, mas foi com eles.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "knew",
+              "match": "knew",
+              "meaning": "sabia (passado de “know”)"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-should-go-home",
+              "match": "he should go home",
+              "meaning": "ele devia ir para casa"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-went-with-them",
+              "match": "he went with them",
+              "meaning": "ele foi com eles"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) knew that he should go home, but he went with them."
+        },
+        {
+          "id": "they-stopped-at-an",
+          "en": "They stopped at an inn, ate a huge dinner, and left him the bill.",
+          "pt": "Eles pararam numa estalagem, comeram um jantar enorme e deixaram a conta para ele.",
+          "words": [
+            {
+              "id": "they-stopped",
+              "match": "They stopped",
+              "meaning": "eles pararam"
+            },
+            {
+              "id": "at-an-inn",
+              "match": "at an inn",
+              "meaning": "numa estalagem"
+            },
+            {
+              "id": "ate",
+              "match": "ate",
+              "meaning": "comeram (passado de “eat”)"
+            },
+            {
+              "id": "a-huge-dinner",
+              "match": "a huge dinner",
+              "meaning": "um jantar enorme"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "left-him",
+              "match": "left him",
+              "meaning": "deixaram para ele"
+            },
+            {
+              "id": "the-bill",
+              "match": "the bill",
+              "meaning": "a conta"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-paid-with-one",
+          "en": "Pinocchio paid with one gold coin and went alone into the dark forest to find them.",
+          "pt": "Pinóquio pagou com uma moeda de ouro e entrou sozinho na floresta escura para procurá-los.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "paid",
+              "match": "paid",
+              "meaning": "pagou"
+            },
+            {
+              "id": "with-one-gold-coin",
+              "match": "with one gold coin",
+              "meaning": "com uma moeda de ouro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "went",
+              "match": "went",
+              "meaning": "foi"
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinho"
+            },
+            {
+              "id": "into-the-dark-forest",
+              "match": "into the dark forest",
+              "meaning": "para dentro da floresta escura"
+            },
+            {
+              "id": "to-find-them",
+              "match": "to find them",
+              "meaning": "para encontrá-los"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) paid with one gold coin and went alone into the dark forest to find them."
+        }
+      ]
+    },
+    {
+      "id": "the-girl-with-blue-hair",
+      "title": "The Girl with Blue Hair",
+      "titlePt": "A menina de cabelo azul",
+      "image": "the-girl-with-blue-hair",
+      "sentences": [
+        {
+          "id": "late-at-night-he",
+          "en": "Late at night, he was lost, cold, and afraid.",
+          "pt": "Tarde da noite, ele estava perdido, com frio e com medo.",
+          "words": [
+            {
+              "id": "late-at-night",
+              "match": "Late at night",
+              "meaning": "tarde da noite"
+            },
+            {
+              "id": "he-was-lost",
+              "match": "he was lost",
+              "meaning": "ele estava perdido"
+            },
+            {
+              "id": "cold",
+              "match": "cold",
+              "meaning": "com frio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "afraid",
+              "match": "afraid",
+              "meaning": "com medo"
+            }
+          ]
+        },
+        {
+          "id": "then-he-saw-a",
+          "en": "Then he saw a small white house between the trees.",
+          "pt": "Então ele viu uma casinha branca entre as árvores.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu (passado de “see”)"
+            },
+            {
+              "id": "a-small-white-house",
+              "match": "a small white house",
+              "meaning": "uma casinha branca"
+            },
+            {
+              "id": "between-the-trees",
+              "match": "between the trees",
+              "meaning": "entre as árvores"
+            }
+          ]
+        },
+        {
+          "id": "a-girl-with-blue",
+          "en": "A girl with blue hair opened the door. She was a good fairy.",
+          "pt": "Uma menina de cabelo azul abriu a porta. Ela era uma fada boa.",
+          "words": [
+            {
+              "id": "a-girl",
+              "match": "A girl",
+              "meaning": "uma menina"
+            },
+            {
+              "id": "with-blue-hair",
+              "match": "with blue hair",
+              "meaning": "de cabelo azul"
+            },
+            {
+              "id": "opened",
+              "match": "opened",
+              "meaning": "abriu"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "she-was",
+              "match": "She was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "a-good-fairy",
+              "match": "a good fairy",
+              "meaning": "uma fada boa"
+            }
+          ]
+        },
+        {
+          "id": "she-gave-him-hot",
+          "en": "She gave him hot soup and a warm bed, and she asked about his coins.",
+          "pt": "Ela lhe deu sopa quente e uma cama quentinha e perguntou pelas moedas.",
+          "words": [
+            {
+              "id": "she-gave-him",
+              "match": "She gave him",
+              "meaning": "ela deu a ele"
+            },
+            {
+              "id": "hot-soup",
+              "match": "hot soup",
+              "meaning": "sopa quente"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "a-warm-bed",
+              "match": "a warm bed",
+              "meaning": "uma cama quentinha"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "she-asked-about",
+              "match": "she asked about",
+              "meaning": "ela perguntou sobre"
+            },
+            {
+              "id": "his-coins",
+              "match": "his coins",
+              "meaning": "as moedas dele"
+            }
+          ]
+        },
+        {
+          "id": "i-lost-them-said",
+          "en": "“I lost them,” said Pinocchio, but they were in his pocket.",
+          "pt": "“Eu as perdi”, disse Pinóquio, mas elas estavam no bolso.",
+          "words": [
+            {
+              "id": "i-lost-them",
+              "match": "I lost them",
+              "meaning": "eu as perdi (passado de “lose”)"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-were",
+              "match": "they were",
+              "meaning": "elas estavam"
+            },
+            {
+              "id": "in-his-pocket",
+              "match": "in his pocket",
+              "meaning": "no bolso dele"
+            }
+          ],
+          "speech": "“I lost them,” said [Pinocchio](/pɪnˈOkiˌO/), but they were in his pocket."
+        },
+        {
+          "id": "at-once-his-nose",
+          "en": "At once, his nose grew longer.",
+          "pt": "Na mesma hora, o nariz dele ficou mais comprido.",
+          "words": [
+            {
+              "id": "at-once",
+              "match": "At once",
+              "meaning": "na mesma hora"
+            },
+            {
+              "id": "his-nose",
+              "match": "his nose",
+              "meaning": "o nariz dele"
+            },
+            {
+              "id": "grew-longer",
+              "match": "grew longer",
+              "meaning": "ficou mais comprido"
+            }
+          ]
+        },
+        {
+          "id": "where-did-you-lose",
+          "en": "“Where did you lose them?” she asked. “In the forest,” he said.",
+          "pt": "“Onde você as perdeu?”, perguntou ela. “Na floresta”, disse ele.",
+          "words": [
+            {
+              "id": "where",
+              "match": "Where",
+              "meaning": "onde"
+            },
+            {
+              "id": "did-you-lose-them",
+              "match": "did you lose them",
+              "meaning": "você as perdeu"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            },
+            {
+              "id": "in-the-forest",
+              "match": "In the forest",
+              "meaning": "na floresta"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "his-nose-grew-longer",
+          "en": "His nose grew longer and longer, until it almost touched the wall.",
+          "pt": "O nariz foi ficando cada vez mais comprido, até quase encostar na parede.",
+          "words": [
+            {
+              "id": "his-nose",
+              "match": "His nose",
+              "meaning": "o nariz dele"
+            },
+            {
+              "id": "grew",
+              "match": "grew",
+              "meaning": "ficou (passado de “grow”)"
+            },
+            {
+              "id": "longer-and-longer",
+              "match": "longer and longer",
+              "meaning": "cada vez mais comprido"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "it-almost-touched",
+              "match": "it almost touched",
+              "meaning": "ele quase encostou em"
+            },
+            {
+              "id": "the-wall",
+              "match": "the wall",
+              "meaning": "a parede"
+            }
+          ]
+        },
+        {
+          "id": "the-fairy-laughed-i",
+          "en": "The fairy laughed. “I know you are lying, because your nose shows it.”",
+          "pt": "A fada riu. “Eu sei que você está mentindo, porque o seu nariz mostra.”",
+          "words": [
+            {
+              "id": "the-fairy",
+              "match": "The fairy",
+              "meaning": "a fada"
+            },
+            {
+              "id": "laughed",
+              "match": "laughed",
+              "meaning": "riu"
+            },
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "eu sei que"
+            },
+            {
+              "id": "you-are-lying",
+              "match": "you are lying",
+              "meaning": "você está mentindo"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "your-nose",
+              "match": "your nose",
+              "meaning": "o seu nariz"
+            },
+            {
+              "id": "shows-it",
+              "match": "shows it",
+              "meaning": "mostra isso"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-said-he-was",
+          "en": "Pinocchio said he was sorry and told her the truth.",
+          "pt": "Pinóquio pediu desculpa e contou a verdade.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "said-he-was-sorry",
+              "match": "said he was sorry",
+              "meaning": "pediu desculpa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "told-her",
+              "match": "told her",
+              "meaning": "contou a ela"
+            },
+            {
+              "id": "the-truth",
+              "match": "the truth",
+              "meaning": "a verdade"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) said he was sorry and told her the truth."
+        },
+        {
+          "id": "then-she-clapped-her",
+          "en": "Then she clapped her hands, and woodpeckers made his nose small again.",
+          "pt": "Então ela bateu palmas, e uns pica-paus deixaram o nariz dele pequeno de novo.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-clapped-her-hands",
+              "match": "she clapped her hands",
+              "meaning": "ela bateu palmas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "woodpeckers",
+              "match": "woodpeckers",
+              "meaning": "pica-paus"
+            },
+            {
+              "id": "made-his-nose-small-again",
+              "match": "made his nose small again",
+              "meaning": "deixaram o nariz dele pequeno de novo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-empty-hole",
+      "title": "The Empty Hole",
+      "titlePt": "O buraco vazio",
+      "image": "the-empty-hole",
+      "sentences": [
+        {
+          "id": "the-next-day-the",
+          "en": "The next day, the fairy said Geppetto was coming, and Pinocchio went to meet him.",
+          "pt": "No dia seguinte, a fada disse que Gepeto estava a caminho, e Pinóquio foi ao encontro dele.",
+          "words": [
+            {
+              "id": "the-next-day",
+              "match": "The next day",
+              "meaning": "no dia seguinte"
+            },
+            {
+              "id": "the-fairy",
+              "match": "the fairy",
+              "meaning": "a fada"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse que"
+            },
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "was-coming",
+              "match": "was coming",
+              "meaning": "estava a caminho"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "went-to-meet-him",
+              "match": "went to meet him",
+              "meaning": "foi ao encontro dele"
+            }
+          ],
+          "speech": "The next day, the fairy said Geppetto was coming, and [Pinocchio](/pɪnˈOkiˌO/) went to meet him."
+        },
+        {
+          "id": "but-on-the-road",
+          "en": "But on the road, he met the Fox and the Cat again.",
+          "pt": "Mas, na estrada, encontrou de novo a Raposa e o Gato.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "on-the-road",
+              "match": "on the road",
+              "meaning": "na estrada"
+            },
+            {
+              "id": "he-met",
+              "match": "he met",
+              "meaning": "ele encontrou"
+            },
+            {
+              "id": "the-fox",
+              "match": "the Fox",
+              "meaning": "a Raposa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-cat",
+              "match": "the Cat",
+              "meaning": "o Gato"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "he-believed-them-and",
+          "en": "He believed them and went to the Field of Miracles.",
+          "pt": "Ele acreditou neles e foi ao Campo dos Milagres.",
+          "words": [
+            {
+              "id": "he-believed-them",
+              "match": "He believed them",
+              "meaning": "ele acreditou neles"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "went",
+              "match": "went",
+              "meaning": "foi"
+            },
+            {
+              "id": "to-the-field-of-miracles",
+              "match": "to the Field of Miracles",
+              "meaning": "ao Campo dos Milagres"
+            }
+          ]
+        },
+        {
+          "id": "he-dug-a-hole",
+          "en": "He dug a hole, put in his four coins, and watered the ground.",
+          "pt": "Ele cavou um buraco, colocou as quatro moedas e regou a terra.",
+          "words": [
+            {
+              "id": "he-dug-a-hole",
+              "match": "He dug a hole",
+              "meaning": "ele cavou um buraco (passado de “dig”)"
+            },
+            {
+              "id": "put-in",
+              "match": "put in",
+              "meaning": "colocou dentro"
+            },
+            {
+              "id": "his-four-coins",
+              "match": "his four coins",
+              "meaning": "as quatro moedas dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "watered-the-ground",
+              "match": "watered the ground",
+              "meaning": "regou a terra"
+            }
+          ]
+        },
+        {
+          "id": "when-he-came-back",
+          "en": "When he came back later, there was no tree.",
+          "pt": "Quando voltou mais tarde, não havia árvore nenhuma.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "he-came-back",
+              "match": "he came back",
+              "meaning": "ele voltou"
+            },
+            {
+              "id": "later",
+              "match": "later",
+              "meaning": "mais tarde"
+            },
+            {
+              "id": "there-was-no-tree",
+              "match": "there was no tree",
+              "meaning": "não havia árvore nenhuma"
+            }
+          ]
+        },
+        {
+          "id": "he-dug-and-dug",
+          "en": "He dug and dug, but the hole was empty.",
+          "pt": "Ele cavou e cavou, mas o buraco estava vazio.",
+          "words": [
+            {
+              "id": "he-dug-and-dug",
+              "match": "He dug and dug",
+              "meaning": "ele cavou e cavou"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-hole",
+              "match": "the hole",
+              "meaning": "o buraco"
+            },
+            {
+              "id": "was-empty",
+              "match": "was empty",
+              "meaning": "estava vazio"
+            }
+          ]
+        },
+        {
+          "id": "the-fox-and-the",
+          "en": "The Fox and the Cat had taken all his money!",
+          "pt": "A Raposa e o Gato tinham levado todo o dinheiro dele!",
+          "words": [
+            {
+              "id": "the-fox",
+              "match": "The Fox",
+              "meaning": "a Raposa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-cat",
+              "match": "the Cat",
+              "meaning": "o Gato"
+            },
+            {
+              "id": "had-taken",
+              "match": "had taken",
+              "meaning": "tinham levado"
+            },
+            {
+              "id": "all-his-money",
+              "match": "all his money",
+              "meaning": "todo o dinheiro dele"
+            }
+          ]
+        },
+        {
+          "id": "a-parrot-laughed-at",
+          "en": "A parrot laughed at him. “Money doesn't grow on trees!”",
+          "pt": "Um papagaio riu dele. “Dinheiro não nasce em árvore!”",
+          "words": [
+            {
+              "id": "a-parrot",
+              "match": "A parrot",
+              "meaning": "um papagaio"
+            },
+            {
+              "id": "laughed-at-him",
+              "match": "laughed at him",
+              "meaning": "riu dele"
+            },
+            {
+              "id": "money-doesnt-grow-on-trees",
+              "match": "Money doesn't grow on trees",
+              "meaning": "dinheiro não nasce em árvore"
+            }
+          ]
+        },
+        {
+          "id": "then-a-pigeon-brought",
+          "en": "Then a pigeon brought bad news.",
+          "pt": "Então um pombo trouxe uma má notícia.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "a-pigeon",
+              "match": "a pigeon",
+              "meaning": "um pombo"
+            },
+            {
+              "id": "brought-bad-news",
+              "match": "brought bad news",
+              "meaning": "trouxe uma má notícia (passado de “bring”)"
+            }
+          ]
+        },
+        {
+          "id": "your-father-made-a",
+          "en": "“Your father made a little boat and went to sea to look for you.”",
+          "pt": "“Seu pai fez um barquinho e foi para o mar procurar você.”",
+          "words": [
+            {
+              "id": "your-father",
+              "match": "Your father",
+              "meaning": "o seu pai"
+            },
+            {
+              "id": "made-a-little-boat",
+              "match": "made a little boat",
+              "meaning": "fez um barquinho"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "went-to-sea",
+              "match": "went to sea",
+              "meaning": "foi para o mar"
+            },
+            {
+              "id": "to-look-for-you",
+              "match": "to look for you",
+              "meaning": "para procurar você"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-ran-to-the",
+          "en": "Pinocchio ran to the beach, but the boat had disappeared in the waves.",
+          "pt": "Pinóquio correu até a praia, mas o barco tinha sumido nas ondas.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "ran-to-the-beach",
+              "match": "ran to the beach",
+              "meaning": "correu até a praia"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-boat",
+              "match": "the boat",
+              "meaning": "o barco"
+            },
+            {
+              "id": "had-disappeared",
+              "match": "had disappeared",
+              "meaning": "tinha sumido"
+            },
+            {
+              "id": "in-the-waves",
+              "match": "in the waves",
+              "meaning": "nas ondas"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) ran to the beach, but the boat had disappeared in the waves."
+        }
+      ]
+    },
+    {
+      "id": "the-land-of-toys",
+      "title": "The Land of Toys",
+      "titlePt": "O País dos Brinquedos",
+      "image": "the-land-of-toys",
+      "sentences": [
+        {
+          "id": "pinocchio-could-not-find",
+          "en": "Pinocchio could not find his father, but he found the fairy again.",
+          "pt": "Pinóquio não conseguiu achar o pai, mas reencontrou a fada.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "could-not-find",
+              "match": "could not find",
+              "meaning": "não conseguiu achar"
+            },
+            {
+              "id": "his-father",
+              "match": "his father",
+              "meaning": "o pai dele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-found",
+              "match": "he found",
+              "meaning": "ele achou (passado de “find”)"
+            },
+            {
+              "id": "the-fairy",
+              "match": "the fairy",
+              "meaning": "a fada"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) could not find his father, but he found the fairy again."
+        },
+        {
+          "id": "he-promised-to-be",
+          "en": "He promised to be good, and he went to school for a whole year.",
+          "pt": "Ele prometeu se comportar e foi à escola durante um ano inteiro.",
+          "words": [
+            {
+              "id": "he-promised-to-be-good",
+              "match": "He promised to be good",
+              "meaning": "ele prometeu se comportar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-went-to-school",
+              "match": "he went to school",
+              "meaning": "ele foi à escola"
+            },
+            {
+              "id": "for-a-whole-year",
+              "match": "for a whole year",
+              "meaning": "durante um ano inteiro"
+            }
+          ]
+        },
+        {
+          "id": "tomorrow-you-will-be",
+          "en": "“Tomorrow you will be a real boy,” the fairy told him.",
+          "pt": "“Amanhã você vai ser um menino de verdade”, disse a fada.",
+          "words": [
+            {
+              "id": "tomorrow",
+              "match": "Tomorrow",
+              "meaning": "amanhã"
+            },
+            {
+              "id": "you-will-be",
+              "match": "you will be",
+              "meaning": "você vai ser"
+            },
+            {
+              "id": "a-real-boy",
+              "match": "a real boy",
+              "meaning": "um menino de verdade"
+            },
+            {
+              "id": "the-fairy-told-him",
+              "match": "the fairy told him",
+              "meaning": "a fada disse a ele"
+            }
+          ]
+        },
+        {
+          "id": "but-that-night-his",
+          "en": "But that night, his friend Candlewick told him about the Land of Toys.",
+          "pt": "Mas, naquela noite, seu amigo Pavio lhe falou do País dos Brinquedos.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "that-night",
+              "match": "that night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "his-friend",
+              "match": "his friend",
+              "meaning": "o amigo dele"
+            },
+            {
+              "id": "candlewick",
+              "match": "Candlewick",
+              "meaning": "Pavio (nome do amigo)"
+            },
+            {
+              "id": "told-him-about",
+              "match": "told him about",
+              "meaning": "falou a ele sobre"
+            },
+            {
+              "id": "the-land-of-toys",
+              "match": "the Land of Toys",
+              "meaning": "o País dos Brinquedos"
+            }
+          ]
+        },
+        {
+          "id": "there-are-no-schools",
+          "en": "“There are no schools there, and children play all day!”",
+          "pt": "“Lá não tem escola, e as crianças brincam o dia inteiro!”",
+          "words": [
+            {
+              "id": "there-are-no-schools-there",
+              "match": "There are no schools there",
+              "meaning": "lá não há escolas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "children",
+              "match": "children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "play",
+              "match": "play",
+              "meaning": "brincam"
+            },
+            {
+              "id": "all-day",
+              "match": "all day",
+              "meaning": "o dia inteiro"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-went-with-him",
+          "en": "Pinocchio went with him and played for five months.",
+          "pt": "Pinóquio foi com ele e brincou durante cinco meses.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "went-with-him",
+              "match": "went with him",
+              "meaning": "foi com ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "played",
+              "match": "played",
+              "meaning": "brincou"
+            },
+            {
+              "id": "for-five-months",
+              "match": "for five months",
+              "meaning": "durante cinco meses"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) went with him and played for five months."
+        },
+        {
+          "id": "one-morning-he-woke",
+          "en": "One morning, he woke up with two long donkey ears, and then he got a tail too!",
+          "pt": "Certa manhã, ele acordou com duas compridas orelhas de burro, e depois ganhou um rabo também!",
+          "words": [
+            {
+              "id": "one-morning",
+              "match": "One morning",
+              "meaning": "certa manhã"
+            },
+            {
+              "id": "he-woke-up",
+              "match": "he woke up",
+              "meaning": "ele acordou (passado de “wake up”)"
+            },
+            {
+              "id": "with-two-long-donkey-ears",
+              "match": "with two long donkey ears",
+              "meaning": "com duas compridas orelhas de burro"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e depois"
+            },
+            {
+              "id": "he-got-a-tail",
+              "match": "he got a tail",
+              "meaning": "ele ganhou um rabo"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "candlewick-had-donkey-ears",
+          "en": "Candlewick had donkey ears too!",
+          "pt": "O Pavio também estava com orelhas de burro!",
+          "words": [
+            {
+              "id": "candlewick",
+              "match": "Candlewick",
+              "meaning": "Pavio (nome do amigo)"
+            },
+            {
+              "id": "had-donkey-ears",
+              "match": "had donkey ears",
+              "meaning": "estava com orelhas de burro"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "soon-pinocchio-was-a",
+          "en": "Soon Pinocchio was a donkey, and he could only say, “Hee-haw!”",
+          "pt": "Logo o Pinóquio virou um burro e só conseguia dizer: “Ih-ó!”",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "was-a-donkey",
+              "match": "was a donkey",
+              "meaning": "virou um burro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-could-only-say",
+              "match": "he could only say",
+              "meaning": "ele só conseguia dizer"
+            },
+            {
+              "id": "hee-haw",
+              "match": "Hee-haw",
+              "meaning": "ih-ó (o zurro do burro)"
+            }
+          ],
+          "speech": "Soon [Pinocchio](/pɪnˈOkiˌO/) was a donkey, and he could only say, “Hee-haw!”"
+        },
+        {
+          "id": "a-man-sold-him",
+          "en": "A man sold him to a circus, where he had to jump through hoops.",
+          "pt": "Um homem o vendeu para um circo, onde ele tinha de pular por dentro de arcos.",
+          "words": [
+            {
+              "id": "a-man",
+              "match": "A man",
+              "meaning": "um homem"
+            },
+            {
+              "id": "sold-him",
+              "match": "sold him",
+              "meaning": "o vendeu"
+            },
+            {
+              "id": "to-a-circus",
+              "match": "to a circus",
+              "meaning": "para um circo"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "he-had-to-jump",
+              "match": "he had to jump",
+              "meaning": "ele tinha de pular"
+            },
+            {
+              "id": "through-hoops",
+              "match": "through hoops",
+              "meaning": "por dentro de arcos"
+            }
+          ]
+        },
+        {
+          "id": "one-night-he-hurt",
+          "en": "One night he hurt his leg, and the circus didn't want him anymore.",
+          "pt": "Uma noite, ele machucou a perna, e o circo não o quis mais.",
+          "words": [
+            {
+              "id": "one-night",
+              "match": "One night",
+              "meaning": "uma noite"
+            },
+            {
+              "id": "he-hurt-his-leg",
+              "match": "he hurt his leg",
+              "meaning": "ele machucou a perna"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-circus",
+              "match": "the circus",
+              "meaning": "o circo"
+            },
+            {
+              "id": "didnt-want-him-anymore",
+              "match": "didn't want him anymore",
+              "meaning": "não o quis mais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inside-the-shark",
+      "title": "Inside the Shark",
+      "titlePt": "Dentro do tubarão",
+      "image": "inside-the-shark",
+      "sentences": [
+        {
+          "id": "one-day-the-poor",
+          "en": "One day, the poor donkey slipped from a high rock and fell into the sea.",
+          "pt": "Um dia, o pobre burro escorregou de uma pedra alta e caiu no mar.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "the-poor-donkey",
+              "match": "the poor donkey",
+              "meaning": "o pobre burro"
+            },
+            {
+              "id": "slipped",
+              "match": "slipped",
+              "meaning": "escorregou"
+            },
+            {
+              "id": "from-a-high-rock",
+              "match": "from a high rock",
+              "meaning": "de uma pedra alta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fell-into-the-sea",
+              "match": "fell into the sea",
+              "meaning": "caiu no mar"
+            }
+          ]
+        },
+        {
+          "id": "the-fairy-sent-many",
+          "en": "The fairy sent many little fish to help him.",
+          "pt": "A fada mandou muitos peixinhos para ajudá-lo.",
+          "words": [
+            {
+              "id": "the-fairy",
+              "match": "The fairy",
+              "meaning": "a fada"
+            },
+            {
+              "id": "sent",
+              "match": "sent",
+              "meaning": "mandou (passado de “send”)"
+            },
+            {
+              "id": "many-little-fish",
+              "match": "many little fish",
+              "meaning": "muitos peixinhos"
+            },
+            {
+              "id": "to-help-him",
+              "match": "to help him",
+              "meaning": "para ajudá-lo"
+            }
+          ]
+        },
+        {
+          "id": "they-nibbled-away-the",
+          "en": "They nibbled away the donkey skin, and he was a puppet again!",
+          "pt": "Eles mordiscaram a pele de burro, e ele voltou a ser um boneco!",
+          "words": [
+            {
+              "id": "they-nibbled-away",
+              "match": "They nibbled away",
+              "meaning": "eles mordiscaram até acabar"
+            },
+            {
+              "id": "the-donkey-skin",
+              "match": "the donkey skin",
+              "meaning": "a pele de burro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-was-a-puppet-again",
+              "match": "he was a puppet again",
+              "meaning": "ele voltou a ser um boneco"
+            }
+          ]
+        },
+        {
+          "id": "he-was-swimming-happily",
+          "en": "He was swimming happily when a giant shark opened its mouth and swallowed him.",
+          "pt": "Ele nadava feliz quando um tubarão gigante abriu a boca e o engoliu.",
+          "words": [
+            {
+              "id": "he-was-swimming-happily",
+              "match": "He was swimming happily",
+              "meaning": "ele nadava feliz"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "a-giant-shark",
+              "match": "a giant shark",
+              "meaning": "um tubarão gigante"
+            },
+            {
+              "id": "opened-its-mouth",
+              "match": "opened its mouth",
+              "meaning": "abriu a boca"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "swallowed-him",
+              "match": "swallowed him",
+              "meaning": "o engoliu"
+            }
+          ]
+        },
+        {
+          "id": "it-was-very-dark",
+          "en": "It was very dark inside, but far away there was a tiny light.",
+          "pt": "Estava muito escuro lá dentro, mas ao longe havia uma luzinha.",
+          "words": [
+            {
+              "id": "it-was-very-dark",
+              "match": "It was very dark",
+              "meaning": "estava muito escuro"
+            },
+            {
+              "id": "inside",
+              "match": "inside",
+              "meaning": "lá dentro"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "ao longe"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-tiny-light",
+              "match": "a tiny light",
+              "meaning": "uma luzinha"
+            }
+          ]
+        },
+        {
+          "id": "it-was-a-candle",
+          "en": "It was a candle on a table, and next to it sat an old man.",
+          "pt": "Era uma vela numa mesa, e ao lado dela estava sentado um velho.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-candle",
+              "match": "a candle",
+              "meaning": "uma vela"
+            },
+            {
+              "id": "on-a-table",
+              "match": "on a table",
+              "meaning": "numa mesa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "next-to-it",
+              "match": "next to it",
+              "meaning": "ao lado dela"
+            },
+            {
+              "id": "sat-an-old-man",
+              "match": "sat an old man",
+              "meaning": "estava sentado um velho"
+            }
+          ]
+        },
+        {
+          "id": "father-cried-pinocchio-i",
+          "en": "“Father!” cried Pinocchio. “I will never leave you again!”",
+          "pt": "“Papai!”, gritou Pinóquio. “Nunca mais vou deixar você!”",
+          "words": [
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai!"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "gritou"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "i-will-never-leave-you-again",
+              "match": "I will never leave you again",
+              "meaning": "nunca mais vou deixar você"
+            }
+          ],
+          "speech": "“Father!” cried [Pinocchio](/pɪnˈOkiˌO/). “I will never leave you again!”"
+        },
+        {
+          "id": "geppetto-had-been-inside",
+          "en": "Geppetto had been inside the shark for two years, and he could not swim.",
+          "pt": "Gepeto estava dentro do tubarão fazia dois anos e não sabia nadar.",
+          "words": [
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "had-been",
+              "match": "had been",
+              "meaning": "estava (fazia tempo)"
+            },
+            {
+              "id": "inside-the-shark",
+              "match": "inside the shark",
+              "meaning": "dentro do tubarão"
+            },
+            {
+              "id": "for-two-years",
+              "match": "for two years",
+              "meaning": "havia dois anos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-could-not-swim",
+              "match": "he could not swim",
+              "meaning": "ele não sabia nadar"
+            }
+          ]
+        },
+        {
+          "id": "climb-on-my-back",
+          "en": "“Climb on my back,” said Pinocchio. “Wood floats!”",
+          "pt": "“Suba nas minhas costas”, disse Pinóquio. “Madeira boia!”",
+          "words": [
+            {
+              "id": "climb-on-my-back",
+              "match": "Climb on my back",
+              "meaning": "suba nas minhas costas"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "wood-floats",
+              "match": "Wood floats",
+              "meaning": "madeira boia"
+            }
+          ],
+          "speech": "“Climb on my back,” said [Pinocchio](/pɪnˈOkiˌO/). “Wood floats!”"
+        },
+        {
+          "id": "while-the-shark-was",
+          "en": "While the shark was sleeping with its mouth open, they swam away.",
+          "pt": "Enquanto o tubarão dormia de boca aberta, eles saíram nadando.",
+          "words": [
+            {
+              "id": "while",
+              "match": "While",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "the-shark",
+              "match": "the shark",
+              "meaning": "o tubarão"
+            },
+            {
+              "id": "was-sleeping",
+              "match": "was sleeping",
+              "meaning": "estava dormindo"
+            },
+            {
+              "id": "with-its-mouth-open",
+              "match": "with its mouth open",
+              "meaning": "de boca aberta"
+            },
+            {
+              "id": "they-swam-away",
+              "match": "they swam away",
+              "meaning": "eles saíram nadando"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-real-boy",
+      "title": "A Real Boy",
+      "titlePt": "Um menino de verdade",
+      "image": "a-real-boy",
+      "sentences": [
+        {
+          "id": "at-last-they-reached",
+          "en": "At last, they reached the shore and went back home.",
+          "pt": "Por fim, chegaram à praia e voltaram para casa.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "they-reached",
+              "match": "they reached",
+              "meaning": "eles chegaram a"
+            },
+            {
+              "id": "the-shore",
+              "match": "the shore",
+              "meaning": "a praia"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "went-back-home",
+              "match": "went back home",
+              "meaning": "voltaram para casa"
+            }
+          ]
+        },
+        {
+          "id": "the-talking-cricket-was",
+          "en": "The Talking Cricket was there. “My dear Cricket!” said Pinocchio.",
+          "pt": "O Grilo Falante estava lá. “Meu querido Grilo!”, disse Pinóquio.",
+          "words": [
+            {
+              "id": "the-talking-cricket",
+              "match": "The Talking Cricket",
+              "meaning": "o Grilo Falante"
+            },
+            {
+              "id": "was-there",
+              "match": "was there",
+              "meaning": "estava lá"
+            },
+            {
+              "id": "my-dear-cricket",
+              "match": "My dear Cricket",
+              "meaning": "meu querido Grilo"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            }
+          ],
+          "speech": "The Talking Cricket was there. “My dear Cricket!” said [Pinocchio](/pɪnˈOkiˌO/)."
+        },
+        {
+          "id": "now-im-your-dear",
+          "en": "“Now I'm your dear Cricket?” he asked. “What about the hammer?”",
+          "pt": "“Agora sou o seu querido Grilo?”, perguntou ele. “E o martelo?”",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "im-your-dear-cricket",
+              "match": "I'm your dear Cricket",
+              "meaning": "eu sou o seu querido Grilo"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            },
+            {
+              "id": "what-about-the-hammer",
+              "match": "What about the hammer",
+              "meaning": "e o martelo?"
+            }
+          ]
+        },
+        {
+          "id": "pinocchio-said-he-was",
+          "en": "Pinocchio said he was very sorry, and the cricket forgave him.",
+          "pt": "Pinóquio pediu muitas desculpas, e o grilo o perdoou.",
+          "words": [
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "said-he-was-very-sorry",
+              "match": "said he was very sorry",
+              "meaning": "pediu muitas desculpas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-cricket",
+              "match": "the cricket",
+              "meaning": "o grilo"
+            },
+            {
+              "id": "forgave-him",
+              "match": "forgave him",
+              "meaning": "o perdoou (passado de “forgive”)"
+            }
+          ],
+          "speech": "[Pinocchio](/pɪnˈOkiˌO/) said he was very sorry, and the cricket forgave him."
+        },
+        {
+          "id": "geppetto-was-sick-and",
+          "en": "Geppetto was sick and needed milk, but they had no money.",
+          "pt": "Gepeto estava doente e precisava de leite, mas eles não tinham dinheiro.",
+          "words": [
+            {
+              "id": "geppetto",
+              "match": "Geppetto",
+              "meaning": "Gepeto"
+            },
+            {
+              "id": "was-sick",
+              "match": "was sick",
+              "meaning": "estava doente"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "needed",
+              "match": "needed",
+              "meaning": "precisava de"
+            },
+            {
+              "id": "milk",
+              "match": "milk",
+              "meaning": "leite"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-had-no-money",
+              "match": "they had no money",
+              "meaning": "eles não tinham dinheiro"
+            }
+          ]
+        },
+        {
+          "id": "so-pinocchio-pulled-up",
+          "en": "So Pinocchio pulled up a hundred buckets of water to earn one glass of milk.",
+          "pt": "Então Pinóquio puxou cem baldes de água para ganhar um copo de leite.",
+          "words": [
+            {
+              "id": "so",
+              "match": "So",
+              "meaning": "então"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "pulled-up",
+              "match": "pulled up",
+              "meaning": "puxou"
+            },
+            {
+              "id": "a-hundred-buckets-of-water",
+              "match": "a hundred buckets of water",
+              "meaning": "cem baldes de água"
+            },
+            {
+              "id": "to-earn",
+              "match": "to earn",
+              "meaning": "para ganhar"
+            },
+            {
+              "id": "one-glass-of-milk",
+              "match": "one glass of milk",
+              "meaning": "um copo de leite"
+            }
+          ],
+          "speech": "So [Pinocchio](/pɪnˈOkiˌO/) pulled up a hundred buckets of water to earn one glass of milk."
+        },
+        {
+          "id": "he-did-this-every",
+          "en": "He did this every morning for five months, and at night he studied.",
+          "pt": "Ele fez isso toda manhã durante cinco meses, e à noite estudava.",
+          "words": [
+            {
+              "id": "he-did-this",
+              "match": "He did this",
+              "meaning": "ele fez isso"
+            },
+            {
+              "id": "every-morning",
+              "match": "every morning",
+              "meaning": "toda manhã"
+            },
+            {
+              "id": "for-five-months",
+              "match": "for five months",
+              "meaning": "durante cinco meses"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "at-night",
+              "match": "at night",
+              "meaning": "à noite"
+            },
+            {
+              "id": "he-studied",
+              "match": "he studied",
+              "meaning": "ele estudava"
+            }
+          ]
+        },
+        {
+          "id": "one-night-he-saw",
+          "en": "One night, he saw the fairy in a dream. “Well done, Pinocchio,” she said.",
+          "pt": "Uma noite, ele viu a fada num sonho. “Muito bem, Pinóquio”, disse ela.",
+          "words": [
+            {
+              "id": "one-night",
+              "match": "One night",
+              "meaning": "uma noite"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu"
+            },
+            {
+              "id": "the-fairy",
+              "match": "the fairy",
+              "meaning": "a fada"
+            },
+            {
+              "id": "in-a-dream",
+              "match": "in a dream",
+              "meaning": "num sonho"
+            },
+            {
+              "id": "well-done",
+              "match": "Well done",
+              "meaning": "muito bem"
+            },
+            {
+              "id": "pinocchio",
+              "match": "Pinocchio",
+              "meaning": "Pinóquio",
+              "phonemes": "pɪnˈOkiˌO"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ],
+          "speech": "One night, he saw the fairy in a dream. “Well done, [Pinocchio](/pɪnˈOkiˌO/),” she said."
+        },
+        {
+          "id": "when-he-woke-up",
+          "en": "When he woke up, he was not made of wood. He was a real boy!",
+          "pt": "Quando acordou, ele não era mais de madeira. Era um menino de verdade!",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "he-woke-up",
+              "match": "he woke up",
+              "meaning": "ele acordou"
+            },
+            {
+              "id": "he-was-not-made-of-wood",
+              "match": "he was not made of wood",
+              "meaning": "ele não era de madeira"
+            },
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "a-real-boy",
+              "match": "a real boy",
+              "meaning": "um menino de verdade"
+            }
+          ]
+        },
+        {
+          "id": "his-father-was-strong",
+          "en": "His father was strong again, and the old puppet was resting on a chair.",
+          "pt": "O pai estava forte de novo, e o antigo boneco descansava numa cadeira.",
+          "words": [
+            {
+              "id": "his-father",
+              "match": "His father",
+              "meaning": "o pai dele"
+            },
+            {
+              "id": "was-strong-again",
+              "match": "was strong again",
+              "meaning": "estava forte de novo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-old-puppet",
+              "match": "the old puppet",
+              "meaning": "o antigo boneco"
+            },
+            {
+              "id": "was-resting",
+              "match": "was resting",
+              "meaning": "estava descansando"
+            },
+            {
+              "id": "on-a-chair",
+              "match": "on a chair",
+              "meaning": "numa cadeira"
+            }
+          ]
+        },
+        {
+          "id": "how-funny-i-was",
+          "en": "“How funny I was as a puppet!” he said. “And how happy I am now!”",
+          "pt": "“Como eu era engraçado quando era boneco!”, disse ele. “E como estou feliz agora!”",
+          "words": [
+            {
+              "id": "how-funny-i-was",
+              "match": "How funny I was",
+              "meaning": "como eu era engraçado"
+            },
+            {
+              "id": "as-a-puppet",
+              "match": "as a puppet",
+              "meaning": "como boneco"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "how-happy-i-am-now",
+              "match": "how happy I am now",
+              "meaning": "como estou feliz agora"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "titleSpeech": "[Pinocchio](/pɪnˈOkiˌO/)"
+}
