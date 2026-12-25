@@ -6,6 +6,8 @@ Este roteiro vale para toda capa e cena gerada pela IA, antes de importar a imag
 
 Veja a imagem inteira no tamanho do leitor. A ação do texto precisa se entender de relance e parecer natural: a mão que segura, joga ou abraça mostra como faz isso. Uma imagem com a anatomia em ordem e a ação estranha também precisa de correção.
 
+Na primeira e na última cena, confira também o começo e o fim, olhando a imagem sem o texto: a primeira apresenta de quem é a história e onde ela começa, e a última se lê como um final, com o conflito resolvido. Se a última der a impressão de que ainda falta história, é defeito, mesmo que ilustre bem uma frase do texto.
+
 ## Princípios
 
 1. **Descreva antes de julgar.** Escreva o que vê (quantos dígitos, de que lado está o polegar, onde está o bolso) e só depois conclua. “Conferido” ou “ok” sem observação concreta não vale.
