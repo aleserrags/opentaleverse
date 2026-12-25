@@ -23,7 +23,9 @@ interface Lookup extends LookupTarget {
 }
 
 const props = defineProps<{ story: Story }>()
-const chapter = ref(0)
+// ?pagina= guarda a página aberta, para uma atualização acidental não voltar ao começo.
+const requested = Number(new URLSearchParams(location.search).get('pagina'))
+const chapter = ref(Number.isInteger(requested) && props.story.scenes[requested - 1] ? requested - 1 : 0)
 const scene = computed(() => props.story.scenes[chapter.value])
 const scenePage = ref<HTMLElement>()
 const sceneHeading = ref<HTMLElement>()
@@ -57,6 +59,14 @@ watch(scene, () => {
   lookup.value = undefined
   audioHelpId.value = undefined
   focusWord.value = wordKeys.value[0]
+}, { immediate: true })
+
+// Substitui o endereço sem criar histórico: o botão Voltar continua saindo do livro.
+watch(chapter, (index) => {
+  const url = new URL(location.href)
+  if (index) url.searchParams.set('pagina', String(index + 1))
+  else url.searchParams.delete('pagina')
+  history.replaceState(history.state, '', url)
 }, { immediate: true })
 
 /** A dica fica abaixo da primeira palavra, sem cobrir os controles nem deslocar o texto. */

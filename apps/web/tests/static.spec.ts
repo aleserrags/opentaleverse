@@ -1021,6 +1021,44 @@ test('setas viram uma página por vez e respeitam os limites do livro', async ({
   await expect(page.locator('.shortcuts')).toHaveJSProperty('open', false)
 })
 
+test('a página aberta fica no endereço, sobrevive à atualização e não enche o histórico', async ({ page, request }) => {
+  const { story, pagePath } = await firstStory(request)
+  const total = story.scenes.length
+  test.skip(total < 2, 'Exige pelo menos duas páginas')
+  const address = () => {
+    const url = new URL(page.url())
+    return url.pathname + url.search
+  }
+  const expectPage = async (number: number) => {
+    await expect(page.locator('#scene-title')).toHaveAccessibleDescription(`Página ${number} de ${total}`)
+    await expect.poll(address).toBe(number === 1 ? pagePath : `${pagePath}?pagina=${number}`)
+  }
+
+  await page.goto('/')
+  await page.locator(`a[href="${pagePath}"]`).click()
+  await expectPage(1)
+  await page.getByRole('button', { name: 'Próxima página' }).click()
+  await expectPage(2)
+  await page.reload()
+  await expectPage(2)
+  await page.getByRole('button', { name: 'Anterior' }).click()
+  await expectPage(1)
+  await page.locator('.scene-steps button').last().click()
+  await expectPage(total)
+
+  // Virar páginas não empilha histórico: um só Voltar sai do livro.
+  await page.goBack()
+  await expect.poll(address).toBe('/')
+
+  // Um endereço direto abre na página pedida, e um valor inválido abre na primeira.
+  await page.goto(`${pagePath}?pagina=${total}`)
+  await expectPage(total)
+  for (const invalid of ['0', '1', `${total + 1}`, '1.5', 'abc', '']) {
+    await page.goto(`${pagePath}?pagina=${invalid}`)
+    await expectPage(1)
+  }
+})
+
 test('as setas respeitam controles, palavras e balão; Esc volta à palavra e depois ao título', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   await page.goto(pagePath)
