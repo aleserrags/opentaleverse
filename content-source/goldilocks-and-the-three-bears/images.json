@@ -5,5 +5,6 @@
   "three-bowls": {"prompt": "prompts/04-three-bowls.md", "original": "three-bowls.png", "width": 1440, "height": 1080, "alt": "Cachinhos Dourados come o mingau da tigelinha vermelha, ao lado de uma tigela grande fumegante e de uma tigela média."},
   "three-chairs": {"prompt": "prompts/05-three-chairs.md", "original": "three-chairs.png", "width": 1440, "height": 1080, "alt": "A cadeirinha vermelha quebra, e Cachinhos Dourados cai sentada no tapete, surpresa, ao lado das duas cadeiras maiores."},
   "three-beds": {"prompt": "prompts/06-three-beds.md", "original": "three-beds.png", "width": 1440, "height": 1080, "alt": "No quarto com três camas, Cachinhos Dourados dorme na caminha de colcha vermelha."},
-  "home-again": {"prompt": "prompts/07-home-again.md", "original": "home-again.png", "width": 1440, "height": 1080, "alt": "O Ursinho aponta para a própria cama, os três ursos olham surpresos e Cachinhos Dourados acorda assustada."}
+  "home-again": {"prompt": "prompts/07-home-again.md", "original": "home-again.png", "width": 1440, "height": 1080, "alt": "O Ursinho aponta para a própria cama, os três ursos olham surpresos e Cachinhos Dourados acorda assustada."},
+  "running-home": {"prompt": "prompts/08-running-home.md", "original": "running-home.png", "width": 1440, "height": 1080, "alt": "No portão de uma casa de porta azul, Cachinhos Dourados abraça a mãe, ajoelhada no caminho; lá longe, à beira do bosque, os três ursos olham da porta da casinha deles."}
 }

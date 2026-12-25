@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "id": "goldilocks-and-the-three-bears",
   "title": "Goldilocks and the Three Bears",
   "titlePt": "Cachinhos Dourados e os Três Ursos",
@@ -368,7 +368,15 @@
             {"id": "sees", "match": "sees", "meaning": "vê"},
             {"id": "the-bears", "match": "the bears", "meaning": "os ursos"}
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "running-home",
+      "title": "Running Home",
+      "titlePt": "Correndo para casa",
+      "image": "running-home",
+      "sentences": [
         {
           "id": "runs-home", "en": "She jumps up and runs all the way home!", "pt": "Ela se levanta num pulo e corre até chegar em casa!",
           "words": [

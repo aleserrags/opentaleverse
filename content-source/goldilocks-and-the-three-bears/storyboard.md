@@ -6,7 +6,7 @@ Simplificações: os ursos são chamados de `Big Bear`, `Middle Bear` e `Little 
 
 Gere na ordem abaixo, no mesmo chat ou anexando os PNGs indicados. Os originais ficam em `content-source/goldilocks-and-the-three-bears/originals/`.
 
-A capa nativa de 1122 × 1402 px foi preservada em `originals/cover-nativa-1122x1402.png`. `originals/cover.png` é a versão redimensionada para 1200 × 1500 px usada pelo Studio. Os seis PNGs de cena são os arquivos nativos de 1448 × 1086 px.
+A capa nativa de 1122 × 1402 px foi preservada em `originals/cover-nativa-1122x1402.png`. `originals/cover.png` é a versão redimensionada para 1200 × 1500 px usada pelo Studio. Os sete PNGs de cena são os arquivos nativos de 1448 × 1086 px.
 
 | Ordem e prompt | O que a criança pode inferir | Referências | PNG de entrega |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@ A capa nativa de 1122 × 1402 px foi preservada em `originals/cover-nativa-1122x
 | [05 · Três cadeiras](prompts/05-three-chairs.md) | `The little chair breaks` | `cover.png`, `three-bears.png` | `three-chairs.png` |
 | [06 · Três camas](prompts/06-three-beds.md) | Ela está `fast asleep` na caminha | `cover.png`, `three-chairs.png` | `three-beds.png` |
 | [07 · De volta em casa](prompts/07-home-again.md) | `Someone is in my bed!` | `cover.png`, `three-beds.png` | `home-again.png` |
+| [08 · Correndo para casa](prompts/08-running-home.md) | A menina chega em casa e abraça a mãe; os ursos ficaram lá longe. | `cover.png`, `at-the-door.png` | `running-home.png` |
+
+**Final:** a última página parava no flagrante na cama. A frase da fuga passou para uma página própria, com a chegada em casa. A mãe e a casa de porta azul aparecem só nessa imagem.
 
 **Ficha visual:** Goldilocks tem cerca de sete anos, pele clara, olhos castanhos, cachos dourados até os ombros, vestido azul com gola branca, meias brancas e sapatos marrons de tira. Cada urso tem uma cor, repetida no que é dele: `Big Bear`, marrom-escuro, colete verde; `Middle Bear`, marrom-avermelhado, cardigã lilás; `Little Bear`, cor de mel, macacão vermelho. Tigelas, almofadas e colchas seguem as mesmas cores.
 
