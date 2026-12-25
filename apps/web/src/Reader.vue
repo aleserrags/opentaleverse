@@ -35,7 +35,9 @@ const tip = ref<HTMLElement>()
 // A dica vale para esta abertura do livro: nada é guardado no aparelho.
 const tipOpen = ref(true)
 const tipVisible = computed(() => tipOpen.value && chapter.value === 0)
-const verb = matchMedia('(pointer: coarse)').matches ? 'Toque' : 'Clique'
+const tipText = matchMedia('(pointer: coarse)').matches
+  ? 'Toque numa palavra para traduzir.'
+  : 'Clique numa palavra para traduzir'
 let tipObserver: ResizeObserver | undefined
 const { mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset } = useReaderAudio()
 
@@ -82,13 +84,17 @@ function dismissTip(restoreFocus = false) {
 }
 
 onMounted(() => {
+  document.addEventListener('keydown', navigatePages)
   placeTip()
   if (!scenePage.value) return
   tipObserver = new ResizeObserver(placeTip)
   tipObserver.observe(scenePage.value)
 })
 
-onBeforeUnmount(() => tipObserver?.disconnect())
+onBeforeUnmount(() => {
+  document.removeEventListener('keydown', navigatePages)
+  tipObserver?.disconnect()
+})
 
 function openHelp(event: MouseEvent | KeyboardEvent, target: LookupTarget) {
   if (!(event.currentTarget instanceof HTMLElement)) return
@@ -113,7 +119,18 @@ function closeHelp(restoreFocus: boolean) {
   if (restoreFocus) anchor?.focus({ preventScroll: true })
 }
 
+function isPlainKey(event: KeyboardEvent) {
+  return !event.defaultPrevented && !event.isComposing && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey
+}
+
 function navigateWords(event: KeyboardEvent, target: LookupTarget) {
+  if (!isPlainKey(event)) return
+  if (event.key === 'Escape' && !lookup.value && !event.repeat) {
+    event.preventDefault()
+    dismissTip()
+    sceneHeading.value?.focus()
+    return
+  }
   if (event.key === 'Enter' || event.key === ' ') {
     event.preventDefault()
     openHelp(event, target)
@@ -129,6 +146,16 @@ function navigateWords(event: KeyboardEvent, target: LookupTarget) {
   focusWord.value = keys[next]
   closeHelp(false)
   document.getElementById(`word-${focusWord.value}`)?.focus()
+}
+
+function navigatePages(event: KeyboardEvent) {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+  // As palavras já trataram suas setas antes de o evento chegar ao documento.
+  if (!isPlainKey(event) || event.repeat || lookup.value || window.getSelection()?.isCollapsed === false) return
+  const target = event.target
+  if (target instanceof HTMLElement && (target.isContentEditable || target.closest('input, select, textarea'))) return
+  event.preventDefault()
+  void move(chapter.value + (event.key === 'ArrowLeft' ? -1 : 1))
 }
 
 async function move(index: number) {
@@ -247,11 +274,11 @@ function clock(seconds: number) {
         </div>
         <p role="status" class="visually-hidden">{{ loading ? 'Carregando áudio…' : '' }}</p>
         <p role="status" class="audio-status">{{ isLookupStatus ? '' : message }}</p>
-        <p id="word-help" class="visually-hidden">Use as setas para escolher uma palavra e pressione Enter para ver a tradução.</p>
+        <p id="word-help" class="visually-hidden">Use as setas para escolher uma palavra e pressione Enter para ver a tradução. Pressione Esc para sair do texto.</p>
         <div v-if="tipVisible" class="word-tip-slot">
           <div ref="tip" class="word-tip" role="note">
             <Icon name="translate" />
-            <p>{{ verb }} numa palavra para traduzir</p>
+            <p>{{ tipText }}</p>
             <button class="word-tip-close" type="button" aria-label="Fechar dica" @click="dismissTip(true)"><Icon name="close" /></button>
           </div>
         </div>
@@ -314,6 +341,23 @@ function clock(seconds: number) {
         </nav>
       </div>
     </section>
+    <details class="shortcuts">
+      <summary>Atalhos de teclado</summary>
+      <dl>
+        <dt aria-label="Setas para a esquerda e para a direita"><kbd>←</kbd> <kbd>→</kbd></dt>
+        <dd>Virar página</dd>
+        <dt><kbd>Tab</kbd></dt>
+        <dd>Navegar pelos controles</dd>
+        <dt aria-label="Setas para a esquerda e para a direita"><kbd>←</kbd> <kbd>→</kbd></dt>
+        <dd>Escolher palavra no texto</dd>
+        <dt><kbd>Enter</kbd></dt>
+        <dd>Ver tradução</dd>
+        <dt><kbd>Esc</kbd></dt>
+        <dd>Fechar tradução ou sair do texto</dd>
+        <dt><kbd>Home</kbd> <kbd>End</kbd></dt>
+        <dd>Primeira ou última palavra</dd>
+      </dl>
+    </details>
     <details class="credits">
       <summary>Créditos da história</summary>
       <p>Adaptação: {{ story.license }} · Versão {{ story.version }}</p>
