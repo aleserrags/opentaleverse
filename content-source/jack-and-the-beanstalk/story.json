@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "id": "jack-and-the-beanstalk",
   "title": "Jack and the Beanstalk",
   "titlePt": "João e o Pé de Feijão",
@@ -543,7 +543,15 @@
             {"id": "too", "match": "too", "meaning": "também"},
             {"id": "crash", "match": "Crash", "meaning": "catapum (estrondo da queda)"}
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "happily-ever-after",
+      "title": "Happily Ever After",
+      "titlePt": "Felizes para sempre",
+      "image": "happily-ever-after",
+      "sentences": [
         {
           "id": "never-hungry", "en": "With the hen and the harp, they are never hungry again.", "pt": "Com a galinha e a harpa, eles nunca mais passam fome.",
           "words": [

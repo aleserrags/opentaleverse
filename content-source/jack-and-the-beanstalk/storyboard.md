@@ -20,6 +20,9 @@ Gere uma imagem por pedido, na ordem abaixo. Use apenas versões revisadas como 
 | [06 · A galinha dos ovos de ouro](prompts/06-the-golden-hen.md) | O gigante dorme e Jack leva a galinha que bota ovos de ouro. | `cover.png`, `fee-fi-fo-fum.png` |
 | [07 · A harpa de ouro](prompts/07-the-golden-harp.md) | A harpa chama e o gigante persegue Jack. | `cover.png`, `up-up-up.png`, `fee-fi-fo-fum.png` |
 | [08 · Traga um machado!](prompts/08-bring-me-an-axe.md) | Jack vai cortar o caule para deter o gigante. | `cover.png`, `fee-fi-fo-fum.png` |
+| [09 · Felizes para sempre](prompts/09-happily-ever-after.md) | Acabou bem: o pé de feijão foi cortado, não há gigante e a mesa está farta. | `bring-me-an-axe.png`, `the-golden-hen.png`, `the-golden-harp.png` |
+
+**Final:** a última página mostrava o corte do caule com o gigante ainda descendo. As duas frases finais passaram para uma página própria, com o desfecho.
 
 **Direção de arte:** guache opaco e lápis de cor sobre papel creme. Embaixo, verdes de folha e marrons de terra, uma casinha de telhado de palha e colinas; acima das nuvens, azul-claro, branco e dourado.
 
