@@ -83,9 +83,12 @@ test.describe('sem JavaScript, como chega a um robô', () => {
   test('o índice liga a home a todas as histórias em ordem alfabética', async ({ page, request }) => {
     const { catalog } = await firstStory(request)
     await page.goto('/')
-    await page.getByRole('link', { name: site.pages.directory.title }).click()
+    await page.getByRole('link', { name: site.pages.directory.heading, exact: true }).click()
     await expect(page).toHaveURL(site.directory)
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.title)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.heading)
+    await expect(page.locator('#story-index > p')).toHaveText(site.pages.directory.intro)
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', site.pages.directory.description)
+    await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', site.pages.directory.description)
     const links = page.locator('main li a')
     const sorted = [...catalog.books].sort((a, b) => a.title.localeCompare(b.title, 'en-US'))
     await expect(links.locator('[lang="en-US"]')).toHaveText(sorted.map(book => book.title))
@@ -142,7 +145,7 @@ test.describe('sinopses no celular', () => {
 
 test('o índice no rodapé funciona com tema e atalhos por letra sem baixar o catálogo nem as capas', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('contentinfo').getByRole('link', { name: site.pages.directory.title }).click()
+  await page.getByRole('contentinfo').getByRole('link', { name: site.pages.directory.heading, exact: true }).click()
   await expect(page).toHaveURL(site.directory)
   const traffic: string[] = []
   page.on('request', req => traffic.push(new URL(req.url()).pathname))
@@ -150,7 +153,8 @@ test('o índice no rodapé funciona com tema e atalhos por letra sem baixar o ca
   const theme = page.getByRole('combobox', { name: 'Tema' })
   await theme.selectOption('dark')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.title)
+  await expect(page).toHaveTitle(pageTitle(site.pages.directory.title))
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.heading)
   const letters = page.getByRole('navigation', { name: 'Ir para a letra' }).getByRole('link')
   await letters.last().click()
   await expect(page.locator('main h2').last()).toBeFocused()

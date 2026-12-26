@@ -52,8 +52,8 @@ def main():
         output = ROOT / ".content" if cmd == "export" else work_path(args.output) if cmd == "release" else None
         catalog, files = export(strict=cmd != "export", output=output)
         if cmd == "export":
-            title = read_json(static.SITE)["pages"]["directory"]["title"]
-            write(output / "story-index.html", static.story_index(catalog["books"], title).encode())
+            directory = read_json(static.SITE)["pages"]["directory"]
+            write(output / "story-index.html", static.story_index(catalog["books"], directory).encode())
         else:
             load_banner()
         print(f"{len(catalog['books'])} história(s), {len(files)} arquivo(s) validados.")

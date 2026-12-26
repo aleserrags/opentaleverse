@@ -118,7 +118,7 @@ onMounted(load)
     <div class="shell footer-inner">
       <span><Icon name="book" /> Ler. Ouvir. Descobrir.</span>
       <nav aria-label="Rodapé">
-        <a :href="site.directory" :aria-current="directory ? 'page' : undefined">{{ site.pages.directory.title }}</a>
+        <a :href="site.directory" :aria-current="directory ? 'page' : undefined">{{ site.pages.directory.heading }}</a>
         <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>
       </nav>
     </div>

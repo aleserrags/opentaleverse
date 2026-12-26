@@ -104,7 +104,7 @@ def render(template, site, path, title, description, image=None, loading=""):
     return html.encode()
 
 
-def story_index(books, title):
+def story_index(books, directory):
     """Índice navegável sem JavaScript, na ordem dos títulos em inglês."""
     def sort_key(book):
         text = unicodedata.normalize("NFD", book["title"].strip().casefold())
@@ -118,8 +118,8 @@ def story_index(books, title):
 
     parts = [
         '<main><article class="shell story-index" id="story-index">',
-        f'<h1>{escape(title)}</h1>',
-        '<p class="muted">Em ordem alfabética pelo título em inglês. Use a seta para ver a sinopse.</p>',
+        f'<h1>{escape(directory["heading"])}</h1>',
+        f'<p class="muted">{escape(directory["intro"])}</p>',
         '<nav aria-label="Ir para a letra">',
     ]
     anchors = {letter: "letra-" + (letter if letter != "#" else "outros") for letter in groups}
@@ -170,14 +170,16 @@ def generated(output):
         # O filtro de nível só aparece na estante com dois níveis ou mais.
         shelf_loading = shelf_loading.replace('    <span class="level-choice skeleton"></span>\n', "")
     story_loading = (loading / "story.html").read_text()
-    directory = story_index(books, texts["directory"]["title"])
+    directory = story_index(books, texts["directory"])
     pages = [("/", texts["library"], share, shelf_loading), ("/historias/", texts["directory"], share, directory)]
     for book in books:
         story = {key: text.format(**book) for key, text in texts["story"].items()}
         pages.append((f"/historia/{book['id']}/", story, book.get("cover") or share, story_loading))
     pages.append(("/privacidade/", texts["privacy"], share, ""))
     files |= {
-        f"{path[1:]}index.html": render(template, site, path, image=image, loading=fragment, **text)
+        f"{path[1:]}index.html": render(
+            template, site, path, text["title"], text["description"], image=image, loading=fragment
+        )
         for path, text, image, fragment in pages
     }
     locations = "".join(f"  <url><loc>{escape(site['origin'] + path)}</loc></url>\n" for path, *_ in pages)

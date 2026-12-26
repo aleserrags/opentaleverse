@@ -10,8 +10,10 @@
       "description": "Contos ilustrados para crianças lerem e ouvirem em inglês, com tradução para o português e o sentido de cada palavra. Grátis e sem cadastro."
     },
     "directory": {
-      "title": "Todas as histórias",
-      "description": "Encontre histórias em inglês por ordem alfabética. Leia a sinopse e consulte o título em português e o nível de inglês de cada livro."
+      "title": "Histórias em inglês de A a Z, com áudio e tradução",
+      "description": "Conheça o enredo e o nível de inglês de cada livro antes de escolher sua próxima leitura. Tudo gratuito e sem cadastro.",
+      "heading": "Todas as histórias",
+      "intro": "Leia e ouça em inglês, com tradução para o português. Use a seta para ver a sinopse."
     },
     "story": {
       "title": "{titlePt} em inglês, com tradução e áudio",
