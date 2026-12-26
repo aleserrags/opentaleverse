@@ -4,6 +4,7 @@ import metadata from './site.json' with { type: 'json' }
 export const site = {
   ...metadata,
   catalog: '/catalog.json',
+  directory: '/historias/',
   icon: '/favicon.svg',
   privacy: '/privacidade/',
   owner: 'Alexandre Serra',

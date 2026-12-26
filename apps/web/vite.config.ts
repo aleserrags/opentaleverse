@@ -17,6 +17,10 @@ export default defineConfig(({ command }) => {
         apply: 'serve',
         transformIndexHtml(html, { originalUrl }) {
           const path = originalUrl?.split('?')[0]
+          if (path === '/historias/' || path === '/historias') {
+            const directory = readFileSync(new URL('../../.content/story-index.html', import.meta.url), 'utf8')
+            return html.replace('<!-- loading -->', () => directory)
+          }
           const screen = path === '/' ? 'shelf' : path?.startsWith('/historia/') ? 'story' : undefined
           if (!screen) return html
           const fragment = readFileSync(new URL(`./src/loading/${screen}.html`, import.meta.url), 'utf8')

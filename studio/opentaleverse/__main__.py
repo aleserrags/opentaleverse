@@ -6,7 +6,7 @@ from pathlib import Path
 
 from . import static
 from .banner import import_banner, load_banner
-from .content import ID, ROOT, SOURCE, load_story, require
+from .content import ID, ROOT, SOURCE, load_story, read_json, require, write
 from .export import export
 from .images import import_image
 from .sound import VOICES
@@ -51,7 +51,10 @@ def main():
     if cmd in ("validate", "export", "release"):
         output = ROOT / ".content" if cmd == "export" else work_path(args.output) if cmd == "release" else None
         catalog, files = export(strict=cmd != "export", output=output)
-        if cmd != "export":
+        if cmd == "export":
+            title = read_json(static.SITE)["pages"]["directory"]["title"]
+            write(output / "story-index.html", static.story_index(catalog["books"], title).encode())
+        else:
             load_banner()
         print(f"{len(catalog['books'])} história(s), {len(files)} arquivo(s) validados.")
     elif cmd == "verify":

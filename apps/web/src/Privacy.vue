@@ -14,7 +14,7 @@ import { site } from './config'
     <ul>
       <li>Se você escolher o tema Claro ou Escuro, o navegador guarda essa preferência. Ela não é enviada a nós, e a opção Sistema a apaga.</li>
       <li>Ao tocar num botão de copiar, o texto em inglês vai para a área de transferência do aparelho. O site não lê o que está nela.</li>
-      <li>O navegador pode guardar páginas, imagens e áudios para abri-los mais rápido, além do histórico de navegação.</li>
+      <li>O navegador pode guardar páginas, imagens e áudios para abri-los mais rápido. Ao abrir um livro pela estante, guardamos no histórico dessa aba qual livro você escolheu, sua posição e quantos livros estavam visíveis, para que você possa voltar ao mesmo ponto.</li>
       <li>O texto da busca, o filtro de nível e o número da página aberta num livro aparecem no endereço. Se ele for recarregado ou compartilhado, essas informações seguem junto. Não digite dados pessoais na busca.</li>
     </ul>
 

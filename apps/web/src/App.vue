@@ -11,6 +11,8 @@ import StoryLoading from './loading/StoryLoading.vue'
 import { pageTitle, site, storyTitle } from './config'
 import { theme } from './theme'
 
+const props = defineProps<{ directory: HTMLElement | null }>()
+const main = ref<HTMLElement>()
 const catalog = ref<Catalog>()
 const story = ref<Story>()
 const loading = ref(true)
@@ -31,6 +33,11 @@ async function getJson<T extends Catalog | Story>(url: string): Promise<T> {
 }
 
 async function load() {
+  if (props.directory) {
+    document.title = pageTitle(site.pages.directory.title)
+    main.value?.append(props.directory)
+    return
+  }
   error.value = ''
   loading.value = true
   // Numa história, o título do HTML gerado no build vale até os dados chegarem.
@@ -82,7 +89,7 @@ onMounted(load)
       </div>
     </div>
   </header>
-  <main id="principal" :class="{ shell: privacy || error }" tabindex="-1">
+  <main id="principal" ref="main" :class="{ shell: privacy || error }" tabindex="-1">
     <section v-if="library && !error" class="hero">
       <StoryValley />
       <h1 lang="en-US">Once upon a time…</h1>
@@ -110,7 +117,10 @@ onMounted(load)
     </svg>
     <div class="shell footer-inner">
       <span><Icon name="book" /> Ler. Ouvir. Descobrir.</span>
-      <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>
+      <nav aria-label="Rodapé">
+        <a :href="site.directory" :aria-current="directory ? 'page' : undefined">{{ site.pages.directory.title }}</a>
+        <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>
+      </nav>
     </div>
   </footer>
 </template>

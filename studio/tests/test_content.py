@@ -182,6 +182,11 @@ class EditorialTests(unittest.TestCase):
             self.assertIn(f'<link rel="canonical" href="{origin}/historia/sample/">', page)
             self.assertIn("story-loading", page)
             self.assertIn(b"shelf-loading", files["index.html"])
+            directory = files["historias/index.html"].decode()
+            self.assertIn('<a href="/historia/sample/">', directory)
+            self.assertIn('<strong lang="en-US">A &quot;Door&quot;</strong>', directory)
+            self.assertIn(r"Porta &lt;azul&gt; &amp; \1", directory)
+            self.assertIn(f"<loc>{origin}/historias/</loc>".encode(), files["sitemap.xml"])
             self.assertNotIn(b'role="status"', files["privacidade/index.html"])
             self.assertIn(f"<loc>{origin}/historia/sample/</loc>".encode(), files["sitemap.xml"])
             # A verificação do build refaz as páginas a partir do index.html já preenchido.
@@ -309,7 +314,7 @@ class SharePreviewTests(unittest.TestCase):
             f'<meta name="twitter:image" content="{origin}{url}">',
             '<meta name="twitter:card" content="summary_large_image">',
         ]
-        for page in ("index.html", "privacidade/index.html", "historia/no-cover/index.html"):
+        for page in ("index.html", "historias/index.html", "privacidade/index.html", "historia/no-cover/index.html"):
             for tag in banner:
                 self.assertIn(tag, files[page].decode(), page)
         story = files["historia/with-cover/index.html"].decode()
@@ -321,6 +326,6 @@ class SharePreviewTests(unittest.TestCase):
         origin = read_json(SITE)["origin"]
         files = self.pages(None)
         cover = f'<meta property="og:image" content="{origin}/media/cover.webp">'
-        for page in ("index.html", "privacidade/index.html", "historia/with-cover/index.html", "historia/no-cover/index.html"):
+        for page in ("index.html", "historias/index.html", "privacidade/index.html", "historia/with-cover/index.html", "historia/no-cover/index.html"):
             self.assertIn(cover, files[page].decode(), page)
         self.assertFalse([name for name in files if name.endswith(".jpg")])

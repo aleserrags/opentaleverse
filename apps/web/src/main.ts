@@ -1,4 +1,5 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 
-createApp(App).mount('#app')
+// Preserve o índice estático do Studio ao montar a navegação e o seletor de tema.
+createApp(App, { directory: document.getElementById('story-index') }).mount('#app')

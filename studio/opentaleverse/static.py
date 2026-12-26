@@ -1,6 +1,7 @@
 import fcntl
 import re
 import shutil
+import unicodedata
 from contextlib import contextmanager
 from datetime import date
 from html import escape
@@ -103,6 +104,44 @@ def render(template, site, path, title, description, image=None, loading=""):
     return html.encode()
 
 
+def story_index(books, title):
+    """Índice navegável sem JavaScript, na ordem dos títulos em inglês."""
+    def sort_key(book):
+        text = unicodedata.normalize("NFD", book["title"].strip().casefold())
+        return "".join(char for char in text if not unicodedata.combining(char))
+
+    groups = {}
+    for book in sorted(books, key=sort_key):
+        initial = sort_key(book)[:1].upper()
+        letter = initial if re.fullmatch("[A-Z]", initial) else "#"
+        groups.setdefault(letter, []).append(book)
+
+    parts = [
+        '<main><article class="shell story-index" id="story-index">',
+        f'<h1>{escape(title)}</h1>',
+        '<p class="muted">Em ordem alfabética pelo título em inglês.</p>',
+        '<nav aria-label="Ir para a letra">',
+    ]
+    anchors = {letter: "letra-" + (letter if letter != "#" else "outros") for letter in groups}
+    for letter, anchor in anchors.items():
+        parts.append(f'<a href="#{anchor}">{letter}</a>')
+    parts.append('</nav>')
+    for letter, entries in groups.items():
+        parts.append(f'<section><h2 id="{anchors[letter]}" tabindex="-1">{letter}</h2><ul>')
+        for book in entries:
+            level = escape(book["level"])
+            parts.append(
+                f'<li><a href="/historia/{escape(book["id"])}/">'
+                f'<strong lang="en-US">{escape(book["title"])}</strong>'
+                f'<span class="book-title-pt">{escape(book["titlePt"])}</span>'
+                f'<span class="level-badge" data-level="{level}"><span class="visually-hidden">Nível </span>{level}</span>'
+                '</a></li>'
+            )
+        parts.append('</ul></section>')
+    parts.append('</article></main>')
+    return "\n".join(parts)
+
+
 def generated(output):
     """Arquivos derivados do leitor compilado e do catálogo: páginas, sitemap, robots.txt e fixos."""
     site = read_json(SITE)
@@ -127,8 +166,8 @@ def generated(output):
         # O filtro de nível só aparece na estante com dois níveis ou mais.
         shelf_loading = shelf_loading.replace('    <span class="level-choice skeleton"></span>\n', "")
     story_loading = (loading / "story.html").read_text()
-    # A home e a privacidade levam a imagem do site; cada história mantém a própria capa.
-    pages = [("/", texts["library"], share, shelf_loading)]
+    directory = story_index(books, texts["directory"]["title"])
+    pages = [("/", texts["library"], share, shelf_loading), ("/historias/", texts["directory"], share, directory)]
     for book in books:
         story = {key: text.format(**book) for key, text in texts["story"].items()}
         pages.append((f"/historia/{book['id']}/", story, book.get("cover") or share, story_loading))

@@ -36,13 +36,13 @@ Ao reimportar uma imagem ou regerar um áudio, o arquivo anterior permanece na p
 
 ## Banner do site
 
-A prévia da home e da página de privacidade (WhatsApp, redes sociais e buscadores) usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
+A prévia da home, do índice e da página de privacidade (WhatsApp, redes sociais e buscadores) usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
 
 - `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. A IA gera o PNG e o salva em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
 - `./run studio import-banner --credit '…' --license '…'` publica um único JPEG de **1200 × 630 px** (1,91:1) em `brand/media/`, com no máximo **250 KiB** (limite prático dos apps de mensagem), e registra origem, licença e SHA-256 em `brand/media/banner.json`. Uma nova importação substitui o arquivo anterior.
 - O build publica o JPEG em `/media/` com nome por hash e cache imutável, de modo que trocar o banner troca a URL e os apps leem a imagem nova. `validate` e o build conferem o registro, as dimensões e o tamanho.
 - O texto alternativo fica em `image.alt` no [`site.json`](../apps/web/src/site.json). O `og:image` e o `twitter:image` apontam para o mesmo arquivo; o cartão do X é grande só para imagens largas, e as capas verticais usam o cartão pequeno.
-- Sem banner importado (por exemplo, em um fork), a home e a privacidade usam a primeira capa do catálogo.
+- Sem banner importado (por exemplo, em um fork), a home, o índice e a privacidade usam a primeira capa do catálogo.
 - O JPEG é exceção à regra de um WebP por ilustração, que continua valendo para as histórias: Facebook, X e LinkedIn não leem WebP de forma consistente.
 
 ## Revisão antes do commit
@@ -67,7 +67,9 @@ O código usa [MIT](../LICENSE). Textos, traduções, prompts, ilustrações e �
 
 ## Decisões de arquitetura
 
-- O catálogo (`catalog.json`) referencia capas e um JSON com hash por história. A estante apresenta lotes de 24 livros e carrega capas conforme se aproximam da área visível. A busca local por títulos e descrição (`?q=`) pode ser combinada com o filtro de nível (`nivel`), exibido quando o catálogo tem mais de um nível. O leitor baixa apenas a história escolhida e a imagem da cena atual. As funções de leitura usam apenas Static Assets no Cloudflare Workers Free, com teste de estante para 300 livros.
+- O catálogo (`catalog.json`) referencia capas e um JSON com hash por história. A estante apresenta cinco fileiras por vez, conforme o número de colunas da grade, e carrega capas próximas à área visível. Enquanto houver mais livros, o contador e a barra de progresso acompanham **Mostrar mais livros**. Ao abrir um livro, a estante registra a posição na entrada atual do histórico para restaurá-la ao voltar.
+- A busca local por títulos e descrição (`?q=`) pode ser combinada com o filtro de nível (`nivel`), exibido quando o catálogo tem mais de um nível. Ambos consideram o acervo inteiro e reiniciam a exibição no primeiro lote. O leitor baixa apenas a história escolhida e a imagem da cena atual. As funções de leitura usam apenas Static Assets no Cloudflare Workers Free, com teste de estante para 300 livros.
+- O Studio gera **Todas as histórias** (`/historias/`) em ordem alfabética pelo título em inglês, com tradução, nível e links HTML para cada livro. O índice é acessível pelo rodapé e pelo `sitemap.xml`. A lista funciona sem JavaScript e dispensa o download das capas e do `catalog.json`; abrir o leitor requer JavaScript.
 - A narração é buscada por cena a pedido do leitor. **Ouvir frase** reaproveita o MP3 e usa as marcas de tempo. O Studio agrupa clipes de vocabulário em arquivos binários de até 96 KiB na exportação: cada anotação aponta para um intervalo de bytes em um bloco. Cada história tem um orçamento de 59 arquivos (ilustrações, narrações, blocos, JSON e página), para que 300 caibam no limite do `dist/`. Quando passa disso, o Studio aumenta os blocos das cenas depois da primeira, em passos de 32 KiB até 224 KiB, mantendo a primeira cena e os títulos em 96 KiB; se ainda não couber, a exportação avisa. O leitor baixa o bloco sob demanda e usa `Blob.slice` para tocar os bytes originais do MP3, sem recompressão nem HTTP Range. Clipes maiores podem ser publicados individualmente.
 - Os clipes do nome da história e dos títulos são publicados em blocos como os de vocabulário e baixados só quando o leitor toca em **Ouvir título**. **Ouvir página** narra apenas as frases.
 - Na mesma geração e com a mesma voz, anotações com texto e fonemas idênticos apontam para o mesmo clipe. Formas com pronúncia diferente, como `can` verbo e `can` substantivo, permanecem separadas. A exportação reaproveita clipes idênticos e publica somente arquivos referenciados, com nomes por hash. Acompanhe contagem e tamanho dos ativos por história e valide o `dist/` dentro das margens de [Publicação estática](#publicação-estática).

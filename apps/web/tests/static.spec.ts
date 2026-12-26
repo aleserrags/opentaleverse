@@ -46,6 +46,7 @@ test.describe('sem JavaScript, como chega a um robô', () => {
     const { catalog } = await firstStory(request)
     const pages = [
       { path: '/', title: site.pages.library.title },
+      { path: site.directory, title: site.pages.directory.title },
       ...catalog.books.map(book => ({ path: bookPath(book.id), title: storyTitle(book) })),
       { path: site.privacy, title: site.pages.privacy.title },
     ]
@@ -75,9 +76,49 @@ test.describe('sem JavaScript, como chega a um robô', () => {
       previews.set(path, url.pathname)
     }
     expect(descriptions.size).toBe(pages.length)
-    // A home e a privacidade compartilham a imagem do site.
+    expect(previews.get(site.directory)).toBe(previews.get('/'))
     expect(previews.get(site.privacy)).toBe(previews.get('/'))
   })
+
+  test('o índice liga a home a todas as histórias em ordem alfabética', async ({ page, request }) => {
+    const { catalog } = await firstStory(request)
+    await page.goto('/')
+    await page.getByRole('link', { name: site.pages.directory.title }).click()
+    await expect(page).toHaveURL(site.directory)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.title)
+    const links = page.locator('main li a')
+    const sorted = [...catalog.books].sort((a, b) => a.title.localeCompare(b.title, 'en-US'))
+    await expect(links.locator('[lang="en-US"]')).toHaveText(sorted.map(book => book.title))
+    await expect(links.locator('.book-title-pt')).toHaveText(sorted.map(book => book.titlePt))
+    await expect(links.locator('.level-badge')).toHaveText(sorted.map(book => `Nível ${book.level}`))
+    expect(await links.evaluateAll(nodes => nodes.map(node => node.getAttribute('href'))))
+      .toEqual(sorted.map(book => bookPath(book.id)))
+    await expect(links.last()).toBeVisible()
+  })
+})
+
+test('o índice no rodapé funciona com tema e atalhos por letra sem baixar o catálogo nem as capas', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('contentinfo').getByRole('link', { name: site.pages.directory.title }).click()
+  await expect(page).toHaveURL(site.directory)
+  const traffic: string[] = []
+  page.on('request', req => traffic.push(new URL(req.url()).pathname))
+  await page.reload()
+  const theme = page.getByRole('combobox', { name: 'Tema' })
+  await theme.selectOption('dark')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.pages.directory.title)
+  const letters = page.getByRole('navigation', { name: 'Ir para a letra' }).getByRole('link')
+  await letters.last().click()
+  await expect(page.locator('main h2').last()).toBeFocused()
+  await expect(page.locator('main li a').last()).toBeVisible()
+  expect(traffic.some(path => path === site.catalog || path.startsWith('/media/') || path.startsWith('/data/'))).toBe(false)
+  for (const width of [320, 768, 1366]) {
+    await page.setViewportSize({ width, height: 768 })
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+  }
+  await page.locator('main li a').first().click()
+  await expect(page.locator('#scene-prose')).toBeVisible()
 })
 
 test('sitemap, robots.txt e favicon acompanham o catálogo', async ({ page, request }) => {
@@ -85,7 +126,7 @@ test('sitemap, robots.txt e favicon acompanham o catálogo', async ({ page, requ
   const sitemap = await request.get('/sitemap.xml')
   expect(sitemap.headers()['content-type']).toContain('xml')
   const locations = Array.from((await sitemap.text()).matchAll(/<loc>(.*?)<\/loc>/g), match => match[1])
-  const paths = ['/', ...catalog.books.map(book => bookPath(book.id)), site.privacy]
+  const paths = ['/', site.directory, ...catalog.books.map(book => bookPath(book.id)), site.privacy]
   expect(locations).toEqual(paths.map(path => site.origin + path))
   const robots = await (await request.get('/robots.txt')).text()
   expect(robots).toContain(`Sitemap: ${site.origin}/sitemap.xml`)
@@ -233,20 +274,81 @@ test('estante com 300 histórias carrega capas e cartões em etapas', async ({ p
     loadedCovers.push(route.request().url())
     return route.fulfill({ body, contentType: 'image/webp' })
   })
-  // On a phone the first batch spans many rows, so lazy covers must wait for scrolling.
-  await page.setViewportSize({ width: 390, height: 844 })
+  await page.setViewportSize({ width: 390, height: 640 })
   await page.goto('/')
   const cards = page.locator('.book-card')
-  await expect(page.getByText('24 de 300 histórias', { exact: true })).toBeVisible()
+  await expect(page.getByText('10 de 300 histórias', { exact: true })).toBeVisible()
   await expect(page.getByRole('combobox', { name: 'Nível de inglês' })).toHaveCount(0)
-  await expect(cards).toHaveCount(24)
+  await expect(cards).toHaveCount(10)
   await expect(cards.first().getByRole('img')).toHaveAttribute('loading', 'lazy')
   await expect.poll(() => loadedCovers.length).toBeGreaterThan(0)
-  expect(loadedCovers.length).toBeLessThan(24)
-  await page.getByRole('button', { name: 'Carregar mais livros' }).click()
-  await expect(cards).toHaveCount(48)
-  await expect(cards.nth(24)).toBeFocused()
-  await expect(cards.nth(24).getByRole('heading', { name: 'Story 25', exact: true })).toBeVisible()
+  expect(loadedCovers.length).toBeLessThan(10)
+  const progress = page.getByRole('progressbar', { name: 'Livros exibidos' })
+  await expect(progress).toHaveAttribute('max', '300')
+  const more = page.getByRole('button', { name: 'Mostrar mais livros' })
+  await more.press('Enter')
+  await expect(cards).toHaveCount(20)
+  await expect(progress).toHaveAttribute('value', '20')
+  await expect(cards.nth(10)).toBeFocused()
+  await expect(cards.nth(10).getByRole('heading', { name: 'Story 11', exact: true })).toBeVisible()
+  // A rotação mantém o lote já pedido e completa a fileira de três.
+  await page.setViewportSize({ width: 768, height: 1024 })
+  await expect(cards).toHaveCount(21)
+  await more.click()
+  await expect(cards).toHaveCount(36)
+  await expect(cards.nth(21)).toBeFocused()
+})
+
+test('a estante interrompe após cinco fileiras e dispensa o botão no fim real', async ({ page, request }) => {
+  const { catalog } = await firstStory(request)
+  const books = Array.from({ length: 31 }, (_, i) => ({
+    ...catalog.books[0]!, id: `teste-${i}`, title: `Book ${i}`,
+  }))
+  let total = 31
+  await page.route('**/catalog.json', route => route.fulfill({ json: { ...catalog, books: books.slice(0, total) } }))
+  const cards = page.locator('.book-card')
+  const more = page.getByRole('button', { name: 'Mostrar mais livros' })
+  await page.goto('/')
+  for (const [width, columns] of [[320, 2], [768, 3], [1024, 4], [1366, 5]] as const) {
+    await page.setViewportSize({ width, height: 768 })
+    await expect(cards).toHaveCount(5 * columns)
+    const rows = await cards.evaluateAll(nodes => new Set(nodes.map(node => node.getBoundingClientRect().top)).size)
+    expect(rows).toBe(5)
+  }
+  for (total of [31, 30, 26, 25, 24]) {
+    await page.reload()
+    await expect(cards).toHaveCount(Math.min(total, 25))
+    if (total > 25) {
+      await expect(page.getByText(`25 de ${total} histórias`, { exact: true })).toBeVisible()
+      await more.click()
+      await expect(cards.nth(25)).toBeFocused()
+    }
+    await expect(cards).toHaveCount(total)
+    await expect(more).toHaveCount(0)
+    await expect(page.getByRole('progressbar')).toHaveCount(0)
+  }
+})
+
+test('Voltar restaura o livro escolhido no segundo lote e a busca', async ({ page, request }) => {
+  const { catalog, pagePath } = await firstStory(request)
+  const story = catalog.books[0]!
+  const books = Array.from({ length: 31 }, (_, i) => ({
+    ...story, id: i === 14 ? story.id : `teste-${i}`, title: `Story ${i + 1}`,
+  }))
+  await page.route('**/catalog.json', route => route.fulfill({ json: { ...catalog, books } }))
+  await page.goto('/?q=Story')
+  await page.getByRole('button', { name: 'Mostrar mais livros' }).click()
+  const chosen = page.locator(`a[href="${pagePath}"]`)
+  await chosen.scrollIntoViewIfNeeded()
+  const top = (await chosen.boundingBox())!.y
+  await chosen.click()
+  await expect(page.locator('#scene-prose')).toBeVisible()
+  await page.goBack()
+  await expect(page.getByRole('searchbox')).toHaveValue('Story')
+  await expect(page.locator('.book-card')).toHaveCount(20)
+  await expect(chosen).toBeFocused()
+  await expect(chosen).toBeInViewport()
+  expect(Math.abs((await chosen.boundingBox())!.y - top)).toBeLessThan(8)
 })
 
 test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL', async ({ page, request }) => {
@@ -263,7 +365,7 @@ test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL',
   await page.goto('/')
   const search = page.getByRole('searchbox', { name: 'Buscar história' })
   const cards = page.locator('.book-card')
-  await expect(cards).toHaveCount(24)
+  await expect(cards).toHaveCount(10)
 
   await search.fill('galinha CORAJOSA')
   await expect(cards).toHaveCount(1)
@@ -272,10 +374,12 @@ test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL',
   expect(new URL(page.url()).searchParams.get('q')).toBe('galinha CORAJOSA')
 
   await search.fill('historia 5')
-  await expect(page.getByText('15 resultados', { exact: true })).toBeVisible()
+  await expect(page.getByText('10 de 15 resultados', { exact: true })).toBeVisible()
 
   await page.reload()
   await expect(search).toHaveValue('historia 5')
+  await expect(cards).toHaveCount(10)
+  await page.getByRole('button', { name: 'Mostrar mais livros' }).click()
   await expect(cards).toHaveCount(15)
 
   await search.fill('dragão')
@@ -283,7 +387,7 @@ test('busca filtra a estante sem diferenciar acentos e preserva o termo na URL',
   await expect(page.getByText('Nenhuma história encontrada para “dragão”.')).toBeVisible()
   await page.getByRole('button', { name: 'Limpar busca' }).click()
   await expect(search).toBeFocused()
-  await expect(cards).toHaveCount(24)
+  await expect(cards).toHaveCount(10)
   expect(new URL(page.url()).search).toBe('')
 })
 
@@ -318,7 +422,7 @@ test('filtro considera a estante inteira e combina o nível com a busca', async 
   await page.getByRole('button', { name: 'Limpar busca' }).click()
   await expect(card).toHaveCount(5)
   await level.selectOption('')
-  await expect(card).toHaveCount(24)
+  await expect(card).toHaveCount(10)
   expect(new URL(page.url()).search).toBe('')
 })
 
