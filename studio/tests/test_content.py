@@ -170,7 +170,8 @@ class EditorialTests(unittest.TestCase):
 
     def test_page_metadata_is_escaped_and_rendering_is_stable(self):
         origin = read_json(SITE)["origin"]
-        book = {"id": "sample", "title": 'A "Door"', "titlePt": r"Porta <azul> & \1", "level": "A1", "description": "Uma porta."}
+        book = {"id": "sample", "title": 'A "Door"', "titlePt": r"Porta <azul> & \1", "level": "A1",
+                "description": "Uma <porta> & duas chaves."}
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary)
             write(output / "index.html", TEMPLATE)
@@ -186,6 +187,7 @@ class EditorialTests(unittest.TestCase):
             self.assertIn('<a href="/historia/sample/">', directory)
             self.assertIn('<strong lang="en-US">A &quot;Door&quot;</strong>', directory)
             self.assertIn(r"Porta &lt;azul&gt; &amp; \1", directory)
+            self.assertIn('<p>Uma &lt;porta&gt; &amp; duas chaves.</p>', directory)
             self.assertIn(f"<loc>{origin}/historias/</loc>".encode(), files["sitemap.xml"])
             self.assertNotIn(b'role="status"', files["privacidade/index.html"])
             self.assertIn(f"<loc>{origin}/historia/sample/</loc>".encode(), files["sitemap.xml"])

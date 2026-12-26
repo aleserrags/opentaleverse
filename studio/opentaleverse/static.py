@@ -119,7 +119,7 @@ def story_index(books, title):
     parts = [
         '<main><article class="shell story-index" id="story-index">',
         f'<h1>{escape(title)}</h1>',
-        '<p class="muted">Em ordem alfabética pelo título em inglês.</p>',
+        '<p class="muted">Em ordem alfabética pelo título em inglês. Use a seta para ver a sinopse.</p>',
         '<nav aria-label="Ir para a letra">',
     ]
     anchors = {letter: "letra-" + (letter if letter != "#" else "outros") for letter in groups}
@@ -130,12 +130,16 @@ def story_index(books, title):
         parts.append(f'<section><h2 id="{anchors[letter]}" tabindex="-1">{letter}</h2><ul>')
         for book in entries:
             level = escape(book["level"])
+            title_pt = escape(book["titlePt"])
             parts.append(
                 f'<li><a href="/historia/{escape(book["id"])}/">'
                 f'<strong lang="en-US">{escape(book["title"])}</strong>'
-                f'<span class="book-title-pt">{escape(book["titlePt"])}</span>'
+                f'<span class="book-title-pt">{title_pt}</span>'
                 f'<span class="level-badge" data-level="{level}"><span class="visually-hidden">Nível </span>{level}</span>'
-                '</a></li>'
+                '</a><details>'
+                f'<summary><span class="visually-hidden">Sinopse de {title_pt}</span></summary>'
+                f'<p>{escape(book["description"])}</p>'
+                '</details></li>'
             )
         parts.append('</ul></section>')
     parts.append('</article></main>')
