@@ -1,0 +1,3448 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-little-mermaid",
+  "title": "The Little Mermaid",
+  "titlePt": "A Pequena Sereia",
+  "level": "A2",
+  "description": "Uma jovem sereia salva um príncipe e sonha em viver entre os humanos. Para ganhar pernas, ela precisa entregar a própria voz. O que ela vai fazer por amor?",
+  "sources": [
+    {
+      "title": "Den lille Havfrue — Hans Christian Andersen (1837), Wikisource",
+      "url": "https://da.wikisource.org/wiki/Den_lille_Havfrue",
+      "license": "Conto de Hans Christian Andersen (1805–1875), em domínio público; original dinamarquês consultado como referência de enredo. Adaptação com o final alterado: a sereia, já adulta, se casa com o príncipe. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "under-the-sea",
+      "title": "Under the Sea",
+      "titlePt": "No fundo do mar",
+      "image": "under-the-sea",
+      "sentences": [
+        {
+          "id": "deep-under-the-blue-sea",
+          "en": "Deep under the blue sea, there was a palace of coral and shells.",
+          "pt": "Bem no fundo do mar azul, havia um palácio de coral e conchas.",
+          "words": [
+            {
+              "id": "deep-under",
+              "match": "Deep under",
+              "meaning": "bem no fundo de"
+            },
+            {
+              "id": "the-blue-sea",
+              "match": "the blue sea",
+              "meaning": "o mar azul"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-palace",
+              "match": "a palace",
+              "meaning": "um palácio"
+            },
+            {
+              "id": "of-coral",
+              "match": "of coral",
+              "meaning": "de coral"
+            },
+            {
+              "id": "and-shells",
+              "match": "and shells",
+              "meaning": "e conchas"
+            }
+          ]
+        },
+        {
+          "id": "the-sea-king-lived-there",
+          "en": "The sea king lived there with his old mother and his three daughters.",
+          "pt": "O rei do mar morava ali com a mãe idosa e as três filhas.",
+          "words": [
+            {
+              "id": "the-sea-king",
+              "match": "The sea king",
+              "meaning": "o rei do mar"
+            },
+            {
+              "id": "lived-there",
+              "match": "lived there",
+              "meaning": "morava ali"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "his-old-mother",
+              "match": "his old mother",
+              "meaning": "a mãe idosa dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "his-three-daughters",
+              "match": "his three daughters",
+              "meaning": "as três filhas dele"
+            }
+          ]
+        },
+        {
+          "id": "the-youngest-was-a-little",
+          "en": "The youngest was a little mermaid with a beautiful voice.",
+          "pt": "A mais nova era uma pequena sereia de voz linda.",
+          "words": [
+            {
+              "id": "the-youngest",
+              "match": "The youngest",
+              "meaning": "a mais nova"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-little-mermaid",
+              "match": "a little mermaid",
+              "meaning": "uma pequena sereia"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-beautiful-voice",
+              "match": "a beautiful voice",
+              "meaning": "uma voz linda"
+            }
+          ]
+        },
+        {
+          "id": "like-all-mermaids-she-had",
+          "en": "Like all mermaids, she had a long fish tail and no legs.",
+          "pt": "Como todas as sereias, ela tinha uma longa cauda de peixe e não tinha pernas.",
+          "words": [
+            {
+              "id": "like-all-mermaids",
+              "match": "Like all mermaids",
+              "meaning": "como todas as sereias"
+            },
+            {
+              "id": "she-had",
+              "match": "she had",
+              "meaning": "ela tinha"
+            },
+            {
+              "id": "a-long-fish-tail",
+              "match": "a long fish tail",
+              "meaning": "uma longa cauda de peixe"
+            },
+            {
+              "id": "and-no-legs",
+              "match": "and no legs",
+              "meaning": "e não tinha pernas"
+            }
+          ]
+        },
+        {
+          "id": "she-was-a-quiet-girl",
+          "en": "She was a quiet girl who asked many questions about the world above.",
+          "pt": "Era uma menina quieta, que fazia muitas perguntas sobre o mundo lá em cima.",
+          "words": [
+            {
+              "id": "she-was",
+              "match": "She was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "a-quiet-girl",
+              "match": "a quiet girl",
+              "meaning": "uma menina quieta"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "asked-many-questions",
+              "match": "asked many questions",
+              "meaning": "fazia muitas perguntas"
+            },
+            {
+              "id": "about",
+              "match": "about",
+              "meaning": "sobre"
+            },
+            {
+              "id": "the-world-above",
+              "match": "the world above",
+              "meaning": "o mundo lá em cima"
+            }
+          ]
+        },
+        {
+          "id": "in-her-garden-she-grew",
+          "en": "In her garden, she grew red flowers around a white statue of a young man.",
+          "pt": "No jardim, ela cultivava flores vermelhas em volta de uma estátua branca de um rapaz.",
+          "words": [
+            {
+              "id": "in-her-garden",
+              "match": "In her garden",
+              "meaning": "no jardim dela"
+            },
+            {
+              "id": "she-grew",
+              "match": "she grew",
+              "meaning": "ela cultivava (passado de “grow”)"
+            },
+            {
+              "id": "red-flowers",
+              "match": "red flowers",
+              "meaning": "flores vermelhas"
+            },
+            {
+              "id": "around",
+              "match": "around",
+              "meaning": "em volta de"
+            },
+            {
+              "id": "a-white-statue",
+              "match": "a white statue",
+              "meaning": "uma estátua branca"
+            },
+            {
+              "id": "of-a-young-man",
+              "match": "of a young man",
+              "meaning": "de um rapaz"
+            }
+          ]
+        },
+        {
+          "id": "the-statue-came-from-a",
+          "en": "The statue came from a ship that sank a long time ago.",
+          "pt": "A estátua tinha vindo de um navio que afundou muito tempo atrás.",
+          "words": [
+            {
+              "id": "the-statue",
+              "match": "The statue",
+              "meaning": "a estátua"
+            },
+            {
+              "id": "came-from",
+              "match": "came from",
+              "meaning": "tinha vindo de (passado de “come from”)"
+            },
+            {
+              "id": "a-ship",
+              "match": "a ship",
+              "meaning": "um navio"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "sank",
+              "match": "sank",
+              "meaning": "afundou (passado de “sink”)"
+            },
+            {
+              "id": "a-long-time-ago",
+              "match": "a long time ago",
+              "meaning": "muito tempo atrás"
+            }
+          ]
+        },
+        {
+          "id": "tell-me-about-the-people",
+          "en": "“Tell me about the people up there, Grandmother,” she often asked.",
+          "pt": "“Vovó, me conte sobre as pessoas lá de cima”, pedia ela muitas vezes.",
+          "words": [
+            {
+              "id": "tell-me",
+              "match": "Tell me",
+              "meaning": "me conte"
+            },
+            {
+              "id": "about",
+              "match": "about",
+              "meaning": "sobre"
+            },
+            {
+              "id": "the-people",
+              "match": "the people",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "up-there",
+              "match": "up there",
+              "meaning": "lá em cima"
+            },
+            {
+              "id": "grandmother",
+              "match": "Grandmother",
+              "meaning": "vovó"
+            },
+            {
+              "id": "she-often-asked",
+              "match": "she often asked",
+              "meaning": "ela pedia muitas vezes"
+            }
+          ]
+        },
+        {
+          "id": "when-you-are-fifteen-you",
+          "en": "“When you are fifteen, you can swim up and see them,” her grandmother answered.",
+          "pt": "“Quando fizer quinze anos, você vai poder nadar até lá em cima e vê-las”, respondia a avó.",
+          "words": [
+            {
+              "id": "when-you-are-fifteen",
+              "match": "When you are fifteen",
+              "meaning": "quando você tiver quinze anos"
+            },
+            {
+              "id": "you-can",
+              "match": "you can",
+              "meaning": "você vai poder"
+            },
+            {
+              "id": "swim-up",
+              "match": "swim up",
+              "meaning": "nadar até lá em cima"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "see-them",
+              "match": "see them",
+              "meaning": "vê-las"
+            },
+            {
+              "id": "her-grandmother-answered",
+              "match": "her grandmother answered",
+              "meaning": "respondia a avó"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-could-not",
+          "en": "The little mermaid could not wait for that day.",
+          "pt": "A pequena sereia mal podia esperar por esse dia.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "could-not-wait",
+              "match": "could not wait",
+              "meaning": "mal podia esperar"
+            },
+            {
+              "id": "for-that-day",
+              "match": "for that day",
+              "meaning": "por esse dia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "her-fifteenth-birthday",
+      "title": "Her Fifteenth Birthday",
+      "titlePt": "O aniversário de quinze anos",
+      "image": "her-fifteenth-birthday",
+      "sentences": [
+        {
+          "id": "at-last-the-little-mermaid",
+          "en": "At last, the little mermaid turned fifteen.",
+          "pt": "Enfim, a pequena sereia fez quinze anos.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "enfim"
+            },
+            {
+              "id": "the-little-mermaid",
+              "match": "the little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "turned-fifteen",
+              "match": "turned fifteen",
+              "meaning": "fez quinze anos"
+            }
+          ]
+        },
+        {
+          "id": "her-grandmother-put-a-crown",
+          "en": "Her grandmother put a crown of white flowers on her head.",
+          "pt": "A avó colocou uma coroa de flores brancas na cabeça dela.",
+          "words": [
+            {
+              "id": "her-grandmother",
+              "match": "Her grandmother",
+              "meaning": "a avó dela"
+            },
+            {
+              "id": "put",
+              "match": "put",
+              "meaning": "colocou (“put” fica igual no passado)"
+            },
+            {
+              "id": "a-crown",
+              "match": "a crown",
+              "meaning": "uma coroa"
+            },
+            {
+              "id": "of-white-flowers",
+              "match": "of white flowers",
+              "meaning": "de flores brancas"
+            },
+            {
+              "id": "on-her-head",
+              "match": "on her head",
+              "meaning": "na cabeça dela"
+            }
+          ]
+        },
+        {
+          "id": "now-you-can-go-she",
+          "en": "“Now you can go,” she said, “but be careful.”",
+          "pt": "“Agora você pode ir”, disse ela, “mas tome cuidado.”",
+          "words": [
+            {
+              "id": "now-you-can-go",
+              "match": "Now you can go",
+              "meaning": "agora você pode ir"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "be-careful",
+              "match": "be careful",
+              "meaning": "tome cuidado"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-swam-up",
+          "en": "The little mermaid swam up and up until her head came out of the water.",
+          "pt": "A pequena sereia nadou cada vez mais para cima, até a cabeça sair da água.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "swam-up-and-up",
+              "match": "swam up and up",
+              "meaning": "nadou cada vez mais para cima (passado de “swim”)"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "her-head",
+              "match": "her head",
+              "meaning": "a cabeça dela"
+            },
+            {
+              "id": "came-out-of",
+              "match": "came out of",
+              "meaning": "saiu de (passado de “come out of”)"
+            },
+            {
+              "id": "the-water",
+              "match": "the water",
+              "meaning": "a água"
+            }
+          ]
+        },
+        {
+          "id": "the-sun-was-going-down",
+          "en": "The sun was going down, and the sky was pink and gold.",
+          "pt": "O sol estava se pondo, e o céu estava rosa e dourado.",
+          "words": [
+            {
+              "id": "the-sun",
+              "match": "The sun",
+              "meaning": "o sol"
+            },
+            {
+              "id": "was-going-down",
+              "match": "was going down",
+              "meaning": "estava se pondo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "the-sky",
+              "match": "the sky",
+              "meaning": "o céu"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "estava",
+              "occurrence": 2
+            },
+            {
+              "id": "pink-and-gold",
+              "match": "pink and gold",
+              "meaning": "rosa e dourado"
+            }
+          ]
+        },
+        {
+          "id": "near-her-there-was-a",
+          "en": "Near her, there was a big ship with hundreds of lights.",
+          "pt": "Perto dela, havia um grande navio com centenas de luzes.",
+          "words": [
+            {
+              "id": "near-her",
+              "match": "Near her",
+              "meaning": "perto dela"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-big-ship",
+              "match": "a big ship",
+              "meaning": "um grande navio"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "hundreds-of-lights",
+              "match": "hundreds of lights",
+              "meaning": "centenas de luzes"
+            }
+          ]
+        },
+        {
+          "id": "people-were-singing-and-dancing",
+          "en": "People were singing and dancing on the deck.",
+          "pt": "As pessoas cantavam e dançavam no convés.",
+          "words": [
+            {
+              "id": "people",
+              "match": "People",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "were-singing",
+              "match": "were singing",
+              "meaning": "estavam cantando"
+            },
+            {
+              "id": "and-dancing",
+              "match": "and dancing",
+              "meaning": "e dançando"
+            },
+            {
+              "id": "on-the-deck",
+              "match": "on the deck",
+              "meaning": "no convés"
+            }
+          ]
+        },
+        {
+          "id": "among-them-stood-a-young",
+          "en": "Among them stood a young prince with dark eyes.",
+          "pt": "No meio delas estava um jovem príncipe de olhos escuros.",
+          "words": [
+            {
+              "id": "among-them",
+              "match": "Among them",
+              "meaning": "no meio delas"
+            },
+            {
+              "id": "stood",
+              "match": "stood",
+              "meaning": "estava (de pé; passado de “stand”)"
+            },
+            {
+              "id": "a-young-prince",
+              "match": "a young prince",
+              "meaning": "um jovem príncipe"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "dark-eyes",
+              "match": "dark eyes",
+              "meaning": "olhos escuros"
+            }
+          ]
+        },
+        {
+          "id": "it-was-his-birthday-and",
+          "en": "It was his birthday, and fireworks filled the sky.",
+          "pt": "Era o aniversário dele, e fogos de artifício encheram o céu.",
+          "words": [
+            {
+              "id": "it-was-his-birthday",
+              "match": "It was his birthday",
+              "meaning": "era o aniversário dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fireworks",
+              "match": "fireworks",
+              "meaning": "fogos de artifício"
+            },
+            {
+              "id": "filled",
+              "match": "filled",
+              "meaning": "encheram"
+            },
+            {
+              "id": "the-sky",
+              "match": "the sky",
+              "meaning": "o céu"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-could-not",
+          "en": "The little mermaid could not stop looking at him.",
+          "pt": "A pequena sereia não conseguia parar de olhar para ele.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "could-not-stop",
+              "match": "could not stop",
+              "meaning": "não conseguia parar de"
+            },
+            {
+              "id": "looking-at-him",
+              "match": "looking at him",
+              "meaning": "olhar para ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-storm",
+      "title": "The Storm",
+      "titlePt": "A tempestade",
+      "image": "the-storm",
+      "sentences": [
+        {
+          "id": "late-that-night-a-strong",
+          "en": "Late that night, a strong wind began to blow.",
+          "pt": "Tarde da noite, um vento forte começou a soprar.",
+          "words": [
+            {
+              "id": "late-that-night",
+              "match": "Late that night",
+              "meaning": "tarde daquela noite"
+            },
+            {
+              "id": "a-strong-wind",
+              "match": "a strong wind",
+              "meaning": "um vento forte"
+            },
+            {
+              "id": "began-to-blow",
+              "match": "began to blow",
+              "meaning": "começou a soprar (passado de “begin”)"
+            }
+          ]
+        },
+        {
+          "id": "black-clouds-covered-the-moon",
+          "en": "Black clouds covered the moon, and the waves grew as high as mountains.",
+          "pt": "Nuvens negras cobriram a lua, e as ondas ficaram altas como montanhas.",
+          "words": [
+            {
+              "id": "black-clouds",
+              "match": "Black clouds",
+              "meaning": "nuvens negras"
+            },
+            {
+              "id": "covered",
+              "match": "covered",
+              "meaning": "cobriram"
+            },
+            {
+              "id": "the-moon",
+              "match": "the moon",
+              "meaning": "a lua"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-waves",
+              "match": "the waves",
+              "meaning": "as ondas"
+            },
+            {
+              "id": "grew",
+              "match": "grew",
+              "meaning": "ficaram (passado de “grow”)"
+            },
+            {
+              "id": "as-high-as-mountains",
+              "match": "as high as mountains",
+              "meaning": "altas como montanhas"
+            }
+          ]
+        },
+        {
+          "id": "the-ship-rolled-from-side",
+          "en": "The ship rolled from side to side, and then it broke in two.",
+          "pt": "O navio balançou de um lado para o outro e então se partiu em dois.",
+          "words": [
+            {
+              "id": "the-ship",
+              "match": "The ship",
+              "meaning": "o navio"
+            },
+            {
+              "id": "rolled",
+              "match": "rolled",
+              "meaning": "balançou"
+            },
+            {
+              "id": "from-side-to-side",
+              "match": "from side to side",
+              "meaning": "de um lado para o outro"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e então"
+            },
+            {
+              "id": "it-broke-in-two",
+              "match": "it broke in two",
+              "meaning": "ele se partiu em dois (passado de “break”)"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-saw-the",
+          "en": "The little mermaid saw the prince fall into the sea.",
+          "pt": "A pequena sereia viu o príncipe cair no mar.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "the-prince",
+              "match": "the prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "fall-into-the-sea",
+              "match": "fall into the sea",
+              "meaning": "cair no mar"
+            }
+          ]
+        },
+        {
+          "id": "people-cannot-live-under-the",
+          "en": "“People cannot live under the water!” she thought.",
+          "pt": "“As pessoas não conseguem viver debaixo d’água!”, pensou ela.",
+          "words": [
+            {
+              "id": "people",
+              "match": "People",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "cannot-live",
+              "match": "cannot live",
+              "meaning": "não conseguem viver"
+            },
+            {
+              "id": "under-the-water",
+              "match": "under the water",
+              "meaning": "debaixo d’água"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "pensou ela (passado de “think”)"
+            }
+          ]
+        },
+        {
+          "id": "she-swam-between-the-broken",
+          "en": "She swam between the broken pieces of wood and looked for him everywhere.",
+          "pt": "Ela nadou entre os pedaços de madeira quebrados e procurou por ele em toda parte.",
+          "words": [
+            {
+              "id": "she-swam",
+              "match": "She swam",
+              "meaning": "ela nadou (passado de “swim”)"
+            },
+            {
+              "id": "between",
+              "match": "between",
+              "meaning": "entre"
+            },
+            {
+              "id": "the-broken-pieces-of-wood",
+              "match": "the broken pieces of wood",
+              "meaning": "os pedaços de madeira quebrados"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "looked-for-him",
+              "match": "looked for him",
+              "meaning": "procurou por ele"
+            },
+            {
+              "id": "everywhere",
+              "match": "everywhere",
+              "meaning": "em toda parte"
+            }
+          ]
+        },
+        {
+          "id": "at-last-she-found-him",
+          "en": "At last, she found him, but his eyes were closed.",
+          "pt": "Por fim, ela o encontrou, mas os olhos dele estavam fechados.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "she-found-him",
+              "match": "she found him",
+              "meaning": "ela o encontrou (passado de “find”)"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "his-eyes",
+              "match": "his eyes",
+              "meaning": "os olhos dele"
+            },
+            {
+              "id": "were-closed",
+              "match": "were closed",
+              "meaning": "estavam fechados"
+            }
+          ]
+        },
+        {
+          "id": "all-night-long-she-held",
+          "en": "All night long, she held his head above the water.",
+          "pt": "A noite inteira, ela segurou a cabeça dele acima da água.",
+          "words": [
+            {
+              "id": "all-night-long",
+              "match": "All night long",
+              "meaning": "a noite inteira"
+            },
+            {
+              "id": "she-held",
+              "match": "she held",
+              "meaning": "ela segurou (passado de “hold”)"
+            },
+            {
+              "id": "his-head",
+              "match": "his head",
+              "meaning": "a cabeça dele"
+            },
+            {
+              "id": "above-the-water",
+              "match": "above the water",
+              "meaning": "acima da água"
+            }
+          ]
+        },
+        {
+          "id": "she-was-very-tired-but",
+          "en": "She was very tired, but she did not let him go.",
+          "pt": "Ela estava muito cansada, mas não o soltou.",
+          "words": [
+            {
+              "id": "she-was-very-tired",
+              "match": "She was very tired",
+              "meaning": "ela estava muito cansada"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-did-not-let-him-go",
+              "match": "she did not let him go",
+              "meaning": "ela não o soltou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on-the-beach",
+      "title": "On the Beach",
+      "titlePt": "Na praia",
+      "image": "on-the-beach",
+      "sentences": [
+        {
+          "id": "in-the-morning-the-storm",
+          "en": "In the morning, the storm was over.",
+          "pt": "De manhã, a tempestade tinha acabado.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "the-storm",
+              "match": "the storm",
+              "meaning": "a tempestade"
+            },
+            {
+              "id": "was-over",
+              "match": "was over",
+              "meaning": "tinha acabado"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-saw-green",
+          "en": "The little mermaid saw green hills and a white building with a bell tower.",
+          "pt": "A pequena sereia viu colinas verdes e um prédio branco com uma torre de sino.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "green-hills",
+              "match": "green hills",
+              "meaning": "colinas verdes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-white-building",
+              "match": "a white building",
+              "meaning": "um prédio branco"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-bell-tower",
+              "match": "a bell tower",
+              "meaning": "uma torre de sino"
+            }
+          ]
+        },
+        {
+          "id": "she-carried-the-prince-to",
+          "en": "She carried the prince to the beach and laid him on the warm sand.",
+          "pt": "Ela levou o príncipe até a praia e o deitou na areia morna.",
+          "words": [
+            {
+              "id": "she-carried",
+              "match": "She carried",
+              "meaning": "ela carregou"
+            },
+            {
+              "id": "the-prince",
+              "match": "the prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "to-the-beach",
+              "match": "to the beach",
+              "meaning": "até a praia"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "laid-him",
+              "match": "laid him",
+              "meaning": "o deitou (passado de “lay”)"
+            },
+            {
+              "id": "on-the-warm-sand",
+              "match": "on the warm sand",
+              "meaning": "na areia morna"
+            }
+          ]
+        },
+        {
+          "id": "soon-the-bells-rang-and",
+          "en": "Soon, the bells rang, and some young women came out into the garden.",
+          "pt": "Logo os sinos tocaram, e algumas moças saíram para o jardim.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "the-bells-rang",
+              "match": "the bells rang",
+              "meaning": "os sinos tocaram (passado de “ring”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "some-young-women",
+              "match": "some young women",
+              "meaning": "algumas moças"
+            },
+            {
+              "id": "came-out",
+              "match": "came out",
+              "meaning": "saíram (passado de “come out”)"
+            },
+            {
+              "id": "into-the-garden",
+              "match": "into the garden",
+              "meaning": "para o jardim"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-hid-behind",
+          "en": "The little mermaid hid behind a big rock and watched.",
+          "pt": "A pequena sereia se escondeu atrás de uma grande pedra e ficou olhando.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "hid",
+              "match": "hid",
+              "meaning": "se escondeu (passado de “hide”)"
+            },
+            {
+              "id": "behind",
+              "match": "behind",
+              "meaning": "atrás de"
+            },
+            {
+              "id": "a-big-rock",
+              "match": "a big rock",
+              "meaning": "uma grande pedra"
+            },
+            {
+              "id": "and-watched",
+              "match": "and watched",
+              "meaning": "e ficou olhando"
+            }
+          ]
+        },
+        {
+          "id": "one-of-the-women-ran",
+          "en": "One of the women ran to the prince and called for help.",
+          "pt": "Uma das moças correu até o príncipe e pediu ajuda.",
+          "words": [
+            {
+              "id": "one-of-the-women",
+              "match": "One of the women",
+              "meaning": "uma das moças"
+            },
+            {
+              "id": "ran-to-the-prince",
+              "match": "ran to the prince",
+              "meaning": "correu até o príncipe (passado de “run”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "called-for-help",
+              "match": "called for help",
+              "meaning": "pediu ajuda"
+            }
+          ]
+        },
+        {
+          "id": "after-a-while-he-opened",
+          "en": "After a while, he opened his eyes and smiled at her.",
+          "pt": "Depois de um tempo, ele abriu os olhos e sorriu para ela.",
+          "words": [
+            {
+              "id": "after-a-while",
+              "match": "After a while",
+              "meaning": "depois de um tempo"
+            },
+            {
+              "id": "he-opened-his-eyes",
+              "match": "he opened his eyes",
+              "meaning": "ele abriu os olhos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "smiled-at-her",
+              "match": "smiled at her",
+              "meaning": "sorriu para ela"
+            }
+          ]
+        },
+        {
+          "id": "he-did-not-know-that",
+          "en": "He did not know that a mermaid had saved his life.",
+          "pt": "Ele não sabia que uma sereia tinha salvado a vida dele.",
+          "words": [
+            {
+              "id": "he-did-not-know",
+              "match": "He did not know",
+              "meaning": "ele não sabia"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "a-mermaid",
+              "match": "a mermaid",
+              "meaning": "uma sereia"
+            },
+            {
+              "id": "had-saved-his-life",
+              "match": "had saved his life",
+              "meaning": "tinha salvado a vida dele"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-felt-very",
+          "en": "The little mermaid felt very sad, but mermaids cannot cry.",
+          "pt": "A pequena sereia ficou muito triste, mas sereias não conseguem chorar.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "felt-very-sad",
+              "match": "felt very sad",
+              "meaning": "ficou muito triste (passado de “feel”)"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "mermaids-cannot-cry",
+              "match": "mermaids cannot cry",
+              "meaning": "sereias não conseguem chorar"
+            }
+          ]
+        },
+        {
+          "id": "alone-she-swam-back-home",
+          "en": "Alone, she swam back home.",
+          "pt": "Ela voltou nadando para casa, sozinha.",
+          "words": [
+            {
+              "id": "alone",
+              "match": "Alone",
+              "meaning": "sozinha"
+            },
+            {
+              "id": "she-swam-back-home",
+              "match": "she swam back home",
+              "meaning": "ela voltou nadando para casa (passado de “swim”)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-human-soul",
+      "title": "A Human Soul",
+      "titlePt": "Uma alma humana",
+      "image": "a-human-soul",
+      "sentences": [
+        {
+          "id": "from-that-day-on-the",
+          "en": "From that day on, the little mermaid could only think about the prince.",
+          "pt": "Daquele dia em diante, a pequena sereia só conseguia pensar no príncipe.",
+          "words": [
+            {
+              "id": "from-that-day-on",
+              "match": "From that day on",
+              "meaning": "daquele dia em diante"
+            },
+            {
+              "id": "the-little-mermaid",
+              "match": "the little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "could-only-think",
+              "match": "could only think",
+              "meaning": "só conseguia pensar"
+            },
+            {
+              "id": "about-the-prince",
+              "match": "about the prince",
+              "meaning": "no príncipe"
+            }
+          ]
+        },
+        {
+          "id": "one-evening-she-asked-her",
+          "en": "One evening, she asked her grandmother, “Do people live forever?”",
+          "pt": "Certa noite, ela perguntou à avó: “As pessoas vivem para sempre?”",
+          "words": [
+            {
+              "id": "one-evening",
+              "match": "One evening",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "she-asked-her-grandmother",
+              "match": "she asked her grandmother",
+              "meaning": "ela perguntou à avó"
+            },
+            {
+              "id": "do-people-live-forever",
+              "match": "Do people live forever",
+              "meaning": "as pessoas vivem para sempre?"
+            }
+          ]
+        },
+        {
+          "id": "no-said-the-old-woman",
+          "en": "“No,” said the old woman. “Their lives are even shorter than ours.”",
+          "pt": "“Não”, disse a velha senhora. “A vida delas é ainda mais curta que a nossa.”",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "said-the-old-woman",
+              "match": "said the old woman",
+              "meaning": "disse a velha senhora"
+            },
+            {
+              "id": "their-lives",
+              "match": "Their lives",
+              "meaning": "a vida delas"
+            },
+            {
+              "id": "are-even-shorter",
+              "match": "are even shorter",
+              "meaning": "é ainda mais curta"
+            },
+            {
+              "id": "than-ours",
+              "match": "than ours",
+              "meaning": "que a nossa"
+            }
+          ]
+        },
+        {
+          "id": "we-can-live-for-three",
+          "en": "“We can live for three hundred years, and then we turn into foam on the sea.”",
+          "pt": "“Nós podemos viver trezentos anos e depois viramos espuma no mar.”",
+          "words": [
+            {
+              "id": "we-can-live",
+              "match": "We can live",
+              "meaning": "nós podemos viver"
+            },
+            {
+              "id": "for-three-hundred-years",
+              "match": "for three hundred years",
+              "meaning": "por trezentos anos"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e depois"
+            },
+            {
+              "id": "we-turn-into-foam",
+              "match": "we turn into foam",
+              "meaning": "viramos espuma"
+            },
+            {
+              "id": "on-the-sea",
+              "match": "on the sea",
+              "meaning": "no mar"
+            }
+          ]
+        },
+        {
+          "id": "but-people-have-a-soul",
+          "en": "“But people have a soul that lives forever.”",
+          "pt": "“Mas as pessoas têm uma alma que vive para sempre.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "people-have",
+              "match": "people have",
+              "meaning": "as pessoas têm"
+            },
+            {
+              "id": "a-soul",
+              "match": "a soul",
+              "meaning": "uma alma"
+            },
+            {
+              "id": "that-lives-forever",
+              "match": "that lives forever",
+              "meaning": "que vive para sempre"
+            }
+          ]
+        },
+        {
+          "id": "can-a-mermaid-ever-get",
+          "en": "“Can a mermaid ever get a soul?” asked the little mermaid.",
+          "pt": "“Uma sereia pode um dia ganhar uma alma?”, perguntou a pequena sereia.",
+          "words": [
+            {
+              "id": "can-a-mermaid-ever-get-a-soul",
+              "match": "Can a mermaid ever get a soul",
+              "meaning": "uma sereia pode um dia ganhar uma alma?"
+            },
+            {
+              "id": "asked-the-little-mermaid",
+              "match": "asked the little mermaid",
+              "meaning": "perguntou a pequena sereia"
+            }
+          ]
+        },
+        {
+          "id": "only-if-a-human-loves",
+          "en": "“Only if a human loves you more than anyone else and marries you,” said her grandmother.",
+          "pt": "“Só se um humano amar você mais do que qualquer outra pessoa e se casar com você”, disse a avó.",
+          "words": [
+            {
+              "id": "only-if",
+              "match": "Only if",
+              "meaning": "só se"
+            },
+            {
+              "id": "a-human",
+              "match": "a human",
+              "meaning": "um humano"
+            },
+            {
+              "id": "loves-you",
+              "match": "loves you",
+              "meaning": "amar você"
+            },
+            {
+              "id": "more-than-anyone-else",
+              "match": "more than anyone else",
+              "meaning": "mais do que qualquer outra pessoa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "marries-you",
+              "match": "marries you",
+              "meaning": "se casar com você"
+            },
+            {
+              "id": "said-her-grandmother",
+              "match": "said her grandmother",
+              "meaning": "disse a avó"
+            }
+          ]
+        },
+        {
+          "id": "but-no-human-will-love",
+          "en": "“But no human will love a girl with a fish tail.”",
+          "pt": "“Mas nenhum humano vai amar uma moça com cauda de peixe.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "no-human",
+              "match": "no human",
+              "meaning": "nenhum humano"
+            },
+            {
+              "id": "will-love",
+              "match": "will love",
+              "meaning": "vai amar"
+            },
+            {
+              "id": "a-girl",
+              "match": "a girl",
+              "meaning": "uma moça"
+            },
+            {
+              "id": "with-a-fish-tail",
+              "match": "with a fish tail",
+              "meaning": "com cauda de peixe"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-looked-at",
+          "en": "The little mermaid looked at her tail and felt very unhappy.",
+          "pt": "A pequena sereia olhou para a própria cauda e ficou muito infeliz.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "looked-at-her-tail",
+              "match": "looked at her tail",
+              "meaning": "olhou para a própria cauda"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "felt-very-unhappy",
+              "match": "felt very unhappy",
+              "meaning": "ficou muito infeliz (passado de “feel”)"
+            }
+          ]
+        },
+        {
+          "id": "that-night-she-decided-to",
+          "en": "That night, she decided to visit the sea witch.",
+          "pt": "Naquela noite, ela decidiu visitar a bruxa do mar.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "she-decided",
+              "match": "she decided",
+              "meaning": "ela decidiu"
+            },
+            {
+              "id": "to-visit",
+              "match": "to visit",
+              "meaning": "visitar"
+            },
+            {
+              "id": "the-sea-witch",
+              "match": "the sea witch",
+              "meaning": "a bruxa do mar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sea-witch",
+      "title": "The Sea Witch",
+      "titlePt": "A bruxa do mar",
+      "image": "the-sea-witch",
+      "sentences": [
+        {
+          "id": "the-sea-witch-lived-in",
+          "en": "The sea witch lived in a dark forest, where strange plants moved like snakes.",
+          "pt": "A bruxa do mar morava numa floresta escura, onde plantas estranhas se mexiam como cobras.",
+          "words": [
+            {
+              "id": "the-sea-witch",
+              "match": "The sea witch",
+              "meaning": "a bruxa do mar"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "morava"
+            },
+            {
+              "id": "in-a-dark-forest",
+              "match": "in a dark forest",
+              "meaning": "numa floresta escura"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "strange-plants",
+              "match": "strange plants",
+              "meaning": "plantas estranhas"
+            },
+            {
+              "id": "moved-like-snakes",
+              "match": "moved like snakes",
+              "meaning": "se mexiam como cobras"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-was-afraid",
+          "en": "The little mermaid was afraid, but she did not turn back.",
+          "pt": "A pequena sereia estava com medo, mas não voltou atrás.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "was-afraid",
+              "match": "was afraid",
+              "meaning": "estava com medo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-did-not-turn-back",
+              "match": "she did not turn back",
+              "meaning": "ela não voltou atrás"
+            }
+          ]
+        },
+        {
+          "id": "i-know-what-you-want",
+          "en": "“I know what you want,” said the witch. “You want legs.”",
+          "pt": "“Eu sei o que você quer”, disse a bruxa. “Você quer pernas.”",
+          "words": [
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "eu sei"
+            },
+            {
+              "id": "what-you-want",
+              "match": "what you want",
+              "meaning": "o que você quer"
+            },
+            {
+              "id": "said-the-witch",
+              "match": "said the witch",
+              "meaning": "disse a bruxa"
+            },
+            {
+              "id": "you-want",
+              "match": "You want",
+              "meaning": "você quer"
+            },
+            {
+              "id": "legs",
+              "match": "legs",
+              "meaning": "pernas"
+            }
+          ]
+        },
+        {
+          "id": "i-can-make-you-a",
+          "en": "“I can make you a magic drink, but every step you take will hurt.”",
+          "pt": "“Posso preparar uma bebida mágica para você, mas cada passo que der vai doer.”",
+          "words": [
+            {
+              "id": "i-can-make-you",
+              "match": "I can make you",
+              "meaning": "posso preparar para você"
+            },
+            {
+              "id": "a-magic-drink",
+              "match": "a magic drink",
+              "meaning": "uma bebida mágica"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "every-step-you-take",
+              "match": "every step you take",
+              "meaning": "cada passo que você der"
+            },
+            {
+              "id": "will-hurt",
+              "match": "will hurt",
+              "meaning": "vai doer"
+            }
+          ]
+        },
+        {
+          "id": "and-you-can-never-be",
+          "en": "“And you can never be a mermaid again.”",
+          "pt": "“E você nunca mais vai poder ser sereia.”",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "you-can-never-be",
+              "match": "you can never be",
+              "meaning": "você nunca vai poder ser"
+            },
+            {
+              "id": "a-mermaid",
+              "match": "a mermaid",
+              "meaning": "uma sereia"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "if-the-prince-marries-another",
+          "en": "“If the prince marries another woman, you will turn into foam.”",
+          "pt": "“Se o príncipe se casar com outra mulher, você vai virar espuma.”",
+          "words": [
+            {
+              "id": "if-the-prince-marries",
+              "match": "If the prince marries",
+              "meaning": "se o príncipe se casar com"
+            },
+            {
+              "id": "another-woman",
+              "match": "another woman",
+              "meaning": "outra mulher"
+            },
+            {
+              "id": "you-will-turn-into-foam",
+              "match": "you will turn into foam",
+              "meaning": "você vai virar espuma"
+            }
+          ]
+        },
+        {
+          "id": "i-will-do-it-said",
+          "en": "“I will do it,” said the little mermaid.",
+          "pt": "“Eu aceito”, disse a pequena sereia.",
+          "words": [
+            {
+              "id": "i-will-do-it",
+              "match": "I will do it",
+              "meaning": "eu aceito (vou fazer isso)"
+            },
+            {
+              "id": "said-the-little-mermaid",
+              "match": "said the little mermaid",
+              "meaning": "disse a pequena sereia"
+            }
+          ]
+        },
+        {
+          "id": "there-is-a-price-said",
+          "en": "“There is a price,” said the witch. “You must give me your voice.”",
+          "pt": "“Há um preço”, disse a bruxa. “Você tem que me dar a sua voz.”",
+          "words": [
+            {
+              "id": "there-is-a-price",
+              "match": "There is a price",
+              "meaning": "há um preço"
+            },
+            {
+              "id": "said-the-witch",
+              "match": "said the witch",
+              "meaning": "disse a bruxa"
+            },
+            {
+              "id": "you-must-give-me",
+              "match": "You must give me",
+              "meaning": "você tem que me dar"
+            },
+            {
+              "id": "your-voice",
+              "match": "your voice",
+              "meaning": "a sua voz"
+            }
+          ]
+        },
+        {
+          "id": "without-my-voice-how-can",
+          "en": "“Without my voice, how can I talk to him?” asked the little mermaid.",
+          "pt": "“Sem a minha voz, como vou falar com ele?”, perguntou a pequena sereia.",
+          "words": [
+            {
+              "id": "without-my-voice",
+              "match": "Without my voice",
+              "meaning": "sem a minha voz"
+            },
+            {
+              "id": "how-can-i-talk",
+              "match": "how can I talk",
+              "meaning": "como vou poder falar"
+            },
+            {
+              "id": "to-him",
+              "match": "to him",
+              "meaning": "com ele"
+            },
+            {
+              "id": "asked-the-little-mermaid",
+              "match": "asked the little mermaid",
+              "meaning": "perguntou a pequena sereia"
+            }
+          ]
+        },
+        {
+          "id": "you-still-have-your-beautiful",
+          "en": "“You still have your beautiful eyes,” the witch said with a smile.",
+          "pt": "“Você ainda tem os seus lindos olhos”, disse a bruxa, sorrindo.",
+          "words": [
+            {
+              "id": "you-still-have",
+              "match": "You still have",
+              "meaning": "você ainda tem"
+            },
+            {
+              "id": "your-beautiful-eyes",
+              "match": "your beautiful eyes",
+              "meaning": "os seus lindos olhos"
+            },
+            {
+              "id": "the-witch-said",
+              "match": "the witch said",
+              "meaning": "disse a bruxa"
+            },
+            {
+              "id": "with-a-smile",
+              "match": "with a smile",
+              "meaning": "sorrindo (com um sorriso)"
+            }
+          ]
+        },
+        {
+          "id": "and-if-the-prince-marries",
+          "en": "“And if the prince marries you,” said the witch, “your voice will come back.”",
+          "pt": "“E, se o príncipe se casar com você”, disse a bruxa, “a sua voz vai voltar.”",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "if-the-prince-marries-you",
+              "match": "if the prince marries you",
+              "meaning": "se o príncipe se casar com você"
+            },
+            {
+              "id": "said-the-witch",
+              "match": "said the witch",
+              "meaning": "disse a bruxa"
+            },
+            {
+              "id": "your-voice",
+              "match": "your voice",
+              "meaning": "a sua voz"
+            },
+            {
+              "id": "will-come-back",
+              "match": "will come back",
+              "meaning": "vai voltar"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-agreed-and",
+          "en": "The little mermaid agreed, and with a magic word, her voice was gone.",
+          "pt": "A pequena sereia concordou e, com uma palavra mágica, a voz dela sumiu.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "agreed",
+              "match": "agreed",
+              "meaning": "concordou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "with-a-magic-word",
+              "match": "with a magic word",
+              "meaning": "com uma palavra mágica"
+            },
+            {
+              "id": "her-voice",
+              "match": "her voice",
+              "meaning": "a voz dela"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "sumiu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-legs",
+      "title": "New Legs",
+      "titlePt": "Pernas novas",
+      "image": "new-legs",
+      "sentences": [
+        {
+          "id": "before-sunrise-the-little-mermaid",
+          "en": "Before sunrise, the little mermaid swam to the prince's palace.",
+          "pt": "Antes do nascer do sol, a pequena sereia nadou até o palácio do príncipe.",
+          "words": [
+            {
+              "id": "before-sunrise",
+              "match": "Before sunrise",
+              "meaning": "antes do nascer do sol"
+            },
+            {
+              "id": "the-little-mermaid",
+              "match": "the little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "swam",
+              "match": "swam",
+              "meaning": "nadou (passado de “swim”)"
+            },
+            {
+              "id": "to-the-princes-palace",
+              "match": "to the prince's palace",
+              "meaning": "até o palácio do príncipe"
+            }
+          ]
+        },
+        {
+          "id": "she-sat-on-the-marble",
+          "en": "She sat on the marble steps by the sea and drank the magic drink.",
+          "pt": "Ela se sentou nos degraus de mármore à beira do mar e tomou a bebida mágica.",
+          "words": [
+            {
+              "id": "she-sat",
+              "match": "She sat",
+              "meaning": "ela se sentou (passado de “sit”)"
+            },
+            {
+              "id": "on-the-marble-steps",
+              "match": "on the marble steps",
+              "meaning": "nos degraus de mármore"
+            },
+            {
+              "id": "by-the-sea",
+              "match": "by the sea",
+              "meaning": "à beira do mar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "drank",
+              "match": "drank",
+              "meaning": "tomou (passado de “drink”)"
+            },
+            {
+              "id": "the-magic-drink",
+              "match": "the magic drink",
+              "meaning": "a bebida mágica"
+            }
+          ]
+        },
+        {
+          "id": "it-burned-like-fire-and",
+          "en": "It burned like fire, and then everything went dark.",
+          "pt": "A bebida ardia como fogo, e então tudo ficou escuro.",
+          "words": [
+            {
+              "id": "it-burned-like-fire",
+              "match": "It burned like fire",
+              "meaning": "ela ardia como fogo"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e então"
+            },
+            {
+              "id": "everything-went-dark",
+              "match": "everything went dark",
+              "meaning": "tudo ficou escuro (passado de “go dark”)"
+            }
+          ]
+        },
+        {
+          "id": "when-she-woke-up-the",
+          "en": "When she woke up, the sun was shining.",
+          "pt": "Quando ela acordou, o sol estava brilhando.",
+          "words": [
+            {
+              "id": "when-she-woke-up",
+              "match": "When she woke up",
+              "meaning": "quando ela acordou (passado de “wake up”)"
+            },
+            {
+              "id": "the-sun",
+              "match": "the sun",
+              "meaning": "o sol"
+            },
+            {
+              "id": "was-shining",
+              "match": "was shining",
+              "meaning": "estava brilhando"
+            }
+          ]
+        },
+        {
+          "id": "her-tail-was-gone-and",
+          "en": "Her tail was gone, and she had two legs.",
+          "pt": "A cauda tinha sumido, e ela tinha duas pernas.",
+          "words": [
+            {
+              "id": "her-tail",
+              "match": "Her tail",
+              "meaning": "a cauda dela"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha sumido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-had",
+              "match": "she had",
+              "meaning": "ela tinha"
+            },
+            {
+              "id": "two-legs",
+              "match": "two legs",
+              "meaning": "duas pernas"
+            }
+          ]
+        },
+        {
+          "id": "she-was-wearing-a-simple",
+          "en": "She was wearing a simple blue dress.",
+          "pt": "Ela estava usando um vestido azul simples.",
+          "words": [
+            {
+              "id": "she-was-wearing",
+              "match": "She was wearing",
+              "meaning": "ela estava usando"
+            },
+            {
+              "id": "a-simple-blue-dress",
+              "match": "a simple blue dress",
+              "meaning": "um vestido azul simples"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-was-standing-in",
+          "en": "The prince was standing in front of her.",
+          "pt": "O príncipe estava parado na frente dela.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "was-standing",
+              "match": "was standing",
+              "meaning": "estava parado"
+            },
+            {
+              "id": "in-front-of-her",
+              "match": "in front of her",
+              "meaning": "na frente dela"
+            }
+          ]
+        },
+        {
+          "id": "who-are-you-where-did",
+          "en": "“Who are you? Where did you come from?” he asked.",
+          "pt": "“Quem é você? De onde você veio?”, perguntou ele.",
+          "words": [
+            {
+              "id": "who-are-you",
+              "match": "Who are you",
+              "meaning": "quem é você?"
+            },
+            {
+              "id": "where-did-you-come-from",
+              "match": "Where did you come from",
+              "meaning": "de onde você veio?"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "perguntou ele"
+            }
+          ]
+        },
+        {
+          "id": "she-opened-her-mouth-but",
+          "en": "She opened her mouth, but no sound came out.",
+          "pt": "Ela abriu a boca, mas não saiu nenhum som.",
+          "words": [
+            {
+              "id": "she-opened-her-mouth",
+              "match": "She opened her mouth",
+              "meaning": "ela abriu a boca"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "no-sound-came-out",
+              "match": "no sound came out",
+              "meaning": "não saiu nenhum som"
+            }
+          ]
+        },
+        {
+          "id": "he-took-her-hand-and",
+          "en": "He took her hand and led her into the palace.",
+          "pt": "Ele pegou a mão dela e a levou para dentro do palácio.",
+          "words": [
+            {
+              "id": "he-took-her-hand",
+              "match": "He took her hand",
+              "meaning": "ele pegou a mão dela (passado de “take”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "led-her",
+              "match": "led her",
+              "meaning": "a levou (passado de “lead”)"
+            },
+            {
+              "id": "into-the-palace",
+              "match": "into the palace",
+              "meaning": "para dentro do palácio"
+            }
+          ]
+        },
+        {
+          "id": "every-step-hurt-but-she",
+          "en": "Every step hurt, but she walked so lightly that everyone was amazed.",
+          "pt": "Cada passo doía, mas ela andava com tanta leveza que todos ficaram admirados.",
+          "words": [
+            {
+              "id": "every-step-hurt",
+              "match": "Every step hurt",
+              "meaning": "cada passo doía"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-walked-so-lightly",
+              "match": "she walked so lightly",
+              "meaning": "ela andava com tanta leveza"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "everyone-was-amazed",
+              "match": "everyone was amazed",
+              "meaning": "todos ficaram admirados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-silent-friend",
+      "title": "A Silent Friend",
+      "titlePt": "Uma amiga silenciosa",
+      "image": "a-silent-friend",
+      "sentences": [
+        {
+          "id": "the-little-mermaid-stayed-at",
+          "en": "The little mermaid stayed at the palace with the prince.",
+          "pt": "A pequena sereia ficou no palácio com o príncipe.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "stayed",
+              "match": "stayed",
+              "meaning": "ficou"
+            },
+            {
+              "id": "at-the-palace",
+              "match": "at the palace",
+              "meaning": "no palácio"
+            },
+            {
+              "id": "with-the-prince",
+              "match": "with the prince",
+              "meaning": "com o príncipe"
+            }
+          ]
+        },
+        {
+          "id": "she-could-not-speak-or",
+          "en": "She could not speak or sing, but she could dance.",
+          "pt": "Ela não conseguia falar nem cantar, mas sabia dançar.",
+          "words": [
+            {
+              "id": "she-could-not-speak",
+              "match": "She could not speak",
+              "meaning": "ela não conseguia falar"
+            },
+            {
+              "id": "or-sing",
+              "match": "or sing",
+              "meaning": "nem cantar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-could-dance",
+              "match": "she could dance",
+              "meaning": "ela sabia dançar"
+            }
+          ]
+        },
+        {
+          "id": "when-she-danced-nobody-could",
+          "en": "When she danced, nobody could look away.",
+          "pt": "Quando ela dançava, ninguém conseguia desviar os olhos.",
+          "words": [
+            {
+              "id": "when-she-danced",
+              "match": "When she danced",
+              "meaning": "quando ela dançava"
+            },
+            {
+              "id": "nobody",
+              "match": "nobody",
+              "meaning": "ninguém"
+            },
+            {
+              "id": "could-look-away",
+              "match": "could look away",
+              "meaning": "conseguia desviar os olhos"
+            }
+          ]
+        },
+        {
+          "id": "she-rode-through-the-woods",
+          "en": "She rode through the woods with the prince and climbed high mountains with him.",
+          "pt": "Ela cavalgava pelo bosque com o príncipe e subia montanhas altas com ele.",
+          "words": [
+            {
+              "id": "she-rode",
+              "match": "She rode",
+              "meaning": "ela cavalgava (passado de “ride”)"
+            },
+            {
+              "id": "through-the-woods",
+              "match": "through the woods",
+              "meaning": "pelo bosque"
+            },
+            {
+              "id": "with-the-prince",
+              "match": "with the prince",
+              "meaning": "com o príncipe"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "climbed",
+              "match": "climbed",
+              "meaning": "subia"
+            },
+            {
+              "id": "high-mountains",
+              "match": "high mountains",
+              "meaning": "montanhas altas"
+            },
+            {
+              "id": "with-him",
+              "match": "with him",
+              "meaning": "com ele"
+            }
+          ]
+        },
+        {
+          "id": "at-night-her-feet-hurt",
+          "en": "At night, her feet hurt, and she cooled them in the sea.",
+          "pt": "À noite, os pés dela doíam, e ela os refrescava no mar.",
+          "words": [
+            {
+              "id": "at-night",
+              "match": "At night",
+              "meaning": "à noite"
+            },
+            {
+              "id": "her-feet-hurt",
+              "match": "her feet hurt",
+              "meaning": "os pés dela doíam"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-cooled-them",
+              "match": "she cooled them",
+              "meaning": "ela os refrescava"
+            },
+            {
+              "id": "in-the-sea",
+              "match": "in the sea",
+              "meaning": "no mar"
+            }
+          ]
+        },
+        {
+          "id": "sometimes-her-sisters-came-up",
+          "en": "Sometimes her sisters came up and waved at her sadly.",
+          "pt": "Às vezes, as irmãs subiam à superfície e acenavam para ela com tristeza.",
+          "words": [
+            {
+              "id": "sometimes",
+              "match": "Sometimes",
+              "meaning": "às vezes"
+            },
+            {
+              "id": "her-sisters",
+              "match": "her sisters",
+              "meaning": "as irmãs dela"
+            },
+            {
+              "id": "came-up",
+              "match": "came up",
+              "meaning": "subiam à superfície (passado de “come up”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "waved-at-her",
+              "match": "waved at her",
+              "meaning": "acenavam para ela"
+            },
+            {
+              "id": "sadly",
+              "match": "sadly",
+              "meaning": "com tristeza"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-loved-her-like",
+          "en": "The prince loved her like a dear friend, but he did not think of marrying her.",
+          "pt": "O príncipe a amava como a uma amiga querida, mas não pensava em se casar com ela.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "loved-her",
+              "match": "loved her",
+              "meaning": "a amava"
+            },
+            {
+              "id": "like-a-dear-friend",
+              "match": "like a dear friend",
+              "meaning": "como a uma amiga querida"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-did-not-think-of-marrying-her",
+              "match": "he did not think of marrying her",
+              "meaning": "ele não pensava em se casar com ela"
+            }
+          ]
+        },
+        {
+          "id": "once-a-young-woman-saved",
+          "en": "“Once, a young woman saved me on a beach,” he told her.",
+          "pt": "“Uma vez, uma moça me salvou numa praia”, contou ele.",
+          "words": [
+            {
+              "id": "once",
+              "match": "Once",
+              "meaning": "uma vez"
+            },
+            {
+              "id": "a-young-woman",
+              "match": "a young woman",
+              "meaning": "uma moça"
+            },
+            {
+              "id": "saved-me",
+              "match": "saved me",
+              "meaning": "me salvou"
+            },
+            {
+              "id": "on-a-beach",
+              "match": "on a beach",
+              "meaning": "numa praia"
+            },
+            {
+              "id": "he-told-her",
+              "match": "he told her",
+              "meaning": "contou ele a ela (passado de “tell”)"
+            }
+          ]
+        },
+        {
+          "id": "i-cannot-forget-her-face",
+          "en": "“I cannot forget her face.”",
+          "pt": "“Não consigo esquecer o rosto dela.”",
+          "words": [
+            {
+              "id": "i-cannot-forget",
+              "match": "I cannot forget",
+              "meaning": "não consigo esquecer"
+            },
+            {
+              "id": "her-face",
+              "match": "her face",
+              "meaning": "o rosto dela"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-wanted-to",
+          "en": "The little mermaid wanted to shout, “I saved you!” But she had no voice.",
+          "pt": "A pequena sereia queria gritar: “Fui eu que salvei você!” Mas ela não tinha voz.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "wanted-to-shout",
+              "match": "wanted to shout",
+              "meaning": "queria gritar"
+            },
+            {
+              "id": "i-saved-you",
+              "match": "I saved you",
+              "meaning": "fui eu que salvei você"
+            },
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-had-no-voice",
+              "match": "she had no voice",
+              "meaning": "ela não tinha voz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-truth",
+      "title": "The Truth",
+      "titlePt": "A verdade",
+      "image": "the-truth",
+      "sentences": [
+        {
+          "id": "one-day-the-king-and",
+          "en": "One day, the king and queen asked the prince to visit a princess in another country.",
+          "pt": "Um dia, o rei e a rainha pediram ao príncipe que visitasse uma princesa em outro país.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "the-king-and-queen",
+              "match": "the king and queen",
+              "meaning": "o rei e a rainha"
+            },
+            {
+              "id": "asked-the-prince",
+              "match": "asked the prince",
+              "meaning": "pediram ao príncipe"
+            },
+            {
+              "id": "to-visit",
+              "match": "to visit",
+              "meaning": "que visitasse"
+            },
+            {
+              "id": "a-princess",
+              "match": "a princess",
+              "meaning": "uma princesa"
+            },
+            {
+              "id": "in-another-country",
+              "match": "in another country",
+              "meaning": "em outro país"
+            }
+          ]
+        },
+        {
+          "id": "i-have-to-go-the",
+          "en": "“I have to go,” the prince told the little mermaid, “but I will not marry a stranger.”",
+          "pt": "“Eu tenho que ir”, disse o príncipe à pequena sereia, “mas não vou me casar com uma desconhecida.”",
+          "words": [
+            {
+              "id": "i-have-to-go",
+              "match": "I have to go",
+              "meaning": "eu tenho que ir"
+            },
+            {
+              "id": "the-prince-told-the-little-mermaid",
+              "match": "the prince told the little mermaid",
+              "meaning": "disse o príncipe à pequena sereia"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-will-not-marry",
+              "match": "I will not marry",
+              "meaning": "não vou me casar com"
+            },
+            {
+              "id": "a-stranger",
+              "match": "a stranger",
+              "meaning": "uma desconhecida"
+            }
+          ]
+        },
+        {
+          "id": "they-sailed-there-on-a",
+          "en": "They sailed there on a beautiful new ship.",
+          "pt": "Eles viajaram para lá num belo navio novo.",
+          "words": [
+            {
+              "id": "they-sailed-there",
+              "match": "They sailed there",
+              "meaning": "eles viajaram para lá de navio"
+            },
+            {
+              "id": "on-a-beautiful-new-ship",
+              "match": "on a beautiful new ship",
+              "meaning": "num belo navio novo"
+            }
+          ]
+        },
+        {
+          "id": "when-the-prince-saw-the",
+          "en": "When the prince saw the princess, he could not believe his eyes.",
+          "pt": "Quando o príncipe viu a princesa, não conseguiu acreditar no que via.",
+          "words": [
+            {
+              "id": "when-the-prince-saw",
+              "match": "When the prince saw",
+              "meaning": "quando o príncipe viu"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "he-could-not-believe-his-eyes",
+              "match": "he could not believe his eyes",
+              "meaning": "ele não conseguiu acreditar no que via"
+            }
+          ]
+        },
+        {
+          "id": "she-was-the-young-woman",
+          "en": "She was the young woman from the white building!",
+          "pt": "Ela era a moça do prédio branco!",
+          "words": [
+            {
+              "id": "she-was",
+              "match": "She was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "the-young-woman",
+              "match": "the young woman",
+              "meaning": "a moça"
+            },
+            {
+              "id": "from-the-white-building",
+              "match": "from the white building",
+              "meaning": "do prédio branco"
+            }
+          ]
+        },
+        {
+          "id": "you-saved-me-on-the",
+          "en": "“You saved me on the beach!” he cried.",
+          "pt": "“Foi você que me salvou na praia!”, exclamou ele.",
+          "words": [
+            {
+              "id": "you-saved-me",
+              "match": "You saved me",
+              "meaning": "foi você que me salvou"
+            },
+            {
+              "id": "on-the-beach",
+              "match": "on the beach",
+              "meaning": "na praia"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "exclamou ele"
+            }
+          ]
+        },
+        {
+          "id": "but-the-princess-shook-her",
+          "en": "But the princess shook her head.",
+          "pt": "Mas a princesa balançou a cabeça.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "shook-her-head",
+              "match": "shook her head",
+              "meaning": "balançou a cabeça (passado de “shake”)"
+            }
+          ]
+        },
+        {
+          "id": "i-found-you-on-the",
+          "en": "“I found you on the sand,” she said, “but I did not take you out of the sea.”",
+          "pt": "“Eu encontrei você na areia”, disse ela, “mas não fui eu que tirei você do mar.”",
+          "words": [
+            {
+              "id": "i-found-you",
+              "match": "I found you",
+              "meaning": "eu encontrei você (passado de “find”)"
+            },
+            {
+              "id": "on-the-sand",
+              "match": "on the sand",
+              "meaning": "na areia"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-did-not-take-you-out",
+              "match": "I did not take you out",
+              "meaning": "não fui eu que tirei você"
+            },
+            {
+              "id": "of-the-sea",
+              "match": "of the sea",
+              "meaning": "do mar"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-was-very-surprised",
+          "en": "The prince was very surprised. “Then who saved me?” he asked.",
+          "pt": "O príncipe ficou muito surpreso. “Então quem me salvou?”, perguntou ele.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "was-very-surprised",
+              "match": "was very surprised",
+              "meaning": "ficou muito surpreso"
+            },
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "who-saved-me",
+              "match": "who saved me",
+              "meaning": "quem me salvou?"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "perguntou ele"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-was-standing",
+          "en": "The little mermaid was standing next to him, but she could not tell him.",
+          "pt": "A pequena sereia estava parada ao lado dele, mas não podia contar a ele.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "was-standing",
+              "match": "was standing",
+              "meaning": "estava parada"
+            },
+            {
+              "id": "next-to-him",
+              "match": "next to him",
+              "meaning": "ao lado dele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-could-not-tell-him",
+              "match": "she could not tell him",
+              "meaning": "ela não podia contar a ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-drawing-in-the-sand",
+      "title": "A Drawing in the Sand",
+      "titlePt": "Um desenho na areia",
+      "image": "a-drawing-in-the-sand",
+      "sentences": [
+        {
+          "id": "that-evening-the-little-mermaid",
+          "en": "That evening, the little mermaid sat alone on the beach.",
+          "pt": "No fim daquela tarde, a pequena sereia se sentou sozinha na praia.",
+          "words": [
+            {
+              "id": "that-evening",
+              "match": "That evening",
+              "meaning": "no fim daquela tarde"
+            },
+            {
+              "id": "the-little-mermaid",
+              "match": "the little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "sat-alone",
+              "match": "sat alone",
+              "meaning": "se sentou sozinha (passado de “sit”)"
+            },
+            {
+              "id": "on-the-beach",
+              "match": "on the beach",
+              "meaning": "na praia"
+            }
+          ]
+        },
+        {
+          "id": "she-could-not-speak-but",
+          "en": "She could not speak, but she had an idea.",
+          "pt": "Ela não podia falar, mas teve uma ideia.",
+          "words": [
+            {
+              "id": "she-could-not-speak",
+              "match": "She could not speak",
+              "meaning": "ela não podia falar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-had-an-idea",
+              "match": "she had an idea",
+              "meaning": "ela teve uma ideia"
+            }
+          ]
+        },
+        {
+          "id": "with-a-long-stick-she",
+          "en": "With a long stick, she drew a ship in the sand.",
+          "pt": "Com um graveto comprido, ela desenhou um navio na areia.",
+          "words": [
+            {
+              "id": "with-a-long-stick",
+              "match": "With a long stick",
+              "meaning": "com um graveto comprido"
+            },
+            {
+              "id": "she-drew",
+              "match": "she drew",
+              "meaning": "ela desenhou (passado de “draw”)"
+            },
+            {
+              "id": "a-ship",
+              "match": "a ship",
+              "meaning": "um navio"
+            },
+            {
+              "id": "in-the-sand",
+              "match": "in the sand",
+              "meaning": "na areia"
+            }
+          ]
+        },
+        {
+          "id": "then-she-drew-big-waves",
+          "en": "Then she drew big waves and black clouds.",
+          "pt": "Depois desenhou ondas grandes e nuvens negras.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "she-drew",
+              "match": "she drew",
+              "meaning": "ela desenhou (passado de “draw”)"
+            },
+            {
+              "id": "big-waves",
+              "match": "big waves",
+              "meaning": "ondas grandes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "black-clouds",
+              "match": "black clouds",
+              "meaning": "nuvens negras"
+            }
+          ]
+        },
+        {
+          "id": "last-she-drew-a-mermaid",
+          "en": "Last, she drew a mermaid who held a young man above the water.",
+          "pt": "Por último, ela desenhou uma sereia que segurava um rapaz acima da água.",
+          "words": [
+            {
+              "id": "last",
+              "match": "Last",
+              "meaning": "por último"
+            },
+            {
+              "id": "she-drew",
+              "match": "she drew",
+              "meaning": "ela desenhou (passado de “draw”)"
+            },
+            {
+              "id": "a-mermaid",
+              "match": "a mermaid",
+              "meaning": "uma sereia"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "held",
+              "match": "held",
+              "meaning": "segurava (passado de “hold”)"
+            },
+            {
+              "id": "a-young-man",
+              "match": "a young man",
+              "meaning": "um rapaz"
+            },
+            {
+              "id": "above-the-water",
+              "match": "above the water",
+              "meaning": "acima da água"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-came-to-look",
+          "en": "The prince came to look for her and saw the drawing.",
+          "pt": "O príncipe veio procurá-la e viu o desenho.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "came",
+              "match": "came",
+              "meaning": "veio (passado de “come”)"
+            },
+            {
+              "id": "to-look-for-her",
+              "match": "to look for her",
+              "meaning": "procurá-la"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "the-drawing",
+              "match": "the drawing",
+              "meaning": "o desenho"
+            }
+          ]
+        },
+        {
+          "id": "he-looked-at-it-for",
+          "en": "He looked at it for a long time.",
+          "pt": "Ele ficou olhando para o desenho por muito tempo.",
+          "words": [
+            {
+              "id": "he-looked-at-it",
+              "match": "He looked at it",
+              "meaning": "ele olhou para o desenho"
+            },
+            {
+              "id": "for-a-long-time",
+              "match": "for a long time",
+              "meaning": "por muito tempo"
+            }
+          ]
+        },
+        {
+          "id": "then-he-remembered-something-like",
+          "en": "Then he remembered something like a dream: two blue eyes in the storm.",
+          "pt": "Então ele se lembrou de algo parecido com um sonho: dois olhos azuis na tempestade.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-remembered",
+              "match": "he remembered",
+              "meaning": "ele se lembrou de"
+            },
+            {
+              "id": "something-like-a-dream",
+              "match": "something like a dream",
+              "meaning": "algo parecido com um sonho"
+            },
+            {
+              "id": "two-blue-eyes",
+              "match": "two blue eyes",
+              "meaning": "dois olhos azuis"
+            },
+            {
+              "id": "in-the-storm",
+              "match": "in the storm",
+              "meaning": "na tempestade"
+            }
+          ]
+        },
+        {
+          "id": "it-was-you-he-said",
+          "en": "“It was you!” he said. “You saved my life!”",
+          "pt": "“Era você!”, disse ele. “Você salvou a minha vida!”",
+          "words": [
+            {
+              "id": "it-was-you",
+              "match": "It was you",
+              "meaning": "era você"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "you-saved-my-life",
+              "match": "You saved my life",
+              "meaning": "você salvou a minha vida"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-nodded-and",
+          "en": "The little mermaid nodded and smiled.",
+          "pt": "A pequena sereia fez que sim com a cabeça e sorriu.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "nodded",
+              "match": "nodded",
+              "meaning": "fez que sim com a cabeça"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-took-her-hand",
+          "en": "The prince took her hand. “You will always have a home with me,” he said.",
+          "pt": "O príncipe pegou a mão dela. “Você sempre vai ter um lar comigo”, disse ele.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "took-her-hand",
+              "match": "took her hand",
+              "meaning": "pegou a mão dela (passado de “take”)"
+            },
+            {
+              "id": "you-will-always-have",
+              "match": "You will always have",
+              "meaning": "você sempre vai ter"
+            },
+            {
+              "id": "a-home",
+              "match": "a home",
+              "meaning": "um lar"
+            },
+            {
+              "id": "with-me",
+              "match": "with me",
+              "meaning": "comigo"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-wedding",
+      "title": "The Wedding",
+      "titlePt": "O casamento",
+      "image": "the-wedding",
+      "sentences": [
+        {
+          "id": "three-years-passed-and-the",
+          "en": "Three years passed, and the little mermaid became a young woman.",
+          "pt": "Três anos se passaram, e a pequena sereia se tornou uma moça adulta.",
+          "words": [
+            {
+              "id": "three-years-passed",
+              "match": "Three years passed",
+              "meaning": "três anos se passaram"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-little-mermaid",
+              "match": "the little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "se tornou (passado de “become”)"
+            },
+            {
+              "id": "a-young-woman",
+              "match": "a young woman",
+              "meaning": "uma moça adulta"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-grew-to-love",
+          "en": "The prince grew to love her more than anyone else in the world.",
+          "pt": "O príncipe passou a amá-la mais do que a qualquer outra pessoa no mundo.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "grew-to-love-her",
+              "match": "grew to love her",
+              "meaning": "passou a amá-la (passado de “grow to love”)"
+            },
+            {
+              "id": "more-than-anyone-else",
+              "match": "more than anyone else",
+              "meaning": "mais do que a qualquer outra pessoa"
+            },
+            {
+              "id": "in-the-world",
+              "match": "in the world",
+              "meaning": "no mundo"
+            }
+          ]
+        },
+        {
+          "id": "one-spring-morning-they-got",
+          "en": "One spring morning, they got married by the sea, and bells rang all over the city.",
+          "pt": "Numa manhã de primavera, eles se casaram à beira-mar, e os sinos tocaram por toda a cidade.",
+          "words": [
+            {
+              "id": "one-spring-morning",
+              "match": "One spring morning",
+              "meaning": "numa manhã de primavera"
+            },
+            {
+              "id": "they-got-married",
+              "match": "they got married",
+              "meaning": "eles se casaram"
+            },
+            {
+              "id": "by-the-sea",
+              "match": "by the sea",
+              "meaning": "à beira-mar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "bells",
+              "match": "bells",
+              "meaning": "os sinos"
+            },
+            {
+              "id": "rang",
+              "match": "rang",
+              "meaning": "tocaram (passado de “ring”)"
+            },
+            {
+              "id": "all-over-the-city",
+              "match": "all over the city",
+              "meaning": "por toda a cidade"
+            }
+          ]
+        },
+        {
+          "id": "the-princess-from-the-white",
+          "en": "The princess from the white building came to the wedding, too.",
+          "pt": "A princesa do prédio branco também foi ao casamento.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "from-the-white-building",
+              "match": "from the white building",
+              "meaning": "do prédio branco"
+            },
+            {
+              "id": "came",
+              "match": "came",
+              "meaning": "foi (passado de “come”)"
+            },
+            {
+              "id": "to-the-wedding",
+              "match": "to the wedding",
+              "meaning": "ao casamento"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "when-the-prince-put-a",
+          "en": "When the prince put a ring on her finger, her voice came back.",
+          "pt": "Quando o príncipe colocou um anel no dedo dela, a voz dela voltou.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-prince-put",
+              "match": "the prince put",
+              "meaning": "o príncipe colocou (“put” fica igual no passado)"
+            },
+            {
+              "id": "a-ring",
+              "match": "a ring",
+              "meaning": "um anel"
+            },
+            {
+              "id": "on-her-finger",
+              "match": "on her finger",
+              "meaning": "no dedo dela"
+            },
+            {
+              "id": "her-voice",
+              "match": "her voice",
+              "meaning": "a voz dela"
+            },
+            {
+              "id": "came-back",
+              "match": "came back",
+              "meaning": "voltou (passado de “come back”)"
+            }
+          ]
+        },
+        {
+          "id": "i-love-you-she-said",
+          "en": "“I love you,” she said.",
+          "pt": "“Eu amo você”, disse ela.",
+          "words": [
+            {
+              "id": "i-love-you",
+              "match": "I love you",
+              "meaning": "eu amo você"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            }
+          ]
+        },
+        {
+          "id": "now-she-had-a-soul",
+          "en": "Now she had a soul that would live forever.",
+          "pt": "Agora ela tinha uma alma que viveria para sempre.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "she-had",
+              "match": "she had",
+              "meaning": "ela tinha"
+            },
+            {
+              "id": "a-soul",
+              "match": "a soul",
+              "meaning": "uma alma"
+            },
+            {
+              "id": "that-would-live-forever",
+              "match": "that would live forever",
+              "meaning": "que viveria para sempre"
+            }
+          ]
+        },
+        {
+          "id": "her-grandmother-and-her-sisters",
+          "en": "Her grandmother and her sisters sang and waved from the water.",
+          "pt": "A avó e as irmãs cantavam e acenavam de dentro da água.",
+          "words": [
+            {
+              "id": "her-grandmother",
+              "match": "Her grandmother",
+              "meaning": "a avó dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "occurrence": 1,
+              "meaning": "e"
+            },
+            {
+              "id": "her-sisters",
+              "match": "her sisters",
+              "meaning": "as irmãs dela"
+            },
+            {
+              "id": "sang",
+              "match": "sang",
+              "meaning": "cantavam (passado de “sing”)"
+            },
+            {
+              "id": "and-waved",
+              "match": "and waved",
+              "meaning": "e acenavam"
+            },
+            {
+              "id": "from-the-water",
+              "match": "from the water",
+              "meaning": "de dentro da água"
+            }
+          ]
+        },
+        {
+          "id": "the-little-mermaid-cried-tears",
+          "en": "The little mermaid cried tears of joy, because now she could cry.",
+          "pt": "A pequena sereia chorou lágrimas de alegria, porque agora podia chorar.",
+          "words": [
+            {
+              "id": "the-little-mermaid",
+              "match": "The little mermaid",
+              "meaning": "a pequena sereia"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "chorou"
+            },
+            {
+              "id": "tears-of-joy",
+              "match": "tears of joy",
+              "meaning": "lágrimas de alegria"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "she-could-cry",
+              "match": "she could cry",
+              "meaning": "ela podia chorar"
+            }
+          ]
+        },
+        {
+          "id": "her-feet-did-not-hurt",
+          "en": "Her feet did not hurt anymore, and she and the prince lived happily ever after.",
+          "pt": "Os pés dela não doíam mais, e ela e o príncipe viveram felizes para sempre.",
+          "words": [
+            {
+              "id": "her-feet",
+              "match": "Her feet",
+              "meaning": "os pés dela"
+            },
+            {
+              "id": "did-not-hurt-anymore",
+              "match": "did not hurt anymore",
+              "meaning": "não doíam mais"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "occurrence": 1,
+              "meaning": "e"
+            },
+            {
+              "id": "she-and-the-prince",
+              "match": "she and the prince",
+              "meaning": "ela e o príncipe"
+            },
+            {
+              "id": "lived-happily-ever-after",
+              "match": "lived happily ever after",
+              "meaning": "viveram felizes para sempre"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
