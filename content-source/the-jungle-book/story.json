@@ -1,0 +1,3901 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-jungle-book",
+  "title": "The Jungle Book",
+  "titlePt": "O Livro da Selva",
+  "level": "A2",
+  "description": "Mogli, um menino perdido, é criado por lobos e aprende a Lei da Selva com o urso Baloo e a pantera Bagheera. Mas o tigre Shere Khan não desiste dele. Onde é o lar de Mogli?",
+  "sources": [
+    {
+      "title": "The Jungle Book — Rudyard Kipling (1894), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/236",
+      "license": "Obra de Rudyard Kipling (1865–1936), em domínio público; texto em inglês de “Mowgli's Brothers”, “Kaa's Hunting” e “Tiger! Tiger!” consultado como referência de enredo. Adaptação reduzida, com cortes para o público infantil. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-baby-at-the-cave",
+      "title": "A Baby at the Cave",
+      "titlePt": "Um bebê na caverna",
+      "image": "a-baby-at-the-cave",
+      "sentences": [
+        {
+          "id": "one-warm-night-father-wolf",
+          "en": "One warm night, Father Wolf heard a noise near his cave.",
+          "pt": "Numa noite quente, o Pai Lobo ouviu um barulho perto da caverna.",
+          "words": [
+            {
+              "id": "one-warm-night",
+              "match": "One warm night",
+              "meaning": "numa noite quente"
+            },
+            {
+              "id": "father-wolf",
+              "match": "Father Wolf",
+              "meaning": "o Pai Lobo"
+            },
+            {
+              "id": "heard",
+              "match": "heard",
+              "meaning": "ouviu (passado de “hear”)"
+            },
+            {
+              "id": "a-noise",
+              "match": "a noise",
+              "meaning": "um barulho"
+            },
+            {
+              "id": "near",
+              "match": "near",
+              "meaning": "perto de"
+            },
+            {
+              "id": "his-cave",
+              "match": "his cave",
+              "meaning": "a caverna dele"
+            }
+          ]
+        },
+        {
+          "id": "mother-wolf-was-inside-with",
+          "en": "Mother Wolf was inside with their four little cubs.",
+          "pt": "A Mãe Loba estava lá dentro com os quatro filhotinhos do casal.",
+          "words": [
+            {
+              "id": "mother-wolf",
+              "match": "Mother Wolf",
+              "meaning": "a Mãe Loba"
+            },
+            {
+              "id": "was-inside",
+              "match": "was inside",
+              "meaning": "estava lá dentro"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "their-four-little-cubs",
+              "match": "their four little cubs",
+              "meaning": "os quatro filhotinhos deles"
+            }
+          ]
+        },
+        {
+          "id": "then-a-small-boy-walked",
+          "en": "Then a small boy walked out of the bushes.",
+          "pt": "Então um menininho saiu do meio dos arbustos.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "a-small-boy",
+              "match": "a small boy",
+              "meaning": "um menininho"
+            },
+            {
+              "id": "walked-out-of",
+              "match": "walked out of",
+              "meaning": "saiu de"
+            },
+            {
+              "id": "the-bushes",
+              "match": "the bushes",
+              "meaning": "os arbustos"
+            }
+          ]
+        },
+        {
+          "id": "he-was-alone-and-lost",
+          "en": "He was alone and lost, but he was not afraid.",
+          "pt": "Ele estava sozinho e perdido, mas não estava com medo.",
+          "words": [
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele estava"
+            },
+            {
+              "id": "alone-and-lost",
+              "match": "alone and lost",
+              "meaning": "sozinho e perdido"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-was-not-afraid",
+              "match": "he was not afraid",
+              "meaning": "ele não estava com medo"
+            }
+          ]
+        },
+        {
+          "id": "he-looked-at-the-wolves",
+          "en": "He looked at the wolves and laughed.",
+          "pt": "Ele olhou para os lobos e deu risada.",
+          "words": [
+            {
+              "id": "he-looked-at",
+              "match": "He looked at",
+              "meaning": "ele olhou para"
+            },
+            {
+              "id": "the-wolves",
+              "match": "the wolves",
+              "meaning": "os lobos"
+            },
+            {
+              "id": "and-laughed",
+              "match": "and laughed",
+              "meaning": "e deu risada"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-a-huge-head-appeared",
+          "en": "Suddenly, a huge head appeared at the mouth of the cave.",
+          "pt": "De repente, uma cabeça enorme apareceu na entrada da caverna.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "a-huge-head",
+              "match": "a huge head",
+              "meaning": "uma cabeça enorme"
+            },
+            {
+              "id": "appeared",
+              "match": "appeared",
+              "meaning": "apareceu"
+            },
+            {
+              "id": "at-the-mouth-of-the-cave",
+              "match": "at the mouth of the cave",
+              "meaning": "na entrada da caverna"
+            }
+          ]
+        },
+        {
+          "id": "it-was-shere-khan-the",
+          "en": "It was Shere Khan, the tiger.",
+          "pt": "Era Shere Khan, o tigre.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (nome do tigre)"
+            },
+            {
+              "id": "the-tiger",
+              "match": "the tiger",
+              "meaning": "o tigre"
+            }
+          ]
+        },
+        {
+          "id": "that-child-is-mine-he",
+          "en": "“That child is mine,” he said. “Give him to me!”",
+          "pt": "“Essa criança é minha”, disse ele. “Entreguem o menino para mim!”",
+          "words": [
+            {
+              "id": "that-child",
+              "match": "That child",
+              "meaning": "essa criança"
+            },
+            {
+              "id": "is-mine",
+              "match": "is mine",
+              "meaning": "é minha"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "give-him-to-me",
+              "match": "Give him to me",
+              "meaning": "entreguem o menino para mim"
+            }
+          ]
+        },
+        {
+          "id": "but-shere-khan-was-too",
+          "en": "But Shere Khan was too big to get into the cave.",
+          "pt": "Mas Shere Khan era grande demais para entrar na caverna.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "was-too-big",
+              "match": "was too big",
+              "meaning": "era grande demais"
+            },
+            {
+              "id": "to-get-into",
+              "match": "to get into",
+              "meaning": "para entrar em"
+            },
+            {
+              "id": "the-cave",
+              "match": "the cave",
+              "meaning": "a caverna"
+            }
+          ]
+        },
+        {
+          "id": "mother-wolf-jumped-in-front",
+          "en": "Mother Wolf jumped in front of the boy.",
+          "pt": "A Mãe Loba saltou para a frente do menino.",
+          "words": [
+            {
+              "id": "mother-wolf",
+              "match": "Mother Wolf",
+              "meaning": "a Mãe Loba"
+            },
+            {
+              "id": "jumped",
+              "match": "jumped",
+              "meaning": "saltou"
+            },
+            {
+              "id": "in-front-of",
+              "match": "in front of",
+              "meaning": "para a frente de"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            }
+          ]
+        },
+        {
+          "id": "no-she-said-he-will",
+          "en": "“No!” she said. “He will grow up with my cubs. Now go away!”",
+          "pt": "“Não!”, disse ela. “Ele vai crescer com os meus filhotes. Agora vá embora!”",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "he-will-grow-up",
+              "match": "He will grow up",
+              "meaning": "ele vai crescer"
+            },
+            {
+              "id": "with-my-cubs",
+              "match": "with my cubs",
+              "meaning": "com os meus filhotes"
+            },
+            {
+              "id": "now-go-away",
+              "match": "Now go away",
+              "meaning": "agora vá embora"
+            }
+          ]
+        },
+        {
+          "id": "mother-wolf-called-the-boy",
+          "en": "Mother Wolf called the boy Mowgli, the Little Frog.",
+          "pt": "A Mãe Loba deu ao menino o nome de Mogli, a Rãzinha.",
+          "words": [
+            {
+              "id": "mother-wolf",
+              "match": "Mother Wolf",
+              "meaning": "a Mãe Loba"
+            },
+            {
+              "id": "called",
+              "match": "called",
+              "meaning": "chamou (deu o nome de)"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "the-little-frog",
+              "match": "the Little Frog",
+              "meaning": "a Rãzinha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-council-rock",
+      "title": "The Council Rock",
+      "titlePt": "A Rocha do Conselho",
+      "image": "the-council-rock",
+      "sentences": [
+        {
+          "id": "at-the-next-full-moon",
+          "en": "At the next full moon, the wolves met at the Council Rock.",
+          "pt": "Na lua cheia seguinte, os lobos se reuniram na Rocha do Conselho.",
+          "words": [
+            {
+              "id": "at-the-next-full-moon",
+              "match": "At the next full moon",
+              "meaning": "na lua cheia seguinte"
+            },
+            {
+              "id": "the-wolves",
+              "match": "the wolves",
+              "meaning": "os lobos"
+            },
+            {
+              "id": "met",
+              "match": "met",
+              "meaning": "se reuniram (passado de “meet”)"
+            },
+            {
+              "id": "at-the-council-rock",
+              "match": "at the Council Rock",
+              "meaning": "na Rocha do Conselho"
+            }
+          ]
+        },
+        {
+          "id": "akela-the-old-gray-leader",
+          "en": "Akela, the old gray leader, lay on a big flat rock.",
+          "pt": "Akela, o velho líder cinzento, estava deitado numa grande pedra plana.",
+          "words": [
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o chefe dos lobos)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "the-old-gray-leader",
+              "match": "the old gray leader",
+              "meaning": "o velho líder cinzento"
+            },
+            {
+              "id": "lay",
+              "match": "lay",
+              "meaning": "estava deitado (passado de “lie”)"
+            },
+            {
+              "id": "on-a-big-flat-rock",
+              "match": "on a big flat rock",
+              "meaning": "numa grande pedra plana"
+            }
+          ],
+          "speech": "[Akela](/əkˈAlə/), the old gray leader, lay on a big flat rock."
+        },
+        {
+          "id": "the-pack-had-to-accept",
+          "en": "The pack had to accept every new cub.",
+          "pt": "A alcateia precisava aceitar cada novo filhote.",
+          "words": [
+            {
+              "id": "the-pack",
+              "match": "The pack",
+              "meaning": "a alcateia"
+            },
+            {
+              "id": "had-to-accept",
+              "match": "had to accept",
+              "meaning": "precisava aceitar"
+            },
+            {
+              "id": "every-new-cub",
+              "match": "every new cub",
+              "meaning": "cada novo filhote"
+            }
+          ]
+        },
+        {
+          "id": "that-boy-is-mine-shere",
+          "en": "“That boy is mine!” Shere Khan roared from the dark.",
+          "pt": "“Esse menino é meu!”, rugiu Shere Khan na escuridão.",
+          "words": [
+            {
+              "id": "that-boy",
+              "match": "That boy",
+              "meaning": "esse menino"
+            },
+            {
+              "id": "is-mine",
+              "match": "is mine",
+              "meaning": "é meu"
+            },
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "roared",
+              "match": "roared",
+              "meaning": "rugiu"
+            },
+            {
+              "id": "from-the-dark",
+              "match": "from the dark",
+              "meaning": "lá da escuridão"
+            }
+          ]
+        },
+        {
+          "id": "the-law-of-the-jungle",
+          "en": "The Law of the Jungle said that two friends had to speak for the child.",
+          "pt": "A Lei da Selva dizia que dois amigos precisavam falar em defesa da criança.",
+          "words": [
+            {
+              "id": "the-law-of-the-jungle",
+              "match": "The Law of the Jungle",
+              "meaning": "a Lei da Selva"
+            },
+            {
+              "id": "said-that",
+              "match": "said that",
+              "meaning": "dizia que"
+            },
+            {
+              "id": "two-friends",
+              "match": "two friends",
+              "meaning": "dois amigos"
+            },
+            {
+              "id": "had-to-speak-for",
+              "match": "had to speak for",
+              "meaning": "precisavam falar em defesa de"
+            },
+            {
+              "id": "the-child",
+              "match": "the child",
+              "meaning": "a criança"
+            }
+          ]
+        },
+        {
+          "id": "who-will-speak-for-this",
+          "en": "“Who will speak for this cub?” asked Akela.",
+          "pt": "“Quem vai falar em defesa deste filhote?”, perguntou Akela.",
+          "words": [
+            {
+              "id": "who-will-speak-for",
+              "match": "Who will speak for",
+              "meaning": "quem vai falar em defesa de"
+            },
+            {
+              "id": "this-cub",
+              "match": "this cub",
+              "meaning": "este filhote"
+            },
+            {
+              "id": "asked-akela",
+              "match": "asked Akela",
+              "meaning": "perguntou Akela",
+              "phonemes": "ˈæskt əkˈAlə"
+            }
+          ],
+          "speech": "“Who will speak for this cub?” asked [Akela](/əkˈAlə/)."
+        },
+        {
+          "id": "baloo-the-big-brown-bear",
+          "en": "Baloo, the big brown bear, stood up.",
+          "pt": "Baloo, o grande urso marrom, se levantou.",
+          "words": [
+            {
+              "id": "baloo",
+              "match": "Baloo",
+              "meaning": "Baloo (nome do urso)",
+              "phonemes": "bəlˈu"
+            },
+            {
+              "id": "the-big-brown-bear",
+              "match": "the big brown bear",
+              "meaning": "o grande urso marrom"
+            },
+            {
+              "id": "stood-up",
+              "match": "stood up",
+              "meaning": "levantou-se (passado de “stand up”)"
+            }
+          ],
+          "speech": "[Baloo](/bəlˈu/), the big brown bear, stood up."
+        },
+        {
+          "id": "i-will-he-said-i",
+          "en": "“I will,” he said. “I will teach him the Law.”",
+          "pt": "“Eu falo”, disse ele. “Eu vou ensinar a Lei a ele.”",
+          "words": [
+            {
+              "id": "i-will",
+              "match": "I will",
+              "meaning": "eu falo (literalmente, “eu vou”)",
+              "occurrence": 1
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "i-will-teach-him",
+              "match": "I will teach him",
+              "meaning": "eu vou ensinar a ele"
+            },
+            {
+              "id": "the-law",
+              "match": "the Law",
+              "meaning": "a Lei"
+            }
+          ]
+        },
+        {
+          "id": "then-bagheera-the-black-panther",
+          "en": "Then Bagheera, the black panther, jumped down from a tree.",
+          "pt": "Então Bagheera, a pantera-negra, pulou de uma árvore.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "bagheera",
+              "match": "Bagheera",
+              "meaning": "Bagheera (nome da pantera)",
+              "phonemes": "bəɡˈɪɹə"
+            },
+            {
+              "id": "the-black-panther",
+              "match": "the black panther",
+              "meaning": "a pantera-negra"
+            },
+            {
+              "id": "jumped-down-from",
+              "match": "jumped down from",
+              "meaning": "pulou de"
+            },
+            {
+              "id": "a-tree",
+              "match": "a tree",
+              "meaning": "uma árvore"
+            }
+          ],
+          "speech": "Then [Bagheera](/bəɡˈɪɹə/), the black panther, jumped down from a tree."
+        },
+        {
+          "id": "i-will-give-you-a",
+          "en": "“I will give you a fat bull for dinner if you let the boy stay,” he said.",
+          "pt": "“Eu dou a vocês um touro gordo para o jantar se deixarem o menino ficar”, disse ele.",
+          "words": [
+            {
+              "id": "i-will-give-you",
+              "match": "I will give you",
+              "meaning": "eu vou dar a vocês"
+            },
+            {
+              "id": "a-fat-bull",
+              "match": "a fat bull",
+              "meaning": "um touro gordo"
+            },
+            {
+              "id": "for-dinner",
+              "match": "for dinner",
+              "meaning": "para o jantar"
+            },
+            {
+              "id": "if-you-let",
+              "match": "if you let",
+              "meaning": "se vocês deixarem"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "stay",
+              "match": "stay",
+              "meaning": "ficar"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "the-hungry-wolves-quickly-said",
+          "en": "The hungry wolves quickly said yes.",
+          "pt": "Os lobos famintos logo disseram que sim.",
+          "words": [
+            {
+              "id": "the-hungry-wolves",
+              "match": "The hungry wolves",
+              "meaning": "os lobos famintos"
+            },
+            {
+              "id": "quickly",
+              "match": "quickly",
+              "meaning": "rapidamente"
+            },
+            {
+              "id": "said-yes",
+              "match": "said yes",
+              "meaning": "disseram que sim"
+            }
+          ]
+        },
+        {
+          "id": "and-so-mowgli-became-part",
+          "en": "And so Mowgli became part of the pack.",
+          "pt": "E foi assim que Mogli passou a fazer parte da alcateia.",
+          "words": [
+            {
+              "id": "and-so",
+              "match": "And so",
+              "meaning": "e assim"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "se tornou (passado de “become”)"
+            },
+            {
+              "id": "part-of-the-pack",
+              "match": "part of the pack",
+              "meaning": "parte da alcateia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baloos-lessons",
+      "title": "Baloo's Lessons",
+      "titlePt": "As lições de Baloo",
+      "image": "baloos-lessons",
+      "sentences": [
+        {
+          "id": "the-years-went-by-and",
+          "en": "The years went by, and Mowgli grew into a strong boy.",
+          "pt": "Os anos passaram, e Mogli se tornou um menino forte.",
+          "words": [
+            {
+              "id": "the-years-went-by",
+              "match": "The years went by",
+              "meaning": "os anos passaram"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "grew-into",
+              "match": "grew into",
+              "meaning": "cresceu e virou (passado de “grow into”)"
+            },
+            {
+              "id": "a-strong-boy",
+              "match": "a strong boy",
+              "meaning": "um menino forte"
+            }
+          ]
+        },
+        {
+          "id": "he-ran-with-his-wolf",
+          "en": "He ran with his wolf brothers, and Gray Brother was always at his side.",
+          "pt": "Ele corria com os irmãos lobos, e o Irmão Cinzento estava sempre ao seu lado.",
+          "words": [
+            {
+              "id": "he-ran",
+              "match": "He ran",
+              "meaning": "ele corria (passado de “run”)"
+            },
+            {
+              "id": "with-his-wolf-brothers",
+              "match": "with his wolf brothers",
+              "meaning": "com os irmãos lobos dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "gray-brother",
+              "match": "Gray Brother",
+              "meaning": "o Irmão Cinzento"
+            },
+            {
+              "id": "was-always",
+              "match": "was always",
+              "meaning": "estava sempre"
+            },
+            {
+              "id": "at-his-side",
+              "match": "at his side",
+              "meaning": "ao lado dele"
+            }
+          ]
+        },
+        {
+          "id": "bagheera-showed-him-how-to",
+          "en": "Bagheera showed him how to climb the tallest trees.",
+          "pt": "Bagheera mostrou a ele como subir nas árvores mais altas.",
+          "words": [
+            {
+              "id": "bagheera",
+              "match": "Bagheera",
+              "meaning": "Bagheera (a pantera-negra)",
+              "phonemes": "bəɡˈɪɹə"
+            },
+            {
+              "id": "showed-him",
+              "match": "showed him",
+              "meaning": "mostrou a ele"
+            },
+            {
+              "id": "how-to-climb",
+              "match": "how to climb",
+              "meaning": "como subir em"
+            },
+            {
+              "id": "the-tallest-trees",
+              "match": "the tallest trees",
+              "meaning": "as árvores mais altas"
+            }
+          ],
+          "speech": "[Bagheera](/bəɡˈɪɹə/) showed him how to climb the tallest trees."
+        },
+        {
+          "id": "every-day-old-baloo-taught",
+          "en": "Every day, old Baloo taught him the Law of the Jungle.",
+          "pt": "Todos os dias, o velho Baloo ensinava a ele a Lei da Selva.",
+          "words": [
+            {
+              "id": "every-day",
+              "match": "Every day",
+              "meaning": "todos os dias"
+            },
+            {
+              "id": "old-baloo",
+              "match": "old Baloo",
+              "meaning": "o velho Baloo",
+              "phonemes": "ˈOld bəlˈu"
+            },
+            {
+              "id": "taught-him",
+              "match": "taught him",
+              "meaning": "ensinava a ele (passado de “teach”)"
+            },
+            {
+              "id": "the-law-of-the-jungle",
+              "match": "the Law of the Jungle",
+              "meaning": "a Lei da Selva"
+            }
+          ],
+          "speech": "Every day, old [Baloo](/bəlˈu/) taught him the Law of the Jungle."
+        },
+        {
+          "id": "you-must-not-hunt-just",
+          "en": "“You must not hunt just for fun,” said Baloo.",
+          "pt": "“Você não deve caçar só por diversão”, disse Baloo.",
+          "words": [
+            {
+              "id": "you-must-not",
+              "match": "You must not",
+              "meaning": "você não deve"
+            },
+            {
+              "id": "hunt",
+              "match": "hunt",
+              "meaning": "caçar"
+            },
+            {
+              "id": "just-for-fun",
+              "match": "just for fun",
+              "meaning": "só por diversão"
+            },
+            {
+              "id": "said-baloo",
+              "match": "said Baloo",
+              "meaning": "disse Baloo",
+              "phonemes": "sˈɛd bəlˈu"
+            }
+          ],
+          "speech": "“You must not hunt just for fun,” said [Baloo](/bəlˈu/)."
+        },
+        {
+          "id": "you-must-be-polite-to",
+          "en": "“You must be polite to the bees, and you must not wake the snakes.”",
+          "pt": "“Você deve ser educado com as abelhas e não deve acordar as cobras.”",
+          "words": [
+            {
+              "id": "you-must-be-polite",
+              "match": "You must be polite",
+              "meaning": "você deve ser educado"
+            },
+            {
+              "id": "to-the-bees",
+              "match": "to the bees",
+              "meaning": "com as abelhas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "you-must-not-wake",
+              "match": "you must not wake",
+              "meaning": "você não deve acordar"
+            },
+            {
+              "id": "the-snakes",
+              "match": "the snakes",
+              "meaning": "as cobras"
+            }
+          ]
+        },
+        {
+          "id": "he-also-taught-the-boy",
+          "en": "He also taught the boy the magic words of the jungle.",
+          "pt": "Ele também ensinou ao menino as palavras mágicas da selva.",
+          "words": [
+            {
+              "id": "he-also-taught",
+              "match": "He also taught",
+              "meaning": "ele também ensinou"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "ao menino"
+            },
+            {
+              "id": "the-magic-words",
+              "match": "the magic words",
+              "meaning": "as palavras mágicas"
+            },
+            {
+              "id": "of-the-jungle",
+              "match": "of the jungle",
+              "meaning": "da selva"
+            }
+          ]
+        },
+        {
+          "id": "we-are-of-one-blood",
+          "en": "“We are of one blood, you and I.”",
+          "pt": "“Somos do mesmo sangue, você e eu.”",
+          "words": [
+            {
+              "id": "we-are",
+              "match": "We are",
+              "meaning": "nós somos"
+            },
+            {
+              "id": "of-one-blood",
+              "match": "of one blood",
+              "meaning": "do mesmo sangue"
+            },
+            {
+              "id": "you-and-i",
+              "match": "you and I",
+              "meaning": "você e eu"
+            }
+          ]
+        },
+        {
+          "id": "if-you-say-these-words",
+          "en": "“If you say these words, the animals will help you,” said Baloo.",
+          "pt": "“Se você disser essas palavras, os animais vão ajudar você”, disse Baloo.",
+          "words": [
+            {
+              "id": "if-you-say",
+              "match": "If you say",
+              "meaning": "se você disser"
+            },
+            {
+              "id": "these-words",
+              "match": "these words",
+              "meaning": "essas palavras"
+            },
+            {
+              "id": "the-animals",
+              "match": "the animals",
+              "meaning": "os animais"
+            },
+            {
+              "id": "will-help-you",
+              "match": "will help you",
+              "meaning": "vão ajudar você"
+            },
+            {
+              "id": "said-baloo",
+              "match": "said Baloo",
+              "meaning": "disse Baloo",
+              "phonemes": "sˈɛd bəlˈu"
+            }
+          ],
+          "speech": "“If you say these words, the animals will help you,” said [Baloo](/bəlˈu/)."
+        },
+        {
+          "id": "sometimes-mowgli-got-tired-of",
+          "en": "Sometimes Mowgli got tired of the lessons and only wanted to play.",
+          "pt": "Às vezes Mogli se cansava das lições e só queria brincar.",
+          "words": [
+            {
+              "id": "sometimes",
+              "match": "Sometimes",
+              "meaning": "às vezes"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "got-tired-of",
+              "match": "got tired of",
+              "meaning": "se cansava de"
+            },
+            {
+              "id": "the-lessons",
+              "match": "the lessons",
+              "meaning": "as lições"
+            },
+            {
+              "id": "and-only-wanted",
+              "match": "and only wanted",
+              "meaning": "e só queria"
+            },
+            {
+              "id": "to-play",
+              "match": "to play",
+              "meaning": "brincar"
+            }
+          ]
+        }
+      ],
+      "titleSpeech": "[Baloo's](/bəlˈuz/) Lessons"
+    },
+    {
+      "id": "the-monkey-people",
+      "title": "The Monkey People",
+      "titlePt": "O Povo Macaco",
+      "image": "the-monkey-people",
+      "sentences": [
+        {
+          "id": "one-hot-day-mowgli-met",
+          "en": "One hot day, Mowgli met the Monkey People.",
+          "pt": "Num dia quente, Mogli conheceu o Povo Macaco.",
+          "words": [
+            {
+              "id": "one-hot-day",
+              "match": "One hot day",
+              "meaning": "num dia quente"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "met",
+              "match": "met",
+              "meaning": "conheceu (passado de “meet”)"
+            },
+            {
+              "id": "the-monkey-people",
+              "match": "the Monkey People",
+              "meaning": "o Povo Macaco"
+            }
+          ]
+        },
+        {
+          "id": "the-monkeys-had-no-laws",
+          "en": "The monkeys had no laws and no leader.",
+          "pt": "Os macacos não tinham leis nem líder.",
+          "words": [
+            {
+              "id": "the-monkeys",
+              "match": "The monkeys",
+              "meaning": "os macacos"
+            },
+            {
+              "id": "had-no-laws",
+              "match": "had no laws",
+              "meaning": "não tinham leis"
+            },
+            {
+              "id": "and-no-leader",
+              "match": "and no leader",
+              "meaning": "nem líder"
+            }
+          ]
+        },
+        {
+          "id": "stay-away-from-them-said",
+          "en": "“Stay away from them,” said Baloo, but Mowgli did not listen.",
+          "pt": "“Fique longe deles”, disse Baloo, mas Mogli não deu ouvidos.",
+          "words": [
+            {
+              "id": "stay-away-from-them",
+              "match": "Stay away from them",
+              "meaning": "fique longe deles"
+            },
+            {
+              "id": "said-baloo",
+              "match": "said Baloo",
+              "meaning": "disse Baloo",
+              "phonemes": "sˈɛd bəlˈu"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "did-not-listen",
+              "match": "did not listen",
+              "meaning": "não deu ouvidos"
+            }
+          ],
+          "speech": "“Stay away from them,” said [Baloo](/bəlˈu/), but Mowgli did not listen."
+        },
+        {
+          "id": "while-baloo-and-bagheera-were",
+          "en": "While Baloo and Bagheera were sleeping, the monkeys grabbed the boy.",
+          "pt": "Enquanto Baloo e Bagheera dormiam, os macacos agarraram o menino.",
+          "words": [
+            {
+              "id": "while",
+              "match": "While",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "baloo-and-bagheera",
+              "match": "Baloo and Bagheera",
+              "meaning": "Baloo e Bagheera",
+              "phonemes": "bəlˈu ænd bəɡˈɪɹə"
+            },
+            {
+              "id": "were-sleeping",
+              "match": "were sleeping",
+              "meaning": "estavam dormindo"
+            },
+            {
+              "id": "the-monkeys",
+              "match": "the monkeys",
+              "meaning": "os macacos"
+            },
+            {
+              "id": "grabbed",
+              "match": "grabbed",
+              "meaning": "agarraram"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            }
+          ],
+          "speech": "While [Baloo](/bəlˈu/) and [Bagheera](/bəɡˈɪɹə/) were sleeping, the monkeys grabbed the boy."
+        },
+        {
+          "id": "up-up-up-they-went",
+          "en": "Up, up, up they went, to the tops of the trees!",
+          "pt": "Para cima, cada vez mais alto, lá foram eles até o topo das árvores!",
+          "words": [
+            {
+              "id": "up-up-up",
+              "match": "Up, up, up",
+              "meaning": "para cima, cada vez mais alto"
+            },
+            {
+              "id": "they-went",
+              "match": "they went",
+              "meaning": "lá foram eles"
+            },
+            {
+              "id": "to-the-tops-of-the-trees",
+              "match": "to the tops of the trees",
+              "meaning": "até o topo das árvores"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-was-scared-but-then",
+          "en": "Mowgli was scared, but then he saw a kite in the sky.",
+          "pt": "Mogli ficou assustado, mas então viu um milhafre no céu.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "was-scared",
+              "match": "was scared",
+              "meaning": "ficou assustado"
+            },
+            {
+              "id": "but-then",
+              "match": "but then",
+              "meaning": "mas então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu (passado de “see”)"
+            },
+            {
+              "id": "a-kite",
+              "match": "a kite",
+              "meaning": "um milhafre (ave de rapina)"
+            },
+            {
+              "id": "in-the-sky",
+              "match": "in the sky",
+              "meaning": "no céu"
+            }
+          ]
+        },
+        {
+          "id": "he-shouted-the-magic-words",
+          "en": "He shouted the magic words: “We are of one blood, you and I!”",
+          "pt": "Ele gritou as palavras mágicas: “Somos do mesmo sangue, você e eu!”",
+          "words": [
+            {
+              "id": "he-shouted",
+              "match": "He shouted",
+              "meaning": "ele gritou"
+            },
+            {
+              "id": "the-magic-words",
+              "match": "the magic words",
+              "meaning": "as palavras mágicas"
+            },
+            {
+              "id": "we-are",
+              "match": "We are",
+              "meaning": "nós somos"
+            },
+            {
+              "id": "of-one-blood",
+              "match": "of one blood",
+              "meaning": "do mesmo sangue"
+            },
+            {
+              "id": "you-and-i",
+              "match": "you and I",
+              "meaning": "você e eu"
+            }
+          ]
+        },
+        {
+          "id": "please-tell-baloo-and-bagheera",
+          "en": "“Please tell Baloo and Bagheera where the monkeys are taking me!”",
+          "pt": "“Por favor, conte a Baloo e Bagheera para onde os macacos estão me levando!”",
+          "words": [
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "tell",
+              "match": "tell",
+              "meaning": "conte a"
+            },
+            {
+              "id": "baloo-and-bagheera",
+              "match": "Baloo and Bagheera",
+              "meaning": "Baloo e Bagheera",
+              "phonemes": "bəlˈu ænd bəɡˈɪɹə"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "para onde"
+            },
+            {
+              "id": "the-monkeys",
+              "match": "the monkeys",
+              "meaning": "os macacos"
+            },
+            {
+              "id": "are-taking-me",
+              "match": "are taking me",
+              "meaning": "estão me levando"
+            }
+          ],
+          "speech": "“Please tell [Baloo](/bəlˈu/) and [Bagheera](/bəɡˈɪɹə/) where the monkeys are taking me!”"
+        },
+        {
+          "id": "the-bird-heard-him-and",
+          "en": "The bird heard him and flew off to find them.",
+          "pt": "A ave ouviu o menino e saiu voando para procurar os dois.",
+          "words": [
+            {
+              "id": "the-bird",
+              "match": "The bird",
+              "meaning": "a ave"
+            },
+            {
+              "id": "heard-him",
+              "match": "heard him",
+              "meaning": "o ouviu (passado de “hear”)"
+            },
+            {
+              "id": "and-flew-off",
+              "match": "and flew off",
+              "meaning": "e saiu voando (passado de “fly off”)"
+            },
+            {
+              "id": "to-find-them",
+              "match": "to find them",
+              "meaning": "para encontrá-los"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaa-to-the-rescue",
+      "title": "Kaa to the Rescue",
+      "titlePt": "Kaa ao resgate",
+      "image": "kaa-to-the-rescue",
+      "sentences": [
+        {
+          "id": "the-monkeys-took-mowgli-to",
+          "en": "The monkeys took Mowgli to an old, empty city in the jungle.",
+          "pt": "Os macacos levaram Mogli para uma cidade velha e vazia no meio da selva.",
+          "words": [
+            {
+              "id": "the-monkeys",
+              "match": "The monkeys",
+              "meaning": "os macacos"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "levaram (passado de “take”)"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "to-an-old-empty-city",
+              "match": "to an old, empty city",
+              "meaning": "para uma cidade velha e vazia"
+            },
+            {
+              "id": "in-the-jungle",
+              "match": "in the jungle",
+              "meaning": "na selva"
+            }
+          ]
+        },
+        {
+          "id": "there-they-made-a-lot",
+          "en": "There, they made a lot of noise and would not let him go.",
+          "pt": "Ali, eles faziam muito barulho e não deixavam o menino ir embora.",
+          "words": [
+            {
+              "id": "there",
+              "match": "There",
+              "meaning": "ali"
+            },
+            {
+              "id": "they-made",
+              "match": "they made",
+              "meaning": "eles faziam (passado de “make”)"
+            },
+            {
+              "id": "a-lot-of-noise",
+              "match": "a lot of noise",
+              "meaning": "muito barulho"
+            },
+            {
+              "id": "and-would-not-let-him-go",
+              "match": "and would not let him go",
+              "meaning": "e não o deixavam ir embora"
+            }
+          ]
+        },
+        {
+          "id": "the-monkeys-were-afraid-of",
+          "en": "The monkeys were afraid of only one animal: Kaa, the giant python.",
+          "pt": "Os macacos só tinham medo de um animal: Kaa, a píton gigante.",
+          "words": [
+            {
+              "id": "the-monkeys",
+              "match": "The monkeys",
+              "meaning": "os macacos"
+            },
+            {
+              "id": "were-afraid-of",
+              "match": "were afraid of",
+              "meaning": "tinham medo de"
+            },
+            {
+              "id": "only-one-animal",
+              "match": "only one animal",
+              "meaning": "um único animal"
+            },
+            {
+              "id": "kaa",
+              "match": "Kaa",
+              "meaning": "Kaa (nome da píton)"
+            },
+            {
+              "id": "the-giant-python",
+              "match": "the giant python",
+              "meaning": "a píton gigante"
+            }
+          ]
+        },
+        {
+          "id": "so-baloo-and-bagheera-asked",
+          "en": "So Baloo and Bagheera asked the old snake to help them.",
+          "pt": "Então Baloo e Bagheera pediram ajuda à velha cobra.",
+          "words": [
+            {
+              "id": "so",
+              "match": "So",
+              "meaning": "então"
+            },
+            {
+              "id": "baloo-and-bagheera",
+              "match": "Baloo and Bagheera",
+              "meaning": "Baloo e Bagheera",
+              "phonemes": "bəlˈu ænd bəɡˈɪɹə"
+            },
+            {
+              "id": "asked",
+              "match": "asked",
+              "meaning": "pediram a"
+            },
+            {
+              "id": "the-old-snake",
+              "match": "the old snake",
+              "meaning": "a velha cobra"
+            },
+            {
+              "id": "to-help-them",
+              "match": "to help them",
+              "meaning": "para ajudá-los"
+            }
+          ],
+          "speech": "So [Baloo](/bəlˈu/) and [Bagheera](/bəɡˈɪɹə/) asked the old snake to help them."
+        },
+        {
+          "id": "that-night-the-two-friends",
+          "en": "That night, the two friends fought hard, but there were too many monkeys.",
+          "pt": "Naquela noite, os dois amigos lutaram bravamente, mas havia macacos demais.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "the-two-friends",
+              "match": "the two friends",
+              "meaning": "os dois amigos"
+            },
+            {
+              "id": "fought-hard",
+              "match": "fought hard",
+              "meaning": "lutaram com força (passado de “fight”)"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "there-were",
+              "match": "there were",
+              "meaning": "havia"
+            },
+            {
+              "id": "too-many-monkeys",
+              "match": "too many monkeys",
+              "meaning": "macacos demais"
+            }
+          ]
+        },
+        {
+          "id": "then-a-giant-shadow-came",
+          "en": "Then a giant shadow came over the wall.",
+          "pt": "Então uma sombra gigante passou por cima do muro.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "a-giant-shadow",
+              "match": "a giant shadow",
+              "meaning": "uma sombra gigante"
+            },
+            {
+              "id": "came-over",
+              "match": "came over",
+              "meaning": "passou por cima de"
+            },
+            {
+              "id": "the-wall",
+              "match": "the wall",
+              "meaning": "o muro"
+            }
+          ]
+        },
+        {
+          "id": "its-kaa-screamed-the-monkeys",
+          "en": "“It's Kaa!” screamed the monkeys. “Run!”",
+          "pt": "“É o Kaa!”, gritaram os macacos. “Corram!”",
+          "words": [
+            {
+              "id": "its-kaa",
+              "match": "It's Kaa",
+              "meaning": "é o Kaa"
+            },
+            {
+              "id": "screamed-the-monkeys",
+              "match": "screamed the monkeys",
+              "meaning": "gritaram os macacos"
+            },
+            {
+              "id": "run",
+              "match": "Run",
+              "meaning": "corram"
+            }
+          ]
+        },
+        {
+          "id": "in-a-few-moments-all",
+          "en": "In a few moments, all the monkeys were gone.",
+          "pt": "Em poucos instantes, todos os macacos tinham sumido.",
+          "words": [
+            {
+              "id": "in-a-few-moments",
+              "match": "In a few moments",
+              "meaning": "em poucos instantes"
+            },
+            {
+              "id": "all-the-monkeys",
+              "match": "all the monkeys",
+              "meaning": "todos os macacos"
+            },
+            {
+              "id": "were-gone",
+              "match": "were gone",
+              "meaning": "tinham sumido"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-hugged-baloo-and-bagheera",
+          "en": "Mowgli hugged Baloo and Bagheera.",
+          "pt": "Mogli abraçou Baloo e Bagheera.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "hugged",
+              "match": "hugged",
+              "meaning": "abraçou"
+            },
+            {
+              "id": "baloo-and-bagheera",
+              "match": "Baloo and Bagheera",
+              "meaning": "Baloo e Bagheera",
+              "phonemes": "bəlˈu ænd bəɡˈɪɹə"
+            }
+          ],
+          "speech": "Mowgli hugged [Baloo](/bəlˈu/) and [Bagheera](/bəɡˈɪɹə/)."
+        },
+        {
+          "id": "im-sorry-he-said-i",
+          "en": "“I'm sorry,” he said. “I should have listened to you.”",
+          "pt": "“Me desculpem”, disse ele. “Eu devia ter escutado vocês.”",
+          "words": [
+            {
+              "id": "im-sorry",
+              "match": "I'm sorry",
+              "meaning": "me desculpem"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "i-should-have-listened",
+              "match": "I should have listened",
+              "meaning": "eu devia ter escutado"
+            },
+            {
+              "id": "to-you",
+              "match": "to you",
+              "meaning": "vocês"
+            }
+          ]
+        },
+        {
+          "id": "then-he-thanked-kaa-for",
+          "en": "Then he thanked Kaa for saving his life.",
+          "pt": "Depois ele agradeceu a Kaa por salvar a vida dele.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "he-thanked",
+              "match": "he thanked",
+              "meaning": "ele agradeceu a"
+            },
+            {
+              "id": "kaa",
+              "match": "Kaa",
+              "meaning": "Kaa (a píton)"
+            },
+            {
+              "id": "for-saving-his-life",
+              "match": "for saving his life",
+              "meaning": "por salvar a vida dele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-red-flower",
+      "title": "The Red Flower",
+      "titlePt": "A Flor Vermelha",
+      "image": "the-red-flower",
+      "sentences": [
+        {
+          "id": "when-mowgli-was-about-eleven",
+          "en": "When Mowgli was about eleven, Bagheera came to warn him.",
+          "pt": "Quando Mogli tinha uns onze anos, Bagheera veio avisá-lo.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "was-about-eleven",
+              "match": "was about eleven",
+              "meaning": "tinha uns onze anos"
+            },
+            {
+              "id": "bagheera",
+              "match": "Bagheera",
+              "meaning": "Bagheera (a pantera-negra)",
+              "phonemes": "bəɡˈɪɹə"
+            },
+            {
+              "id": "came-to-warn-him",
+              "match": "came to warn him",
+              "meaning": "veio avisá-lo"
+            }
+          ],
+          "speech": "When Mowgli was about eleven, [Bagheera](/bəɡˈɪɹə/) came to warn him."
+        },
+        {
+          "id": "akela-is-getting-old-said",
+          "en": "“Akela is getting old,” said Bagheera. “Soon he will not be the leader.”",
+          "pt": "“Akela está ficando velho”, disse Bagheera. “Logo ele não vai mais ser o líder.”",
+          "words": [
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o chefe dos lobos)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "is-getting-old",
+              "match": "is getting old",
+              "meaning": "está ficando velho"
+            },
+            {
+              "id": "said-bagheera",
+              "match": "said Bagheera",
+              "meaning": "disse Bagheera",
+              "phonemes": "sˈɛd bəɡˈɪɹə"
+            },
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "he-will-not-be",
+              "match": "he will not be",
+              "meaning": "ele não vai ser"
+            },
+            {
+              "id": "the-leader",
+              "match": "the leader",
+              "meaning": "o líder"
+            }
+          ],
+          "speech": "“[Akela](/əkˈAlə/) is getting old,” said [Bagheera](/bəɡˈɪɹə/). “Soon he will not be the leader.”"
+        },
+        {
+          "id": "shere-khan-is-back-and",
+          "en": "“Shere Khan is back, and the young wolves want to give you to him.”",
+          "pt": "“Shere Khan voltou, e os lobos jovens querem entregar você a ele.”",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "is-back",
+              "match": "is back",
+              "meaning": "está de volta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-young-wolves",
+              "match": "the young wolves",
+              "meaning": "os lobos jovens"
+            },
+            {
+              "id": "want-to-give-you",
+              "match": "want to give you",
+              "meaning": "querem entregar você"
+            },
+            {
+              "id": "to-him",
+              "match": "to him",
+              "meaning": "a ele"
+            }
+          ]
+        },
+        {
+          "id": "what-can-i-do-asked",
+          "en": "“What can I do?” asked Mowgli.",
+          "pt": "“O que eu posso fazer?”, perguntou Mogli.",
+          "words": [
+            {
+              "id": "what-can-i-do",
+              "match": "What can I do",
+              "meaning": "o que eu posso fazer"
+            },
+            {
+              "id": "asked-mowgli",
+              "match": "asked Mowgli",
+              "meaning": "perguntou Mogli"
+            }
+          ]
+        },
+        {
+          "id": "go-to-the-village-said",
+          "en": "“Go to the village,” said Bagheera, “and get the Red Flower.”",
+          "pt": "“Vá até a aldeia”, disse Bagheera, “e pegue a Flor Vermelha.”",
+          "words": [
+            {
+              "id": "go-to-the-village",
+              "match": "Go to the village",
+              "meaning": "vá até a aldeia"
+            },
+            {
+              "id": "said-bagheera",
+              "match": "said Bagheera",
+              "meaning": "disse Bagheera",
+              "phonemes": "sˈɛd bəɡˈɪɹə"
+            },
+            {
+              "id": "and-get",
+              "match": "and get",
+              "meaning": "e pegue"
+            },
+            {
+              "id": "the-red-flower",
+              "match": "the Red Flower",
+              "meaning": "a Flor Vermelha"
+            }
+          ],
+          "speech": "“Go to the village,” said [Bagheera](/bəɡˈɪɹə/), “and get the Red Flower.”"
+        },
+        {
+          "id": "the-red-flower-was-what",
+          "en": "The Red Flower was what the animals called fire, and they all feared it.",
+          "pt": "Flor Vermelha era como os animais chamavam o fogo, e todos tinham medo dele.",
+          "words": [
+            {
+              "id": "the-red-flower",
+              "match": "The Red Flower",
+              "meaning": "a Flor Vermelha"
+            },
+            {
+              "id": "was-what",
+              "match": "was what",
+              "meaning": "era como"
+            },
+            {
+              "id": "the-animals-called",
+              "match": "the animals called",
+              "meaning": "os animais chamavam"
+            },
+            {
+              "id": "fire",
+              "match": "fire",
+              "meaning": "o fogo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-all-feared-it",
+              "match": "they all feared it",
+              "meaning": "todos eles tinham medo dele"
+            }
+          ]
+        },
+        {
+          "id": "that-night-mowgli-went-down",
+          "en": "That night, Mowgli went down the hill to the village.",
+          "pt": "Naquela noite, Mogli desceu o morro até a aldeia.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "went-down-the-hill",
+              "match": "went down the hill",
+              "meaning": "desceu o morro"
+            },
+            {
+              "id": "to-the-village",
+              "match": "to the village",
+              "meaning": "até a aldeia"
+            }
+          ]
+        },
+        {
+          "id": "outside-a-house-he-found",
+          "en": "Outside a house, he found a little pot full of red, hot coals.",
+          "pt": "Do lado de fora de uma casa, ele achou um potinho cheio de brasas vermelhas e quentes.",
+          "words": [
+            {
+              "id": "outside-a-house",
+              "match": "Outside a house",
+              "meaning": "do lado de fora de uma casa"
+            },
+            {
+              "id": "he-found",
+              "match": "he found",
+              "meaning": "ele achou (passado de “find”)"
+            },
+            {
+              "id": "a-little-pot",
+              "match": "a little pot",
+              "meaning": "um potinho"
+            },
+            {
+              "id": "full-of",
+              "match": "full of",
+              "meaning": "cheio de"
+            },
+            {
+              "id": "red-hot-coals",
+              "match": "red, hot coals",
+              "meaning": "brasas vermelhas e quentes"
+            }
+          ]
+        },
+        {
+          "id": "he-took-the-pot-and",
+          "en": "He took the pot and ran back to the jungle.",
+          "pt": "Ele pegou o pote e voltou correndo para a selva.",
+          "words": [
+            {
+              "id": "he-took",
+              "match": "He took",
+              "meaning": "ele pegou (passado de “take”)"
+            },
+            {
+              "id": "the-pot",
+              "match": "the pot",
+              "meaning": "o pote"
+            },
+            {
+              "id": "and-ran-back",
+              "match": "and ran back",
+              "meaning": "e voltou correndo"
+            },
+            {
+              "id": "to-the-jungle",
+              "match": "to the jungle",
+              "meaning": "para a selva"
+            }
+          ]
+        },
+        {
+          "id": "on-the-way-he-fed",
+          "en": "On the way, he fed the fire with dry sticks so it would not die.",
+          "pt": "No caminho, ele alimentou o fogo com gravetos secos para que não apagasse.",
+          "words": [
+            {
+              "id": "on-the-way",
+              "match": "On the way",
+              "meaning": "no caminho"
+            },
+            {
+              "id": "he-fed",
+              "match": "he fed",
+              "meaning": "ele alimentou (passado de “feed”)"
+            },
+            {
+              "id": "the-fire",
+              "match": "the fire",
+              "meaning": "o fogo"
+            },
+            {
+              "id": "with-dry-sticks",
+              "match": "with dry sticks",
+              "meaning": "com gravetos secos"
+            },
+            {
+              "id": "so-it-would-not-die",
+              "match": "so it would not die",
+              "meaning": "para que não apagasse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire-at-the-council",
+      "title": "Fire at the Council",
+      "titlePt": "Fogo no Conselho",
+      "image": "fire-at-the-council",
+      "sentences": [
+        {
+          "id": "the-next-evening-the-pack",
+          "en": "The next evening, the pack met at the Council Rock again.",
+          "pt": "No dia seguinte, ao anoitecer, a alcateia se reuniu de novo na Rocha do Conselho.",
+          "words": [
+            {
+              "id": "the-next-evening",
+              "match": "The next evening",
+              "meaning": "no anoitecer seguinte"
+            },
+            {
+              "id": "the-pack",
+              "match": "the pack",
+              "meaning": "a alcateia"
+            },
+            {
+              "id": "met",
+              "match": "met",
+              "meaning": "se reuniu (passado de “meet”)"
+            },
+            {
+              "id": "at-the-council-rock",
+              "match": "at the Council Rock",
+              "meaning": "na Rocha do Conselho"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "shere-khan-walked-into-the",
+          "en": "Shere Khan walked into the circle with a proud face.",
+          "pt": "Shere Khan entrou na roda com ar de orgulho.",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "walked-into",
+              "match": "walked into",
+              "meaning": "entrou em"
+            },
+            {
+              "id": "the-circle",
+              "match": "the circle",
+              "meaning": "o círculo"
+            },
+            {
+              "id": "with-a-proud-face",
+              "match": "with a proud face",
+              "meaning": "com uma cara orgulhosa"
+            }
+          ]
+        },
+        {
+          "id": "akela-is-too-old-shouted",
+          "en": "“Akela is too old!” shouted the young wolves. “The boy is a man. Give him to the tiger!”",
+          "pt": "“Akela está velho demais!”, gritaram os lobos jovens. “O menino é um homem. Entreguem-no ao tigre!”",
+          "words": [
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o chefe dos lobos)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "is-too-old",
+              "match": "is too old",
+              "meaning": "está velho demais"
+            },
+            {
+              "id": "shouted-the-young-wolves",
+              "match": "shouted the young wolves",
+              "meaning": "gritaram os lobos jovens"
+            },
+            {
+              "id": "the-boy",
+              "match": "The boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "is-a-man",
+              "match": "is a man",
+              "meaning": "é um homem"
+            },
+            {
+              "id": "give-him-to-the-tiger",
+              "match": "Give him to the tiger",
+              "meaning": "entreguem o menino ao tigre"
+            }
+          ],
+          "speech": "“[Akela](/əkˈAlə/) is too old!” shouted the young wolves. “The boy is a man. Give him to the tiger!”"
+        },
+        {
+          "id": "mowgli-stood-up-with-the",
+          "en": "Mowgli stood up with the pot in his hands.",
+          "pt": "Mogli se levantou com o pote nas mãos.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "stood-up",
+              "match": "stood up",
+              "meaning": "levantou-se (passado de “stand up”)"
+            },
+            {
+              "id": "with-the-pot",
+              "match": "with the pot",
+              "meaning": "com o pote"
+            },
+            {
+              "id": "in-his-hands",
+              "match": "in his hands",
+              "meaning": "nas mãos dele"
+            }
+          ]
+        },
+        {
+          "id": "you-say-that-i-am",
+          "en": "“You say that I am a man,” he said. “Then look at what a man can do!”",
+          "pt": "“Vocês dizem que eu sou um homem”, disse ele. “Então vejam o que um homem pode fazer!”",
+          "words": [
+            {
+              "id": "you-say",
+              "match": "You say",
+              "meaning": "vocês dizem"
+            },
+            {
+              "id": "that-i-am-a-man",
+              "match": "that I am a man",
+              "meaning": "que eu sou um homem"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "look-at",
+              "match": "look at",
+              "meaning": "vejam"
+            },
+            {
+              "id": "what-a-man-can-do",
+              "match": "what a man can do",
+              "meaning": "o que um homem pode fazer"
+            }
+          ]
+        },
+        {
+          "id": "he-lit-a-dry-branch",
+          "en": "He lit a dry branch and held it high above his head.",
+          "pt": "Ele acendeu um galho seco e o ergueu bem alto, acima da cabeça.",
+          "words": [
+            {
+              "id": "he-lit",
+              "match": "He lit",
+              "meaning": "ele acendeu (passado de “light”)"
+            },
+            {
+              "id": "a-dry-branch",
+              "match": "a dry branch",
+              "meaning": "um galho seco"
+            },
+            {
+              "id": "and-held-it-high",
+              "match": "and held it high",
+              "meaning": "e o ergueu bem alto (passado de “hold”)"
+            },
+            {
+              "id": "above-his-head",
+              "match": "above his head",
+              "meaning": "acima da cabeça dele"
+            }
+          ]
+        },
+        {
+          "id": "the-wolves-stepped-back-in",
+          "en": "The wolves stepped back in fear, and Shere Khan ran away into the night.",
+          "pt": "Os lobos recuaram com medo, e Shere Khan fugiu noite adentro.",
+          "words": [
+            {
+              "id": "the-wolves",
+              "match": "The wolves",
+              "meaning": "os lobos"
+            },
+            {
+              "id": "stepped-back",
+              "match": "stepped back",
+              "meaning": "recuaram"
+            },
+            {
+              "id": "in-fear",
+              "match": "in fear",
+              "meaning": "com medo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "ran-away",
+              "match": "ran away",
+              "meaning": "fugiu (passado de “run away”)"
+            },
+            {
+              "id": "into-the-night",
+              "match": "into the night",
+              "meaning": "noite adentro"
+            }
+          ]
+        },
+        {
+          "id": "and-you-will-not-hurt",
+          "en": "“And you will not hurt Akela,” said Mowgli.",
+          "pt": "“E vocês não vão machucar Akela”, disse Mogli.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "you-will-not-hurt",
+              "match": "you will not hurt",
+              "meaning": "vocês não vão machucar"
+            },
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o chefe dos lobos)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "said-mowgli",
+              "match": "said Mowgli",
+              "meaning": "disse Mogli"
+            }
+          ],
+          "speech": "“And you will not hurt [Akela](/əkˈAlə/),” said Mowgli."
+        },
+        {
+          "id": "but-now-the-boy-knew",
+          "en": "But now the boy knew that he could not stay.",
+          "pt": "Mas agora o menino sabia que não podia ficar.",
+          "words": [
+            {
+              "id": "but-now",
+              "match": "But now",
+              "meaning": "mas agora"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "knew",
+              "match": "knew",
+              "meaning": "sabia (passado de “know”)"
+            },
+            {
+              "id": "that-he-could-not-stay",
+              "match": "that he could not stay",
+              "meaning": "que não podia ficar"
+            }
+          ]
+        },
+        {
+          "id": "for-the-first-time-in",
+          "en": "For the first time in his life, he cried.",
+          "pt": "Pela primeira vez na vida, ele chorou.",
+          "words": [
+            {
+              "id": "for-the-first-time",
+              "match": "For the first time",
+              "meaning": "pela primeira vez"
+            },
+            {
+              "id": "in-his-life",
+              "match": "in his life",
+              "meaning": "na vida dele"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "ele chorou"
+            }
+          ]
+        },
+        {
+          "id": "i-will-come-back-when",
+          "en": "“I will come back when the tiger cannot hurt us,” he told Mother Wolf.",
+          "pt": "“Vou voltar quando o tigre não puder mais nos fazer mal”, disse ele à Mãe Loba.",
+          "words": [
+            {
+              "id": "i-will-come-back",
+              "match": "I will come back",
+              "meaning": "eu vou voltar"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-tiger",
+              "match": "the tiger",
+              "meaning": "o tigre"
+            },
+            {
+              "id": "cannot-hurt-us",
+              "match": "cannot hurt us",
+              "meaning": "não puder nos fazer mal"
+            },
+            {
+              "id": "he-told",
+              "match": "he told",
+              "meaning": "ele disse a (passado de “tell”)"
+            },
+            {
+              "id": "mother-wolf",
+              "match": "Mother Wolf",
+              "meaning": "a Mãe Loba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-home-in-the-village",
+      "title": "A Home in the Village",
+      "titlePt": "Um lar na aldeia",
+      "image": "a-home-in-the-village",
+      "sentences": [
+        {
+          "id": "mowgli-walked-for-many-miles",
+          "en": "Mowgli walked for many miles until he found another village.",
+          "pt": "Mogli caminhou por muitas milhas até encontrar outra aldeia.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "walked",
+              "match": "walked",
+              "meaning": "caminhou"
+            },
+            {
+              "id": "for-many-miles",
+              "match": "for many miles",
+              "meaning": "por muitas milhas"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até"
+            },
+            {
+              "id": "he-found",
+              "match": "he found",
+              "meaning": "ele encontrou"
+            },
+            {
+              "id": "another-village",
+              "match": "another village",
+              "meaning": "outra aldeia"
+            }
+          ]
+        },
+        {
+          "id": "a-kind-woman-named-messua",
+          "en": "A kind woman named Messua looked at him for a long time.",
+          "pt": "Uma mulher bondosa chamada Messua olhou para ele por um longo tempo.",
+          "words": [
+            {
+              "id": "a-kind-woman",
+              "match": "A kind woman",
+              "meaning": "uma mulher bondosa"
+            },
+            {
+              "id": "named-messua",
+              "match": "named Messua",
+              "meaning": "chamada Messua"
+            },
+            {
+              "id": "looked-at-him",
+              "match": "looked at him",
+              "meaning": "olhou para ele"
+            },
+            {
+              "id": "for-a-long-time",
+              "match": "for a long time",
+              "meaning": "por um longo tempo"
+            }
+          ]
+        },
+        {
+          "id": "years-before-a-tiger-had",
+          "en": "Years before, a tiger had taken her little boy away.",
+          "pt": "Anos antes, um tigre tinha levado embora o filhinho dela.",
+          "words": [
+            {
+              "id": "years-before",
+              "match": "Years before",
+              "meaning": "anos antes"
+            },
+            {
+              "id": "a-tiger",
+              "match": "a tiger",
+              "meaning": "um tigre"
+            },
+            {
+              "id": "had-taken",
+              "match": "had taken",
+              "meaning": "tinha levado"
+            },
+            {
+              "id": "her-little-boy",
+              "match": "her little boy",
+              "meaning": "o filhinho dela"
+            },
+            {
+              "id": "away",
+              "match": "away",
+              "meaning": "embora"
+            }
+          ]
+        },
+        {
+          "id": "you-look-like-my-son",
+          "en": "“You look like my son,” she said softly. “Come and stay with me.”",
+          "pt": "“Você se parece com o meu filho”, disse ela baixinho. “Venha ficar comigo.”",
+          "words": [
+            {
+              "id": "you-look-like",
+              "match": "You look like",
+              "meaning": "você se parece com"
+            },
+            {
+              "id": "my-son",
+              "match": "my son",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "she-said-softly",
+              "match": "she said softly",
+              "meaning": "disse ela baixinho"
+            },
+            {
+              "id": "come-and-stay",
+              "match": "Come and stay",
+              "meaning": "venha ficar"
+            },
+            {
+              "id": "with-me",
+              "match": "with me",
+              "meaning": "comigo"
+            }
+          ]
+        },
+        {
+          "id": "she-gave-him-warm-bread",
+          "en": "She gave him warm bread and a big cup of milk.",
+          "pt": "Ela deu a ele pão quentinho e uma caneca grande de leite.",
+          "words": [
+            {
+              "id": "she-gave-him",
+              "match": "She gave him",
+              "meaning": "ela deu a ele (passado de “give”)"
+            },
+            {
+              "id": "warm-bread",
+              "match": "warm bread",
+              "meaning": "pão quentinho"
+            },
+            {
+              "id": "and-a-big-cup-of-milk",
+              "match": "and a big cup of milk",
+              "meaning": "e uma caneca grande de leite"
+            }
+          ]
+        },
+        {
+          "id": "little-by-little-mowgli-learned",
+          "en": "Little by little, Mowgli learned to talk and to dress like the people there.",
+          "pt": "Pouco a pouco, Mogli aprendeu a falar e a se vestir como as pessoas de lá.",
+          "words": [
+            {
+              "id": "little-by-little",
+              "match": "Little by little",
+              "meaning": "pouco a pouco"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "learned",
+              "match": "learned",
+              "meaning": "aprendeu"
+            },
+            {
+              "id": "to-talk",
+              "match": "to talk",
+              "meaning": "a falar"
+            },
+            {
+              "id": "and-to-dress",
+              "match": "and to dress",
+              "meaning": "e a se vestir"
+            },
+            {
+              "id": "like-the-people-there",
+              "match": "like the people there",
+              "meaning": "como as pessoas de lá"
+            }
+          ]
+        },
+        {
+          "id": "but-he-did-not-like",
+          "en": "But he did not like to sleep under a roof.",
+          "pt": "Mas ele não gostava de dormir debaixo de um telhado.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-did-not-like",
+              "match": "he did not like",
+              "meaning": "ele não gostava"
+            },
+            {
+              "id": "to-sleep",
+              "match": "to sleep",
+              "meaning": "de dormir"
+            },
+            {
+              "id": "under-a-roof",
+              "match": "under a roof",
+              "meaning": "debaixo de um telhado"
+            }
+          ]
+        },
+        {
+          "id": "at-night-he-slept-in",
+          "en": "At night, he slept in the grass at the edge of the fields.",
+          "pt": "À noite, ele dormia no capim, na beira das plantações.",
+          "words": [
+            {
+              "id": "at-night",
+              "match": "At night",
+              "meaning": "à noite"
+            },
+            {
+              "id": "he-slept",
+              "match": "he slept",
+              "meaning": "ele dormia (passado de “sleep”)"
+            },
+            {
+              "id": "in-the-grass",
+              "match": "in the grass",
+              "meaning": "no capim"
+            },
+            {
+              "id": "at-the-edge-of-the-fields",
+              "match": "at the edge of the fields",
+              "meaning": "na beira das plantações"
+            }
+          ]
+        },
+        {
+          "id": "one-night-a-soft-gray",
+          "en": "One night, a soft gray nose touched his face.",
+          "pt": "Certa noite, um focinho cinzento e macio encostou no rosto dele.",
+          "words": [
+            {
+              "id": "one-night",
+              "match": "One night",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "a-soft-gray-nose",
+              "match": "a soft gray nose",
+              "meaning": "um focinho cinzento e macio"
+            },
+            {
+              "id": "touched",
+              "match": "touched",
+              "meaning": "encostou em"
+            },
+            {
+              "id": "his-face",
+              "match": "his face",
+              "meaning": "o rosto dele"
+            }
+          ]
+        },
+        {
+          "id": "it-was-gray-brother",
+          "en": "It was Gray Brother!",
+          "pt": "Era o Irmão Cinzento!",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "gray-brother",
+              "match": "Gray Brother",
+              "meaning": "o Irmão Cinzento"
+            }
+          ]
+        },
+        {
+          "id": "shere-khan-has-gone-far",
+          "en": "“Shere Khan has gone far away,” said the wolf, “but I will watch for him.”",
+          "pt": "“Shere Khan foi para bem longe”, disse o lobo, “mas vou ficar de olho.”",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "has-gone",
+              "match": "has gone",
+              "meaning": "foi"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "para bem longe"
+            },
+            {
+              "id": "said-the-wolf",
+              "match": "said the wolf",
+              "meaning": "disse o lobo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-will-watch-for-him",
+              "match": "I will watch for him",
+              "meaning": "vou ficar de olho nele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gray-brothers-warning",
+      "title": "Gray Brother's Warning",
+      "titlePt": "O aviso do Irmão Cinzento",
+      "image": "gray-brothers-warning",
+      "sentences": [
+        {
+          "id": "soon-mowgli-got-a-job",
+          "en": "Soon Mowgli got a job: he took care of the village buffaloes.",
+          "pt": "Logo Mogli ganhou um trabalho: cuidar dos búfalos da aldeia.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "got-a-job",
+              "match": "got a job",
+              "meaning": "conseguiu um trabalho"
+            },
+            {
+              "id": "he-took-care-of",
+              "match": "he took care of",
+              "meaning": "ele cuidava de"
+            },
+            {
+              "id": "the-village-buffaloes",
+              "match": "the village buffaloes",
+              "meaning": "os búfalos da aldeia"
+            }
+          ]
+        },
+        {
+          "id": "every-morning-he-rode-out",
+          "en": "Every morning, he rode out on the back of Rama, the biggest one.",
+          "pt": "Toda manhã, ele saía montado em Rama, o maior de todos.",
+          "words": [
+            {
+              "id": "every-morning",
+              "match": "Every morning",
+              "meaning": "toda manhã"
+            },
+            {
+              "id": "he-rode-out",
+              "match": "he rode out",
+              "meaning": "ele saía montado (passado de “ride”)"
+            },
+            {
+              "id": "on-the-back-of-rama",
+              "match": "on the back of Rama",
+              "meaning": "nas costas de Rama"
+            },
+            {
+              "id": "the-biggest-one",
+              "match": "the biggest one",
+              "meaning": "o maior deles"
+            }
+          ]
+        },
+        {
+          "id": "one-day-gray-brother-was",
+          "en": "One day, Gray Brother was waiting for him by a big tree, with old Akela.",
+          "pt": "Um dia, o Irmão Cinzento estava esperando por ele perto de uma grande árvore, com o velho Akela.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "gray-brother",
+              "match": "Gray Brother",
+              "meaning": "o Irmão Cinzento"
+            },
+            {
+              "id": "was-waiting-for-him",
+              "match": "was waiting for him",
+              "meaning": "estava esperando por ele"
+            },
+            {
+              "id": "by-a-big-tree",
+              "match": "by a big tree",
+              "meaning": "perto de uma árvore grande"
+            },
+            {
+              "id": "with-old-akela",
+              "match": "with old Akela",
+              "meaning": "com o velho Akela",
+              "phonemes": "wɪð ˈOld əkˈAlə"
+            }
+          ],
+          "speech": "One day, Gray Brother was waiting for him by a big tree, with old [Akela](/əkˈAlə/)."
+        },
+        {
+          "id": "shere-khan-is-here-said",
+          "en": "“Shere Khan is here!” said Gray Brother.",
+          "pt": "“Shere Khan está aqui!”, disse o Irmão Cinzento.",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "is-here",
+              "match": "is here",
+              "meaning": "está aqui"
+            },
+            {
+              "id": "said-gray-brother",
+              "match": "said Gray Brother",
+              "meaning": "disse o Irmão Cinzento"
+            }
+          ]
+        },
+        {
+          "id": "tonight-he-is-going-to",
+          "en": "“Tonight, he is going to wait for you at the village gate.”",
+          "pt": "“Hoje à noite, ele vai esperar você no portão da aldeia.”",
+          "words": [
+            {
+              "id": "tonight",
+              "match": "Tonight",
+              "meaning": "hoje à noite"
+            },
+            {
+              "id": "he-is-going-to-wait-for-you",
+              "match": "he is going to wait for you",
+              "meaning": "ele vai esperar você"
+            },
+            {
+              "id": "at-the-village-gate",
+              "match": "at the village gate",
+              "meaning": "no portão da aldeia"
+            }
+          ]
+        },
+        {
+          "id": "now-he-is-sleeping-in",
+          "en": "“Now he is sleeping in the deep ravine, after a very big meal.”",
+          "pt": "“Agora ele está dormindo no desfiladeiro fundo, depois de uma refeição enorme.”",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "he-is-sleeping",
+              "match": "he is sleeping",
+              "meaning": "ele está dormindo"
+            },
+            {
+              "id": "in-the-deep-ravine",
+              "match": "in the deep ravine",
+              "meaning": "no desfiladeiro fundo"
+            },
+            {
+              "id": "after-a-very-big-meal",
+              "match": "after a very big meal",
+              "meaning": "depois de uma refeição muito grande"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-thought-for-a-moment",
+          "en": "Mowgli thought for a moment. “I have a plan,” he said.",
+          "pt": "Mogli pensou um instante. “Tenho um plano”, disse ele.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "pensou (passado de “think”)"
+            },
+            {
+              "id": "for-a-moment",
+              "match": "for a moment",
+              "meaning": "por um instante"
+            },
+            {
+              "id": "i-have-a-plan",
+              "match": "I have a plan",
+              "meaning": "eu tenho um plano"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "we-will-take-the-buffaloes",
+          "en": "“We will take the buffaloes to the top of the ravine and send them down.”",
+          "pt": "“Vamos levar os búfalos até o alto do desfiladeiro e fazer com que desçam.”",
+          "words": [
+            {
+              "id": "we-will-take",
+              "match": "We will take",
+              "meaning": "nós vamos levar"
+            },
+            {
+              "id": "the-buffaloes",
+              "match": "the buffaloes",
+              "meaning": "os búfalos"
+            },
+            {
+              "id": "to-the-top-of-the-ravine",
+              "match": "to the top of the ravine",
+              "meaning": "até o alto do desfiladeiro"
+            },
+            {
+              "id": "and-send-them-down",
+              "match": "and send them down",
+              "meaning": "e fazê-los descer"
+            }
+          ]
+        },
+        {
+          "id": "can-you-help-me-akela",
+          "en": "“Can you help me, Akela?”",
+          "pt": "“Pode me ajudar, Akela?”",
+          "words": [
+            {
+              "id": "can-you-help-me",
+              "match": "Can you help me",
+              "meaning": "você pode me ajudar"
+            },
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o velho lobo)",
+              "phonemes": "əkˈAlə"
+            }
+          ],
+          "speech": "“Can you help me, [Akela](/əkˈAlə/)?”"
+        },
+        {
+          "id": "the-old-wolf-smiled-of",
+          "en": "The old wolf smiled. “Of course, Little Brother.”",
+          "pt": "O velho lobo sorriu. “Claro, Irmãozinho.”",
+          "words": [
+            {
+              "id": "the-old-wolf",
+              "match": "The old wolf",
+              "meaning": "o velho lobo"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            },
+            {
+              "id": "of-course",
+              "match": "Of course",
+              "meaning": "claro"
+            },
+            {
+              "id": "little-brother",
+              "match": "Little Brother",
+              "meaning": "Irmãozinho (como os animais chamam Mogli)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-buffalo-run",
+      "title": "The Buffalo Run",
+      "titlePt": "A corrida dos búfalos",
+      "image": "the-buffalo-run",
+      "sentences": [
+        {
+          "id": "the-two-wolves-ran-around",
+          "en": "The two wolves ran around the buffaloes and cut the herd in two.",
+          "pt": "Os dois lobos correram em volta dos búfalos e dividiram a manada em duas.",
+          "words": [
+            {
+              "id": "the-two-wolves",
+              "match": "The two wolves",
+              "meaning": "os dois lobos"
+            },
+            {
+              "id": "ran-around",
+              "match": "ran around",
+              "meaning": "correram em volta de"
+            },
+            {
+              "id": "the-buffaloes",
+              "match": "the buffaloes",
+              "meaning": "os búfalos"
+            },
+            {
+              "id": "and-cut-the-herd-in-two",
+              "match": "and cut the herd in two",
+              "meaning": "e dividiram a manada em duas"
+            }
+          ]
+        },
+        {
+          "id": "the-mothers-and-their-babies",
+          "en": "The mothers and their babies waited at the bottom of the ravine to close the way out.",
+          "pt": "As mães e os filhotes ficaram esperando na parte baixa do desfiladeiro, para fechar a saída.",
+          "words": [
+            {
+              "id": "the-mothers-and-their-babies",
+              "match": "The mothers and their babies",
+              "meaning": "as mães e os filhotes"
+            },
+            {
+              "id": "waited",
+              "match": "waited",
+              "meaning": "esperaram"
+            },
+            {
+              "id": "at-the-bottom-of-the-ravine",
+              "match": "at the bottom of the ravine",
+              "meaning": "na parte baixa do desfiladeiro"
+            },
+            {
+              "id": "to-close-the-way-out",
+              "match": "to close the way out",
+              "meaning": "para fechar a saída"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-led-the-big-bulls",
+          "en": "Mowgli led the big bulls up to the top, where the walls were high and steep.",
+          "pt": "Mogli conduziu os grandes machos até o alto, onde as paredes eram altas e íngremes.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "led",
+              "match": "led",
+              "meaning": "conduziu (passado de “lead”)"
+            },
+            {
+              "id": "the-big-bulls",
+              "match": "the big bulls",
+              "meaning": "os grandes búfalos machos"
+            },
+            {
+              "id": "up-to-the-top",
+              "match": "up to the top",
+              "meaning": "até o alto"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "the-walls",
+              "match": "the walls",
+              "meaning": "as paredes"
+            },
+            {
+              "id": "were",
+              "match": "were",
+              "meaning": "eram"
+            },
+            {
+              "id": "high-and-steep",
+              "match": "high and steep",
+              "meaning": "altas e íngremes"
+            }
+          ]
+        },
+        {
+          "id": "shere-khan-shouted-mowgli-wake",
+          "en": "“Shere Khan!” shouted Mowgli. “Wake up! It is Mowgli!”",
+          "pt": "“Shere Khan!”, gritou Mogli. “Acorde! É o Mogli!”",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "shouted-mowgli",
+              "match": "shouted Mowgli",
+              "meaning": "gritou Mogli"
+            },
+            {
+              "id": "wake-up",
+              "match": "Wake up",
+              "meaning": "acorde"
+            },
+            {
+              "id": "it-is-mowgli",
+              "match": "It is Mowgli",
+              "meaning": "é o Mogli"
+            }
+          ]
+        },
+        {
+          "id": "akela-gave-a-long-howl",
+          "en": "Akela gave a long howl, and the herd began to run.",
+          "pt": "Akela soltou um longo uivo, e a manada começou a correr.",
+          "words": [
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o velho lobo)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "gave-a-long-howl",
+              "match": "gave a long howl",
+              "meaning": "soltou um longo uivo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-herd",
+              "match": "the herd",
+              "meaning": "a manada"
+            },
+            {
+              "id": "began-to-run",
+              "match": "began to run",
+              "meaning": "começou a correr (“began” é passado de “begin”)"
+            }
+          ],
+          "speech": "[Akela](/əkˈAlə/) gave a long howl, and the herd began to run."
+        },
+        {
+          "id": "down-they-came-like-a",
+          "en": "Down they came, like a river of black horns!",
+          "pt": "Lá vieram eles, ladeira abaixo, como um rio de chifres negros!",
+          "words": [
+            {
+              "id": "down-they-came",
+              "match": "Down they came",
+              "meaning": "lá vieram eles descendo"
+            },
+            {
+              "id": "like-a-river",
+              "match": "like a river",
+              "meaning": "como um rio"
+            },
+            {
+              "id": "of-black-horns",
+              "match": "of black horns",
+              "meaning": "de chifres pretos"
+            }
+          ]
+        },
+        {
+          "id": "the-ground-shook-and-a",
+          "en": "The ground shook, and a cloud of dust rose into the sky.",
+          "pt": "O chão tremeu, e uma nuvem de poeira subiu até o céu.",
+          "words": [
+            {
+              "id": "the-ground-shook",
+              "match": "The ground shook",
+              "meaning": "o chão tremeu (passado de “shake”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-cloud-of-dust",
+              "match": "a cloud of dust",
+              "meaning": "uma nuvem de poeira"
+            },
+            {
+              "id": "rose",
+              "match": "rose",
+              "meaning": "subiu (passado de “rise”)"
+            },
+            {
+              "id": "into-the-sky",
+              "match": "into the sky",
+              "meaning": "para o céu"
+            }
+          ]
+        },
+        {
+          "id": "shere-khan-tried-to-escape",
+          "en": "Shere Khan tried to escape, but the walls were too steep to climb.",
+          "pt": "Shere Khan tentou escapar, mas as paredes eram íngremes demais para escalar.",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "tried-to-escape",
+              "match": "tried to escape",
+              "meaning": "tentou escapar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-walls",
+              "match": "the walls",
+              "meaning": "as paredes"
+            },
+            {
+              "id": "were-too-steep",
+              "match": "were too steep",
+              "meaning": "eram íngremes demais"
+            },
+            {
+              "id": "to-climb",
+              "match": "to climb",
+              "meaning": "para escalar"
+            }
+          ]
+        },
+        {
+          "id": "when-the-dust-was-gone",
+          "en": "When the dust was gone, the tiger was dead. He would never hunt Mowgli again.",
+          "pt": "Quando a poeira baixou, o tigre estava morto. Ele nunca mais caçaria Mogli.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-dust-was-gone",
+              "match": "the dust was gone",
+              "meaning": "a poeira tinha baixado"
+            },
+            {
+              "id": "the-tiger-was-dead",
+              "match": "the tiger was dead",
+              "meaning": "o tigre estava morto"
+            },
+            {
+              "id": "he-would-never-hunt",
+              "match": "He would never hunt",
+              "meaning": "ele nunca caçaria"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "its-all-over-said-mowgli",
+          "en": "“It's all over,” said Mowgli, and he patted Rama's neck.",
+          "pt": "“Acabou”, disse Mogli, e fez um carinho no pescoço de Rama.",
+          "words": [
+            {
+              "id": "its-all-over",
+              "match": "It's all over",
+              "meaning": "acabou"
+            },
+            {
+              "id": "said-mowgli",
+              "match": "said Mowgli",
+              "meaning": "disse Mogli"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-patted",
+              "match": "he patted",
+              "meaning": "ele deu uns tapinhas carinhosos em"
+            },
+            {
+              "id": "ramas-neck",
+              "match": "Rama's neck",
+              "meaning": "o pescoço de Rama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goodbye-messua",
+      "title": "Goodbye, Messua",
+      "titlePt": "Adeus, Messua",
+      "image": "goodbye-messua",
+      "sentences": [
+        {
+          "id": "but-a-hunter-from-the",
+          "en": "But a hunter from the village had seen Mowgli talking to the wolves.",
+          "pt": "Mas um caçador da aldeia tinha visto Mogli conversando com os lobos.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "a-hunter",
+              "match": "a hunter",
+              "meaning": "um caçador"
+            },
+            {
+              "id": "from-the-village",
+              "match": "from the village",
+              "meaning": "da aldeia"
+            },
+            {
+              "id": "had-seen",
+              "match": "had seen",
+              "meaning": "tinha visto"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "talking",
+              "match": "talking",
+              "meaning": "conversando"
+            },
+            {
+              "id": "to-the-wolves",
+              "match": "to the wolves",
+              "meaning": "com os lobos"
+            }
+          ]
+        },
+        {
+          "id": "that-boy-talks-to-animals",
+          "en": "“That boy talks to animals!” he told everyone. “He must be a sorcerer!”",
+          "pt": "“Esse menino conversa com animais!”, contou ele a todo mundo. “Só pode ser um feiticeiro!”",
+          "words": [
+            {
+              "id": "that-boy",
+              "match": "That boy",
+              "meaning": "esse menino"
+            },
+            {
+              "id": "talks-to-animals",
+              "match": "talks to animals",
+              "meaning": "conversa com animais"
+            },
+            {
+              "id": "he-told-everyone",
+              "match": "he told everyone",
+              "meaning": "ele contou a todos"
+            },
+            {
+              "id": "he-must-be",
+              "match": "He must be",
+              "meaning": "ele só pode ser"
+            },
+            {
+              "id": "a-sorcerer",
+              "match": "a sorcerer",
+              "meaning": "um feiticeiro"
+            }
+          ]
+        },
+        {
+          "id": "when-mowgli-came-home-with",
+          "en": "When Mowgli came home with the buffaloes, the people were waiting at the gate.",
+          "pt": "Quando Mogli voltou para casa com os búfalos, o povo estava esperando no portão.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "came-home",
+              "match": "came home",
+              "meaning": "voltou para casa (passado de “come home”)"
+            },
+            {
+              "id": "with-the-buffaloes",
+              "match": "with the buffaloes",
+              "meaning": "com os búfalos"
+            },
+            {
+              "id": "the-people",
+              "match": "the people",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "were-waiting",
+              "match": "were waiting",
+              "meaning": "estavam esperando"
+            },
+            {
+              "id": "at-the-gate",
+              "match": "at the gate",
+              "meaning": "no portão"
+            }
+          ]
+        },
+        {
+          "id": "they-were-afraid-of-him",
+          "en": "They were afraid of him. “Go away, wolf boy!” they shouted.",
+          "pt": "Estavam com medo dele. “Vá embora, menino lobo!”, gritaram.",
+          "words": [
+            {
+              "id": "they-were-afraid-of-him",
+              "match": "They were afraid of him",
+              "meaning": "eles estavam com medo dele"
+            },
+            {
+              "id": "go-away",
+              "match": "Go away",
+              "meaning": "vá embora"
+            },
+            {
+              "id": "wolf-boy",
+              "match": "wolf boy",
+              "meaning": "menino lobo"
+            },
+            {
+              "id": "they-shouted",
+              "match": "they shouted",
+              "meaning": "eles gritaram"
+            }
+          ]
+        },
+        {
+          "id": "only-messua-ran-out-to",
+          "en": "Only Messua ran out to him.",
+          "pt": "Só Messua saiu correndo ao encontro dele.",
+          "words": [
+            {
+              "id": "only",
+              "match": "Only",
+              "meaning": "só"
+            },
+            {
+              "id": "messua",
+              "match": "Messua",
+              "meaning": "Messua"
+            },
+            {
+              "id": "ran-out-to-him",
+              "match": "ran out to him",
+              "meaning": "saiu correndo até ele"
+            }
+          ]
+        },
+        {
+          "id": "my-son-she-said-i",
+          "en": "“My son,” she said, “I do not believe them. You are a good boy.”",
+          "pt": "“Meu filho”, disse ela, “eu não acredito neles. Você é um bom menino.”",
+          "words": [
+            {
+              "id": "my-son",
+              "match": "My son",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "i-do-not-believe-them",
+              "match": "I do not believe them",
+              "meaning": "eu não acredito neles"
+            },
+            {
+              "id": "you-are",
+              "match": "You are",
+              "meaning": "você é"
+            },
+            {
+              "id": "a-good-boy",
+              "match": "a good boy",
+              "meaning": "um bom menino"
+            }
+          ]
+        },
+        {
+          "id": "but-they-will-not-let",
+          "en": "“But they will not let you stay. Go now, and be safe.”",
+          "pt": "“Mas eles não vão deixar você ficar. Vá agora e fique em segurança.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-will-not-let-you-stay",
+              "match": "they will not let you stay",
+              "meaning": "eles não vão deixar você ficar"
+            },
+            {
+              "id": "go-now",
+              "match": "Go now",
+              "meaning": "vá agora"
+            },
+            {
+              "id": "and-be-safe",
+              "match": "and be safe",
+              "meaning": "e fique em segurança"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-hugged-her-tight",
+          "en": "Mowgli hugged her tight.",
+          "pt": "Mogli a abraçou bem apertado.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "hugged-her-tight",
+              "match": "hugged her tight",
+              "meaning": "abraçou-a apertado"
+            }
+          ]
+        },
+        {
+          "id": "you-were-kind-to-me",
+          "en": "“You were kind to me,” he said. “I will never forget you.”",
+          "pt": "“Você foi boa para mim”, disse ele. “Nunca vou me esquecer de você.”",
+          "words": [
+            {
+              "id": "you-were-kind",
+              "match": "You were kind",
+              "meaning": "você foi bondosa"
+            },
+            {
+              "id": "to-me",
+              "match": "to me",
+              "meaning": "comigo"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "i-will-never-forget-you",
+              "match": "I will never forget you",
+              "meaning": "nunca vou esquecer você"
+            }
+          ]
+        },
+        {
+          "id": "the-wolves-did-not-want",
+          "en": "The wolves did not want a man, and the men did not want a friend of wolves.",
+          "pt": "Os lobos não queriam um homem, e os homens não queriam um amigo dos lobos.",
+          "words": [
+            {
+              "id": "the-wolves",
+              "match": "The wolves",
+              "meaning": "os lobos"
+            },
+            {
+              "id": "did-not-want-a-man",
+              "match": "did not want a man",
+              "meaning": "não queriam um homem"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-men",
+              "match": "the men",
+              "meaning": "os homens"
+            },
+            {
+              "id": "did-not-want",
+              "match": "did not want",
+              "meaning": "não queriam",
+              "occurrence": 2
+            },
+            {
+              "id": "a-friend-of-wolves",
+              "match": "a friend of wolves",
+              "meaning": "um amigo dos lobos"
+            }
+          ]
+        },
+        {
+          "id": "lets-go-akela-he-said",
+          "en": "“Let's go, Akela,” he said quietly.",
+          "pt": "“Vamos, Akela”, disse ele em voz baixa.",
+          "words": [
+            {
+              "id": "lets-go",
+              "match": "Let's go",
+              "meaning": "vamos"
+            },
+            {
+              "id": "akela",
+              "match": "Akela",
+              "meaning": "Akela (o velho lobo)",
+              "phonemes": "əkˈAlə"
+            },
+            {
+              "id": "he-said-quietly",
+              "match": "he said quietly",
+              "meaning": "disse ele em voz baixa"
+            }
+          ],
+          "speech": "“Let's go, [Akela](/əkˈAlə/),” he said quietly."
+        }
+      ]
+    },
+    {
+      "id": "free-in-the-jungle",
+      "title": "Free in the Jungle",
+      "titlePt": "Livre na selva",
+      "image": "free-in-the-jungle",
+      "sentences": [
+        {
+          "id": "under-the-moon-mowgli-walked",
+          "en": "Under the moon, Mowgli walked back to the jungle with Akela and Gray Brother.",
+          "pt": "Sob a lua, Mogli voltou para a selva com Akela e o Irmão Cinzento.",
+          "words": [
+            {
+              "id": "under-the-moon",
+              "match": "Under the moon",
+              "meaning": "sob a lua"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "walked-back",
+              "match": "walked back",
+              "meaning": "voltou a pé"
+            },
+            {
+              "id": "to-the-jungle",
+              "match": "to the jungle",
+              "meaning": "para a selva"
+            },
+            {
+              "id": "with-akela-and-gray-brother",
+              "match": "with Akela and Gray Brother",
+              "meaning": "com Akela e o Irmão Cinzento",
+              "phonemes": "wɪð əkˈAlə ænd ɡɹˈA bɹˈʌðəɹ"
+            }
+          ],
+          "speech": "Under the moon, Mowgli walked back to the jungle with [Akela](/əkˈAlə/) and Gray Brother."
+        },
+        {
+          "id": "mother-wolf-was-waiting-for",
+          "en": "Mother Wolf was waiting for him at the cave.",
+          "pt": "A Mãe Loba esperava por ele na caverna.",
+          "words": [
+            {
+              "id": "mother-wolf",
+              "match": "Mother Wolf",
+              "meaning": "a Mãe Loba"
+            },
+            {
+              "id": "was-waiting-for-him",
+              "match": "was waiting for him",
+              "meaning": "esperava por ele"
+            },
+            {
+              "id": "at-the-cave",
+              "match": "at the cave",
+              "meaning": "na caverna"
+            }
+          ]
+        },
+        {
+          "id": "shere-khan-is-gone-said",
+          "en": "“Shere Khan is gone,” said Mowgli. “I have come back, just as I promised.”",
+          "pt": "“Shere Khan se foi”, disse Mogli. “Voltei, como prometi.”",
+          "words": [
+            {
+              "id": "shere-khan",
+              "match": "Shere Khan",
+              "meaning": "Shere Khan (o tigre)"
+            },
+            {
+              "id": "is-gone",
+              "match": "is gone",
+              "meaning": "se foi"
+            },
+            {
+              "id": "said-mowgli",
+              "match": "said Mowgli",
+              "meaning": "disse Mogli"
+            },
+            {
+              "id": "i-have-come-back",
+              "match": "I have come back",
+              "meaning": "eu voltei"
+            },
+            {
+              "id": "just-as-i-promised",
+              "match": "just as I promised",
+              "meaning": "como eu prometi"
+            }
+          ]
+        },
+        {
+          "id": "at-sunrise-everyone-went-up",
+          "en": "At sunrise, everyone went up to the Council Rock.",
+          "pt": "Ao nascer do sol, todos subiram até a Rocha do Conselho.",
+          "words": [
+            {
+              "id": "at-sunrise",
+              "match": "At sunrise",
+              "meaning": "ao nascer do sol"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "went-up",
+              "match": "went up",
+              "meaning": "subiram (passado de “go up”)"
+            },
+            {
+              "id": "to-the-council-rock",
+              "match": "to the Council Rock",
+              "meaning": "até a Rocha do Conselho"
+            }
+          ]
+        },
+        {
+          "id": "baloo-laughed-with-joy-and",
+          "en": "Baloo laughed with joy, and Bagheera purred at Mowgli's side.",
+          "pt": "Baloo riu de alegria, e Bagheera ronronou ao lado de Mogli.",
+          "words": [
+            {
+              "id": "baloo",
+              "match": "Baloo",
+              "meaning": "Baloo (o urso)",
+              "phonemes": "bəlˈu"
+            },
+            {
+              "id": "laughed-with-joy",
+              "match": "laughed with joy",
+              "meaning": "riu de alegria"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "bagheera",
+              "match": "Bagheera",
+              "meaning": "Bagheera (a pantera-negra)",
+              "phonemes": "bəɡˈɪɹə"
+            },
+            {
+              "id": "purred",
+              "match": "purred",
+              "meaning": "ronronou"
+            },
+            {
+              "id": "at-mowglis-side",
+              "match": "at Mowgli's side",
+              "meaning": "ao lado de Mogli"
+            }
+          ],
+          "speech": "[Baloo](/bəlˈu/) laughed with joy, and [Bagheera](/bəɡˈɪɹə/) purred at Mowgli's side."
+        },
+        {
+          "id": "the-pack-sent-me-away",
+          "en": "“The pack sent me away, and so did the village,” said Mowgli. “Now I will hunt alone.”",
+          "pt": "“A alcateia me mandou embora, e a aldeia também”, disse Mogli. “Agora vou caçar sozinho.”",
+          "words": [
+            {
+              "id": "the-pack",
+              "match": "The pack",
+              "meaning": "a alcateia"
+            },
+            {
+              "id": "sent-me-away",
+              "match": "sent me away",
+              "meaning": "me mandou embora"
+            },
+            {
+              "id": "and-so-did-the-village",
+              "match": "and so did the village",
+              "meaning": "e a aldeia também"
+            },
+            {
+              "id": "said-mowgli",
+              "match": "said Mowgli",
+              "meaning": "disse Mogli"
+            },
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "i-will-hunt",
+              "match": "I will hunt",
+              "meaning": "eu vou caçar"
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinho"
+            }
+          ]
+        },
+        {
+          "id": "no-you-will-not-said",
+          "en": "“No, you will not,” said his wolf brothers. “We will hunt with you!”",
+          "pt": "“Não vai, não”, disseram os irmãos lobos. “Nós vamos caçar com você!”",
+          "words": [
+            {
+              "id": "no-you-will-not",
+              "match": "No, you will not",
+              "meaning": "não, você não vai"
+            },
+            {
+              "id": "said-his-wolf-brothers",
+              "match": "said his wolf brothers",
+              "meaning": "disseram os irmãos lobos dele"
+            },
+            {
+              "id": "we-will-hunt",
+              "match": "We will hunt",
+              "meaning": "nós vamos caçar"
+            },
+            {
+              "id": "with-you",
+              "match": "with you",
+              "meaning": "com você"
+            }
+          ]
+        },
+        {
+          "id": "mowgli-smiled-he-was-a",
+          "en": "Mowgli smiled. He was a man, and he was also a brother of the wolves.",
+          "pt": "Mogli sorriu. Ele era um homem e também era irmão dos lobos.",
+          "words": [
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            },
+            {
+              "id": "he-was-a-man",
+              "match": "He was a man",
+              "meaning": "ele era um homem"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-was-also",
+              "match": "he was also",
+              "meaning": "ele também era"
+            },
+            {
+              "id": "a-brother-of-the-wolves",
+              "match": "a brother of the wolves",
+              "meaning": "um irmão dos lobos"
+            }
+          ]
+        },
+        {
+          "id": "from-that-day-on-mowgli",
+          "en": "From that day on, Mowgli lived free in the jungle, with the family that loved him.",
+          "pt": "Daquele dia em diante, Mogli viveu livre na selva, com a família que o amava.",
+          "words": [
+            {
+              "id": "from-that-day-on",
+              "match": "From that day on",
+              "meaning": "daquele dia em diante"
+            },
+            {
+              "id": "mowgli",
+              "match": "Mowgli",
+              "meaning": "Mogli"
+            },
+            {
+              "id": "lived-free",
+              "match": "lived free",
+              "meaning": "viveu livre"
+            },
+            {
+              "id": "in-the-jungle",
+              "match": "in the jungle",
+              "meaning": "na selva"
+            },
+            {
+              "id": "with-the-family",
+              "match": "with the family",
+              "meaning": "com a família"
+            },
+            {
+              "id": "that-loved-him",
+              "match": "that loved him",
+              "meaning": "que o amava"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
