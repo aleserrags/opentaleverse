@@ -1,0 +1,3830 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "peter-pan",
+  "title": "Peter Pan",
+  "titlePt": "Peter Pan",
+  "level": "A2",
+  "description": "Peter Pan, o menino que não quer crescer, e a fada Sininho levam Wendy e os irmãos voando até a Terra do Nunca. Lá há meninos sem mãe e o temido Capitão Gancho. Será que eles vão voltar para casa?",
+  "sources": [
+    {
+      "title": "Peter and Wendy — J. M. Barrie (1911), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16",
+      "license": "Obra de J. M. Barrie (1860–1937), em domínio público no Brasil; texto em inglês consultado como referência de enredo. Adaptação reduzida, com cortes para o público infantil. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "bedtime",
+      "title": "Bedtime",
+      "titlePt": "Hora de dormir",
+      "image": "bedtime",
+      "sentences": [
+        {
+          "id": "wendy-john-and-michael-darling",
+          "en": "Wendy, John, and Michael Darling lived in London.",
+          "pt": "Wendy, John e Michael Darling moravam em Londres.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy (nome de menina)"
+            },
+            {
+              "id": "john",
+              "match": "John",
+              "meaning": "John (João)"
+            },
+            {
+              "id": "and-michael-darling",
+              "match": "and Michael Darling",
+              "meaning": "e Michael Darling (“Michael” é Miguel; “Darling” é o sobrenome)"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "moravam (passado de “live”)"
+            },
+            {
+              "id": "in-london",
+              "match": "in London",
+              "meaning": "em Londres"
+            }
+          ]
+        },
+        {
+          "id": "they-slept-in-a-bedroom",
+          "en": "They slept in a bedroom with a big window.",
+          "pt": "Eles dormiam num quarto com uma janela grande.",
+          "words": [
+            {
+              "id": "they-slept",
+              "match": "They slept",
+              "meaning": "eles dormiam (“slept” é o passado de “sleep”)"
+            },
+            {
+              "id": "in-a-bedroom",
+              "match": "in a bedroom",
+              "meaning": "num quarto"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-big-window",
+              "match": "a big window",
+              "meaning": "uma janela grande"
+            }
+          ]
+        },
+        {
+          "id": "their-nanny-was-not-a",
+          "en": "Their nanny was not a woman. She was a big dog called Nana.",
+          "pt": "A babá deles não era uma mulher. Era uma cachorra grande chamada Nana.",
+          "words": [
+            {
+              "id": "their-nanny",
+              "match": "Their nanny",
+              "meaning": "a babá deles"
+            },
+            {
+              "id": "was-not",
+              "match": "was not",
+              "meaning": "não era"
+            },
+            {
+              "id": "a-woman",
+              "match": "a woman",
+              "meaning": "uma mulher"
+            },
+            {
+              "id": "she-was",
+              "match": "She was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "a-big-dog",
+              "match": "a big dog",
+              "meaning": "uma cachorra grande"
+            },
+            {
+              "id": "called-nana",
+              "match": "called Nana",
+              "meaning": "chamada Nana"
+            }
+          ]
+        },
+        {
+          "id": "every-night-wendy-told-her",
+          "en": "Every night, Wendy told her brothers stories about Peter Pan.",
+          "pt": "Toda noite, Wendy contava aos irmãos histórias sobre Peter Pan.",
+          "words": [
+            {
+              "id": "every-night",
+              "match": "Every night",
+              "meaning": "toda noite"
+            },
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "told",
+              "match": "told",
+              "meaning": "contava (passado de “tell”)"
+            },
+            {
+              "id": "her-brothers",
+              "match": "her brothers",
+              "meaning": "os irmãos dela"
+            },
+            {
+              "id": "stories-about",
+              "match": "stories about",
+              "meaning": "histórias sobre"
+            },
+            {
+              "id": "peter-pan",
+              "match": "Peter Pan",
+              "meaning": "Peter Pan"
+            }
+          ]
+        },
+        {
+          "id": "he-is-a-boy-who",
+          "en": "“He is a boy who can fly,” she said, “and he never grows up.”",
+          "pt": "“Ele é um menino que sabe voar”, disse ela, “e nunca cresce.”",
+          "words": [
+            {
+              "id": "he-is-a-boy",
+              "match": "He is a boy",
+              "meaning": "ele é um menino"
+            },
+            {
+              "id": "who-can-fly",
+              "match": "who can fly",
+              "meaning": "que sabe voar"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-never-grows-up",
+              "match": "he never grows up",
+              "meaning": "ele nunca cresce (“grow up” é crescer, virar adulto)"
+            }
+          ]
+        },
+        {
+          "id": "one-evening-nana-saw-a",
+          "en": "One evening, Nana saw a boy at the window.",
+          "pt": "Certa noite, Nana viu um menino na janela.",
+          "words": [
+            {
+              "id": "one-evening",
+              "match": "One evening",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "nana",
+              "match": "Nana",
+              "meaning": "Nana"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "a-boy",
+              "match": "a boy",
+              "meaning": "um menino"
+            },
+            {
+              "id": "at-the-window",
+              "match": "at the window",
+              "meaning": "na janela"
+            }
+          ]
+        },
+        {
+          "id": "the-boy-flew-away-but",
+          "en": "The boy flew away, but his shadow stayed behind.",
+          "pt": "O menino saiu voando, mas a sombra dele ficou para trás.",
+          "words": [
+            {
+              "id": "the-boy",
+              "match": "The boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "flew-away",
+              "match": "flew away",
+              "meaning": "saiu voando (passado de “fly away”)"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "his-shadow",
+              "match": "his shadow",
+              "meaning": "a sombra dele"
+            },
+            {
+              "id": "stayed-behind",
+              "match": "stayed behind",
+              "meaning": "ficou para trás"
+            }
+          ]
+        },
+        {
+          "id": "mom-did-not-know-what",
+          "en": "Mom did not know what to do with it, so she put it in a drawer.",
+          "pt": "A mamãe não sabia o que fazer com a sombra, então a guardou numa gaveta.",
+          "words": [
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "a mamãe"
+            },
+            {
+              "id": "did-not-know",
+              "match": "did not know",
+              "meaning": "não sabia"
+            },
+            {
+              "id": "what-to-do-with-it",
+              "match": "what to do with it",
+              "meaning": "o que fazer com ela"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "she-put-it",
+              "match": "she put it",
+              "meaning": "ela a colocou (“put” não muda no passado)"
+            },
+            {
+              "id": "in-a-drawer",
+              "match": "in a drawer",
+              "meaning": "numa gaveta"
+            }
+          ]
+        },
+        {
+          "id": "that-night-mom-and-dad",
+          "en": "That night, Mom and Dad went to a party, and Nana had to stay in the yard.",
+          "pt": "Naquela noite, a mamãe e o papai foram a uma festa, e Nana teve que ficar no quintal.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "mom-and-dad",
+              "match": "Mom and Dad",
+              "meaning": "a mamãe e o papai"
+            },
+            {
+              "id": "went-to-a-party",
+              "match": "went to a party",
+              "meaning": "foram a uma festa (“went” é o passado de “go”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "nana",
+              "match": "Nana",
+              "meaning": "Nana"
+            },
+            {
+              "id": "had-to-stay",
+              "match": "had to stay",
+              "meaning": "teve que ficar"
+            },
+            {
+              "id": "in-the-yard",
+              "match": "in the yard",
+              "meaning": "no quintal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-boy-and-his-shadow",
+      "title": "The Boy and His Shadow",
+      "titlePt": "O menino e a sua sombra",
+      "image": "the-boy-and-his-shadow",
+      "sentences": [
+        {
+          "id": "when-the-children-were-asleep",
+          "en": "When the children were asleep, the window opened.",
+          "pt": "Quando as crianças estavam dormindo, a janela se abriu.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-children",
+              "match": "the children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "were-asleep",
+              "match": "were asleep",
+              "meaning": "estavam dormindo"
+            },
+            {
+              "id": "the-window",
+              "match": "the window",
+              "meaning": "a janela"
+            },
+            {
+              "id": "opened",
+              "match": "opened",
+              "meaning": "se abriu"
+            }
+          ]
+        },
+        {
+          "id": "a-tiny-light-flew-into",
+          "en": "A tiny light flew into the room. It was a fairy called Tinker Bell.",
+          "pt": "Uma luzinha entrou voando no quarto. Era uma fada chamada Sininho.",
+          "words": [
+            {
+              "id": "a-tiny-light",
+              "match": "A tiny light",
+              "meaning": "uma luzinha"
+            },
+            {
+              "id": "flew-into",
+              "match": "flew into",
+              "meaning": "entrou voando em (“flew” é o passado de “fly”)"
+            },
+            {
+              "id": "the-room",
+              "match": "the room",
+              "meaning": "o quarto"
+            },
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-fairy",
+              "match": "a fairy",
+              "meaning": "uma fada"
+            },
+            {
+              "id": "called-tinker-bell",
+              "match": "called Tinker Bell",
+              "meaning": "chamada Sininho (“Tinker Bell” é o nome dela em inglês)"
+            }
+          ]
+        },
+        {
+          "id": "behind-her-came-a-boy",
+          "en": "Behind her came a boy in clothes made of leaves. It was Peter Pan!",
+          "pt": "Atrás dela veio um menino com roupas feitas de folhas. Era Peter Pan!",
+          "words": [
+            {
+              "id": "behind-her",
+              "match": "Behind her",
+              "meaning": "atrás dela"
+            },
+            {
+              "id": "came",
+              "match": "came",
+              "meaning": "veio (passado de “come”)"
+            },
+            {
+              "id": "a-boy",
+              "match": "a boy",
+              "meaning": "um menino"
+            },
+            {
+              "id": "in-clothes",
+              "match": "in clothes",
+              "meaning": "com roupas"
+            },
+            {
+              "id": "made-of-leaves",
+              "match": "made of leaves",
+              "meaning": "feitas de folhas (“leaves” é o plural de “leaf”)"
+            },
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "peter-pan",
+              "match": "Peter Pan",
+              "meaning": "Peter Pan"
+            }
+          ]
+        },
+        {
+          "id": "he-found-his-shadow-and",
+          "en": "He found his shadow and tried to stick it to his feet with soap.",
+          "pt": "Ele achou a sombra e tentou grudá-la nos pés com sabão.",
+          "words": [
+            {
+              "id": "he-found",
+              "match": "He found",
+              "meaning": "ele achou (passado de “find”)"
+            },
+            {
+              "id": "his-shadow",
+              "match": "his shadow",
+              "meaning": "a sombra dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "tried-to",
+              "match": "tried to",
+              "meaning": "tentou"
+            },
+            {
+              "id": "stick-it-to",
+              "match": "stick it to",
+              "meaning": "grudá-la em"
+            },
+            {
+              "id": "his-feet",
+              "match": "his feet",
+              "meaning": "os pés dele (“feet” é o plural de “foot”)"
+            },
+            {
+              "id": "with-soap",
+              "match": "with soap",
+              "meaning": "com sabão"
+            }
+          ]
+        },
+        {
+          "id": "it-did-not-work-so",
+          "en": "It did not work, so he sat on the floor and cried.",
+          "pt": "Não funcionou, então ele se sentou no chão e chorou.",
+          "words": [
+            {
+              "id": "it-did-not-work",
+              "match": "It did not work",
+              "meaning": "não funcionou"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-sat",
+              "match": "he sat",
+              "meaning": "ele se sentou (passado de “sit”)"
+            },
+            {
+              "id": "on-the-floor",
+              "match": "on the floor",
+              "meaning": "no chão"
+            },
+            {
+              "id": "and-cried",
+              "match": "and cried",
+              "meaning": "e chorou"
+            }
+          ]
+        },
+        {
+          "id": "wendy-woke-up-boy-why",
+          "en": "Wendy woke up. “Boy, why are you crying?” she asked.",
+          "pt": "Wendy acordou. “Menino, por que você está chorando?”, perguntou ela.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou (passado de “wake up”)"
+            },
+            {
+              "id": "boy",
+              "match": "Boy",
+              "meaning": "menino"
+            },
+            {
+              "id": "why",
+              "match": "why",
+              "meaning": "por que"
+            },
+            {
+              "id": "are-you-crying",
+              "match": "are you crying",
+              "meaning": "você está chorando"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "perguntou ela"
+            }
+          ]
+        },
+        {
+          "id": "my-shadow-will-not-stay",
+          "en": "“My shadow will not stay on,” said Peter sadly.",
+          "pt": "“Minha sombra não quer ficar grudada”, disse Peter, triste.",
+          "words": [
+            {
+              "id": "my-shadow",
+              "match": "My shadow",
+              "meaning": "minha sombra"
+            },
+            {
+              "id": "will-not-stay-on",
+              "match": "will not stay on",
+              "meaning": "não quer ficar presa"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "sadly",
+              "match": "sadly",
+              "meaning": "com tristeza"
+            }
+          ]
+        },
+        {
+          "id": "i-can-sew-it-on",
+          "en": "“I can sew it on for you,” said Wendy.",
+          "pt": "“Eu posso costurá-la para você”, disse Wendy.",
+          "words": [
+            {
+              "id": "i-can",
+              "match": "I can",
+              "meaning": "eu posso"
+            },
+            {
+              "id": "sew-it-on",
+              "match": "sew it on",
+              "meaning": "costurá-la (“sew on” é prender costurando)"
+            },
+            {
+              "id": "for-you",
+              "match": "for you",
+              "meaning": "para você"
+            },
+            {
+              "id": "said-wendy",
+              "match": "said Wendy",
+              "meaning": "disse Wendy"
+            }
+          ]
+        },
+        {
+          "id": "she-took-a-needle-and",
+          "en": "She took a needle and thread and carefully sewed the shadow to his foot.",
+          "pt": "Ela pegou agulha e linha e, com cuidado, costurou a sombra no pé dele.",
+          "words": [
+            {
+              "id": "she-took",
+              "match": "She took",
+              "meaning": "ela pegou (“took” é o passado de “take”)"
+            },
+            {
+              "id": "a-needle-and-thread",
+              "match": "a needle and thread",
+              "meaning": "agulha e linha"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "carefully",
+              "match": "carefully",
+              "meaning": "com cuidado"
+            },
+            {
+              "id": "sewed",
+              "match": "sewed",
+              "meaning": "costurou"
+            },
+            {
+              "id": "the-shadow",
+              "match": "the shadow",
+              "meaning": "a sombra"
+            },
+            {
+              "id": "to-his-foot",
+              "match": "to his foot",
+              "meaning": "no pé dele"
+            }
+          ]
+        },
+        {
+          "id": "peter-jumped-up-and-danced",
+          "en": "Peter jumped up and danced around the room, and his shadow danced too.",
+          "pt": "Peter pulou de alegria e dançou pelo quarto, e a sombra dançou também.",
+          "words": [
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "jumped-up",
+              "match": "jumped up",
+              "meaning": "levantou-se num pulo"
+            },
+            {
+              "id": "and-danced",
+              "match": "and danced",
+              "meaning": "e dançou"
+            },
+            {
+              "id": "around-the-room",
+              "match": "around the room",
+              "meaning": "pelo quarto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "his-shadow",
+              "match": "his shadow",
+              "meaning": "a sombra dele"
+            },
+            {
+              "id": "danced-too",
+              "match": "danced too",
+              "meaning": "dançou também"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "come-fly-with-me",
+      "title": "Come Fly with Me",
+      "titlePt": "Venha voar comigo",
+      "image": "come-fly-with-me",
+      "sentences": [
+        {
+          "id": "i-live-in-neverland-with",
+          "en": "“I live in Neverland with the Lost Boys,” said Peter.",
+          "pt": "“Eu moro na Terra do Nunca com os Meninos Perdidos”, disse Peter.",
+          "words": [
+            {
+              "id": "i-live",
+              "match": "I live",
+              "meaning": "eu moro"
+            },
+            {
+              "id": "in-neverland",
+              "match": "in Neverland",
+              "meaning": "na Terra do Nunca"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "the-lost-boys",
+              "match": "the Lost Boys",
+              "meaning": "os Meninos Perdidos"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            }
+          ]
+        },
+        {
+          "id": "they-have-no-mom-so",
+          "en": "“They have no mom, so nobody tells them stories.”",
+          "pt": "“Eles não têm mãe, então ninguém conta histórias para eles.”",
+          "words": [
+            {
+              "id": "they-have-no-mom",
+              "match": "They have no mom",
+              "meaning": "eles não têm mãe"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "nobody",
+              "match": "nobody",
+              "meaning": "ninguém"
+            },
+            {
+              "id": "tells-them-stories",
+              "match": "tells them stories",
+              "meaning": "conta histórias para eles"
+            }
+          ]
+        },
+        {
+          "id": "i-know-lots-of-stories",
+          "en": "“I know lots of stories!” said Wendy.",
+          "pt": "“Eu sei um monte de histórias!”, disse Wendy.",
+          "words": [
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "eu sei"
+            },
+            {
+              "id": "lots-of",
+              "match": "lots of",
+              "meaning": "um monte de"
+            },
+            {
+              "id": "stories",
+              "match": "stories",
+              "meaning": "histórias"
+            },
+            {
+              "id": "said-wendy",
+              "match": "said Wendy",
+              "meaning": "disse Wendy"
+            }
+          ]
+        },
+        {
+          "id": "then-come-with-me-said",
+          "en": "“Then come with me,” said Peter. “I will teach you to fly.”",
+          "pt": "“Então venha comigo”, disse Peter. “Eu vou ensinar você a voar.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "come-with-me",
+              "match": "come with me",
+              "meaning": "venha comigo"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "i-will-teach-you",
+              "match": "I will teach you",
+              "meaning": "eu vou ensinar você"
+            },
+            {
+              "id": "to-fly",
+              "match": "to fly",
+              "meaning": "a voar"
+            }
+          ]
+        },
+        {
+          "id": "wendy-woke-her-brothers-and",
+          "en": "Wendy woke her brothers, and they all wanted to go.",
+          "pt": "Wendy acordou os irmãos, e todos quiseram ir.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "woke",
+              "match": "woke",
+              "meaning": "acordou (passado de “wake”)"
+            },
+            {
+              "id": "her-brothers",
+              "match": "her brothers",
+              "meaning": "os irmãos dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-all",
+              "match": "they all",
+              "meaning": "todos eles"
+            },
+            {
+              "id": "wanted-to-go",
+              "match": "wanted to go",
+              "meaning": "quiseram ir"
+            }
+          ]
+        },
+        {
+          "id": "think-happy-thoughts-said-peter",
+          "en": "“Think happy thoughts,” said Peter, and he blew fairy dust on them.",
+          "pt": "“Pensem em coisas felizes”, disse Peter, e soprou pó de fada neles.",
+          "words": [
+            {
+              "id": "think",
+              "match": "Think",
+              "meaning": "pensem"
+            },
+            {
+              "id": "happy-thoughts",
+              "match": "happy thoughts",
+              "meaning": "pensamentos felizes"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-blew",
+              "match": "he blew",
+              "meaning": "ele soprou (passado de “blow”)"
+            },
+            {
+              "id": "fairy-dust",
+              "match": "fairy dust",
+              "meaning": "pó de fada"
+            },
+            {
+              "id": "on-them",
+              "match": "on them",
+              "meaning": "neles"
+            }
+          ]
+        },
+        {
+          "id": "michael-thought-about-his-birthday",
+          "en": "Michael thought about his birthday, and up he went!",
+          "pt": "Michael pensou no aniversário dele e subiu no ar!",
+          "words": [
+            {
+              "id": "michael",
+              "match": "Michael",
+              "meaning": "Michael (Miguel)"
+            },
+            {
+              "id": "thought-about",
+              "match": "thought about",
+              "meaning": "pensou em (passado de “think”)"
+            },
+            {
+              "id": "his-birthday",
+              "match": "his birthday",
+              "meaning": "o aniversário dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "up-he-went",
+              "match": "up he went",
+              "meaning": "lá se foi ele para o alto"
+            }
+          ]
+        },
+        {
+          "id": "soon-they-were-flying-out",
+          "en": "Soon they were flying out of the window and over the roofs of London.",
+          "pt": "Logo eles estavam saindo pela janela e voando sobre os telhados de Londres.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "they-were-flying",
+              "match": "they were flying",
+              "meaning": "eles estavam voando"
+            },
+            {
+              "id": "out-of-the-window",
+              "match": "out of the window",
+              "meaning": "para fora pela janela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "over",
+              "match": "over",
+              "meaning": "por cima de"
+            },
+            {
+              "id": "the-roofs",
+              "match": "the roofs",
+              "meaning": "os telhados"
+            },
+            {
+              "id": "of-london",
+              "match": "of London",
+              "meaning": "de Londres"
+            }
+          ]
+        },
+        {
+          "id": "turn-right-at-the-second",
+          "en": "“Turn right at the second star,” shouted Peter, “and fly straight on until morning!”",
+          "pt": "“Virem à direita na segunda estrela”, gritou Peter, “e voem sempre em frente até de manhã!”",
+          "words": [
+            {
+              "id": "turn-right",
+              "match": "Turn right",
+              "meaning": "virem à direita"
+            },
+            {
+              "id": "at-the-second-star",
+              "match": "at the second star",
+              "meaning": "na segunda estrela"
+            },
+            {
+              "id": "shouted-peter",
+              "match": "shouted Peter",
+              "meaning": "gritou Peter"
+            },
+            {
+              "id": "and-fly",
+              "match": "and fly",
+              "meaning": "e voem"
+            },
+            {
+              "id": "straight-on",
+              "match": "straight on",
+              "meaning": "sempre em frente"
+            },
+            {
+              "id": "until-morning",
+              "match": "until morning",
+              "meaning": "até de manhã"
+            }
+          ]
+        },
+        {
+          "id": "down-in-the-yard-nana",
+          "en": "Down in the yard, Nana barked and barked, but it was too late.",
+          "pt": "Lá embaixo, no quintal, Nana latiu sem parar, mas já era tarde demais.",
+          "words": [
+            {
+              "id": "down-in-the-yard",
+              "match": "Down in the yard",
+              "meaning": "lá embaixo, no quintal"
+            },
+            {
+              "id": "nana",
+              "match": "Nana",
+              "meaning": "Nana"
+            },
+            {
+              "id": "barked-and-barked",
+              "match": "barked and barked",
+              "meaning": "latiu sem parar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-was-too-late",
+              "match": "it was too late",
+              "meaning": "era tarde demais"
+            }
+          ]
+        },
+        {
+          "id": "when-mom-and-dad-got",
+          "en": "When Mom and Dad got home, the three beds were empty.",
+          "pt": "Quando a mamãe e o papai chegaram em casa, as três camas estavam vazias.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "mom-and-dad",
+              "match": "Mom and Dad",
+              "meaning": "a mamãe e o papai"
+            },
+            {
+              "id": "got-home",
+              "match": "got home",
+              "meaning": "chegaram em casa (“got” é o passado de “get”)"
+            },
+            {
+              "id": "the-three-beds",
+              "match": "the three beds",
+              "meaning": "as três camas"
+            },
+            {
+              "id": "were-empty",
+              "match": "were empty",
+              "meaning": "estavam vazias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-lost-boys",
+      "title": "The Lost Boys",
+      "titlePt": "Os Meninos Perdidos",
+      "image": "the-lost-boys",
+      "sentences": [
+        {
+          "id": "the-children-flew-over-the",
+          "en": "The children flew over the sea for a very long time.",
+          "pt": "As crianças voaram sobre o mar por muito, muito tempo.",
+          "words": [
+            {
+              "id": "the-children",
+              "match": "The children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "flew",
+              "match": "flew",
+              "meaning": "voaram (passado de “fly”)"
+            },
+            {
+              "id": "over-the-sea",
+              "match": "over the sea",
+              "meaning": "sobre o mar"
+            },
+            {
+              "id": "for-a-very-long-time",
+              "match": "for a very long time",
+              "meaning": "por muito tempo"
+            }
+          ]
+        },
+        {
+          "id": "at-last-they-saw-an",
+          "en": "At last, they saw an island with green hills and a tall ship in the bay.",
+          "pt": "Finalmente, viram uma ilha com morros verdes e um grande navio na baía.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "finalmente"
+            },
+            {
+              "id": "they-saw",
+              "match": "they saw",
+              "meaning": "eles viram (passado de “see”)"
+            },
+            {
+              "id": "an-island",
+              "match": "an island",
+              "meaning": "uma ilha"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "green-hills",
+              "match": "green hills",
+              "meaning": "morros verdes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-tall-ship",
+              "match": "a tall ship",
+              "meaning": "um grande veleiro"
+            },
+            {
+              "id": "in-the-bay",
+              "match": "in the bay",
+              "meaning": "na baía"
+            }
+          ]
+        },
+        {
+          "id": "thats-neverland-cried-john",
+          "en": "“That’s Neverland!” cried John.",
+          "pt": "“Aquela é a Terra do Nunca!”, gritou John.",
+          "words": [
+            {
+              "id": "thats",
+              "match": "That’s",
+              "meaning": "aquela é (“that is”)"
+            },
+            {
+              "id": "neverland",
+              "match": "Neverland",
+              "meaning": "a Terra do Nunca"
+            },
+            {
+              "id": "cried-john",
+              "match": "cried John",
+              "meaning": "gritou John"
+            }
+          ]
+        },
+        {
+          "id": "three-lost-boys-ran-out",
+          "en": "Three Lost Boys ran out to meet them: Tootles, Nibs, and Curly.",
+          "pt": "Três Meninos Perdidos saíram correndo para recebê-los: Tootles, Nibs e Curly.",
+          "words": [
+            {
+              "id": "three-lost-boys",
+              "match": "Three Lost Boys",
+              "meaning": "três Meninos Perdidos"
+            },
+            {
+              "id": "ran-out",
+              "match": "ran out",
+              "meaning": "saíram correndo (passado de “run out”)"
+            },
+            {
+              "id": "to-meet-them",
+              "match": "to meet them",
+              "meaning": "para recebê-los"
+            },
+            {
+              "id": "tootles",
+              "match": "Tootles",
+              "meaning": "Tootles (nome de menino)"
+            },
+            {
+              "id": "nibs",
+              "match": "Nibs",
+              "meaning": "Nibs (nome de menino)"
+            },
+            {
+              "id": "and-curly",
+              "match": "and Curly",
+              "meaning": "e Curly (nome de menino)"
+            }
+          ]
+        },
+        {
+          "id": "their-home-was-under-the",
+          "en": "Their home was under the ground, and they got in through a hollow tree.",
+          "pt": "A casa deles ficava debaixo da terra, e eles entravam por uma árvore oca.",
+          "words": [
+            {
+              "id": "their-home",
+              "match": "Their home",
+              "meaning": "a casa deles"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "ficava"
+            },
+            {
+              "id": "under-the-ground",
+              "match": "under the ground",
+              "meaning": "debaixo da terra"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-got-in",
+              "match": "they got in",
+              "meaning": "eles entravam"
+            },
+            {
+              "id": "through",
+              "match": "through",
+              "meaning": "através de"
+            },
+            {
+              "id": "a-hollow-tree",
+              "match": "a hollow tree",
+              "meaning": "uma árvore oca"
+            }
+          ]
+        },
+        {
+          "id": "this-is-wendy-said-peter",
+          "en": "“This is Wendy,” said Peter. “She is going to tell us stories.”",
+          "pt": "“Esta é a Wendy”, disse Peter. “Ela vai contar histórias para nós.”",
+          "words": [
+            {
+              "id": "this-is-wendy",
+              "match": "This is Wendy",
+              "meaning": "esta é a Wendy"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "she-is-going-to-tell",
+              "match": "She is going to tell",
+              "meaning": "ela vai contar"
+            },
+            {
+              "id": "us",
+              "match": "us",
+              "meaning": "para nós"
+            },
+            {
+              "id": "stories",
+              "match": "stories",
+              "meaning": "histórias"
+            }
+          ]
+        },
+        {
+          "id": "the-boys-shouted-with-joy",
+          "en": "The boys shouted with joy. “Will you be our mom?” they asked.",
+          "pt": "Os meninos gritaram de alegria. “Você quer ser a nossa mãe?”, perguntaram.",
+          "words": [
+            {
+              "id": "the-boys",
+              "match": "The boys",
+              "meaning": "os meninos"
+            },
+            {
+              "id": "shouted-with-joy",
+              "match": "shouted with joy",
+              "meaning": "gritaram de alegria"
+            },
+            {
+              "id": "will-you-be",
+              "match": "Will you be",
+              "meaning": "você quer ser"
+            },
+            {
+              "id": "our-mom",
+              "match": "our mom",
+              "meaning": "nossa mãe"
+            },
+            {
+              "id": "they-asked",
+              "match": "they asked",
+              "meaning": "eles perguntaram"
+            }
+          ]
+        },
+        {
+          "id": "wendy-laughed-and-said-yes",
+          "en": "Wendy laughed and said yes.",
+          "pt": "Wendy riu e disse que sim.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "laughed",
+              "match": "laughed",
+              "meaning": "riu"
+            },
+            {
+              "id": "and-said-yes",
+              "match": "and said yes",
+              "meaning": "e disse que sim"
+            }
+          ]
+        },
+        {
+          "id": "but-tinker-bell-was-not",
+          "en": "But Tinker Bell was not happy, because she wanted Peter all to herself.",
+          "pt": "Mas Sininho não ficou feliz, porque queria Peter só para ela.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "tinker-bell",
+              "match": "Tinker Bell",
+              "meaning": "Sininho"
+            },
+            {
+              "id": "was-not-happy",
+              "match": "was not happy",
+              "meaning": "não ficou feliz"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "she-wanted",
+              "match": "she wanted",
+              "meaning": "ela queria"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "all-to-herself",
+              "match": "all to herself",
+              "meaning": "só para ela"
+            }
+          ]
+        },
+        {
+          "id": "she-pulled-wendys-hair-and",
+          "en": "She pulled Wendy’s hair and flew away in a bad mood.",
+          "pt": "Ela puxou o cabelo de Wendy e saiu voando de mau humor.",
+          "words": [
+            {
+              "id": "she-pulled",
+              "match": "She pulled",
+              "meaning": "ela puxou"
+            },
+            {
+              "id": "wendys-hair",
+              "match": "Wendy’s hair",
+              "meaning": "o cabelo de Wendy"
+            },
+            {
+              "id": "and-flew-away",
+              "match": "and flew away",
+              "meaning": "e saiu voando"
+            },
+            {
+              "id": "in-a-bad-mood",
+              "match": "in a bad mood",
+              "meaning": "de mau humor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "captain-hook",
+      "title": "Captain Hook",
+      "titlePt": "Capitão Gancho",
+      "image": "captain-hook",
+      "sentences": [
+        {
+          "id": "the-ship-in-the-bay",
+          "en": "The ship in the bay belonged to Captain Hook and his pirates.",
+          "pt": "O navio na baía era do Capitão Gancho e dos seus piratas.",
+          "words": [
+            {
+              "id": "the-ship",
+              "match": "The ship",
+              "meaning": "o navio"
+            },
+            {
+              "id": "in-the-bay",
+              "match": "in the bay",
+              "meaning": "na baía"
+            },
+            {
+              "id": "belonged-to",
+              "match": "belonged to",
+              "meaning": "pertencia a"
+            },
+            {
+              "id": "captain-hook",
+              "match": "Captain Hook",
+              "meaning": "o Capitão Gancho (“hook” quer dizer gancho)"
+            },
+            {
+              "id": "and-his-pirates",
+              "match": "and his pirates",
+              "meaning": "e os piratas dele"
+            }
+          ]
+        },
+        {
+          "id": "hook-had-a-long-black",
+          "en": "Hook had a long black mustache, and an iron hook instead of a right hand.",
+          "pt": "Gancho tinha um bigode preto e comprido, e um gancho de ferro no lugar da mão direita.",
+          "words": [
+            {
+              "id": "hook-had",
+              "match": "Hook had",
+              "meaning": "Gancho tinha"
+            },
+            {
+              "id": "a-long-black-mustache",
+              "match": "a long black mustache",
+              "meaning": "um bigode preto e comprido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "an-iron-hook",
+              "match": "an iron hook",
+              "meaning": "um gancho de ferro"
+            },
+            {
+              "id": "instead-of",
+              "match": "instead of",
+              "meaning": "no lugar de"
+            },
+            {
+              "id": "a-right-hand",
+              "match": "a right hand",
+              "meaning": "uma mão direita"
+            }
+          ]
+        },
+        {
+          "id": "he-lost-that-hand-in",
+          "en": "He lost that hand in a fight with Peter, and a crocodile ate it.",
+          "pt": "Ele perdeu essa mão numa briga com Peter, e um crocodilo a comeu.",
+          "words": [
+            {
+              "id": "he-lost",
+              "match": "He lost",
+              "meaning": "ele perdeu (passado de “lose”)"
+            },
+            {
+              "id": "that-hand",
+              "match": "that hand",
+              "meaning": "aquela mão"
+            },
+            {
+              "id": "in-a-fight",
+              "match": "in a fight",
+              "meaning": "numa briga"
+            },
+            {
+              "id": "with-peter",
+              "match": "with Peter",
+              "meaning": "com Peter"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-crocodile",
+              "match": "a crocodile",
+              "meaning": "um crocodilo"
+            },
+            {
+              "id": "ate-it",
+              "match": "ate it",
+              "meaning": "a comeu (“ate” é o passado de “eat”)"
+            }
+          ]
+        },
+        {
+          "id": "the-crocodile-liked-the-taste",
+          "en": "The crocodile liked the taste so much that now it followed him everywhere.",
+          "pt": "O crocodilo gostou tanto do sabor que agora o seguia por toda parte.",
+          "words": [
+            {
+              "id": "the-crocodile",
+              "match": "The crocodile",
+              "meaning": "o crocodilo"
+            },
+            {
+              "id": "liked",
+              "match": "liked",
+              "meaning": "gostou de"
+            },
+            {
+              "id": "the-taste",
+              "match": "the taste",
+              "meaning": "o sabor"
+            },
+            {
+              "id": "so-much-that",
+              "match": "so much that",
+              "meaning": "tanto que"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "it-followed-him",
+              "match": "it followed him",
+              "meaning": "ele o seguia"
+            },
+            {
+              "id": "everywhere",
+              "match": "everywhere",
+              "meaning": "por toda parte"
+            }
+          ]
+        },
+        {
+          "id": "luckily-for-hook-the-crocodile",
+          "en": "Luckily for Hook, the crocodile had also swallowed a clock.",
+          "pt": "Para a sorte de Gancho, o crocodilo também tinha engolido um relógio.",
+          "words": [
+            {
+              "id": "luckily-for-hook",
+              "match": "Luckily for Hook",
+              "meaning": "para a sorte de Gancho"
+            },
+            {
+              "id": "the-crocodile",
+              "match": "the crocodile",
+              "meaning": "o crocodilo"
+            },
+            {
+              "id": "had-also-swallowed",
+              "match": "had also swallowed",
+              "meaning": "também tinha engolido"
+            },
+            {
+              "id": "a-clock",
+              "match": "a clock",
+              "meaning": "um relógio"
+            }
+          ]
+        },
+        {
+          "id": "so-he-could-always-hear",
+          "en": "So he could always hear it coming: tick-tock, tick-tock!",
+          "pt": "Assim, ele sempre ouvia quando o bicho chegava: tique-taque, tique-taque!",
+          "words": [
+            {
+              "id": "so",
+              "match": "So",
+              "meaning": "assim"
+            },
+            {
+              "id": "he-could-always-hear",
+              "match": "he could always hear",
+              "meaning": "ele sempre conseguia ouvir"
+            },
+            {
+              "id": "it-coming",
+              "match": "it coming",
+              "meaning": "ele chegando"
+            },
+            {
+              "id": "tick-tock",
+              "match": "tick-tock",
+              "meaning": "tique-taque",
+              "occurrence": 1
+            },
+            {
+              "id": "tick-tock-2",
+              "match": "tick-tock",
+              "meaning": "tique-taque",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "i-hate-that-boy-said",
+          "en": "“I hate that boy!” said Hook. “I am going to find his house.”",
+          "pt": "“Eu odeio aquele menino!”, disse Gancho. “Eu vou encontrar a casa dele.”",
+          "words": [
+            {
+              "id": "i-hate",
+              "match": "I hate",
+              "meaning": "eu odeio"
+            },
+            {
+              "id": "that-boy",
+              "match": "that boy",
+              "meaning": "aquele menino"
+            },
+            {
+              "id": "said-hook",
+              "match": "said Hook",
+              "meaning": "disse Gancho"
+            },
+            {
+              "id": "i-am-going-to-find",
+              "match": "I am going to find",
+              "meaning": "eu vou encontrar"
+            },
+            {
+              "id": "his-house",
+              "match": "his house",
+              "meaning": "a casa dele"
+            }
+          ]
+        },
+        {
+          "id": "just-then-he-heard-a",
+          "en": "Just then, he heard a sound in the water. Tick-tock, tick-tock!",
+          "pt": "Bem nessa hora, ele ouviu um som na água. Tique-taque, tique-taque!",
+          "words": [
+            {
+              "id": "just-then",
+              "match": "Just then",
+              "meaning": "bem nessa hora"
+            },
+            {
+              "id": "he-heard",
+              "match": "he heard",
+              "meaning": "ele ouviu (passado de “hear”)"
+            },
+            {
+              "id": "a-sound",
+              "match": "a sound",
+              "meaning": "um som"
+            },
+            {
+              "id": "in-the-water",
+              "match": "in the water",
+              "meaning": "na água"
+            },
+            {
+              "id": "tick-tock",
+              "match": "Tick-tock",
+              "meaning": "tique-taque"
+            },
+            {
+              "id": "tick-tock-2",
+              "match": "tick-tock",
+              "meaning": "tique-taque"
+            }
+          ]
+        },
+        {
+          "id": "the-brave-captain-shook-with",
+          "en": "The brave captain shook with fear and hid behind one of his men.",
+          "pt": "O corajoso capitão tremeu de medo e se escondeu atrás de um dos seus homens.",
+          "words": [
+            {
+              "id": "the-brave-captain",
+              "match": "The brave captain",
+              "meaning": "o corajoso capitão (é uma brincadeira: ele está com medo)"
+            },
+            {
+              "id": "shook-with-fear",
+              "match": "shook with fear",
+              "meaning": "tremeu de medo (“shook” é o passado de “shake”)"
+            },
+            {
+              "id": "and-hid",
+              "match": "and hid",
+              "meaning": "e se escondeu (“hid” é o passado de “hide”)"
+            },
+            {
+              "id": "behind",
+              "match": "behind",
+              "meaning": "atrás de"
+            },
+            {
+              "id": "one-of-his-men",
+              "match": "one of his men",
+              "meaning": "um dos homens dele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-to-go-home",
+      "title": "Time to Go Home",
+      "titlePt": "Hora de voltar para casa",
+      "image": "time-to-go-home",
+      "sentences": [
+        {
+          "id": "wendy-and-her-brothers-stayed",
+          "en": "Wendy and her brothers stayed in Neverland for many days.",
+          "pt": "Wendy e os irmãos ficaram na Terra do Nunca por muitos dias.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "and-her-brothers",
+              "match": "and her brothers",
+              "meaning": "e os irmãos dela"
+            },
+            {
+              "id": "stayed",
+              "match": "stayed",
+              "meaning": "ficaram"
+            },
+            {
+              "id": "in-neverland",
+              "match": "in Neverland",
+              "meaning": "na Terra do Nunca"
+            },
+            {
+              "id": "for-many-days",
+              "match": "for many days",
+              "meaning": "por muitos dias"
+            }
+          ]
+        },
+        {
+          "id": "they-swam-in-the-sea",
+          "en": "They swam in the sea, climbed trees, and had great adventures.",
+          "pt": "Eles nadaram no mar, subiram em árvores e viveram grandes aventuras.",
+          "words": [
+            {
+              "id": "they-swam",
+              "match": "They swam",
+              "meaning": "eles nadaram (passado de “swim”)"
+            },
+            {
+              "id": "in-the-sea",
+              "match": "in the sea",
+              "meaning": "no mar"
+            },
+            {
+              "id": "climbed-trees",
+              "match": "climbed trees",
+              "meaning": "subiram em árvores"
+            },
+            {
+              "id": "and-had",
+              "match": "and had",
+              "meaning": "e tiveram"
+            },
+            {
+              "id": "great-adventures",
+              "match": "great adventures",
+              "meaning": "grandes aventuras"
+            }
+          ]
+        },
+        {
+          "id": "every-night-wendy-told-stories",
+          "en": "Every night, Wendy told stories to Peter and the boys.",
+          "pt": "Toda noite, Wendy contava histórias para Peter e os meninos.",
+          "words": [
+            {
+              "id": "every-night",
+              "match": "Every night",
+              "meaning": "toda noite"
+            },
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "told",
+              "match": "told",
+              "meaning": "contava (passado de “tell”)"
+            },
+            {
+              "id": "stories",
+              "match": "stories",
+              "meaning": "histórias"
+            },
+            {
+              "id": "to-peter",
+              "match": "to Peter",
+              "meaning": "para Peter"
+            },
+            {
+              "id": "and-the-boys",
+              "match": "and the boys",
+              "meaning": "e os meninos"
+            }
+          ]
+        },
+        {
+          "id": "one-night-she-told-them",
+          "en": "One night, she told them about a mother who always left the window open.",
+          "pt": "Certa noite, ela contou a eles sobre uma mãe que sempre deixava a janela aberta.",
+          "words": [
+            {
+              "id": "one-night",
+              "match": "One night",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "she-told-them",
+              "match": "she told them",
+              "meaning": "ela contou a eles"
+            },
+            {
+              "id": "about-a-mother",
+              "match": "about a mother",
+              "meaning": "sobre uma mãe"
+            },
+            {
+              "id": "who-always-left",
+              "match": "who always left",
+              "meaning": "que sempre deixava (“left” é o passado de “leave”)"
+            },
+            {
+              "id": "the-window-open",
+              "match": "the window open",
+              "meaning": "a janela aberta"
+            }
+          ]
+        },
+        {
+          "id": "she-was-waiting-for-her",
+          "en": "“She was waiting for her children to fly home,” said Wendy.",
+          "pt": "“Ela estava esperando os filhos voltarem voando para casa”, disse Wendy.",
+          "words": [
+            {
+              "id": "she-was-waiting-for",
+              "match": "She was waiting for",
+              "meaning": "ela estava esperando"
+            },
+            {
+              "id": "her-children",
+              "match": "her children",
+              "meaning": "os filhos dela"
+            },
+            {
+              "id": "to-fly-home",
+              "match": "to fly home",
+              "meaning": "voltarem voando para casa"
+            },
+            {
+              "id": "said-wendy",
+              "match": "said Wendy",
+              "meaning": "disse Wendy"
+            }
+          ]
+        },
+        {
+          "id": "then-she-asked-michael-do",
+          "en": "Then she asked Michael, “Do you remember our mom?”",
+          "pt": "Então ela perguntou a Michael: “Você se lembra da nossa mãe?”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            },
+            {
+              "id": "michael",
+              "match": "Michael",
+              "meaning": "Michael (Miguel)"
+            },
+            {
+              "id": "do-you-remember",
+              "match": "Do you remember",
+              "meaning": "você se lembra de"
+            },
+            {
+              "id": "our-mom",
+              "match": "our mom",
+              "meaning": "nossa mãe"
+            }
+          ]
+        },
+        {
+          "id": "michael-thought-and-thought-is",
+          "en": "Michael thought and thought. “Is it you?” he asked.",
+          "pt": "Michael pensou, pensou. “É você?”, perguntou ele.",
+          "words": [
+            {
+              "id": "michael",
+              "match": "Michael",
+              "meaning": "Michael (Miguel)"
+            },
+            {
+              "id": "thought-and-thought",
+              "match": "thought and thought",
+              "meaning": "pensou e pensou"
+            },
+            {
+              "id": "is-it-you",
+              "match": "Is it you",
+              "meaning": "é você"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            }
+          ]
+        },
+        {
+          "id": "wendy-was-worried-because-her",
+          "en": "Wendy was worried, because her brothers were beginning to forget their home.",
+          "pt": "Wendy ficou preocupada, porque os irmãos estavam começando a esquecer a casa deles.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "was-worried",
+              "match": "was worried",
+              "meaning": "ficou preocupada"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "her-brothers",
+              "match": "her brothers",
+              "meaning": "os irmãos dela"
+            },
+            {
+              "id": "were-beginning-to-forget",
+              "match": "were beginning to forget",
+              "meaning": "estavam começando a esquecer"
+            },
+            {
+              "id": "their-home",
+              "match": "their home",
+              "meaning": "a casa deles"
+            }
+          ]
+        },
+        {
+          "id": "we-have-to-go-back",
+          "en": "“We have to go back,” she said. “Mom is waiting for us.”",
+          "pt": "“Nós temos que voltar”, disse ela. “A mamãe está esperando por nós.”",
+          "words": [
+            {
+              "id": "we-have-to-go-back",
+              "match": "We have to go back",
+              "meaning": "nós temos que voltar"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "a mamãe"
+            },
+            {
+              "id": "is-waiting-for-us",
+              "match": "is waiting for us",
+              "meaning": "está esperando por nós"
+            }
+          ]
+        },
+        {
+          "id": "the-lost-boys-wanted-a",
+          "en": "The Lost Boys wanted a mom too, so they asked to go with them.",
+          "pt": "Os Meninos Perdidos também queriam uma mãe, então pediram para ir com eles.",
+          "words": [
+            {
+              "id": "the-lost-boys",
+              "match": "The Lost Boys",
+              "meaning": "os Meninos Perdidos"
+            },
+            {
+              "id": "wanted",
+              "match": "wanted",
+              "meaning": "queriam"
+            },
+            {
+              "id": "a-mom-too",
+              "match": "a mom too",
+              "meaning": "uma mãe também"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "they-asked-to-go",
+              "match": "they asked to go",
+              "meaning": "eles pediram para ir"
+            },
+            {
+              "id": "with-them",
+              "match": "with them",
+              "meaning": "com eles"
+            }
+          ]
+        },
+        {
+          "id": "im-not-going-said-peter",
+          "en": "“I’m not going,” said Peter. “I want to be a boy forever.”",
+          "pt": "“Eu não vou”, disse Peter. “Eu quero ser menino para sempre.”",
+          "words": [
+            {
+              "id": "im-not-going",
+              "match": "I’m not going",
+              "meaning": "eu não vou"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "i-want-to-be",
+              "match": "I want to be",
+              "meaning": "eu quero ser"
+            },
+            {
+              "id": "a-boy",
+              "match": "a boy",
+              "meaning": "um menino"
+            },
+            {
+              "id": "forever",
+              "match": "forever",
+              "meaning": "para sempre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-pirates-attack",
+      "title": "The Pirates Attack",
+      "titlePt": "O ataque dos piratas",
+      "image": "the-pirates-attack",
+      "sentences": [
+        {
+          "id": "wendy-was-sad-to-leave",
+          "en": "Wendy was sad to leave Peter.",
+          "pt": "Wendy ficou triste por deixar Peter.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "was-sad",
+              "match": "was sad",
+              "meaning": "ficou triste"
+            },
+            {
+              "id": "to-leave",
+              "match": "to leave",
+              "meaning": "por deixar"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            }
+          ]
+        },
+        {
+          "id": "before-she-left-she-put",
+          "en": "Before she left, she put a cup of medicine next to his bed.",
+          "pt": "Antes de sair, ela deixou um copo de remédio ao lado da cama dele.",
+          "words": [
+            {
+              "id": "before-she-left",
+              "match": "Before she left",
+              "meaning": "antes de ela ir embora"
+            },
+            {
+              "id": "she-put",
+              "match": "she put",
+              "meaning": "ela colocou (“put” não muda no passado)"
+            },
+            {
+              "id": "a-cup-of-medicine",
+              "match": "a cup of medicine",
+              "meaning": "um copo de remédio"
+            },
+            {
+              "id": "next-to",
+              "match": "next to",
+              "meaning": "ao lado de"
+            },
+            {
+              "id": "his-bed",
+              "match": "his bed",
+              "meaning": "a cama dele"
+            }
+          ]
+        },
+        {
+          "id": "then-the-children-climbed-up",
+          "en": "Then the children climbed up the hollow tree to go home.",
+          "pt": "Então as crianças subiram pela árvore oca para ir para casa.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-children",
+              "match": "the children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "climbed-up",
+              "match": "climbed up",
+              "meaning": "subiram por"
+            },
+            {
+              "id": "the-hollow-tree",
+              "match": "the hollow tree",
+              "meaning": "a árvore oca"
+            },
+            {
+              "id": "to-go-home",
+              "match": "to go home",
+              "meaning": "para ir para casa"
+            }
+          ]
+        },
+        {
+          "id": "but-the-pirates-were-waiting",
+          "en": "But the pirates were waiting for them in the dark!",
+          "pt": "Mas os piratas estavam esperando por elas no escuro!",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-pirates",
+              "match": "the pirates",
+              "meaning": "os piratas"
+            },
+            {
+              "id": "were-waiting-for-them",
+              "match": "were waiting for them",
+              "meaning": "estavam esperando por elas"
+            },
+            {
+              "id": "in-the-dark",
+              "match": "in the dark",
+              "meaning": "no escuro"
+            }
+          ]
+        },
+        {
+          "id": "they-caught-the-children-one",
+          "en": "They caught the children one by one, tied them up, and took them to the ship.",
+          "pt": "Eles pegaram as crianças uma por uma, as amarraram e as levaram para o navio.",
+          "words": [
+            {
+              "id": "they-caught",
+              "match": "They caught",
+              "meaning": "eles pegaram (passado de “catch”)"
+            },
+            {
+              "id": "the-children",
+              "match": "the children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "one-by-one",
+              "match": "one by one",
+              "meaning": "uma por uma"
+            },
+            {
+              "id": "tied-them-up",
+              "match": "tied them up",
+              "meaning": "amarraram todas"
+            },
+            {
+              "id": "and-took-them",
+              "match": "and took them",
+              "meaning": "e as levaram (“took” é o passado de “take”)"
+            },
+            {
+              "id": "to-the-ship",
+              "match": "to the ship",
+              "meaning": "para o navio"
+            }
+          ]
+        },
+        {
+          "id": "under-the-ground-peter-was",
+          "en": "Under the ground, Peter was asleep and did not hear a thing.",
+          "pt": "Debaixo da terra, Peter dormia e não ouviu nada.",
+          "words": [
+            {
+              "id": "under-the-ground",
+              "match": "Under the ground",
+              "meaning": "debaixo da terra"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "was-asleep",
+              "match": "was asleep",
+              "meaning": "estava dormindo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "did-not-hear-a-thing",
+              "match": "did not hear a thing",
+              "meaning": "não ouviu nada"
+            }
+          ]
+        },
+        {
+          "id": "then-hook-went-down-very",
+          "en": "Then Hook went down very quietly into the house.",
+          "pt": "Então Gancho desceu bem quietinho até a casa.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "Gancho"
+            },
+            {
+              "id": "went-down",
+              "match": "went down",
+              "meaning": "desceu (passado de “go down”)"
+            },
+            {
+              "id": "very-quietly",
+              "match": "very quietly",
+              "meaning": "bem quietinho"
+            },
+            {
+              "id": "into-the-house",
+              "match": "into the house",
+              "meaning": "para dentro da casa"
+            }
+          ]
+        },
+        {
+          "id": "he-saw-the-cup-and",
+          "en": "He saw the cup and put three drops of poison in it.",
+          "pt": "Ele viu o copo e pingou três gotas de veneno dentro.",
+          "words": [
+            {
+              "id": "he-saw",
+              "match": "He saw",
+              "meaning": "ele viu"
+            },
+            {
+              "id": "the-cup",
+              "match": "the cup",
+              "meaning": "o copo"
+            },
+            {
+              "id": "and-put",
+              "match": "and put",
+              "meaning": "e colocou"
+            },
+            {
+              "id": "three-drops-of-poison",
+              "match": "three drops of poison",
+              "meaning": "três gotas de veneno"
+            },
+            {
+              "id": "in-it",
+              "match": "in it",
+              "meaning": "dentro dele"
+            }
+          ]
+        },
+        {
+          "id": "goodbye-peter-pan-he-whispered",
+          "en": "“Goodbye, Peter Pan,” he whispered, and he went away.",
+          "pt": "“Adeus, Peter Pan”, sussurrou ele, e foi embora.",
+          "words": [
+            {
+              "id": "goodbye",
+              "match": "Goodbye",
+              "meaning": "adeus"
+            },
+            {
+              "id": "peter-pan",
+              "match": "Peter Pan",
+              "meaning": "Peter Pan"
+            },
+            {
+              "id": "he-whispered",
+              "match": "he whispered",
+              "meaning": "ele sussurrou"
+            },
+            {
+              "id": "and-he-went-away",
+              "match": "and he went away",
+              "meaning": "e ele foi embora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do-you-believe-in-fairies",
+      "title": "Do You Believe in Fairies?",
+      "titlePt": "Você acredita em fadas?",
+      "image": "do-you-believe-in-fairies",
+      "sentences": [
+        {
+          "id": "a-little-later-tinker-bell",
+          "en": "A little later, Tinker Bell flew in and woke Peter.",
+          "pt": "Um pouco depois, Sininho entrou voando e acordou Peter.",
+          "words": [
+            {
+              "id": "a-little-later",
+              "match": "A little later",
+              "meaning": "um pouco depois"
+            },
+            {
+              "id": "tinker-bell",
+              "match": "Tinker Bell",
+              "meaning": "Sininho"
+            },
+            {
+              "id": "flew-in",
+              "match": "flew in",
+              "meaning": "entrou voando"
+            },
+            {
+              "id": "and-woke",
+              "match": "and woke",
+              "meaning": "e acordou"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            }
+          ]
+        },
+        {
+          "id": "the-pirates-have-taken-wendy",
+          "en": "“The pirates have taken Wendy and the boys!” she cried.",
+          "pt": "“Os piratas levaram a Wendy e os meninos!”, gritou ela.",
+          "words": [
+            {
+              "id": "the-pirates",
+              "match": "The pirates",
+              "meaning": "os piratas"
+            },
+            {
+              "id": "have-taken",
+              "match": "have taken",
+              "meaning": "levaram (“taken” é o particípio de “take”)"
+            },
+            {
+              "id": "wendy-and-the-boys",
+              "match": "Wendy and the boys",
+              "meaning": "a Wendy e os meninos"
+            },
+            {
+              "id": "she-cried",
+              "match": "she cried",
+              "meaning": "ela gritou"
+            }
+          ]
+        },
+        {
+          "id": "i-will-save-them-said",
+          "en": "“I will save them!” said Peter. But first he picked up his medicine.",
+          "pt": "“Eu vou salvá-los!”, disse Peter. Mas antes ele pegou o remédio.",
+          "words": [
+            {
+              "id": "i-will-save-them",
+              "match": "I will save them",
+              "meaning": "eu vou salvá-los"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "but-first",
+              "match": "But first",
+              "meaning": "mas primeiro"
+            },
+            {
+              "id": "he-picked-up",
+              "match": "he picked up",
+              "meaning": "ele pegou"
+            },
+            {
+              "id": "his-medicine",
+              "match": "his medicine",
+              "meaning": "o remédio dele"
+            }
+          ]
+        },
+        {
+          "id": "no-dont-drink-it-said",
+          "en": "“No! Don’t drink it!” said Tink. “Hook put poison in it!”",
+          "pt": "“Não! Não beba isso!”, disse Sininho. “O Gancho colocou veneno aí!”",
+          "words": [
+            {
+              "id": "no",
+              "match": "No",
+              "meaning": "não"
+            },
+            {
+              "id": "dont-drink-it",
+              "match": "Don’t drink it",
+              "meaning": "não beba isso"
+            },
+            {
+              "id": "said-tink",
+              "match": "said Tink",
+              "meaning": "disse Sininho (“Tink” é o apelido dela)"
+            },
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "o Gancho"
+            },
+            {
+              "id": "put-poison",
+              "match": "put poison",
+              "meaning": "colocou veneno"
+            },
+            {
+              "id": "in-it",
+              "match": "in it",
+              "meaning": "nisso"
+            }
+          ]
+        },
+        {
+          "id": "peter-did-not-believe-her",
+          "en": "Peter did not believe her, and he lifted the cup to his mouth.",
+          "pt": "Peter não acreditou nela e levou o copo à boca.",
+          "words": [
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "did-not-believe-her",
+              "match": "did not believe her",
+              "meaning": "não acreditou nela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-lifted",
+              "match": "he lifted",
+              "meaning": "ele levantou"
+            },
+            {
+              "id": "the-cup",
+              "match": "the cup",
+              "meaning": "o copo"
+            },
+            {
+              "id": "to-his-mouth",
+              "match": "to his mouth",
+              "meaning": "até a boca"
+            }
+          ]
+        },
+        {
+          "id": "tink-was-faster-than-him",
+          "en": "Tink was faster than him. She flew to the cup and drank it all.",
+          "pt": "Sininho foi mais rápida que ele. Voou até o copo e bebeu tudo.",
+          "words": [
+            {
+              "id": "tink",
+              "match": "Tink",
+              "meaning": "Sininho"
+            },
+            {
+              "id": "was-faster-than-him",
+              "match": "was faster than him",
+              "meaning": "foi mais rápida que ele"
+            },
+            {
+              "id": "she-flew-to",
+              "match": "She flew to",
+              "meaning": "ela voou até"
+            },
+            {
+              "id": "the-cup",
+              "match": "the cup",
+              "meaning": "o copo"
+            },
+            {
+              "id": "and-drank-it-all",
+              "match": "and drank it all",
+              "meaning": "e bebeu tudo (“drank” é o passado de “drink”)"
+            }
+          ]
+        },
+        {
+          "id": "her-little-light-became-weaker",
+          "en": "Her little light became weaker and weaker.",
+          "pt": "A luzinha dela foi ficando cada vez mais fraca.",
+          "words": [
+            {
+              "id": "her-little-light",
+              "match": "Her little light",
+              "meaning": "a luzinha dela"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "ficou (passado de “become”)"
+            },
+            {
+              "id": "weaker-and-weaker",
+              "match": "weaker and weaker",
+              "meaning": "cada vez mais fraca"
+            }
+          ]
+        },
+        {
+          "id": "she-can-get-well-said",
+          "en": "“She can get well,” said Peter, “if children believe in fairies.”",
+          "pt": "“Ela pode ficar boa”, disse Peter, “se as crianças acreditarem em fadas.”",
+          "words": [
+            {
+              "id": "she-can-get-well",
+              "match": "She can get well",
+              "meaning": "ela pode ficar boa"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "children",
+              "match": "children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "believe-in-fairies",
+              "match": "believe in fairies",
+              "meaning": "acreditarem em fadas"
+            }
+          ]
+        },
+        {
+          "id": "then-he-called-out-to",
+          "en": "Then he called out to children everywhere.",
+          "pt": "Então ele chamou as crianças do mundo inteiro.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-called-out-to",
+              "match": "he called out to",
+              "meaning": "ele chamou em voz alta"
+            },
+            {
+              "id": "children-everywhere",
+              "match": "children everywhere",
+              "meaning": "as crianças de todos os lugares"
+            }
+          ]
+        },
+        {
+          "id": "do-you-believe-in-fairies",
+          "en": "“Do you believe in fairies? If you do, clap your hands!”",
+          "pt": "“Você acredita em fadas? Se acredita, bata palmas!”",
+          "words": [
+            {
+              "id": "do-you-believe-in-fairies",
+              "match": "Do you believe in fairies",
+              "meaning": "você acredita em fadas"
+            },
+            {
+              "id": "if-you-do",
+              "match": "If you do",
+              "meaning": "se você acredita"
+            },
+            {
+              "id": "clap-your-hands",
+              "match": "clap your hands",
+              "meaning": "bata palmas"
+            }
+          ]
+        },
+        {
+          "id": "thousands-of-children-clapped",
+          "en": "Thousands of children clapped.",
+          "pt": "Milhares de crianças bateram palmas.",
+          "words": [
+            {
+              "id": "thousands-of-children",
+              "match": "Thousands of children",
+              "meaning": "milhares de crianças"
+            },
+            {
+              "id": "clapped",
+              "match": "clapped",
+              "meaning": "bateram palmas"
+            }
+          ]
+        },
+        {
+          "id": "tinks-light-grew-bright-again",
+          "en": "Tink’s light grew bright again, and she jumped out of bed. She was well!",
+          "pt": "A luz de Sininho voltou a brilhar forte, e ela pulou da cama. Estava curada!",
+          "words": [
+            {
+              "id": "tinks-light",
+              "match": "Tink’s light",
+              "meaning": "a luz de Sininho"
+            },
+            {
+              "id": "grew-bright-again",
+              "match": "grew bright again",
+              "meaning": "voltou a brilhar (“grew” é o passado de “grow”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-jumped-out-of-bed",
+              "match": "she jumped out of bed",
+              "meaning": "ela pulou da cama"
+            },
+            {
+              "id": "she-was-well",
+              "match": "She was well",
+              "meaning": "ela estava boa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-pirate-ship",
+      "title": "The Pirate Ship",
+      "titlePt": "O navio pirata",
+      "image": "the-pirate-ship",
+      "sentences": [
+        {
+          "id": "on-the-ship-hook-laughed",
+          "en": "On the ship, Hook laughed at the children.",
+          "pt": "No navio, Gancho ria das crianças.",
+          "words": [
+            {
+              "id": "on-the-ship",
+              "match": "On the ship",
+              "meaning": "no navio"
+            },
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "Gancho"
+            },
+            {
+              "id": "laughed-at",
+              "match": "laughed at",
+              "meaning": "riu de"
+            },
+            {
+              "id": "the-children",
+              "match": "the children",
+              "meaning": "as crianças"
+            }
+          ]
+        },
+        {
+          "id": "tonight-you-are-going-to",
+          "en": "“Tonight you are going to walk the plank!” he said.",
+          "pt": "“Esta noite vocês vão andar na prancha!”, disse ele.",
+          "words": [
+            {
+              "id": "tonight",
+              "match": "Tonight",
+              "meaning": "esta noite"
+            },
+            {
+              "id": "you-are-going-to",
+              "match": "you are going to",
+              "meaning": "vocês vão"
+            },
+            {
+              "id": "walk-the-plank",
+              "match": "walk the plank",
+              "meaning": "andar na prancha (castigo de piratas: cair da tábua no mar)"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "wendy-stood-up-straight-we",
+          "en": "Wendy stood up straight. “We are not afraid of you,” she said.",
+          "pt": "Wendy se endireitou. “Nós não temos medo de você”, disse ela.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "stood-up-straight",
+              "match": "stood up straight",
+              "meaning": "ficou bem ereta (passado de “stand up”)"
+            },
+            {
+              "id": "we-are-not-afraid-of-you",
+              "match": "We are not afraid of you",
+              "meaning": "nós não temos medo de você"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            }
+          ]
+        },
+        {
+          "id": "then-everyone-heard-it-tick",
+          "en": "Then everyone heard it: tick-tock, tick-tock!",
+          "pt": "Então todos ouviram: tique-taque, tique-taque!",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "heard-it",
+              "match": "heard it",
+              "meaning": "ouviram o som"
+            },
+            {
+              "id": "tick-tock",
+              "match": "tick-tock",
+              "meaning": "tique-taque",
+              "occurrence": 1
+            },
+            {
+              "id": "tick-tock-2",
+              "match": "tick-tock",
+              "meaning": "tique-taque",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "hooks-face-turned-white-the",
+          "en": "Hook’s face turned white. “The crocodile!” he cried. “Hide me!”",
+          "pt": "O rosto de Gancho ficou branco. “O crocodilo!”, gritou ele. “Me escondam!”",
+          "words": [
+            {
+              "id": "hooks-face",
+              "match": "Hook’s face",
+              "meaning": "o rosto de Gancho"
+            },
+            {
+              "id": "turned-white",
+              "match": "turned white",
+              "meaning": "ficou branco"
+            },
+            {
+              "id": "the-crocodile",
+              "match": "The crocodile",
+              "meaning": "o crocodilo"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "ele gritou"
+            },
+            {
+              "id": "hide-me",
+              "match": "Hide me",
+              "meaning": "me escondam"
+            }
+          ]
+        },
+        {
+          "id": "but-it-was-not-the",
+          "en": "But it was not the crocodile. It was Peter, making the sound!",
+          "pt": "Mas não era o crocodilo. Era Peter, imitando o som!",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-was-not",
+              "match": "it was not",
+              "meaning": "não era"
+            },
+            {
+              "id": "the-crocodile",
+              "match": "the crocodile",
+              "meaning": "o crocodilo"
+            },
+            {
+              "id": "it-was-peter",
+              "match": "It was Peter",
+              "meaning": "era Peter"
+            },
+            {
+              "id": "making-the-sound",
+              "match": "making the sound",
+              "meaning": "fazendo o barulho"
+            }
+          ]
+        },
+        {
+          "id": "he-cut-the-ropes-and",
+          "en": "He cut the ropes, and the boys chased the pirates.",
+          "pt": "Ele cortou as cordas, e os meninos correram atrás dos piratas.",
+          "words": [
+            {
+              "id": "he-cut",
+              "match": "He cut",
+              "meaning": "ele cortou (“cut” não muda no passado)"
+            },
+            {
+              "id": "the-ropes",
+              "match": "the ropes",
+              "meaning": "as cordas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-boys",
+              "match": "the boys",
+              "meaning": "os meninos"
+            },
+            {
+              "id": "chased",
+              "match": "chased",
+              "meaning": "correram atrás de"
+            },
+            {
+              "id": "the-pirates",
+              "match": "the pirates",
+              "meaning": "os piratas"
+            }
+          ]
+        },
+        {
+          "id": "hook-said-peter-this-time",
+          "en": "“Hook,” said Peter, “this time it’s you or me!”",
+          "pt": "“Gancho”, disse Peter, “desta vez é você ou eu!”",
+          "words": [
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "Gancho"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "this-time",
+              "match": "this time",
+              "meaning": "desta vez"
+            },
+            {
+              "id": "its-you-or-me",
+              "match": "it’s you or me",
+              "meaning": "é você ou eu"
+            }
+          ]
+        },
+        {
+          "id": "hook-swung-his-hook-again",
+          "en": "Hook swung his hook again and again, but Peter was too quick.",
+          "pt": "Gancho atacou com o gancho várias vezes, mas Peter era rápido demais.",
+          "words": [
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "Gancho"
+            },
+            {
+              "id": "swung-his-hook",
+              "match": "swung his hook",
+              "meaning": "golpeou com o gancho (“swung” é o passado de “swing”)"
+            },
+            {
+              "id": "again-and-again",
+              "match": "again and again",
+              "meaning": "várias vezes"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "was-too-quick",
+              "match": "was too quick",
+              "meaning": "era rápido demais"
+            }
+          ]
+        },
+        {
+          "id": "at-last-hook-stepped-back",
+          "en": "At last, Hook stepped back too far and fell into the sea.",
+          "pt": "Por fim, Gancho deu um passo grande demais para trás e caiu no mar.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "hook",
+              "match": "Hook",
+              "meaning": "Gancho"
+            },
+            {
+              "id": "stepped-back",
+              "match": "stepped back",
+              "meaning": "deu um passo para trás"
+            },
+            {
+              "id": "too-far",
+              "match": "too far",
+              "meaning": "longe demais"
+            },
+            {
+              "id": "and-fell",
+              "match": "and fell",
+              "meaning": "e caiu (“fell” é o passado de “fall”)"
+            },
+            {
+              "id": "into-the-sea",
+              "match": "into the sea",
+              "meaning": "no mar"
+            }
+          ]
+        },
+        {
+          "id": "the-crocodile-was-waiting-there",
+          "en": "The crocodile was waiting there. Tick-tock, tick-tock!",
+          "pt": "O crocodilo estava esperando lá. Tique-taque, tique-taque!",
+          "words": [
+            {
+              "id": "the-crocodile",
+              "match": "The crocodile",
+              "meaning": "o crocodilo"
+            },
+            {
+              "id": "was-waiting-there",
+              "match": "was waiting there",
+              "meaning": "estava esperando lá"
+            },
+            {
+              "id": "tick-tock",
+              "match": "Tick-tock",
+              "meaning": "tique-taque"
+            },
+            {
+              "id": "tick-tock-2",
+              "match": "tick-tock",
+              "meaning": "tique-taque"
+            }
+          ]
+        },
+        {
+          "id": "the-other-pirates-jumped-off",
+          "en": "The other pirates jumped off the ship and swam away.",
+          "pt": "Os outros piratas pularam do navio e fugiram nadando.",
+          "words": [
+            {
+              "id": "the-other-pirates",
+              "match": "The other pirates",
+              "meaning": "os outros piratas"
+            },
+            {
+              "id": "jumped-off-the-ship",
+              "match": "jumped off the ship",
+              "meaning": "pularam do navio"
+            },
+            {
+              "id": "and-swam-away",
+              "match": "and swam away",
+              "meaning": "e foram embora nadando"
+            }
+          ]
+        },
+        {
+          "id": "hooray-for-peter-pan-shouted",
+          "en": "“Hooray for Peter Pan!” shouted the children.",
+          "pt": "“Viva Peter Pan!”, gritaram as crianças.",
+          "words": [
+            {
+              "id": "hooray-for",
+              "match": "Hooray for",
+              "meaning": "viva"
+            },
+            {
+              "id": "peter-pan",
+              "match": "Peter Pan",
+              "meaning": "Peter Pan"
+            },
+            {
+              "id": "shouted-the-children",
+              "match": "shouted the children",
+              "meaning": "gritaram as crianças"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-open-window",
+      "title": "The Open Window",
+      "titlePt": "A janela aberta",
+      "image": "the-open-window",
+      "sentences": [
+        {
+          "id": "now-it-was-time-to",
+          "en": "Now it was time to fly home.",
+          "pt": "Agora era hora de voar para casa.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "it-was-time",
+              "match": "it was time",
+              "meaning": "era hora"
+            },
+            {
+              "id": "to-fly-home",
+              "match": "to fly home",
+              "meaning": "de voar para casa"
+            }
+          ]
+        },
+        {
+          "id": "peter-and-tink-got-to",
+          "en": "Peter and Tink got to London before the others.",
+          "pt": "Peter e Sininho chegaram a Londres antes dos outros.",
+          "words": [
+            {
+              "id": "peter-and-tink",
+              "match": "Peter and Tink",
+              "meaning": "Peter e Sininho"
+            },
+            {
+              "id": "got-to-london",
+              "match": "got to London",
+              "meaning": "chegaram a Londres"
+            },
+            {
+              "id": "before-the-others",
+              "match": "before the others",
+              "meaning": "antes dos outros"
+            }
+          ]
+        },
+        {
+          "id": "mom-was-in-the-bedroom",
+          "en": "Mom was in the bedroom. She missed her children very much.",
+          "pt": "A mamãe estava no quarto. Ela sentia muita falta dos filhos.",
+          "words": [
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "a mamãe"
+            },
+            {
+              "id": "was-in-the-bedroom",
+              "match": "was in the bedroom",
+              "meaning": "estava no quarto"
+            },
+            {
+              "id": "she-missed",
+              "match": "She missed",
+              "meaning": "ela sentia falta de"
+            },
+            {
+              "id": "her-children",
+              "match": "her children",
+              "meaning": "os filhos dela"
+            },
+            {
+              "id": "very-much",
+              "match": "very much",
+              "meaning": "muito"
+            }
+          ]
+        },
+        {
+          "id": "she-kept-the-window-open",
+          "en": "She kept the window open for them every night.",
+          "pt": "Ela deixava a janela aberta para eles todas as noites.",
+          "words": [
+            {
+              "id": "she-kept",
+              "match": "She kept",
+              "meaning": "ela mantinha (passado de “keep”)"
+            },
+            {
+              "id": "the-window-open",
+              "match": "the window open",
+              "meaning": "a janela aberta"
+            },
+            {
+              "id": "for-them",
+              "match": "for them",
+              "meaning": "para eles"
+            },
+            {
+              "id": "every-night",
+              "match": "every night",
+              "meaning": "todas as noites"
+            }
+          ]
+        },
+        {
+          "id": "quick-tink-close-the-window",
+          "en": "“Quick, Tink, close the window!” said Peter.",
+          "pt": "“Rápido, Sininho, feche a janela!”, disse Peter.",
+          "words": [
+            {
+              "id": "quick",
+              "match": "Quick",
+              "meaning": "rápido"
+            },
+            {
+              "id": "tink",
+              "match": "Tink",
+              "meaning": "Sininho"
+            },
+            {
+              "id": "close-the-window",
+              "match": "close the window",
+              "meaning": "feche a janela"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            }
+          ]
+        },
+        {
+          "id": "then-wendy-will-think-her",
+          "en": "“Then Wendy will think her mom doesn’t want her, and she’ll come back with me.”",
+          "pt": "“Assim a Wendy vai pensar que a mãe não a quer, e vai voltar comigo.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "assim"
+            },
+            {
+              "id": "wendy-will-think",
+              "match": "Wendy will think",
+              "meaning": "a Wendy vai pensar"
+            },
+            {
+              "id": "her-mom",
+              "match": "her mom",
+              "meaning": "a mãe dela"
+            },
+            {
+              "id": "doesnt-want-her",
+              "match": "doesn’t want her",
+              "meaning": "não a quer"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "shell-come-back",
+              "match": "she’ll come back",
+              "meaning": "ela vai voltar (“she will”)"
+            },
+            {
+              "id": "with-me",
+              "match": "with me",
+              "meaning": "comigo"
+            }
+          ]
+        },
+        {
+          "id": "but-then-he-saw-tears",
+          "en": "But then he saw tears in the mother’s eyes.",
+          "pt": "Mas então ele viu lágrimas nos olhos da mãe.",
+          "words": [
+            {
+              "id": "but-then",
+              "match": "But then",
+              "meaning": "mas então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu"
+            },
+            {
+              "id": "tears",
+              "match": "tears",
+              "meaning": "lágrimas"
+            },
+            {
+              "id": "in-the-mothers-eyes",
+              "match": "in the mother’s eyes",
+              "meaning": "nos olhos da mãe"
+            }
+          ]
+        },
+        {
+          "id": "oh-all-right-he-said",
+          "en": "“Oh, all right,” he said, and he opened the window again.",
+          "pt": "“Ah, está bem”, disse ele, e abriu a janela de novo.",
+          "words": [
+            {
+              "id": "oh-all-right",
+              "match": "Oh, all right",
+              "meaning": "ah, está bem"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-opened-the-window",
+              "match": "he opened the window",
+              "meaning": "ele abriu a janela"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "soon-wendy-john-and-michael",
+          "en": "Soon Wendy, John, and Michael flew into the room.",
+          "pt": "Logo Wendy, John e Michael entraram voando no quarto.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "john",
+              "match": "John",
+              "meaning": "John (João)"
+            },
+            {
+              "id": "and-michael",
+              "match": "and Michael",
+              "meaning": "e Michael (Miguel)"
+            },
+            {
+              "id": "flew-into",
+              "match": "flew into",
+              "meaning": "entraram voando em"
+            },
+            {
+              "id": "the-room",
+              "match": "the room",
+              "meaning": "o quarto"
+            }
+          ]
+        },
+        {
+          "id": "when-mom-saw-them-she",
+          "en": "When Mom saw them, she thought she was dreaming.",
+          "pt": "Quando a mamãe os viu, achou que estava sonhando.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "a mamãe"
+            },
+            {
+              "id": "saw-them",
+              "match": "saw them",
+              "meaning": "os viu"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "ela achou"
+            },
+            {
+              "id": "she-was-dreaming",
+              "match": "she was dreaming",
+              "meaning": "que estava sonhando"
+            }
+          ]
+        },
+        {
+          "id": "mom-were-home-said-wendy",
+          "en": "“Mom, we’re home!” said Wendy.",
+          "pt": "“Mãe, chegamos em casa!”, disse Wendy.",
+          "words": [
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "mãe"
+            },
+            {
+              "id": "were-home",
+              "match": "we’re home",
+              "meaning": "estamos em casa (“we are”)"
+            },
+            {
+              "id": "said-wendy",
+              "match": "said Wendy",
+              "meaning": "disse Wendy"
+            }
+          ]
+        },
+        {
+          "id": "mom-cried-with-joy-and",
+          "en": "Mom cried with joy and held all three in her arms.",
+          "pt": "A mamãe chorou de alegria e abraçou os três.",
+          "words": [
+            {
+              "id": "mom",
+              "match": "Mom",
+              "meaning": "a mamãe"
+            },
+            {
+              "id": "cried-with-joy",
+              "match": "cried with joy",
+              "meaning": "chorou de alegria"
+            },
+            {
+              "id": "and-held",
+              "match": "and held",
+              "meaning": "e abraçou (“held” é o passado de “hold”)"
+            },
+            {
+              "id": "all-three",
+              "match": "all three",
+              "meaning": "os três"
+            },
+            {
+              "id": "in-her-arms",
+              "match": "in her arms",
+              "meaning": "nos braços"
+            }
+          ]
+        },
+        {
+          "id": "then-dad-and-nana-ran",
+          "en": "Then Dad and Nana ran in, and everybody hugged.",
+          "pt": "Então o papai e a Nana entraram correndo, e todos se abraçaram.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "dad-and-nana",
+              "match": "Dad and Nana",
+              "meaning": "o papai e a Nana"
+            },
+            {
+              "id": "ran-in",
+              "match": "ran in",
+              "meaning": "entraram correndo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "everybody-hugged",
+              "match": "everybody hugged",
+              "meaning": "todos se abraçaram"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goodbye-peter",
+      "title": "Goodbye, Peter",
+      "titlePt": "Adeus, Peter",
+      "image": "goodbye-peter",
+      "sentences": [
+        {
+          "id": "the-lost-boys-came-to",
+          "en": "The Lost Boys came to the house too.",
+          "pt": "Os Meninos Perdidos também vieram para a casa.",
+          "words": [
+            {
+              "id": "the-lost-boys",
+              "match": "The Lost Boys",
+              "meaning": "os Meninos Perdidos"
+            },
+            {
+              "id": "came-to-the-house",
+              "match": "came to the house",
+              "meaning": "vieram para a casa"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "there-is-room-for-all",
+          "en": "“There is room for all of you,” said Mom, and now they had a family.",
+          "pt": "“Há lugar para todos vocês”, disse a mamãe, e agora eles tinham uma família.",
+          "words": [
+            {
+              "id": "there-is-room",
+              "match": "There is room",
+              "meaning": "há lugar"
+            },
+            {
+              "id": "for-all-of-you",
+              "match": "for all of you",
+              "meaning": "para todos vocês"
+            },
+            {
+              "id": "said-mom",
+              "match": "said Mom",
+              "meaning": "disse a mamãe"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "they-had-a-family",
+              "match": "they had a family",
+              "meaning": "eles tinham uma família"
+            }
+          ]
+        },
+        {
+          "id": "you-can-live-with-us",
+          "en": "“You can live with us too, Peter,” she said.",
+          "pt": "“Você também pode morar conosco, Peter”, disse ela.",
+          "words": [
+            {
+              "id": "you-can-live",
+              "match": "You can live",
+              "meaning": "você pode morar"
+            },
+            {
+              "id": "with-us-too",
+              "match": "with us too",
+              "meaning": "conosco também"
+            },
+            {
+              "id": "peter",
+              "match": "Peter",
+              "meaning": "Peter"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            }
+          ]
+        },
+        {
+          "id": "would-i-have-to-go",
+          "en": "“Would I have to go to school and grow up?” asked Peter.",
+          "pt": "“Eu teria que ir à escola e crescer?”, perguntou Peter.",
+          "words": [
+            {
+              "id": "would-i-have-to",
+              "match": "Would I have to",
+              "meaning": "eu teria que"
+            },
+            {
+              "id": "go-to-school",
+              "match": "go to school",
+              "meaning": "ir à escola"
+            },
+            {
+              "id": "and-grow-up",
+              "match": "and grow up",
+              "meaning": "e crescer"
+            },
+            {
+              "id": "asked-peter",
+              "match": "asked Peter",
+              "meaning": "perguntou Peter"
+            }
+          ]
+        },
+        {
+          "id": "yes-one-day-said-mom",
+          "en": "“Yes, one day,” said Mom.",
+          "pt": "“Sim, um dia”, disse a mamãe.",
+          "words": [
+            {
+              "id": "yes",
+              "match": "Yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "one-day",
+              "match": "one day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "said-mom",
+              "match": "said Mom",
+              "meaning": "disse a mamãe"
+            }
+          ]
+        },
+        {
+          "id": "then-no-thank-you-said",
+          "en": "“Then no, thank you,” said Peter. “I want to be a boy and have fun!”",
+          "pt": "“Então não, obrigado”, disse Peter. “Eu quero ser menino e me divertir!”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "no-thank-you",
+              "match": "no, thank you",
+              "meaning": "não, obrigado"
+            },
+            {
+              "id": "said-peter",
+              "match": "said Peter",
+              "meaning": "disse Peter"
+            },
+            {
+              "id": "i-want-to-be-a-boy",
+              "match": "I want to be a boy",
+              "meaning": "eu quero ser menino"
+            },
+            {
+              "id": "and-have-fun",
+              "match": "and have fun",
+              "meaning": "e me divertir"
+            }
+          ]
+        },
+        {
+          "id": "he-flew-to-the-window",
+          "en": "He flew to the window and looked at Wendy.",
+          "pt": "Ele voou até a janela e olhou para Wendy.",
+          "words": [
+            {
+              "id": "he-flew-to",
+              "match": "He flew to",
+              "meaning": "ele voou até"
+            },
+            {
+              "id": "the-window",
+              "match": "the window",
+              "meaning": "a janela"
+            },
+            {
+              "id": "and-looked-at",
+              "match": "and looked at",
+              "meaning": "e olhou para"
+            },
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            }
+          ]
+        },
+        {
+          "id": "goodbye-wendy-he-said-with",
+          "en": "“Goodbye, Wendy,” he said with a smile.",
+          "pt": "“Adeus, Wendy”, disse ele, sorrindo.",
+          "words": [
+            {
+              "id": "goodbye",
+              "match": "Goodbye",
+              "meaning": "adeus"
+            },
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "with-a-smile",
+              "match": "with a smile",
+              "meaning": "com um sorriso"
+            }
+          ]
+        },
+        {
+          "id": "wendy-waved-until-he-was",
+          "en": "Wendy waved until he was only a small light among the stars.",
+          "pt": "Wendy acenou até ele virar só uma luzinha entre as estrelas.",
+          "words": [
+            {
+              "id": "wendy",
+              "match": "Wendy",
+              "meaning": "Wendy"
+            },
+            {
+              "id": "waved",
+              "match": "waved",
+              "meaning": "acenou"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "he-was-only",
+              "match": "he was only",
+              "meaning": "ele fosse apenas"
+            },
+            {
+              "id": "a-small-light",
+              "match": "a small light",
+              "meaning": "uma luzinha"
+            },
+            {
+              "id": "among-the-stars",
+              "match": "among the stars",
+              "meaning": "entre as estrelas"
+            }
+          ]
+        },
+        {
+          "id": "all-children-grow-up-except",
+          "en": "All children grow up, except one.",
+          "pt": "Todas as crianças crescem, menos uma.",
+          "words": [
+            {
+              "id": "all-children",
+              "match": "All children",
+              "meaning": "todas as crianças"
+            },
+            {
+              "id": "grow-up",
+              "match": "grow up",
+              "meaning": "crescem"
+            },
+            {
+              "id": "except-one",
+              "match": "except one",
+              "meaning": "menos uma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
