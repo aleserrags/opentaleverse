@@ -101,6 +101,41 @@ magick montage capa.png cena02.png cena03.png … -tile 4x -geometry 480x480+6+6
 - Um pedido de edição pode refazer a imagem inteira. Depois de qualquer edição, reinspecione a imagem toda, não só o trecho corrigido, e refaça o procedimento das mãos do zero na mão nova.
 - Para peças de roupa, use ordem explícita (“sem bolsos nas costas do colete”) e diga o que o lugar deve mostrar.
 - Atualize o prompt do arquivo `prompts/` para que ele reproduza a imagem aceita.
+- Se o resto da imagem está bom, não aceite a resposta inteira do gerador: use a [composição local](#fundo-base-e-composição-local).
+
+## Fundo base e composição local
+
+Gerar uma cena de novo para corrigir um trecho ou igualar o cenário costuma trocar um problema por outro: o gerador redesenha rostos, mãos, roupas e móveis que já estavam certos. Quando o resto está bom, monte a correção por composição: cada pixel vem de uma versão conhecida e só a área escolhida muda.
+
+### Fundo base do cenário
+
+1. **Planeje no storyboard.** Lugar que aparece em duas ou mais cenas ganha um fundo base antes de gerar essas cenas, com prompt próprio em `prompts/` e arquivo em `originals/` (por exemplo, `quarto-base.png`). É referência interna e não é publicado.
+2. **Crie o lugar vazio.** Gere-o sem personagens ou, se já houver uma cena aceita, peça para tirar dela só pessoas e animais, mantendo a câmera. Diga no prompt quantos móveis há, quais são iguais, onde fica cada um e que portas e passagens ficam livres.
+3. **Revise-o como uma cena.** Conte os móveis e confira perspectiva, apoio no chão e passagens: todas as cenas herdam os erros dele.
+4. **Gere as cenas sobre ele.** Anexe o fundo base como primeira imagem e escreva que o lugar é exatamente aquele, com a mesma câmera. As outras referências servem só para os personagens e o que cada um faz.
+5. **Aplique a todas as cenas do lugar,** inclusive à que deu origem ao fundo: se a versão vazia mudou o alinhamento ou a perspectiva, a cena de origem passa a destoar. Compare todas lado a lado. Numa cena já aprovada, avise o responsável antes de mexer.
+
+### Aproveitar só o trecho corrigido
+
+Para pose, corda, mão, objeto ou outro detalhe:
+
+1. Peça a correção anexando a imagem exata, sem usar outras imagens do chat, e diga o que muda e o que fica.
+2. Compare a resposta com a anterior por uma imagem de diferença. Se o enquadramento deslocou ou mudou de escala, o trecho não encaixa.
+3. Recorte da nova só a área corrigida, com máscara de borda suave, e cole sobre a anterior. Termine a máscara em contornos do desenho ou em áreas lisas e procure sobras da versão antiga, como uma barra de vestido duplicada ou um pedaço de corda solto.
+
+### Trocar só o fundo
+
+Quando as figuras e a ação estão boas e o cenário não bate com o fundo base:
+
+1. Recorte as figuras pelo contorno real, por segmentação. Um polígono à mão deixa restos do cenário antigo em volta de cabelos e pelos.
+2. Antes de juntar ao fundo, confira o recorte sobre uma cor chapada, como magenta, em especial cachos, pelos e frestas entre braços e corpos.
+3. Mantenha da cena o que apoia as figuras no chão (pés, patas e sombras) e faça em degradê a passagem onde o piso ou o tapete se encontram.
+4. Isso só serve quando o fundo base e a cena têm a mesma câmera, a mesma luz e a mesma escala. Se não têm, gere a cena de novo sobre o fundo base.
+
+### Conferir e registrar
+
+- Verifique que as dimensões são as mesmas e que nenhum pixel mudou fora da máscara. Isso só prova o limite da edição: veja a imagem inteira no tamanho do leitor, amplie contornos e emendas e refaça a revisão de mãos, anatomia e continuidade.
+- Guarde a versão anterior, anote o retoque no prompt da cena (`## Correção aplicada`) e na revisão de arte do `storyboard.md` e só então reimporte.
 
 ## Exemplos reais
 
