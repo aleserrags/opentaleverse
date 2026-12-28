@@ -1,0 +1,4214 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-snow-queen",
+  "title": "The Snow Queen",
+  "titlePt": "A Rainha da Neve",
+  "level": "A2",
+  "description": "Um caco de um espelho mágico deixa o coração de Kay gelado, e a Rainha da Neve o leva embora. Sua amiga Gerda atravessa florestas e campos de neve para encontrá-lo. Será que o carinho dela consegue derreter o gelo?",
+  "sources": [
+    {
+      "title": "The Snow Queen — H. C. Andersen (1844), em Andersen's Fairy Tales, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1597",
+      "license": "Obra de Hans Christian Andersen (1805–1875), em domínio público no Brasil; tradução em inglês consultada como referência de enredo. Adaptação reduzida, sem as referências religiosas e com cortes para o público infantil. Texto, canção, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "roses-on-the-roof",
+      "title": "Roses on the Roof",
+      "titlePt": "Rosas no telhado",
+      "image": "roses-on-the-roof",
+      "sentences": [
+        {
+          "id": "gerda-and-kay-lived-in",
+          "en": "Gerda and Kay lived in a big city.",
+          "pt": "Gerda e Kay moravam numa cidade grande.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) and Kay lived in a big city.",
+          "words": [
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda (nome de menina)",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "and-kay",
+              "match": "and Kay",
+              "meaning": "e Kay (nome de menino)"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "moravam (passado de “live”)"
+            },
+            {
+              "id": "in-a-big-city",
+              "match": "in a big city",
+              "meaning": "numa cidade grande"
+            }
+          ]
+        },
+        {
+          "id": "their-two-small-windows-were",
+          "en": "Their two small windows were very close to each other.",
+          "pt": "As duas janelinhas deles ficavam bem perto uma da outra.",
+          "words": [
+            {
+              "id": "their-two-small-windows",
+              "match": "Their two small windows",
+              "meaning": "as duas janelinhas deles"
+            },
+            {
+              "id": "were",
+              "match": "were",
+              "meaning": "ficavam"
+            },
+            {
+              "id": "very-close",
+              "match": "very close",
+              "meaning": "muito perto"
+            },
+            {
+              "id": "to-each-other",
+              "match": "to each other",
+              "meaning": "uma da outra"
+            }
+          ]
+        },
+        {
+          "id": "between-the-two-windows-there",
+          "en": "Between the two windows, there was a little garden with red roses.",
+          "pt": "Entre as duas janelas, havia um jardinzinho com rosas vermelhas.",
+          "words": [
+            {
+              "id": "between",
+              "match": "Between",
+              "meaning": "entre"
+            },
+            {
+              "id": "the-two-windows",
+              "match": "the two windows",
+              "meaning": "as duas janelas"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-little-garden",
+              "match": "a little garden",
+              "meaning": "um jardinzinho"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "red-roses",
+              "match": "red roses",
+              "meaning": "rosas vermelhas"
+            }
+          ]
+        },
+        {
+          "id": "gerda-and-kay-were-not",
+          "en": "Gerda and Kay were not brother and sister, but they were best friends.",
+          "pt": "Gerda e Kay não eram irmãos, mas eram melhores amigos.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) and Kay were not brother and sister, but they were best friends.",
+          "words": [
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "and-kay",
+              "match": "and Kay",
+              "meaning": "e Kay"
+            },
+            {
+              "id": "were-not",
+              "match": "were not",
+              "meaning": "não eram"
+            },
+            {
+              "id": "brother-and-sister",
+              "match": "brother and sister",
+              "meaning": "irmão e irmã"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-were",
+              "match": "they were",
+              "meaning": "eles eram"
+            },
+            {
+              "id": "best-friends",
+              "match": "best friends",
+              "meaning": "melhores amigos"
+            }
+          ]
+        },
+        {
+          "id": "in-summer-they-sat-on",
+          "en": "In summer, they sat on two little chairs among the flowers and sang.",
+          "pt": "No verão, eles se sentavam em duas cadeirinhas entre as flores e cantavam.",
+          "words": [
+            {
+              "id": "in-summer",
+              "match": "In summer",
+              "meaning": "no verão"
+            },
+            {
+              "id": "they-sat",
+              "match": "they sat",
+              "meaning": "eles se sentavam (passado de “sit”)"
+            },
+            {
+              "id": "on-two-little-chairs",
+              "match": "on two little chairs",
+              "meaning": "em duas cadeirinhas"
+            },
+            {
+              "id": "among-the-flowers",
+              "match": "among the flowers",
+              "meaning": "entre as flores"
+            },
+            {
+              "id": "and-sang",
+              "match": "and sang",
+              "meaning": "e cantavam (passado de “sing”)"
+            }
+          ]
+        },
+        {
+          "id": "red-roses-grow-the-sun",
+          "en": "“Red roses grow, the sun is bright,” they sang. “A friend is warm like summer light.”",
+          "pt": "“As rosas crescem, o sol brilha”, cantavam eles. “Um amigo aquece como a luz do verão.”",
+          "words": [
+            {
+              "id": "red-roses-grow",
+              "match": "Red roses grow",
+              "meaning": "rosas vermelhas crescem (verso da canção)"
+            },
+            {
+              "id": "the-sun-is-bright",
+              "match": "the sun is bright",
+              "meaning": "o sol brilha forte"
+            },
+            {
+              "id": "they-sang",
+              "match": "they sang",
+              "meaning": "cantavam eles"
+            },
+            {
+              "id": "a-friend",
+              "match": "A friend",
+              "meaning": "um amigo"
+            },
+            {
+              "id": "is-warm",
+              "match": "is warm",
+              "meaning": "é quente, aquece"
+            },
+            {
+              "id": "like-summer-light",
+              "match": "like summer light",
+              "meaning": "como a luz do verão"
+            }
+          ]
+        },
+        {
+          "id": "one-evening-kays-grandmother-told",
+          "en": "One evening, Kay’s grandmother told them about the Snow Queen.",
+          "pt": "Certa noite, a avó de Kay contou a eles sobre a Rainha da Neve.",
+          "words": [
+            {
+              "id": "one-evening",
+              "match": "One evening",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "kays-grandmother",
+              "match": "Kay’s grandmother",
+              "meaning": "a avó de Kay"
+            },
+            {
+              "id": "told-them",
+              "match": "told them",
+              "meaning": "contou a eles (passado de “tell”)"
+            },
+            {
+              "id": "about",
+              "match": "about",
+              "meaning": "sobre"
+            },
+            {
+              "id": "the-snow-queen",
+              "match": "the Snow Queen",
+              "meaning": "a Rainha da Neve"
+            }
+          ]
+        },
+        {
+          "id": "in-winter-snowflakes-fly-like",
+          "en": "“In winter, snowflakes fly like white bees,” she said, “and they have a queen.”",
+          "pt": "“No inverno, os flocos de neve voam como abelhas brancas”, disse ela, “e elas têm uma rainha.”",
+          "words": [
+            {
+              "id": "in-winter",
+              "match": "In winter",
+              "meaning": "no inverno"
+            },
+            {
+              "id": "snowflakes",
+              "match": "snowflakes",
+              "meaning": "os flocos de neve"
+            },
+            {
+              "id": "fly",
+              "match": "fly",
+              "meaning": "voam"
+            },
+            {
+              "id": "like-white-bees",
+              "match": "like white bees",
+              "meaning": "como abelhas brancas"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-have",
+              "match": "they have",
+              "meaning": "elas têm"
+            },
+            {
+              "id": "a-queen",
+              "match": "a queen",
+              "meaning": "uma rainha"
+            }
+          ]
+        },
+        {
+          "id": "she-flies-through-the-night",
+          "en": "“She flies through the night and looks in at the windows.”",
+          "pt": "“Ela voa pela noite e espia pelas janelas.”",
+          "words": [
+            {
+              "id": "she-flies",
+              "match": "She flies",
+              "meaning": "ela voa"
+            },
+            {
+              "id": "through-the-night",
+              "match": "through the night",
+              "meaning": "pela noite"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "looks-in",
+              "match": "looks in",
+              "meaning": "espia para dentro"
+            },
+            {
+              "id": "at-the-windows",
+              "match": "at the windows",
+              "meaning": "pelas janelas"
+            }
+          ]
+        },
+        {
+          "id": "let-her-come-in-said",
+          "en": "“Let her come in!” said Kay. “I will put her on the stove, and she will melt!”",
+          "pt": "“Ela que entre!”, disse Kay. “Eu vou colocá-la em cima do fogão, e ela vai derreter!”",
+          "words": [
+            {
+              "id": "let-her-come-in",
+              "match": "Let her come in",
+              "meaning": "ela que entre"
+            },
+            {
+              "id": "said-kay",
+              "match": "said Kay",
+              "meaning": "disse Kay"
+            },
+            {
+              "id": "i-will-put-her",
+              "match": "I will put her",
+              "meaning": "eu vou colocá-la"
+            },
+            {
+              "id": "on-the-stove",
+              "match": "on the stove",
+              "meaning": "em cima do fogão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-will-melt",
+              "match": "she will melt",
+              "meaning": "ela vai derreter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-trolls-mirror",
+      "title": "The Troll’s Mirror",
+      "titlePt": "O espelho do troll",
+      "image": "the-trolls-mirror",
+      "sentences": [
+        {
+          "id": "far-away-there-lived-a",
+          "en": "Far away, there lived a wicked troll.",
+          "pt": "Bem longe dali, vivia um troll malvado.",
+          "words": [
+            {
+              "id": "far-away",
+              "match": "Far away",
+              "meaning": "bem longe"
+            },
+            {
+              "id": "there-lived",
+              "match": "there lived",
+              "meaning": "vivia"
+            },
+            {
+              "id": "a-wicked-troll",
+              "match": "a wicked troll",
+              "meaning": "um troll malvado (“troll” é uma criatura travessa dos contos nórdicos)"
+            }
+          ]
+        },
+        {
+          "id": "one-day-he-made-a",
+          "en": "One day, he made a magic mirror.",
+          "pt": "Um dia, ele fez um espelho mágico.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "he-made",
+              "match": "he made",
+              "meaning": "ele fez (passado de “make”)"
+            },
+            {
+              "id": "a-magic-mirror",
+              "match": "a magic mirror",
+              "meaning": "um espelho mágico"
+            }
+          ]
+        },
+        {
+          "id": "beautiful-things-looked-ugly-in",
+          "en": "Beautiful things looked ugly in it, and ugly things looked even worse.",
+          "pt": "Nele, as coisas bonitas pareciam feias, e as coisas feias pareciam ainda piores.",
+          "words": [
+            {
+              "id": "beautiful-things",
+              "match": "Beautiful things",
+              "meaning": "coisas bonitas"
+            },
+            {
+              "id": "looked-ugly",
+              "match": "looked ugly",
+              "meaning": "pareciam feias"
+            },
+            {
+              "id": "in-it",
+              "match": "in it",
+              "meaning": "nele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "ugly-things",
+              "match": "ugly things",
+              "meaning": "coisas feias"
+            },
+            {
+              "id": "looked-even-worse",
+              "match": "looked even worse",
+              "meaning": "pareciam ainda piores"
+            }
+          ]
+        },
+        {
+          "id": "the-troll-thought-this-was",
+          "en": "The troll thought this was very funny.",
+          "pt": "O troll achava isso muito engraçado.",
+          "words": [
+            {
+              "id": "the-troll",
+              "match": "The troll",
+              "meaning": "o troll"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "achava (passado de “think”)"
+            },
+            {
+              "id": "this-was",
+              "match": "this was",
+              "meaning": "que isso era"
+            },
+            {
+              "id": "very-funny",
+              "match": "very funny",
+              "meaning": "muito engraçado"
+            }
+          ]
+        },
+        {
+          "id": "he-took-it-up-a",
+          "en": "He took it up a high mountain to laugh at the world.",
+          "pt": "Ele levou o espelho para o alto de uma montanha para rir do mundo.",
+          "words": [
+            {
+              "id": "he-took-it",
+              "match": "He took it",
+              "meaning": "ele o levou (passado de “take”)"
+            },
+            {
+              "id": "up-a-high-mountain",
+              "match": "up a high mountain",
+              "meaning": "para o alto de uma montanha"
+            },
+            {
+              "id": "to-laugh-at",
+              "match": "to laugh at",
+              "meaning": "para rir de"
+            },
+            {
+              "id": "the-world",
+              "match": "the world",
+              "meaning": "o mundo"
+            }
+          ]
+        },
+        {
+          "id": "but-the-mirror-shook-so",
+          "en": "But the mirror shook so hard that it slipped from his hands.",
+          "pt": "Mas o espelho tremeu tanto que escorregou das mãos dele.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-mirror",
+              "match": "the mirror",
+              "meaning": "o espelho"
+            },
+            {
+              "id": "shook",
+              "match": "shook",
+              "meaning": "tremeu (passado de “shake”)"
+            },
+            {
+              "id": "so-hard",
+              "match": "so hard",
+              "meaning": "com tanta força"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "it-slipped",
+              "match": "it slipped",
+              "meaning": "ele escorregou"
+            },
+            {
+              "id": "from-his-hands",
+              "match": "from his hands",
+              "meaning": "das mãos dele"
+            }
+          ]
+        },
+        {
+          "id": "it-fell-to-the-earth",
+          "en": "It fell to the earth and broke into millions of tiny pieces.",
+          "pt": "Ele caiu na terra e se quebrou em milhões de pedacinhos.",
+          "words": [
+            {
+              "id": "it-fell",
+              "match": "It fell",
+              "meaning": "ele caiu (passado de “fall”)"
+            },
+            {
+              "id": "to-the-earth",
+              "match": "to the earth",
+              "meaning": "na terra"
+            },
+            {
+              "id": "and-broke",
+              "match": "and broke",
+              "meaning": "e se quebrou (passado de “break”)"
+            },
+            {
+              "id": "into-millions",
+              "match": "into millions",
+              "meaning": "em milhões"
+            },
+            {
+              "id": "of-tiny-pieces",
+              "match": "of tiny pieces",
+              "meaning": "de pedacinhos"
+            }
+          ]
+        },
+        {
+          "id": "some-pieces-were-as-small",
+          "en": "Some pieces were as small as grains of sand, and the wind carried them everywhere.",
+          "pt": "Alguns pedaços eram pequenos como grãos de areia, e o vento os levou para todo lado.",
+          "words": [
+            {
+              "id": "some-pieces",
+              "match": "Some pieces",
+              "meaning": "alguns pedaços"
+            },
+            {
+              "id": "were",
+              "match": "were",
+              "meaning": "eram"
+            },
+            {
+              "id": "as-small-as",
+              "match": "as small as",
+              "meaning": "tão pequenos quanto"
+            },
+            {
+              "id": "grains-of-sand",
+              "match": "grains of sand",
+              "meaning": "grãos de areia"
+            },
+            {
+              "id": "and-the-wind",
+              "match": "and the wind",
+              "meaning": "e o vento"
+            },
+            {
+              "id": "carried-them",
+              "match": "carried them",
+              "meaning": "os levou"
+            },
+            {
+              "id": "everywhere",
+              "match": "everywhere",
+              "meaning": "para todo lado"
+            }
+          ]
+        },
+        {
+          "id": "when-a-piece-got-into",
+          "en": "When a piece got into someone’s eye, that person saw only bad things.",
+          "pt": "Quando um caco entrava no olho de alguém, essa pessoa só via coisas ruins.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "a-piece",
+              "match": "a piece",
+              "meaning": "um pedaço, um caco"
+            },
+            {
+              "id": "got-into",
+              "match": "got into",
+              "meaning": "entrava em"
+            },
+            {
+              "id": "someones-eye",
+              "match": "someone’s eye",
+              "meaning": "o olho de alguém"
+            },
+            {
+              "id": "that-person",
+              "match": "that person",
+              "meaning": "essa pessoa"
+            },
+            {
+              "id": "saw-only",
+              "match": "saw only",
+              "meaning": "só via (“saw” é o passado de “see”)"
+            },
+            {
+              "id": "bad-things",
+              "match": "bad things",
+              "meaning": "coisas ruins"
+            }
+          ]
+        },
+        {
+          "id": "when-a-piece-got-into-2",
+          "en": "When a piece got into someone’s heart, it became as cold as ice.",
+          "pt": "Quando um caco entrava no coração de alguém, o coração ficava frio como gelo.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "a-piece",
+              "match": "a piece",
+              "meaning": "um caco"
+            },
+            {
+              "id": "got-into",
+              "match": "got into",
+              "meaning": "entrava em"
+            },
+            {
+              "id": "someones-heart",
+              "match": "someone’s heart",
+              "meaning": "o coração de alguém"
+            },
+            {
+              "id": "it-became",
+              "match": "it became",
+              "meaning": "ele ficava (passado de “become”)"
+            },
+            {
+              "id": "as-cold-as-ice",
+              "match": "as cold as ice",
+              "meaning": "frio como gelo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-piece-of-glass",
+      "title": "A Piece of Glass",
+      "titlePt": "Um caco de vidro",
+      "image": "a-piece-of-glass",
+      "sentences": [
+        {
+          "id": "one-summer-day-kay-and",
+          "en": "One summer day, Kay and Gerda were looking at a picture book.",
+          "pt": "Num dia de verão, Kay e Gerda estavam olhando um livro de figuras.",
+          "speech": "One summer day, Kay and [Gerda](/ɡˈɜɹdə/) were looking at a picture book.",
+          "words": [
+            {
+              "id": "one-summer-day",
+              "match": "One summer day",
+              "meaning": "num dia de verão"
+            },
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "and-gerda",
+              "match": "and Gerda",
+              "meaning": "e Gerda",
+              "phonemes": "ænd ɡˈɜɹdə"
+            },
+            {
+              "id": "were-looking-at",
+              "match": "were looking at",
+              "meaning": "estavam olhando"
+            },
+            {
+              "id": "a-picture-book",
+              "match": "a picture book",
+              "meaning": "um livro de figuras"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-kay-shouted-ouch-something",
+          "en": "Suddenly, Kay shouted, “Ouch! Something hurt my heart! And there is something in my eye!”",
+          "pt": "De repente, Kay gritou: “Ai! Alguma coisa machucou meu coração! E tem alguma coisa no meu olho!”",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "kay-shouted",
+              "match": "Kay shouted",
+              "meaning": "Kay gritou"
+            },
+            {
+              "id": "ouch",
+              "match": "Ouch",
+              "meaning": "ai!"
+            },
+            {
+              "id": "something-hurt",
+              "match": "Something hurt",
+              "meaning": "alguma coisa machucou"
+            },
+            {
+              "id": "my-heart",
+              "match": "my heart",
+              "meaning": "o meu coração"
+            },
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "there-is-something",
+              "match": "there is something",
+              "meaning": "tem alguma coisa"
+            },
+            {
+              "id": "in-my-eye",
+              "match": "in my eye",
+              "meaning": "no meu olho"
+            }
+          ]
+        },
+        {
+          "id": "its-gone-now-said-kay",
+          "en": "“It’s gone now,” said Kay. But it was not gone.",
+          "pt": "“Já saiu”, disse Kay. Mas não tinha saído.",
+          "words": [
+            {
+              "id": "its-gone",
+              "match": "It’s gone",
+              "meaning": "já saiu, sumiu"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "said-kay",
+              "match": "said Kay",
+              "meaning": "disse Kay"
+            },
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-was-not-gone",
+              "match": "it was not gone",
+              "meaning": "não tinha saído"
+            }
+          ]
+        },
+        {
+          "id": "it-was-a-piece-of",
+          "en": "It was a piece of the troll’s mirror, and another piece was in his heart.",
+          "pt": "Era um caco do espelho do troll, e outro caco estava no coração dele.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-piece",
+              "match": "a piece",
+              "meaning": "um caco"
+            },
+            {
+              "id": "of-the-trolls-mirror",
+              "match": "of the troll’s mirror",
+              "meaning": "do espelho do troll"
+            },
+            {
+              "id": "and-another-piece",
+              "match": "and another piece",
+              "meaning": "e outro caco"
+            },
+            {
+              "id": "was-in",
+              "match": "was in",
+              "meaning": "estava em"
+            },
+            {
+              "id": "his-heart",
+              "match": "his heart",
+              "meaning": "o coração dele"
+            }
+          ]
+        },
+        {
+          "id": "from-that-moment-kay-changed",
+          "en": "From that moment, Kay changed.",
+          "pt": "A partir daquele momento, Kay mudou.",
+          "words": [
+            {
+              "id": "from-that-moment",
+              "match": "From that moment",
+              "meaning": "a partir daquele momento"
+            },
+            {
+              "id": "kay-changed",
+              "match": "Kay changed",
+              "meaning": "Kay mudou"
+            }
+          ]
+        },
+        {
+          "id": "these-roses-are-ugly-he",
+          "en": "“These roses are ugly!” he said, and he kicked the flower box.",
+          "pt": "“Essas rosas são feias!”, disse ele, e chutou a caixa de flores.",
+          "words": [
+            {
+              "id": "these-roses",
+              "match": "These roses",
+              "meaning": "essas rosas"
+            },
+            {
+              "id": "are-ugly",
+              "match": "are ugly",
+              "meaning": "são feias"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "and-he-kicked",
+              "match": "and he kicked",
+              "meaning": "e ele chutou"
+            },
+            {
+              "id": "the-flower-box",
+              "match": "the flower box",
+              "meaning": "a caixa de flores"
+            }
+          ]
+        },
+        {
+          "id": "kay-what-are-you-doing",
+          "en": "“Kay, what are you doing?” cried Gerda.",
+          "pt": "“Kay, o que você está fazendo?”, gritou Gerda.",
+          "speech": "“Kay, what are you doing?” cried [Gerda](/ɡˈɜɹdə/).",
+          "words": [
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "what-are-you-doing",
+              "match": "what are you doing",
+              "meaning": "o que você está fazendo"
+            },
+            {
+              "id": "cried-gerda",
+              "match": "cried Gerda",
+              "meaning": "gritou Gerda",
+              "phonemes": "kɹˈId ɡˈɜɹdə"
+            }
+          ]
+        },
+        {
+          "id": "he-pulled-up-a-rose",
+          "en": "He pulled up a rose and climbed back through his window.",
+          "pt": "Ele arrancou uma rosa e voltou para dentro pela janela.",
+          "words": [
+            {
+              "id": "he-pulled-up",
+              "match": "He pulled up",
+              "meaning": "ele arrancou"
+            },
+            {
+              "id": "a-rose",
+              "match": "a rose",
+              "meaning": "uma rosa"
+            },
+            {
+              "id": "and-climbed-back",
+              "match": "and climbed back",
+              "meaning": "e subiu de volta"
+            },
+            {
+              "id": "through-his-window",
+              "match": "through his window",
+              "meaning": "pela janela dele"
+            }
+          ]
+        },
+        {
+          "id": "after-that-day-he-made",
+          "en": "After that day, he made fun of people and did not want to play with Gerda.",
+          "pt": "Depois daquele dia, ele passou a zombar das pessoas e não queria mais brincar com Gerda.",
+          "speech": "After that day, he made fun of people and did not want to play with [Gerda](/ɡˈɜɹdə/).",
+          "words": [
+            {
+              "id": "after-that-day",
+              "match": "After that day",
+              "meaning": "depois daquele dia"
+            },
+            {
+              "id": "he-made-fun-of",
+              "match": "he made fun of",
+              "meaning": "ele zombava de (“make fun of” é zombar)"
+            },
+            {
+              "id": "people",
+              "match": "people",
+              "meaning": "pessoas"
+            },
+            {
+              "id": "and-did-not-want",
+              "match": "and did not want",
+              "meaning": "e não queria"
+            },
+            {
+              "id": "to-play",
+              "match": "to play",
+              "meaning": "brincar"
+            },
+            {
+              "id": "with-gerda",
+              "match": "with Gerda",
+              "meaning": "com Gerda",
+              "phonemes": "wɪð ɡˈɜɹdə"
+            }
+          ]
+        },
+        {
+          "id": "gerda-was-very-sad-but",
+          "en": "Gerda was very sad, but she still loved her friend.",
+          "pt": "Gerda ficou muito triste, mas continuava amando o amigo.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) was very sad, but she still loved her friend.",
+          "words": [
+            {
+              "id": "gerda-was",
+              "match": "Gerda was",
+              "meaning": "Gerda ficou",
+              "phonemes": "ɡˈɜɹdə wʌz"
+            },
+            {
+              "id": "very-sad",
+              "match": "very sad",
+              "meaning": "muito triste"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-still-loved",
+              "match": "she still loved",
+              "meaning": "ela ainda amava"
+            },
+            {
+              "id": "her-friend",
+              "match": "her friend",
+              "meaning": "o amigo dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-white-sled",
+      "title": "The White Sled",
+      "titlePt": "O trenó branco",
+      "image": "the-white-sled",
+      "sentences": [
+        {
+          "id": "when-winter-came-kay-took",
+          "en": "When winter came, Kay took his sled to the big square.",
+          "pt": "Quando o inverno chegou, Kay levou o trenó para a praça grande.",
+          "words": [
+            {
+              "id": "when-winter-came",
+              "match": "When winter came",
+              "meaning": "quando o inverno chegou"
+            },
+            {
+              "id": "kay-took",
+              "match": "Kay took",
+              "meaning": "Kay levou (passado de “take”)"
+            },
+            {
+              "id": "his-sled",
+              "match": "his sled",
+              "meaning": "o trenó dele"
+            },
+            {
+              "id": "to-the-big-square",
+              "match": "to the big square",
+              "meaning": "para a praça grande"
+            }
+          ]
+        },
+        {
+          "id": "that-day-a-large-white",
+          "en": "That day, a large white sled came into the square.",
+          "pt": "Naquele dia, um grande trenó branco entrou na praça.",
+          "words": [
+            {
+              "id": "that-day",
+              "match": "That day",
+              "meaning": "naquele dia"
+            },
+            {
+              "id": "a-large-white-sled",
+              "match": "a large white sled",
+              "meaning": "um grande trenó branco"
+            },
+            {
+              "id": "came-into",
+              "match": "came into",
+              "meaning": "entrou em"
+            },
+            {
+              "id": "the-square",
+              "match": "the square",
+              "meaning": "a praça"
+            }
+          ]
+        },
+        {
+          "id": "the-driver-wore-a-thick",
+          "en": "The driver wore a thick white fur coat and a white fur hat.",
+          "pt": "Quem conduzia usava um casaco grosso de pele branca e um gorro de pele branca.",
+          "words": [
+            {
+              "id": "the-driver",
+              "match": "The driver",
+              "meaning": "quem conduzia"
+            },
+            {
+              "id": "wore",
+              "match": "wore",
+              "meaning": "usava (passado de “wear”)"
+            },
+            {
+              "id": "a-thick-white-fur-coat",
+              "match": "a thick white fur coat",
+              "meaning": "um casaco grosso de pele branca"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-white-fur-hat",
+              "match": "a white fur hat",
+              "meaning": "um gorro de pele branca"
+            }
+          ]
+        },
+        {
+          "id": "kay-quickly-tied-his-little",
+          "en": "Kay quickly tied his little sled to it.",
+          "pt": "Kay depressa amarrou o seu trenozinho nele.",
+          "words": [
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "quickly",
+              "match": "quickly",
+              "meaning": "depressa"
+            },
+            {
+              "id": "tied",
+              "match": "tied",
+              "meaning": "amarrou"
+            },
+            {
+              "id": "his-little-sled",
+              "match": "his little sled",
+              "meaning": "o trenozinho dele"
+            },
+            {
+              "id": "to-it",
+              "match": "to it",
+              "meaning": "nele"
+            }
+          ]
+        },
+        {
+          "id": "the-white-sled-went-faster",
+          "en": "The white sled went faster and faster, and soon it left the city.",
+          "pt": "O trenó branco foi cada vez mais rápido e logo saiu da cidade.",
+          "words": [
+            {
+              "id": "the-white-sled",
+              "match": "The white sled",
+              "meaning": "o trenó branco"
+            },
+            {
+              "id": "went",
+              "match": "went",
+              "meaning": "foi (passado de “go”)"
+            },
+            {
+              "id": "faster-and-faster",
+              "match": "faster and faster",
+              "meaning": "cada vez mais rápido"
+            },
+            {
+              "id": "and-soon",
+              "match": "and soon",
+              "meaning": "e logo"
+            },
+            {
+              "id": "it-left",
+              "match": "it left",
+              "meaning": "ele deixou (passado de “leave”)"
+            },
+            {
+              "id": "the-city",
+              "match": "the city",
+              "meaning": "a cidade"
+            }
+          ]
+        },
+        {
+          "id": "kay-was-scared-and-tried",
+          "en": "Kay was scared and tried to untie his sled, but he could not.",
+          "pt": "Kay ficou com medo e tentou desamarrar o trenó, mas não conseguiu.",
+          "words": [
+            {
+              "id": "kay-was-scared",
+              "match": "Kay was scared",
+              "meaning": "Kay ficou com medo"
+            },
+            {
+              "id": "and-tried",
+              "match": "and tried",
+              "meaning": "e tentou"
+            },
+            {
+              "id": "to-untie",
+              "match": "to untie",
+              "meaning": "desamarrar"
+            },
+            {
+              "id": "his-sled",
+              "match": "his sled",
+              "meaning": "o trenó dele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-could-not",
+              "match": "he could not",
+              "meaning": "ele não conseguiu"
+            }
+          ]
+        },
+        {
+          "id": "at-last-the-big-sled",
+          "en": "At last, the big sled stopped, and the driver stood up.",
+          "pt": "Por fim, o trenó grande parou, e quem conduzia se levantou.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "the-big-sled",
+              "match": "the big sled",
+              "meaning": "o trenó grande"
+            },
+            {
+              "id": "stopped",
+              "match": "stopped",
+              "meaning": "parou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-driver",
+              "match": "the driver",
+              "meaning": "quem conduzia"
+            },
+            {
+              "id": "stood-up",
+              "match": "stood up",
+              "meaning": "se levantou (passado de “stand up”)"
+            }
+          ]
+        },
+        {
+          "id": "it-was-a-tall-beautiful",
+          "en": "It was a tall, beautiful woman: the Snow Queen!",
+          "pt": "Era uma mulher alta e bonita: a Rainha da Neve!",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-tall",
+              "match": "a tall",
+              "meaning": "uma alta"
+            },
+            {
+              "id": "beautiful-woman",
+              "match": "beautiful woman",
+              "meaning": "mulher bonita"
+            },
+            {
+              "id": "the-snow-queen",
+              "match": "the Snow Queen",
+              "meaning": "a Rainha da Neve"
+            }
+          ]
+        },
+        {
+          "id": "you-are-cold-she-said",
+          "en": "“You are cold,” she said, and she kissed him on the forehead.",
+          "pt": "“Você está com frio”, disse ela, e o beijou na testa.",
+          "words": [
+            {
+              "id": "you-are-cold",
+              "match": "You are cold",
+              "meaning": "você está com frio"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "and-she-kissed-him",
+              "match": "and she kissed him",
+              "meaning": "e ela o beijou"
+            },
+            {
+              "id": "on-the-forehead",
+              "match": "on the forehead",
+              "meaning": "na testa"
+            }
+          ]
+        },
+        {
+          "id": "her-kiss-was-colder-than",
+          "en": "Her kiss was colder than ice, but after it, Kay did not feel the cold at all.",
+          "pt": "O beijo dela era mais frio que gelo, mas, depois dele, Kay já não sentia frio nenhum.",
+          "words": [
+            {
+              "id": "her-kiss",
+              "match": "Her kiss",
+              "meaning": "o beijo dela"
+            },
+            {
+              "id": "was-colder-than-ice",
+              "match": "was colder than ice",
+              "meaning": "era mais frio que gelo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "after-it",
+              "match": "after it",
+              "meaning": "depois dele"
+            },
+            {
+              "id": "kay-did-not-feel",
+              "match": "Kay did not feel",
+              "meaning": "Kay não sentia"
+            },
+            {
+              "id": "the-cold",
+              "match": "the cold",
+              "meaning": "o frio"
+            },
+            {
+              "id": "at-all",
+              "match": "at all",
+              "meaning": "nem um pouco"
+            }
+          ]
+        },
+        {
+          "id": "he-forgot-gerda-his-grandmother",
+          "en": "He forgot Gerda, his grandmother, and his home, and he flew away with the Snow Queen.",
+          "pt": "Ele se esqueceu de Gerda, da avó e de casa, e foi embora voando com a Rainha da Neve.",
+          "speech": "He forgot [Gerda](/ɡˈɜɹdə/), his grandmother, and his home, and he flew away with the Snow Queen.",
+          "words": [
+            {
+              "id": "he-forgot",
+              "match": "He forgot",
+              "meaning": "ele se esqueceu de (passado de “forget”)"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "his-grandmother",
+              "match": "his grandmother",
+              "meaning": "a avó dele"
+            },
+            {
+              "id": "and-his-home",
+              "match": "and his home",
+              "meaning": "e a casa dele"
+            },
+            {
+              "id": "and-he-flew-away",
+              "match": "and he flew away",
+              "meaning": "e ele foi embora voando (“flew” é o passado de “fly”)"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "the-snow-queen",
+              "match": "the Snow Queen",
+              "meaning": "a Rainha da Neve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-red-shoes",
+      "title": "The Red Shoes",
+      "titlePt": "Os sapatos vermelhos",
+      "image": "the-red-shoes",
+      "sentences": [
+        {
+          "id": "winter-passed-and-kay-did",
+          "en": "Winter passed, and Kay did not come home.",
+          "pt": "O inverno passou, e Kay não voltou para casa.",
+          "words": [
+            {
+              "id": "winter-passed",
+              "match": "Winter passed",
+              "meaning": "o inverno passou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "kay-did-not-come-home",
+              "match": "Kay did not come home",
+              "meaning": "Kay não voltou para casa"
+            }
+          ]
+        },
+        {
+          "id": "some-people-said-that-he",
+          "en": "Some people said that he was lost in the river, but nobody really knew.",
+          "pt": "Algumas pessoas diziam que ele tinha se perdido no rio, mas ninguém sabia ao certo.",
+          "words": [
+            {
+              "id": "some-people",
+              "match": "Some people",
+              "meaning": "algumas pessoas"
+            },
+            {
+              "id": "said-that",
+              "match": "said that",
+              "meaning": "diziam que"
+            },
+            {
+              "id": "he-was-lost",
+              "match": "he was lost",
+              "meaning": "ele tinha se perdido"
+            },
+            {
+              "id": "in-the-river",
+              "match": "in the river",
+              "meaning": "no rio"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "nobody",
+              "match": "nobody",
+              "meaning": "ninguém"
+            },
+            {
+              "id": "really-knew",
+              "match": "really knew",
+              "meaning": "sabia ao certo (“knew” é o passado de “know”)"
+            }
+          ]
+        },
+        {
+          "id": "when-spring-came-the-sun",
+          "en": "When spring came, the sun and the birds seemed to say, “Kay is not gone!”",
+          "pt": "Quando a primavera chegou, o sol e os passarinhos pareciam dizer: “Kay não se foi!”",
+          "words": [
+            {
+              "id": "when-spring-came",
+              "match": "When spring came",
+              "meaning": "quando a primavera chegou"
+            },
+            {
+              "id": "the-sun",
+              "match": "the sun",
+              "meaning": "o sol"
+            },
+            {
+              "id": "and-the-birds",
+              "match": "and the birds",
+              "meaning": "e os passarinhos"
+            },
+            {
+              "id": "seemed-to-say",
+              "match": "seemed to say",
+              "meaning": "pareciam dizer"
+            },
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "is-not-gone",
+              "match": "is not gone",
+              "meaning": "não se foi"
+            }
+          ]
+        },
+        {
+          "id": "so-gerda-put-on-her",
+          "en": "So Gerda put on her new red shoes and walked to the river early in the morning.",
+          "pt": "Então Gerda calçou os sapatos vermelhos novos e foi até o rio de manhã cedo.",
+          "speech": "So [Gerda](/ɡˈɜɹdə/) put on her new red shoes and walked to the river early in the morning.",
+          "words": [
+            {
+              "id": "so",
+              "match": "So",
+              "meaning": "então"
+            },
+            {
+              "id": "gerda-put-on",
+              "match": "Gerda put on",
+              "meaning": "Gerda calçou (“put on” é vestir ou calçar)",
+              "phonemes": "ɡˈɜɹdə pˌʊt ˌɔn"
+            },
+            {
+              "id": "her-new-red-shoes",
+              "match": "her new red shoes",
+              "meaning": "os sapatos vermelhos novos dela"
+            },
+            {
+              "id": "and-walked",
+              "match": "and walked",
+              "meaning": "e caminhou"
+            },
+            {
+              "id": "to-the-river",
+              "match": "to the river",
+              "meaning": "até o rio"
+            },
+            {
+              "id": "early-in-the-morning",
+              "match": "early in the morning",
+              "meaning": "de manhã cedo"
+            }
+          ]
+        },
+        {
+          "id": "did-you-take-my-friend",
+          "en": "“Did you take my friend?” she asked the river.",
+          "pt": "“Você levou o meu amigo?”, perguntou ela ao rio.",
+          "words": [
+            {
+              "id": "did-you-take",
+              "match": "Did you take",
+              "meaning": "você levou"
+            },
+            {
+              "id": "my-friend",
+              "match": "my friend",
+              "meaning": "o meu amigo"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou a"
+            },
+            {
+              "id": "the-river",
+              "match": "the river",
+              "meaning": "o rio"
+            }
+          ]
+        },
+        {
+          "id": "i-will-give-you-my",
+          "en": "“I will give you my red shoes if you give him back to me.”",
+          "pt": "“Eu lhe dou os meus sapatos vermelhos se você me devolver o meu amigo.”",
+          "words": [
+            {
+              "id": "i-will-give-you",
+              "match": "I will give you",
+              "meaning": "eu vou lhe dar"
+            },
+            {
+              "id": "my-red-shoes",
+              "match": "my red shoes",
+              "meaning": "os meus sapatos vermelhos"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "you-give-him-back",
+              "match": "you give him back",
+              "meaning": "você o devolver"
+            },
+            {
+              "id": "to-me",
+              "match": "to me",
+              "meaning": "para mim"
+            }
+          ]
+        },
+        {
+          "id": "she-climbed-into-a-little",
+          "en": "She climbed into a little boat and threw her shoes into the water.",
+          "pt": "Ela subiu num barquinho e jogou os sapatos na água.",
+          "words": [
+            {
+              "id": "she-climbed-into",
+              "match": "She climbed into",
+              "meaning": "ela subiu em"
+            },
+            {
+              "id": "a-little-boat",
+              "match": "a little boat",
+              "meaning": "um barquinho"
+            },
+            {
+              "id": "and-threw",
+              "match": "and threw",
+              "meaning": "e jogou (passado de “throw”)"
+            },
+            {
+              "id": "her-shoes",
+              "match": "her shoes",
+              "meaning": "os sapatos dela"
+            },
+            {
+              "id": "into-the-water",
+              "match": "into the water",
+              "meaning": "na água"
+            }
+          ]
+        },
+        {
+          "id": "but-the-boat-was-not",
+          "en": "But the boat was not tied, and it began to float away.",
+          "pt": "Mas o barco não estava amarrado e começou a se afastar boiando.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-boat",
+              "match": "the boat",
+              "meaning": "o barco"
+            },
+            {
+              "id": "was-not-tied",
+              "match": "was not tied",
+              "meaning": "não estava amarrado"
+            },
+            {
+              "id": "and-it-began",
+              "match": "and it began",
+              "meaning": "e ele começou (passado de “begin”)"
+            },
+            {
+              "id": "to-float-away",
+              "match": "to float away",
+              "meaning": "a se afastar boiando"
+            }
+          ]
+        },
+        {
+          "id": "gerda-was-afraid-but-then",
+          "en": "Gerda was afraid, but then she thought, “Maybe the river will take me to Kay.”",
+          "pt": "Gerda ficou com medo, mas depois pensou: “Talvez o rio me leve até Kay.”",
+          "speech": "[Gerda](/ɡˈɜɹdə/) was afraid, but then she thought, “Maybe the river will take me to Kay.”",
+          "words": [
+            {
+              "id": "gerda-was-afraid",
+              "match": "Gerda was afraid",
+              "meaning": "Gerda ficou com medo",
+              "phonemes": "ɡˈɜɹdə wʌz əfɹˈAd"
+            },
+            {
+              "id": "but-then",
+              "match": "but then",
+              "meaning": "mas depois"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "ela pensou (passado de “think”)"
+            },
+            {
+              "id": "maybe",
+              "match": "Maybe",
+              "meaning": "talvez"
+            },
+            {
+              "id": "the-river",
+              "match": "the river",
+              "meaning": "o rio"
+            },
+            {
+              "id": "will-take-me",
+              "match": "will take me",
+              "meaning": "vai me levar"
+            },
+            {
+              "id": "to-kay",
+              "match": "to Kay",
+              "meaning": "até Kay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-magic-garden",
+      "title": "The Magic Garden",
+      "titlePt": "O jardim mágico",
+      "image": "the-magic-garden",
+      "sentences": [
+        {
+          "id": "the-boat-floated-past-green",
+          "en": "The boat floated past green fields and cherry trees.",
+          "pt": "O barco passou boiando por campos verdes e cerejeiras.",
+          "words": [
+            {
+              "id": "the-boat",
+              "match": "The boat",
+              "meaning": "o barco"
+            },
+            {
+              "id": "floated-past",
+              "match": "floated past",
+              "meaning": "passou boiando por"
+            },
+            {
+              "id": "green-fields",
+              "match": "green fields",
+              "meaning": "campos verdes"
+            },
+            {
+              "id": "and-cherry-trees",
+              "match": "and cherry trees",
+              "meaning": "e cerejeiras"
+            }
+          ]
+        },
+        {
+          "id": "an-old-woman-with-a",
+          "en": "An old woman with a big flowery hat saw Gerda.",
+          "pt": "Uma senhora com um grande chapéu florido viu Gerda.",
+          "speech": "An old woman with a big flowery hat saw [Gerda](/ɡˈɜɹdə/).",
+          "words": [
+            {
+              "id": "an-old-woman",
+              "match": "An old woman",
+              "meaning": "uma senhora"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-big-flowery-hat",
+              "match": "a big flowery hat",
+              "meaning": "um grande chapéu florido"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            }
+          ]
+        },
+        {
+          "id": "she-pulled-the-boat-to",
+          "en": "She pulled the boat to land with her long stick.",
+          "pt": "Ela puxou o barco para a margem com o seu bastão comprido.",
+          "words": [
+            {
+              "id": "she-pulled",
+              "match": "She pulled",
+              "meaning": "ela puxou"
+            },
+            {
+              "id": "the-boat",
+              "match": "the boat",
+              "meaning": "o barco"
+            },
+            {
+              "id": "to-land",
+              "match": "to land",
+              "meaning": "para a terra firme"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "her-long-stick",
+              "match": "her long stick",
+              "meaning": "o bastão comprido dela"
+            }
+          ]
+        },
+        {
+          "id": "the-old-woman-was-lonely",
+          "en": "The old woman was lonely, and she wanted Gerda to stay with her.",
+          "pt": "A senhora se sentia sozinha e queria que Gerda ficasse com ela.",
+          "speech": "The old woman was lonely, and she wanted [Gerda](/ɡˈɜɹdə/) to stay with her.",
+          "words": [
+            {
+              "id": "the-old-woman",
+              "match": "The old woman",
+              "meaning": "a senhora"
+            },
+            {
+              "id": "was-lonely",
+              "match": "was lonely",
+              "meaning": "se sentia sozinha"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-wanted",
+              "match": "she wanted",
+              "meaning": "ela queria"
+            },
+            {
+              "id": "gerda-to-stay",
+              "match": "Gerda to stay",
+              "meaning": "que Gerda ficasse",
+              "phonemes": "ɡˈɜɹdə tə stˈA"
+            },
+            {
+              "id": "with-her",
+              "match": "with her",
+              "meaning": "com ela"
+            }
+          ]
+        },
+        {
+          "id": "while-she-combed-gerdas-hair",
+          "en": "While she combed Gerda’s hair with a magic comb, Gerda began to forget Kay.",
+          "pt": "Enquanto ela penteava o cabelo de Gerda com um pente mágico, Gerda começou a se esquecer de Kay.",
+          "speech": "While she combed [Gerda’s](/ɡˈɜɹdəz/) hair with a magic comb, [Gerda](/ɡˈɜɹdə/) began to forget Kay.",
+          "words": [
+            {
+              "id": "while",
+              "match": "While",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "she-combed",
+              "match": "she combed",
+              "meaning": "ela penteava"
+            },
+            {
+              "id": "gerdas-hair",
+              "match": "Gerda’s hair",
+              "meaning": "o cabelo de Gerda",
+              "phonemes": "ɡˈɜɹdəz hˈɛɹ"
+            },
+            {
+              "id": "with-a-magic-comb",
+              "match": "with a magic comb",
+              "meaning": "com um pente mágico"
+            },
+            {
+              "id": "gerda-began",
+              "match": "Gerda began",
+              "meaning": "Gerda começou",
+              "phonemes": "ɡˈɜɹdə bəɡˈæn"
+            },
+            {
+              "id": "to-forget-kay",
+              "match": "to forget Kay",
+              "meaning": "a se esquecer de Kay"
+            }
+          ]
+        },
+        {
+          "id": "then-the-woman-hid-all",
+          "en": "Then the woman hid all the roses under the ground, so Gerda would not remember him.",
+          "pt": "Depois, a senhora escondeu todas as rosas debaixo da terra, para que Gerda não se lembrasse dele.",
+          "speech": "Then the woman hid all the roses under the ground, so [Gerda](/ɡˈɜɹdə/) would not remember him.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "the-woman",
+              "match": "the woman",
+              "meaning": "a senhora"
+            },
+            {
+              "id": "hid",
+              "match": "hid",
+              "meaning": "escondeu (passado de “hide”)"
+            },
+            {
+              "id": "all-the-roses",
+              "match": "all the roses",
+              "meaning": "todas as rosas"
+            },
+            {
+              "id": "under-the-ground",
+              "match": "under the ground",
+              "meaning": "debaixo da terra"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "para que"
+            },
+            {
+              "id": "gerda-would-not-remember-him",
+              "match": "Gerda would not remember him",
+              "meaning": "Gerda não se lembrasse dele",
+              "phonemes": "ɡˈɜɹdə wʊd nˌɑt ɹəmˈɛmbəɹ hˌɪm"
+            }
+          ]
+        },
+        {
+          "id": "but-one-day-gerda-saw",
+          "en": "But one day, Gerda saw a rose on the old woman’s hat.",
+          "pt": "Mas um dia, Gerda viu uma rosa no chapéu da senhora.",
+          "speech": "But one day, [Gerda](/ɡˈɜɹdə/) saw a rose on the old woman’s hat.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "one-day",
+              "match": "one day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "gerda-saw",
+              "match": "Gerda saw",
+              "meaning": "Gerda viu",
+              "phonemes": "ɡˈɜɹdə sˈɔ"
+            },
+            {
+              "id": "a-rose",
+              "match": "a rose",
+              "meaning": "uma rosa"
+            },
+            {
+              "id": "on-the-old-womans-hat",
+              "match": "on the old woman’s hat",
+              "meaning": "no chapéu da senhora"
+            }
+          ]
+        },
+        {
+          "id": "kay-she-cried-how-long",
+          "en": "“Kay!” she cried. “How long have I been here?”",
+          "pt": "“Kay!”, gritou ela. “Há quanto tempo estou aqui?”",
+          "words": [
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "she-cried",
+              "match": "she cried",
+              "meaning": "ela gritou"
+            },
+            {
+              "id": "how-long",
+              "match": "How long",
+              "meaning": "há quanto tempo"
+            },
+            {
+              "id": "have-i-been-here",
+              "match": "have I been here",
+              "meaning": "eu estou aqui"
+            }
+          ]
+        },
+        {
+          "id": "her-warm-tears-fell-on",
+          "en": "Her warm tears fell on the ground, and a rose bush grew up from the earth.",
+          "pt": "As lágrimas quentes dela caíram no chão, e uma roseira brotou da terra.",
+          "words": [
+            {
+              "id": "her-warm-tears",
+              "match": "Her warm tears",
+              "meaning": "as lágrimas quentes dela"
+            },
+            {
+              "id": "fell",
+              "match": "fell",
+              "meaning": "caíram (passado de “fall”)"
+            },
+            {
+              "id": "on-the-ground",
+              "match": "on the ground",
+              "meaning": "no chão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-rose-bush",
+              "match": "a rose bush",
+              "meaning": "uma roseira"
+            },
+            {
+              "id": "grew-up",
+              "match": "grew up",
+              "meaning": "brotou, cresceu (passado de “grow up”)"
+            },
+            {
+              "id": "from-the-earth",
+              "match": "from the earth",
+              "meaning": "da terra"
+            }
+          ]
+        },
+        {
+          "id": "gerda-ran-out-of-the",
+          "en": "Gerda ran out of the garden. Summer was over, and it was already autumn.",
+          "pt": "Gerda saiu correndo do jardim. O verão tinha acabado, e já era outono.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) ran out of the garden. Summer was over, and it was already autumn.",
+          "words": [
+            {
+              "id": "gerda-ran-out",
+              "match": "Gerda ran out",
+              "meaning": "Gerda saiu correndo",
+              "phonemes": "ɡˈɜɹdə ɹˈæn ˈWt"
+            },
+            {
+              "id": "of-the-garden",
+              "match": "of the garden",
+              "meaning": "do jardim"
+            },
+            {
+              "id": "summer-was-over",
+              "match": "Summer was over",
+              "meaning": "o verão tinha acabado"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "it-was-already",
+              "match": "it was already",
+              "meaning": "já era"
+            },
+            {
+              "id": "autumn",
+              "match": "autumn",
+              "meaning": "outono"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-ravens-news",
+      "title": "The Raven’s News",
+      "titlePt": "A notícia do corvo",
+      "image": "the-ravens-news",
+      "sentences": [
+        {
+          "id": "gerda-walked-for-a-long",
+          "en": "Gerda walked for a long time, and winter came again.",
+          "pt": "Gerda andou por muito tempo, e o inverno chegou outra vez.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) walked for a long time, and winter came again.",
+          "words": [
+            {
+              "id": "gerda-walked",
+              "match": "Gerda walked",
+              "meaning": "Gerda andou",
+              "phonemes": "ɡˈɜɹdə wˈɔkt"
+            },
+            {
+              "id": "for-a-long-time",
+              "match": "for a long time",
+              "meaning": "por muito tempo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "winter-came",
+              "match": "winter came",
+              "meaning": "o inverno chegou"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "outra vez"
+            }
+          ]
+        },
+        {
+          "id": "in-the-snow-she-met",
+          "en": "In the snow, she met a big black raven.",
+          "pt": "Na neve, ela encontrou um grande corvo preto.",
+          "words": [
+            {
+              "id": "in-the-snow",
+              "match": "In the snow",
+              "meaning": "na neve"
+            },
+            {
+              "id": "she-met",
+              "match": "she met",
+              "meaning": "ela encontrou (passado de “meet”)"
+            },
+            {
+              "id": "a-big-black-raven",
+              "match": "a big black raven",
+              "meaning": "um grande corvo preto"
+            }
+          ]
+        },
+        {
+          "id": "i-think-i-know-where",
+          "en": "“I think I know where your friend is,” said the raven.",
+          "pt": "“Acho que sei onde está o seu amigo”, disse o corvo.",
+          "words": [
+            {
+              "id": "i-think",
+              "match": "I think",
+              "meaning": "eu acho"
+            },
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "que sei"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "your-friend-is",
+              "match": "your friend is",
+              "meaning": "o seu amigo está"
+            },
+            {
+              "id": "said-the-raven",
+              "match": "said the raven",
+              "meaning": "disse o corvo"
+            }
+          ]
+        },
+        {
+          "id": "a-clever-boy-came-to",
+          "en": "“A clever boy came to the palace, and now he lives there with the princess.”",
+          "pt": "“Um menino inteligente chegou ao palácio, e agora ele mora lá com a princesa.”",
+          "words": [
+            {
+              "id": "a-clever-boy",
+              "match": "A clever boy",
+              "meaning": "um menino inteligente"
+            },
+            {
+              "id": "came-to-the-palace",
+              "match": "came to the palace",
+              "meaning": "veio até o palácio"
+            },
+            {
+              "id": "and-now",
+              "match": "and now",
+              "meaning": "e agora"
+            },
+            {
+              "id": "he-lives-there",
+              "match": "he lives there",
+              "meaning": "ele mora lá"
+            },
+            {
+              "id": "with-the-princess",
+              "match": "with the princess",
+              "meaning": "com a princesa"
+            }
+          ]
+        },
+        {
+          "id": "that-night-the-raven-took",
+          "en": "That night, the raven took Gerda up a secret back stair.",
+          "pt": "Naquela noite, o corvo levou Gerda por uma escada secreta nos fundos.",
+          "speech": "That night, the raven took [Gerda](/ɡˈɜɹdə/) up a secret back stair.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "the-raven",
+              "match": "the raven",
+              "meaning": "o corvo"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "levou (passado de “take”)"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "up",
+              "match": "up",
+              "meaning": "para cima, por"
+            },
+            {
+              "id": "a-secret-back-stair",
+              "match": "a secret back stair",
+              "meaning": "uma escada secreta nos fundos"
+            }
+          ]
+        },
+        {
+          "id": "she-held-up-a-lamp",
+          "en": "She held up a lamp and looked at the sleeping prince.",
+          "pt": "Ela ergueu uma lamparina e olhou para o príncipe que dormia.",
+          "words": [
+            {
+              "id": "she-held-up",
+              "match": "She held up",
+              "meaning": "ela ergueu (passado de “hold up”)"
+            },
+            {
+              "id": "a-lamp",
+              "match": "a lamp",
+              "meaning": "uma lamparina"
+            },
+            {
+              "id": "and-looked-at",
+              "match": "and looked at",
+              "meaning": "e olhou para"
+            },
+            {
+              "id": "the-sleeping-prince",
+              "match": "the sleeping prince",
+              "meaning": "o príncipe que dormia"
+            }
+          ]
+        },
+        {
+          "id": "but-it-was-not-kay",
+          "en": "But it was not Kay!",
+          "pt": "Mas não era Kay!",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-was-not",
+              "match": "it was not",
+              "meaning": "não era"
+            },
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            }
+          ]
+        },
+        {
+          "id": "the-prince-and-the-princess",
+          "en": "The prince and the princess woke up, and Gerda told them her whole story.",
+          "pt": "O príncipe e a princesa acordaram, e Gerda contou a eles toda a sua história.",
+          "speech": "The prince and the princess woke up, and [Gerda](/ɡˈɜɹdə/) told them her whole story.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "and-the-princess",
+              "match": "and the princess",
+              "meaning": "e a princesa"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordaram (passado de “wake up”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "gerda-told-them",
+              "match": "Gerda told them",
+              "meaning": "Gerda contou a eles",
+              "phonemes": "ɡˈɜɹdə tˈOld ðˌɛm"
+            },
+            {
+              "id": "her-whole-story",
+              "match": "her whole story",
+              "meaning": "toda a história dela"
+            }
+          ]
+        },
+        {
+          "id": "they-were-very-kind-and",
+          "en": "They were very kind and gave her warm clothes, boots, and a golden carriage.",
+          "pt": "Eles foram muito gentis e deram a ela roupas quentes, botas e uma carruagem dourada.",
+          "words": [
+            {
+              "id": "they-were",
+              "match": "They were",
+              "meaning": "eles foram"
+            },
+            {
+              "id": "very-kind",
+              "match": "very kind",
+              "meaning": "muito gentis"
+            },
+            {
+              "id": "and-gave-her",
+              "match": "and gave her",
+              "meaning": "e deram a ela (“gave” é o passado de “give”)"
+            },
+            {
+              "id": "warm-clothes",
+              "match": "warm clothes",
+              "meaning": "roupas quentes"
+            },
+            {
+              "id": "boots",
+              "match": "boots",
+              "meaning": "botas"
+            },
+            {
+              "id": "and-a-golden-carriage",
+              "match": "and a golden carriage",
+              "meaning": "e uma carruagem dourada"
+            }
+          ]
+        },
+        {
+          "id": "good-luck-gerda-they-said",
+          "en": "“Good luck, Gerda!” they said, and she left to find her friend.",
+          "pt": "“Boa sorte, Gerda!”, disseram eles, e ela partiu para encontrar o amigo.",
+          "speech": "“Good luck, [Gerda](/ɡˈɜɹdə/)!” they said, and she left to find her friend.",
+          "words": [
+            {
+              "id": "good-luck",
+              "match": "Good luck",
+              "meaning": "boa sorte"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "they-said",
+              "match": "they said",
+              "meaning": "disseram eles"
+            },
+            {
+              "id": "and-she-left",
+              "match": "and she left",
+              "meaning": "e ela partiu (“left” é o passado de “leave”)"
+            },
+            {
+              "id": "to-find",
+              "match": "to find",
+              "meaning": "para encontrar"
+            },
+            {
+              "id": "her-friend",
+              "match": "her friend",
+              "meaning": "o amigo dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-robber-girl",
+      "title": "The Robber Girl",
+      "titlePt": "A menina ladra",
+      "image": "the-robber-girl",
+      "sentences": [
+        {
+          "id": "in-a-dark-forest-some",
+          "en": "In a dark forest, some robbers saw the golden carriage.",
+          "pt": "Numa floresta escura, uns ladrões viram a carruagem dourada.",
+          "words": [
+            {
+              "id": "in-a-dark-forest",
+              "match": "In a dark forest",
+              "meaning": "numa floresta escura"
+            },
+            {
+              "id": "some-robbers",
+              "match": "some robbers",
+              "meaning": "uns ladrões"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viram (passado de “see”)"
+            },
+            {
+              "id": "the-golden-carriage",
+              "match": "the golden carriage",
+              "meaning": "a carruagem dourada"
+            }
+          ]
+        },
+        {
+          "id": "they-stopped-it-and-took",
+          "en": "They stopped it and took Gerda to their old castle.",
+          "pt": "Eles pararam a carruagem e levaram Gerda para o seu velho castelo.",
+          "speech": "They stopped it and took [Gerda](/ɡˈɜɹdə/) to their old castle.",
+          "words": [
+            {
+              "id": "they-stopped-it",
+              "match": "They stopped it",
+              "meaning": "eles a pararam"
+            },
+            {
+              "id": "and-took",
+              "match": "and took",
+              "meaning": "e levaram (passado de “take”)"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "to-their-old-castle",
+              "match": "to their old castle",
+              "meaning": "para o velho castelo deles"
+            }
+          ]
+        },
+        {
+          "id": "the-daughter-of-the-robber",
+          "en": "The daughter of the robber chief lived there, and she was a wild little girl.",
+          "pt": "A filha da chefe dos ladrões morava lá, e era uma menininha indomável.",
+          "words": [
+            {
+              "id": "the-daughter",
+              "match": "The daughter",
+              "meaning": "a filha"
+            },
+            {
+              "id": "of-the-robber-chief",
+              "match": "of the robber chief",
+              "meaning": "da chefe dos ladrões"
+            },
+            {
+              "id": "lived-there",
+              "match": "lived there",
+              "meaning": "morava lá"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-was",
+              "match": "she was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "a-wild-little-girl",
+              "match": "a wild little girl",
+              "meaning": "uma menininha indomável"
+            }
+          ]
+        },
+        {
+          "id": "she-is-going-to-play",
+          "en": "“She is going to play with me!” said the girl.",
+          "pt": "“Ela vai brincar comigo!”, disse a menina.",
+          "words": [
+            {
+              "id": "she-is-going",
+              "match": "She is going",
+              "meaning": "ela vai"
+            },
+            {
+              "id": "to-play",
+              "match": "to play",
+              "meaning": "brincar"
+            },
+            {
+              "id": "with-me",
+              "match": "with me",
+              "meaning": "comigo"
+            },
+            {
+              "id": "said-the-girl",
+              "match": "said the girl",
+              "meaning": "disse a menina"
+            }
+          ]
+        },
+        {
+          "id": "she-took-gerda-to-her",
+          "en": "She took Gerda to her corner, where she kept pigeons and a reindeer.",
+          "pt": "Ela levou Gerda para o seu canto, onde criava pombos e uma rena.",
+          "speech": "She took [Gerda](/ɡˈɜɹdə/) to her corner, where she kept pigeons and a reindeer.",
+          "words": [
+            {
+              "id": "she-took",
+              "match": "She took",
+              "meaning": "ela levou"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "to-her-corner",
+              "match": "to her corner",
+              "meaning": "para o canto dela"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "she-kept",
+              "match": "she kept",
+              "meaning": "ela criava (passado de “keep”)"
+            },
+            {
+              "id": "pigeons",
+              "match": "pigeons",
+              "meaning": "pombos"
+            },
+            {
+              "id": "and-a-reindeer",
+              "match": "and a reindeer",
+              "meaning": "e uma rena"
+            }
+          ]
+        },
+        {
+          "id": "gerda-told-her-about-kay",
+          "en": "Gerda told her about Kay and their roses.",
+          "pt": "Gerda contou a ela sobre Kay e as rosas deles.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) told her about Kay and their roses.",
+          "words": [
+            {
+              "id": "gerda-told-her",
+              "match": "Gerda told her",
+              "meaning": "Gerda contou a ela",
+              "phonemes": "ɡˈɜɹdə tˈOld hˌɜɹ"
+            },
+            {
+              "id": "about-kay",
+              "match": "about Kay",
+              "meaning": "sobre Kay"
+            },
+            {
+              "id": "and-their-roses",
+              "match": "and their roses",
+              "meaning": "e as rosas deles"
+            }
+          ]
+        },
+        {
+          "id": "then-the-pigeons-said-coo",
+          "en": "Then the pigeons said, “Coo! We saw Kay! He was in the Snow Queen’s sled.”",
+          "pt": "Então os pombos disseram: “Cru! Nós vimos Kay! Ele estava no trenó da Rainha da Neve.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-pigeons-said",
+              "match": "the pigeons said",
+              "meaning": "os pombos disseram"
+            },
+            {
+              "id": "coo",
+              "match": "Coo",
+              "meaning": "cru (som que o pombo faz)"
+            },
+            {
+              "id": "we-saw-kay",
+              "match": "We saw Kay",
+              "meaning": "nós vimos Kay"
+            },
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele estava"
+            },
+            {
+              "id": "in-the-snow-queens-sled",
+              "match": "in the Snow Queen’s sled",
+              "meaning": "no trenó da Rainha da Neve"
+            }
+          ]
+        },
+        {
+          "id": "she-went-north-where-there",
+          "en": "“She went north, where there is always snow,” said the reindeer. “I was born there, and I know the way.”",
+          "pt": "“Ela foi para o norte, onde sempre há neve”, disse a rena. “Eu nasci lá e conheço o caminho.”",
+          "words": [
+            {
+              "id": "she-went-north",
+              "match": "She went north",
+              "meaning": "ela foi para o norte"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "there-is-always-snow",
+              "match": "there is always snow",
+              "meaning": "sempre há neve"
+            },
+            {
+              "id": "said-the-reindeer",
+              "match": "said the reindeer",
+              "meaning": "disse a rena"
+            },
+            {
+              "id": "i-was-born-there",
+              "match": "I was born there",
+              "meaning": "eu nasci lá"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-know-the-way",
+              "match": "I know the way",
+              "meaning": "eu conheço o caminho"
+            }
+          ]
+        },
+        {
+          "id": "she-was-rough-but-she",
+          "en": "She was rough, but she had a good heart.",
+          "pt": "Ela era bruta, mas tinha um bom coração.",
+          "words": [
+            {
+              "id": "she-was-rough",
+              "match": "She was rough",
+              "meaning": "ela era bruta"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-had",
+              "match": "she had",
+              "meaning": "ela tinha"
+            },
+            {
+              "id": "a-good-heart",
+              "match": "a good heart",
+              "meaning": "um bom coração"
+            }
+          ]
+        },
+        {
+          "id": "you-may-go-she-said",
+          "en": "“You may go,” she said, and she untied the reindeer. “Take her to Kay!”",
+          "pt": "“Pode ir”, disse ela, e desamarrou a rena. “Leve a menina até Kay!”",
+          "words": [
+            {
+              "id": "you-may-go",
+              "match": "You may go",
+              "meaning": "você pode ir"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "disse ela"
+            },
+            {
+              "id": "and-she-untied",
+              "match": "and she untied",
+              "meaning": "e ela desamarrou"
+            },
+            {
+              "id": "the-reindeer",
+              "match": "the reindeer",
+              "meaning": "a rena"
+            },
+            {
+              "id": "take-her",
+              "match": "Take her",
+              "meaning": "leve-a"
+            },
+            {
+              "id": "to-kay",
+              "match": "to Kay",
+              "meaning": "até Kay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "north-on-the-reindeer",
+      "title": "North on the Reindeer",
+      "titlePt": "Rumo ao norte de rena",
+      "image": "north-on-the-reindeer",
+      "sentences": [
+        {
+          "id": "the-reindeer-ran-day-and",
+          "en": "The reindeer ran day and night, through forests and over fields of snow.",
+          "pt": "A rena correu dia e noite, por florestas e sobre campos de neve.",
+          "words": [
+            {
+              "id": "the-reindeer",
+              "match": "The reindeer",
+              "meaning": "a rena"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "correu (passado de “run”)"
+            },
+            {
+              "id": "day-and-night",
+              "match": "day and night",
+              "meaning": "dia e noite"
+            },
+            {
+              "id": "through-forests",
+              "match": "through forests",
+              "meaning": "por florestas"
+            },
+            {
+              "id": "and-over",
+              "match": "and over",
+              "meaning": "e sobre"
+            },
+            {
+              "id": "fields-of-snow",
+              "match": "fields of snow",
+              "meaning": "campos de neve"
+            }
+          ]
+        },
+        {
+          "id": "green-and-blue-lights-danced",
+          "en": "Green and blue lights danced in the northern sky.",
+          "pt": "Luzes verdes e azuis dançavam no céu do norte.",
+          "words": [
+            {
+              "id": "green-and-blue-lights",
+              "match": "Green and blue lights",
+              "meaning": "luzes verdes e azuis (a aurora boreal)"
+            },
+            {
+              "id": "danced",
+              "match": "danced",
+              "meaning": "dançavam"
+            },
+            {
+              "id": "in-the-northern-sky",
+              "match": "in the northern sky",
+              "meaning": "no céu do norte"
+            }
+          ]
+        },
+        {
+          "id": "at-last-they-came-to",
+          "en": "At last, they came to a small, warm house. A wise woman lived there.",
+          "pt": "Por fim, chegaram a uma casinha quentinha. Ali morava uma mulher sábia.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "they-came-to",
+              "match": "they came to",
+              "meaning": "eles chegaram a"
+            },
+            {
+              "id": "a-small",
+              "match": "a small",
+              "meaning": "uma pequena"
+            },
+            {
+              "id": "warm-house",
+              "match": "warm house",
+              "meaning": "casa quentinha"
+            },
+            {
+              "id": "a-wise-woman",
+              "match": "A wise woman",
+              "meaning": "uma mulher sábia"
+            },
+            {
+              "id": "lived-there",
+              "match": "lived there",
+              "meaning": "morava lá"
+            }
+          ]
+        },
+        {
+          "id": "the-reindeer-told-her-gerdas",
+          "en": "The reindeer told her Gerda’s story.",
+          "pt": "A rena contou a ela a história de Gerda.",
+          "speech": "The reindeer told her [Gerda’s](/ɡˈɜɹdəz/) story.",
+          "words": [
+            {
+              "id": "the-reindeer",
+              "match": "The reindeer",
+              "meaning": "a rena"
+            },
+            {
+              "id": "told-her",
+              "match": "told her",
+              "meaning": "contou a ela"
+            },
+            {
+              "id": "gerdas-story",
+              "match": "Gerda’s story",
+              "meaning": "a história de Gerda",
+              "phonemes": "ɡˈɜɹdəz stˈɔɹi"
+            }
+          ]
+        },
+        {
+          "id": "kay-is-at-the-snow",
+          "en": "“Kay is at the Snow Queen’s palace,” said the wise woman.",
+          "pt": "“Kay está no palácio da Rainha da Neve”, disse a mulher sábia.",
+          "words": [
+            {
+              "id": "kay-is",
+              "match": "Kay is",
+              "meaning": "Kay está"
+            },
+            {
+              "id": "at-the-snow-queens-palace",
+              "match": "at the Snow Queen’s palace",
+              "meaning": "no palácio da Rainha da Neve"
+            },
+            {
+              "id": "said-the-wise-woman",
+              "match": "said the wise woman",
+              "meaning": "disse a mulher sábia"
+            }
+          ]
+        },
+        {
+          "id": "he-is-happy-there-because",
+          "en": "“He is happy there because he has pieces of the mirror in his eye and in his heart.”",
+          "pt": "“Ele está feliz lá porque tem cacos do espelho no olho e no coração.”",
+          "words": [
+            {
+              "id": "he-is-happy-there",
+              "match": "He is happy there",
+              "meaning": "ele está feliz lá"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "he-has",
+              "match": "he has",
+              "meaning": "ele tem"
+            },
+            {
+              "id": "pieces-of-the-mirror",
+              "match": "pieces of the mirror",
+              "meaning": "cacos do espelho"
+            },
+            {
+              "id": "in-his-eye",
+              "match": "in his eye",
+              "meaning": "no olho"
+            },
+            {
+              "id": "and-in-his-heart",
+              "match": "and in his heart",
+              "meaning": "e no coração"
+            }
+          ]
+        },
+        {
+          "id": "can-you-give-gerda-a",
+          "en": "“Can you give Gerda a magic drink to make her strong?” asked the reindeer.",
+          "pt": "“Você pode dar a Gerda uma bebida mágica para deixá-la forte?”, perguntou a rena.",
+          "speech": "“Can you give [Gerda](/ɡˈɜɹdə/) a magic drink to make her strong?” asked the reindeer.",
+          "words": [
+            {
+              "id": "can-you-give",
+              "match": "Can you give",
+              "meaning": "você pode dar"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "a Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "a-magic-drink",
+              "match": "a magic drink",
+              "meaning": "uma bebida mágica"
+            },
+            {
+              "id": "to-make-her-strong",
+              "match": "to make her strong",
+              "meaning": "para deixá-la forte"
+            },
+            {
+              "id": "asked-the-reindeer",
+              "match": "asked the reindeer",
+              "meaning": "perguntou a rena"
+            }
+          ]
+        },
+        {
+          "id": "the-wise-woman-smiled-and",
+          "en": "The wise woman smiled and shook her head.",
+          "pt": "A mulher sábia sorriu e balançou a cabeça.",
+          "words": [
+            {
+              "id": "the-wise-woman",
+              "match": "The wise woman",
+              "meaning": "a mulher sábia"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            },
+            {
+              "id": "and-shook-her-head",
+              "match": "and shook her head",
+              "meaning": "e balançou a cabeça dizendo não"
+            }
+          ]
+        },
+        {
+          "id": "i-cannot-give-her-more",
+          "en": "“I cannot give her more power than she already has.”",
+          "pt": "“Não posso dar a ela mais poder do que ela já tem.”",
+          "words": [
+            {
+              "id": "i-cannot-give-her",
+              "match": "I cannot give her",
+              "meaning": "eu não posso dar a ela"
+            },
+            {
+              "id": "more-power-than",
+              "match": "more power than",
+              "meaning": "mais poder do que"
+            },
+            {
+              "id": "she-already-has",
+              "match": "she already has",
+              "meaning": "ela já tem"
+            }
+          ]
+        },
+        {
+          "id": "look-how-far-she-has",
+          "en": "“Look how far she has come! Her power is in her good heart.”",
+          "pt": "“Veja até onde ela chegou! A força dela está no seu bom coração.”",
+          "words": [
+            {
+              "id": "look",
+              "match": "Look",
+              "meaning": "veja"
+            },
+            {
+              "id": "how-far-she-has-come",
+              "match": "how far she has come",
+              "meaning": "até onde ela chegou"
+            },
+            {
+              "id": "her-power",
+              "match": "Her power",
+              "meaning": "a força dela"
+            },
+            {
+              "id": "is-in",
+              "match": "is in",
+              "meaning": "está em"
+            },
+            {
+              "id": "her-good-heart",
+              "match": "her good heart",
+              "meaning": "o bom coração dela"
+            }
+          ]
+        },
+        {
+          "id": "then-the-reindeer-carried-gerda",
+          "en": "Then the reindeer carried Gerda to the Snow Queen’s garden and said goodbye.",
+          "pt": "Então a rena levou Gerda até o jardim da Rainha da Neve e se despediu.",
+          "speech": "Then the reindeer carried [Gerda](/ɡˈɜɹdə/) to the Snow Queen’s garden and said goodbye.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-reindeer",
+              "match": "the reindeer",
+              "meaning": "a rena"
+            },
+            {
+              "id": "carried-gerda",
+              "match": "carried Gerda",
+              "meaning": "levou Gerda",
+              "phonemes": "kˈɛɹid ɡˈɜɹdə"
+            },
+            {
+              "id": "to-the-snow-queens-garden",
+              "match": "to the Snow Queen’s garden",
+              "meaning": "até o jardim da Rainha da Neve"
+            },
+            {
+              "id": "and-said-goodbye",
+              "match": "and said goodbye",
+              "meaning": "e se despediu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-ice-palace",
+      "title": "The Ice Palace",
+      "titlePt": "O palácio de gelo",
+      "image": "the-ice-palace",
+      "sentences": [
+        {
+          "id": "the-snow-queens-palace-was",
+          "en": "The Snow Queen’s palace was made of snow and ice.",
+          "pt": "O palácio da Rainha da Neve era feito de neve e gelo.",
+          "words": [
+            {
+              "id": "the-snow-queens-palace",
+              "match": "The Snow Queen’s palace",
+              "meaning": "o palácio da Rainha da Neve"
+            },
+            {
+              "id": "was-made-of",
+              "match": "was made of",
+              "meaning": "era feito de"
+            },
+            {
+              "id": "snow-and-ice",
+              "match": "snow and ice",
+              "meaning": "neve e gelo"
+            }
+          ]
+        },
+        {
+          "id": "as-gerda-came-near-big",
+          "en": "As Gerda came near, big snowflakes rose from the ground to stop her.",
+          "pt": "Quando Gerda se aproximou, grandes flocos de neve se levantaram do chão para detê-la.",
+          "speech": "As [Gerda](/ɡˈɜɹdə/) came near, big snowflakes rose from the ground to stop her.",
+          "words": [
+            {
+              "id": "as-gerda-came-near",
+              "match": "As Gerda came near",
+              "meaning": "quando Gerda se aproximou",
+              "phonemes": "ˌæz ɡˈɜɹdə kˈAm nˌɪɹ"
+            },
+            {
+              "id": "big-snowflakes",
+              "match": "big snowflakes",
+              "meaning": "grandes flocos de neve"
+            },
+            {
+              "id": "rose",
+              "match": "rose",
+              "meaning": "se levantaram (passado de “rise”)"
+            },
+            {
+              "id": "from-the-ground",
+              "match": "from the ground",
+              "meaning": "do chão"
+            },
+            {
+              "id": "to-stop-her",
+              "match": "to stop her",
+              "meaning": "para detê-la"
+            }
+          ]
+        },
+        {
+          "id": "they-were-the-queens-guards",
+          "en": "They were the Queen’s guards, and they looked like white bears and snakes.",
+          "pt": "Eram os guardas da Rainha e pareciam ursos brancos e cobras.",
+          "words": [
+            {
+              "id": "they-were",
+              "match": "They were",
+              "meaning": "eles eram"
+            },
+            {
+              "id": "the-queens-guards",
+              "match": "the Queen’s guards",
+              "meaning": "os guardas da Rainha"
+            },
+            {
+              "id": "and-they-looked-like",
+              "match": "and they looked like",
+              "meaning": "e eles se pareciam com"
+            },
+            {
+              "id": "white-bears",
+              "match": "white bears",
+              "meaning": "ursos brancos"
+            },
+            {
+              "id": "and-snakes",
+              "match": "and snakes",
+              "meaning": "e cobras"
+            }
+          ]
+        },
+        {
+          "id": "she-was-cold-and-scared",
+          "en": "She was cold and scared, but she did not turn back.",
+          "pt": "Ela estava com frio e com medo, mas não voltou atrás.",
+          "words": [
+            {
+              "id": "she-was",
+              "match": "She was",
+              "meaning": "ela estava"
+            },
+            {
+              "id": "cold-and-scared",
+              "match": "cold and scared",
+              "meaning": "com frio e com medo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-did-not-turn-back",
+              "match": "she did not turn back",
+              "meaning": "ela não voltou atrás"
+            }
+          ]
+        },
+        {
+          "id": "she-thought-of-kay-and",
+          "en": "She thought of Kay and began to sing their song: “Red roses grow, the sun is bright.”",
+          "pt": "Ela pensou em Kay e começou a cantar a canção deles: “As rosas crescem, o sol brilha.”",
+          "words": [
+            {
+              "id": "she-thought-of",
+              "match": "She thought of",
+              "meaning": "ela pensou em"
+            },
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "and-began-to-sing",
+              "match": "and began to sing",
+              "meaning": "e começou a cantar"
+            },
+            {
+              "id": "their-song",
+              "match": "their song",
+              "meaning": "a canção deles"
+            },
+            {
+              "id": "red-roses-grow",
+              "match": "Red roses grow",
+              "meaning": "rosas vermelhas crescem"
+            },
+            {
+              "id": "the-sun-is-bright",
+              "match": "the sun is bright",
+              "meaning": "o sol brilha forte"
+            }
+          ]
+        },
+        {
+          "id": "her-warm-breath-turned-into",
+          "en": "Her warm breath turned into a golden cloud.",
+          "pt": "O hálito quente dela se transformou numa nuvem dourada.",
+          "words": [
+            {
+              "id": "her-warm-breath",
+              "match": "Her warm breath",
+              "meaning": "o hálito quente dela"
+            },
+            {
+              "id": "turned-into",
+              "match": "turned into",
+              "meaning": "se transformou em"
+            },
+            {
+              "id": "a-golden-cloud",
+              "match": "a golden cloud",
+              "meaning": "uma nuvem dourada"
+            }
+          ]
+        },
+        {
+          "id": "the-cloud-touched-the-snow",
+          "en": "The cloud touched the snow guards, and one by one they melted.",
+          "pt": "A nuvem tocou os guardas de neve, e um por um eles derreteram.",
+          "words": [
+            {
+              "id": "the-cloud",
+              "match": "The cloud",
+              "meaning": "a nuvem"
+            },
+            {
+              "id": "touched",
+              "match": "touched",
+              "meaning": "tocou"
+            },
+            {
+              "id": "the-snow-guards",
+              "match": "the snow guards",
+              "meaning": "os guardas de neve"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "one-by-one",
+              "match": "one by one",
+              "meaning": "um por um"
+            },
+            {
+              "id": "they-melted",
+              "match": "they melted",
+              "meaning": "eles derreteram"
+            }
+          ]
+        },
+        {
+          "id": "then-gerda-walked-bravely-through",
+          "en": "Then Gerda walked bravely through the great doors.",
+          "pt": "Então Gerda atravessou corajosamente as grandes portas.",
+          "speech": "Then [Gerda](/ɡˈɜɹdə/) walked bravely through the great doors.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "gerda-walked",
+              "match": "Gerda walked",
+              "meaning": "Gerda caminhou",
+              "phonemes": "ɡˈɜɹdə wˈɔkt"
+            },
+            {
+              "id": "bravely",
+              "match": "bravely",
+              "meaning": "corajosamente"
+            },
+            {
+              "id": "through-the-great-doors",
+              "match": "through the great doors",
+              "meaning": "através das grandes portas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warm-tears",
+      "title": "Warm Tears",
+      "titlePt": "Lágrimas quentes",
+      "image": "warm-tears",
+      "sentences": [
+        {
+          "id": "the-halls-inside-were-huge",
+          "en": "The halls inside were huge, empty, and icy cold.",
+          "pt": "Lá dentro, os salões eram enormes, vazios e gelados.",
+          "words": [
+            {
+              "id": "the-halls-inside",
+              "match": "The halls inside",
+              "meaning": "os salões lá dentro"
+            },
+            {
+              "id": "were",
+              "match": "were",
+              "meaning": "eram"
+            },
+            {
+              "id": "huge",
+              "match": "huge",
+              "meaning": "enormes"
+            },
+            {
+              "id": "empty",
+              "match": "empty",
+              "meaning": "vazios"
+            },
+            {
+              "id": "and-icy-cold",
+              "match": "and icy cold",
+              "meaning": "e gelados"
+            }
+          ]
+        },
+        {
+          "id": "the-snow-queen-was-far",
+          "en": "The Snow Queen was far away in warm countries.",
+          "pt": "A Rainha da Neve estava bem longe, em países quentes.",
+          "words": [
+            {
+              "id": "the-snow-queen",
+              "match": "The Snow Queen",
+              "meaning": "a Rainha da Neve"
+            },
+            {
+              "id": "was-far-away",
+              "match": "was far away",
+              "meaning": "estava bem longe"
+            },
+            {
+              "id": "in-warm-countries",
+              "match": "in warm countries",
+              "meaning": "em países quentes"
+            }
+          ]
+        },
+        {
+          "id": "kay-sat-alone-on-a",
+          "en": "Kay sat alone on a frozen lake, pale and still.",
+          "pt": "Kay estava sentado sozinho num lago congelado, pálido e imóvel.",
+          "words": [
+            {
+              "id": "kay-sat",
+              "match": "Kay sat",
+              "meaning": "Kay estava sentado"
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinho"
+            },
+            {
+              "id": "on-a-frozen-lake",
+              "match": "on a frozen lake",
+              "meaning": "num lago congelado"
+            },
+            {
+              "id": "pale-and-still",
+              "match": "pale and still",
+              "meaning": "pálido e imóvel"
+            }
+          ]
+        },
+        {
+          "id": "he-was-trying-to-make",
+          "en": "He was trying to make a word with flat pieces of ice.",
+          "pt": "Ele tentava formar uma palavra com pedaços chatos de gelo.",
+          "words": [
+            {
+              "id": "he-was-trying",
+              "match": "He was trying",
+              "meaning": "ele estava tentando"
+            },
+            {
+              "id": "to-make-a-word",
+              "match": "to make a word",
+              "meaning": "formar uma palavra"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "flat-pieces-of-ice",
+              "match": "flat pieces of ice",
+              "meaning": "pedaços chatos de gelo"
+            }
+          ]
+        },
+        {
+          "id": "if-you-make-the-word",
+          "en": "“If you make the word ‘eternity,’ you will be free,” the Snow Queen had told him.",
+          "pt": "“Se você formar a palavra ‘eternidade’, vai ficar livre”, a Rainha da Neve tinha dito a ele.",
+          "words": [
+            {
+              "id": "if-you-make",
+              "match": "If you make",
+              "meaning": "se você formar"
+            },
+            {
+              "id": "the-word",
+              "match": "the word",
+              "meaning": "a palavra"
+            },
+            {
+              "id": "eternity",
+              "match": "eternity",
+              "meaning": "eternidade"
+            },
+            {
+              "id": "you-will-be-free",
+              "match": "you will be free",
+              "meaning": "você ficará livre"
+            },
+            {
+              "id": "the-snow-queen",
+              "match": "the Snow Queen",
+              "meaning": "a Rainha da Neve"
+            },
+            {
+              "id": "had-told-him",
+              "match": "had told him",
+              "meaning": "tinha dito a ele"
+            }
+          ]
+        },
+        {
+          "id": "kay-i-found-you-at",
+          "en": "“Kay! I found you at last!” cried Gerda, and she ran to hug him.",
+          "pt": "“Kay! Finalmente encontrei você!”, gritou Gerda, e correu para abraçá-lo.",
+          "speech": "“Kay! I found you at last!” cried [Gerda](/ɡˈɜɹdə/), and she ran to hug him.",
+          "words": [
+            {
+              "id": "kay",
+              "match": "Kay",
+              "meaning": "Kay"
+            },
+            {
+              "id": "i-found-you",
+              "match": "I found you",
+              "meaning": "eu encontrei você (“found” é o passado de “find”)"
+            },
+            {
+              "id": "at-last",
+              "match": "at last",
+              "meaning": "finalmente"
+            },
+            {
+              "id": "cried-gerda",
+              "match": "cried Gerda",
+              "meaning": "gritou Gerda",
+              "phonemes": "kɹˈId ɡˈɜɹdə"
+            },
+            {
+              "id": "and-she-ran",
+              "match": "and she ran",
+              "meaning": "e ela correu"
+            },
+            {
+              "id": "to-hug-him",
+              "match": "to hug him",
+              "meaning": "para abraçá-lo"
+            }
+          ]
+        },
+        {
+          "id": "but-kay-did-not-move",
+          "en": "But Kay did not move, and he did not know her.",
+          "pt": "Mas Kay não se mexeu, e não a reconheceu.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "kay-did-not-move",
+              "match": "Kay did not move",
+              "meaning": "Kay não se mexeu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-did-not-know-her",
+              "match": "he did not know her",
+              "meaning": "ele não a reconheceu"
+            }
+          ]
+        },
+        {
+          "id": "gerda-began-to-cry-and",
+          "en": "Gerda began to cry, and her warm tears fell on his chest.",
+          "pt": "Gerda começou a chorar, e as lágrimas quentes dela caíram no peito dele.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) began to cry, and her warm tears fell on his chest.",
+          "words": [
+            {
+              "id": "gerda-began-to-cry",
+              "match": "Gerda began to cry",
+              "meaning": "Gerda começou a chorar",
+              "phonemes": "ɡˈɜɹdə bəɡˈæn tə kɹˈI"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-warm-tears",
+              "match": "her warm tears",
+              "meaning": "as lágrimas quentes dela"
+            },
+            {
+              "id": "fell",
+              "match": "fell",
+              "meaning": "caíram"
+            },
+            {
+              "id": "on-his-chest",
+              "match": "on his chest",
+              "meaning": "no peito dele"
+            }
+          ]
+        },
+        {
+          "id": "they-melted-the-ice-in",
+          "en": "They melted the ice in his heart and washed away the piece of mirror.",
+          "pt": "Elas derreteram o gelo no coração dele e levaram embora o caco do espelho.",
+          "words": [
+            {
+              "id": "they-melted",
+              "match": "They melted",
+              "meaning": "elas derreteram"
+            },
+            {
+              "id": "the-ice",
+              "match": "the ice",
+              "meaning": "o gelo"
+            },
+            {
+              "id": "in-his-heart",
+              "match": "in his heart",
+              "meaning": "no coração dele"
+            },
+            {
+              "id": "and-washed-away",
+              "match": "and washed away",
+              "meaning": "e levaram embora, lavando"
+            },
+            {
+              "id": "the-piece-of-mirror",
+              "match": "the piece of mirror",
+              "meaning": "o caco do espelho"
+            }
+          ]
+        },
+        {
+          "id": "then-she-sang-softly-a",
+          "en": "Then she sang softly, “A friend is warm like summer light.”",
+          "pt": "Então ela cantou baixinho: “Um amigo aquece como a luz do verão.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-sang-softly",
+              "match": "she sang softly",
+              "meaning": "ela cantou baixinho"
+            },
+            {
+              "id": "a-friend",
+              "match": "A friend",
+              "meaning": "um amigo"
+            },
+            {
+              "id": "is-warm",
+              "match": "is warm",
+              "meaning": "é quente, aquece"
+            },
+            {
+              "id": "like-summer-light",
+              "match": "like summer light",
+              "meaning": "como a luz do verão"
+            }
+          ]
+        },
+        {
+          "id": "kay-remembered-the-song-and",
+          "en": "Kay remembered the song and began to cry too.",
+          "pt": "Kay se lembrou da canção e começou a chorar também.",
+          "words": [
+            {
+              "id": "kay-remembered",
+              "match": "Kay remembered",
+              "meaning": "Kay se lembrou"
+            },
+            {
+              "id": "the-song",
+              "match": "the song",
+              "meaning": "da canção"
+            },
+            {
+              "id": "and-began-to-cry",
+              "match": "and began to cry",
+              "meaning": "e começou a chorar"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "his-tears-washed-the-glass",
+          "en": "His tears washed the glass out of his eye.",
+          "pt": "As lágrimas dele tiraram o vidro do olho.",
+          "words": [
+            {
+              "id": "his-tears",
+              "match": "His tears",
+              "meaning": "as lágrimas dele"
+            },
+            {
+              "id": "washed",
+              "match": "washed",
+              "meaning": "lavaram"
+            },
+            {
+              "id": "the-glass",
+              "match": "the glass",
+              "meaning": "o vidro"
+            },
+            {
+              "id": "out-of-his-eye",
+              "match": "out of his eye",
+              "meaning": "para fora do olho dele"
+            }
+          ]
+        },
+        {
+          "id": "gerda-where-have-you-been",
+          "en": "“Gerda! Where have you been for so long? And where have I been?” he asked.",
+          "pt": "“Gerda! Onde você esteve todo esse tempo? E onde eu estive?”, perguntou ele.",
+          "speech": "“[Gerda](/ɡˈɜɹdə/)! Where have you been for so long? And where have I been?” he asked.",
+          "words": [
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "where-have-you-been",
+              "match": "Where have you been",
+              "meaning": "onde você esteve"
+            },
+            {
+              "id": "for-so-long",
+              "match": "for so long",
+              "meaning": "por tanto tempo"
+            },
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "where-have-i-been",
+              "match": "where have I been",
+              "meaning": "onde eu estive"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "perguntou ele"
+            }
+          ]
+        },
+        {
+          "id": "then-the-pieces-of-ice",
+          "en": "Then the pieces of ice danced on the floor and made the word by themselves.",
+          "pt": "Então os pedaços de gelo dançaram no chão e formaram a palavra sozinhos.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-pieces-of-ice",
+              "match": "the pieces of ice",
+              "meaning": "os pedaços de gelo"
+            },
+            {
+              "id": "danced",
+              "match": "danced",
+              "meaning": "dançaram"
+            },
+            {
+              "id": "on-the-floor",
+              "match": "on the floor",
+              "meaning": "no chão"
+            },
+            {
+              "id": "and-made",
+              "match": "and made",
+              "meaning": "e formaram"
+            },
+            {
+              "id": "the-word",
+              "match": "the word",
+              "meaning": "a palavra"
+            },
+            {
+              "id": "by-themselves",
+              "match": "by themselves",
+              "meaning": "sozinhos"
+            }
+          ]
+        },
+        {
+          "id": "kay-was-free",
+          "en": "Kay was free!",
+          "pt": "Kay estava livre!",
+          "words": [
+            {
+              "id": "kay-was",
+              "match": "Kay was",
+              "meaning": "Kay estava"
+            },
+            {
+              "id": "free",
+              "match": "free",
+              "meaning": "livre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summer-again",
+      "title": "Summer Again",
+      "titlePt": "Verão outra vez",
+      "image": "summer-again",
+      "sentences": [
+        {
+          "id": "hand-in-hand-gerda-and",
+          "en": "Hand in hand, Gerda and Kay left the ice palace.",
+          "pt": "De mãos dadas, Gerda e Kay deixaram o palácio de gelo.",
+          "speech": "Hand in hand, [Gerda](/ɡˈɜɹdə/) and Kay left the ice palace.",
+          "words": [
+            {
+              "id": "hand-in-hand",
+              "match": "Hand in hand",
+              "meaning": "de mãos dadas"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "and-kay",
+              "match": "and Kay",
+              "meaning": "e Kay"
+            },
+            {
+              "id": "left",
+              "match": "left",
+              "meaning": "deixaram (passado de “leave”)"
+            },
+            {
+              "id": "the-ice-palace",
+              "match": "the ice palace",
+              "meaning": "o palácio de gelo"
+            }
+          ]
+        },
+        {
+          "id": "the-reindeer-helped-them-on",
+          "en": "The reindeer helped them on the long way home.",
+          "pt": "A rena os ajudou no longo caminho de volta para casa.",
+          "words": [
+            {
+              "id": "the-reindeer",
+              "match": "The reindeer",
+              "meaning": "a rena"
+            },
+            {
+              "id": "helped-them",
+              "match": "helped them",
+              "meaning": "ajudou os dois"
+            },
+            {
+              "id": "on-the-long-way-home",
+              "match": "on the long way home",
+              "meaning": "no longo caminho para casa"
+            }
+          ]
+        },
+        {
+          "id": "on-the-way-the-snow",
+          "en": "On the way, the snow disappeared, and flowers began to grow.",
+          "pt": "No caminho, a neve sumiu, e as flores começaram a brotar.",
+          "words": [
+            {
+              "id": "on-the-way",
+              "match": "On the way",
+              "meaning": "no caminho"
+            },
+            {
+              "id": "the-snow-disappeared",
+              "match": "the snow disappeared",
+              "meaning": "a neve sumiu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "flowers-began",
+              "match": "flowers began",
+              "meaning": "as flores começaram"
+            },
+            {
+              "id": "to-grow",
+              "match": "to grow",
+              "meaning": "a crescer"
+            }
+          ]
+        },
+        {
+          "id": "when-they-saw-the-tall",
+          "en": "When they saw the tall towers of their city, it was summer again.",
+          "pt": "Quando avistaram as torres altas da sua cidade, era verão outra vez.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "they-saw",
+              "match": "they saw",
+              "meaning": "eles viram"
+            },
+            {
+              "id": "the-tall-towers",
+              "match": "the tall towers",
+              "meaning": "as torres altas"
+            },
+            {
+              "id": "of-their-city",
+              "match": "of their city",
+              "meaning": "da cidade deles"
+            },
+            {
+              "id": "it-was-summer",
+              "match": "it was summer",
+              "meaning": "era verão"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "outra vez"
+            }
+          ]
+        },
+        {
+          "id": "they-ran-up-the-stairs",
+          "en": "They ran up the stairs to Grandmother’s room. Everything was the same.",
+          "pt": "Eles subiram correndo as escadas até o quarto da avó. Tudo estava igual.",
+          "words": [
+            {
+              "id": "they-ran-up",
+              "match": "They ran up",
+              "meaning": "eles subiram correndo"
+            },
+            {
+              "id": "the-stairs",
+              "match": "the stairs",
+              "meaning": "as escadas"
+            },
+            {
+              "id": "to-grandmothers-room",
+              "match": "to Grandmother’s room",
+              "meaning": "até o quarto da vovó"
+            },
+            {
+              "id": "everything",
+              "match": "Everything",
+              "meaning": "tudo"
+            },
+            {
+              "id": "was-the-same",
+              "match": "was the same",
+              "meaning": "estava igual"
+            }
+          ]
+        },
+        {
+          "id": "but-one-thing-was-different",
+          "en": "But one thing was different: Gerda and Kay were grown up!",
+          "pt": "Mas uma coisa estava diferente: Gerda e Kay tinham crescido!",
+          "speech": "But one thing was different: [Gerda](/ɡˈɜɹdə/) and Kay were grown up!",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "one-thing",
+              "match": "one thing",
+              "meaning": "uma coisa"
+            },
+            {
+              "id": "was-different",
+              "match": "was different",
+              "meaning": "estava diferente"
+            },
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "and-kay",
+              "match": "and Kay",
+              "meaning": "e Kay"
+            },
+            {
+              "id": "were-grown-up",
+              "match": "were grown up",
+              "meaning": "estavam crescidos, adultos"
+            }
+          ]
+        },
+        {
+          "id": "grandmother-was-sitting-in-the",
+          "en": "Grandmother was sitting in the sun, and she hugged them both.",
+          "pt": "A vovó estava sentada ao sol e abraçou os dois.",
+          "words": [
+            {
+              "id": "grandmother",
+              "match": "Grandmother",
+              "meaning": "a vovó"
+            },
+            {
+              "id": "was-sitting",
+              "match": "was sitting",
+              "meaning": "estava sentada"
+            },
+            {
+              "id": "in-the-sun",
+              "match": "in the sun",
+              "meaning": "ao sol"
+            },
+            {
+              "id": "and-she-hugged",
+              "match": "and she hugged",
+              "meaning": "e ela abraçou"
+            },
+            {
+              "id": "them-both",
+              "match": "them both",
+              "meaning": "os dois"
+            }
+          ]
+        },
+        {
+          "id": "the-roses-were-blooming-by",
+          "en": "The roses were blooming by the window, and the two little chairs were still there.",
+          "pt": "As rosas floresciam junto à janela, e as duas cadeirinhas ainda estavam lá.",
+          "words": [
+            {
+              "id": "the-roses",
+              "match": "The roses",
+              "meaning": "as rosas"
+            },
+            {
+              "id": "were-blooming",
+              "match": "were blooming",
+              "meaning": "estavam florindo"
+            },
+            {
+              "id": "by-the-window",
+              "match": "by the window",
+              "meaning": "junto à janela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-two-little-chairs",
+              "match": "the two little chairs",
+              "meaning": "as duas cadeirinhas"
+            },
+            {
+              "id": "were-still-there",
+              "match": "were still there",
+              "meaning": "ainda estavam lá"
+            }
+          ]
+        },
+        {
+          "id": "gerda-and-kay-sat-down",
+          "en": "Gerda and Kay sat down on them and held hands, and the ice palace seemed like a dream.",
+          "pt": "Gerda e Kay se sentaram nelas e deram as mãos, e o palácio de gelo pareceu um sonho.",
+          "speech": "[Gerda](/ɡˈɜɹdə/) and Kay sat down on them and held hands, and the ice palace seemed like a dream.",
+          "words": [
+            {
+              "id": "gerda",
+              "match": "Gerda",
+              "meaning": "Gerda",
+              "phonemes": "ɡˈɜɹdə"
+            },
+            {
+              "id": "and-kay",
+              "match": "and Kay",
+              "meaning": "e Kay"
+            },
+            {
+              "id": "sat-down-on-them",
+              "match": "sat down on them",
+              "meaning": "se sentaram nelas"
+            },
+            {
+              "id": "and-held-hands",
+              "match": "and held hands",
+              "meaning": "e deram as mãos (“held” é o passado de “hold”)"
+            },
+            {
+              "id": "and-the-ice-palace",
+              "match": "and the ice palace",
+              "meaning": "e o palácio de gelo"
+            },
+            {
+              "id": "seemed",
+              "match": "seemed",
+              "meaning": "pareceu"
+            },
+            {
+              "id": "like-a-dream",
+              "match": "like a dream",
+              "meaning": "um sonho"
+            }
+          ]
+        },
+        {
+          "id": "they-were-grown-ups-now",
+          "en": "They were grown-ups now, but they were still children at heart.",
+          "pt": "Agora eles eram adultos, mas continuavam crianças no coração.",
+          "words": [
+            {
+              "id": "they-were",
+              "match": "They were",
+              "meaning": "eles eram"
+            },
+            {
+              "id": "grown-ups",
+              "match": "grown-ups",
+              "meaning": "adultos"
+            },
+            {
+              "id": "now",
+              "match": "now",
+              "meaning": "agora"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-were-still",
+              "match": "they were still",
+              "meaning": "eles ainda eram"
+            },
+            {
+              "id": "children-at-heart",
+              "match": "children at heart",
+              "meaning": "crianças no coração"
+            }
+          ]
+        },
+        {
+          "id": "and-it-was-summer-warm",
+          "en": "And it was summer, warm, beautiful summer.",
+          "pt": "E era verão, um verão quente e lindo.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "it-was-summer",
+              "match": "it was summer",
+              "meaning": "era verão"
+            },
+            {
+              "id": "warm",
+              "match": "warm",
+              "meaning": "quente"
+            },
+            {
+              "id": "beautiful-summer",
+              "match": "beautiful summer",
+              "meaning": "lindo verão"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
