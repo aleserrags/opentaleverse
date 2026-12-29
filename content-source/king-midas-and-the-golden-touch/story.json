@@ -1,0 +1,2604 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "king-midas-and-the-golden-touch",
+  "title": "King Midas and the Golden Touch",
+  "titlePt": "O Rei Midas e o Toque de Ouro",
+  "level": "A2",
+  "description": "O rei Midas ama o ouro quase mais do que tudo e ganha o poder de transformar em ouro tudo o que toca. Será que isso vai mesmo fazer dele o homem mais feliz do mundo?",
+  "sources": [
+    {
+      "title": "The Golden Touch — Nathaniel Hawthorne (1851), em A Wonder-Book for Girls and Boys, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/32242",
+      "license": "Conto de Nathaniel Hawthorne (1804–1864), em domínio público; releitura do mito grego de Midas, consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-king-who-loved-gold",
+      "title": "The King Who Loved Gold",
+      "titlePt": "O rei que amava o ouro",
+      "image": "the-king-who-loved-gold",
+      "sentences": [
+        {
+          "id": "once-upon-a-time-there",
+          "en": "Once upon a time, there was a king named Midas.",
+          "pt": "Era uma vez um rei chamado Midas.",
+          "words": [
+            {
+              "id": "once-upon-a-time",
+              "match": "Once upon a time",
+              "meaning": "era uma vez"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-king",
+              "match": "a king",
+              "meaning": "um rei"
+            },
+            {
+              "id": "named-midas",
+              "match": "named Midas",
+              "meaning": "chamado Midas"
+            }
+          ]
+        },
+        {
+          "id": "he-was-very-rich-but",
+          "en": "He was very rich, but he always wanted more.",
+          "pt": "Ele era muito rico, mas sempre queria mais.",
+          "words": [
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "very-rich",
+              "match": "very rich",
+              "meaning": "muito rico"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-always-wanted",
+              "match": "he always wanted",
+              "meaning": "ele sempre queria"
+            },
+            {
+              "id": "more",
+              "match": "more",
+              "meaning": "mais"
+            }
+          ]
+        },
+        {
+          "id": "he-had-a-little-daughter",
+          "en": "He had a little daughter named Marigold, and he loved her very much.",
+          "pt": "Ele tinha uma filhinha chamada Marigold e a amava muito.",
+          "words": [
+            {
+              "id": "he-had",
+              "match": "He had",
+              "meaning": "ele tinha"
+            },
+            {
+              "id": "a-little-daughter",
+              "match": "a little daughter",
+              "meaning": "uma filhinha"
+            },
+            {
+              "id": "named-marigold",
+              "match": "named Marigold",
+              "meaning": "chamada Marigold (“marigold” também é o nome de uma flor amarela)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-loved-her",
+              "match": "he loved her",
+              "meaning": "ele a amava"
+            },
+            {
+              "id": "very-much",
+              "match": "very much",
+              "meaning": "muito"
+            }
+          ]
+        },
+        {
+          "id": "but-he-loved-gold-almost",
+          "en": "But he loved gold almost as much as he loved her.",
+          "pt": "Mas ele amava o ouro quase tanto quanto a amava.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-loved",
+              "match": "he loved",
+              "meaning": "ele amava",
+              "occurrence": 1
+            },
+            {
+              "id": "gold",
+              "match": "gold",
+              "meaning": "ouro"
+            },
+            {
+              "id": "almost",
+              "match": "almost",
+              "meaning": "quase"
+            },
+            {
+              "id": "as-much-as",
+              "match": "as much as",
+              "meaning": "tanto quanto"
+            },
+            {
+              "id": "he-loved-her",
+              "match": "he loved her",
+              "meaning": "ele a amava"
+            }
+          ]
+        },
+        {
+          "id": "every-day-he-went-down",
+          "en": "Every day, he went down to a room under the castle.",
+          "pt": "Todos os dias, ele descia até uma sala embaixo do castelo.",
+          "words": [
+            {
+              "id": "every-day",
+              "match": "Every day",
+              "meaning": "todos os dias"
+            },
+            {
+              "id": "he-went-down",
+              "match": "he went down",
+              "meaning": "ele descia (passado de “go down”)"
+            },
+            {
+              "id": "to-a-room",
+              "match": "to a room",
+              "meaning": "até uma sala"
+            },
+            {
+              "id": "under",
+              "match": "under",
+              "meaning": "embaixo de"
+            },
+            {
+              "id": "the-castle",
+              "match": "the castle",
+              "meaning": "o castelo"
+            }
+          ]
+        },
+        {
+          "id": "there-he-counted-his-gold",
+          "en": "There, he counted his gold coins for hours.",
+          "pt": "Lá, ele contava suas moedas de ouro durante horas.",
+          "words": [
+            {
+              "id": "there",
+              "match": "There",
+              "meaning": "lá"
+            },
+            {
+              "id": "he-counted",
+              "match": "he counted",
+              "meaning": "ele contava"
+            },
+            {
+              "id": "his-gold-coins",
+              "match": "his gold coins",
+              "meaning": "suas moedas de ouro"
+            },
+            {
+              "id": "for-hours",
+              "match": "for hours",
+              "meaning": "durante horas"
+            }
+          ]
+        },
+        {
+          "id": "one-morning-marigold-ran-in",
+          "en": "One morning, Marigold ran in with some yellow flowers.",
+          "pt": "Certa manhã, Marigold entrou correndo com algumas flores amarelas.",
+          "words": [
+            {
+              "id": "one-morning",
+              "match": "One morning",
+              "meaning": "certa manhã"
+            },
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "ran-in",
+              "match": "ran in",
+              "meaning": "entrou correndo (passado de “run in”)"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "some",
+              "match": "some",
+              "meaning": "algumas"
+            },
+            {
+              "id": "yellow-flowers",
+              "match": "yellow flowers",
+              "meaning": "flores amarelas"
+            }
+          ]
+        },
+        {
+          "id": "look-father-i-picked-them",
+          "en": "“Look, Father! I picked them for you!”",
+          "pt": "“Olhe, papai! Colhi para você!”",
+          "words": [
+            {
+              "id": "look",
+              "match": "Look",
+              "meaning": "olhe"
+            },
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "i-picked-them",
+              "match": "I picked them",
+              "meaning": "eu as colhi"
+            },
+            {
+              "id": "for-you",
+              "match": "for you",
+              "meaning": "para você"
+            }
+          ]
+        },
+        {
+          "id": "not-now-said-midas-and",
+          "en": "“Not now,” said Midas, and he did not even look up.",
+          "pt": "“Agora não”, disse Midas, sem nem levantar os olhos.",
+          "words": [
+            {
+              "id": "not-now",
+              "match": "Not now",
+              "meaning": "agora não"
+            },
+            {
+              "id": "said-midas",
+              "match": "said Midas",
+              "meaning": "disse Midas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-did-not-even-look-up",
+              "match": "he did not even look up",
+              "meaning": "ele nem levantou os olhos"
+            }
+          ]
+        },
+        {
+          "id": "yellow-flowers-are-nice-but",
+          "en": "“Yellow flowers are nice, but gold is better.”",
+          "pt": "“Flores amarelas são bonitas, mas ouro é melhor.”",
+          "words": [
+            {
+              "id": "yellow-flowers",
+              "match": "Yellow flowers",
+              "meaning": "flores amarelas"
+            },
+            {
+              "id": "are-nice",
+              "match": "are nice",
+              "meaning": "são bonitas"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "gold",
+              "match": "gold",
+              "meaning": "ouro"
+            },
+            {
+              "id": "is-better",
+              "match": "is better",
+              "meaning": "é melhor"
+            }
+          ]
+        },
+        {
+          "id": "marigold-put-the-flowers-down",
+          "en": "Marigold put the flowers down and walked away sadly.",
+          "pt": "Marigold deixou as flores de lado e foi embora, triste.",
+          "words": [
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "put-the-flowers-down",
+              "match": "put the flowers down",
+              "meaning": "deixou as flores (passado de “put down”, pôr de lado)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "walked-away",
+              "match": "walked away",
+              "meaning": "foi embora"
+            },
+            {
+              "id": "sadly",
+              "match": "sadly",
+              "meaning": "com tristeza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-visitor-in-the-light",
+      "title": "A Visitor in the Light",
+      "titlePt": "Um visitante na luz",
+      "image": "a-visitor-in-the-light",
+      "sentences": [
+        {
+          "id": "midas-was-alone-with-his",
+          "en": "Midas was alone with his coins again.",
+          "pt": "Midas ficou sozinho com suas moedas outra vez.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "was-alone",
+              "match": "was alone",
+              "meaning": "estava sozinho"
+            },
+            {
+              "id": "with-his-coins",
+              "match": "with his coins",
+              "meaning": "com suas moedas"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-a-warm-light-filled",
+          "en": "Suddenly, a warm light filled the dark room.",
+          "pt": "De repente, uma luz quente encheu a sala escura.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "a-warm-light",
+              "match": "a warm light",
+              "meaning": "uma luz quente"
+            },
+            {
+              "id": "filled",
+              "match": "filled",
+              "meaning": "encheu"
+            },
+            {
+              "id": "the-dark-room",
+              "match": "the dark room",
+              "meaning": "a sala escura"
+            }
+          ]
+        },
+        {
+          "id": "in-the-light-stood-a",
+          "en": "In the light stood a young stranger with a kind smile.",
+          "pt": "No meio da luz estava um jovem desconhecido com um sorriso gentil.",
+          "words": [
+            {
+              "id": "in-the-light",
+              "match": "In the light",
+              "meaning": "no meio da luz"
+            },
+            {
+              "id": "stood",
+              "match": "stood",
+              "meaning": "estava de pé (passado de “stand”)"
+            },
+            {
+              "id": "a-young-stranger",
+              "match": "a young stranger",
+              "meaning": "um jovem desconhecido"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-kind-smile",
+              "match": "a kind smile",
+              "meaning": "um sorriso gentil"
+            }
+          ]
+        },
+        {
+          "id": "the-door-was-locked-so",
+          "en": "The door was locked, so Midas was very surprised.",
+          "pt": "A porta estava trancada, por isso Midas ficou muito surpreso.",
+          "words": [
+            {
+              "id": "the-door",
+              "match": "The door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "was-locked",
+              "match": "was locked",
+              "meaning": "estava trancada"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "por isso"
+            },
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "was-very-surprised",
+              "match": "was very surprised",
+              "meaning": "ficou muito surpreso"
+            }
+          ]
+        },
+        {
+          "id": "you-have-a-lot-of",
+          "en": "“You have a lot of gold,” said the stranger. “Are you happy?”",
+          "pt": "“Você tem muito ouro”, disse o desconhecido. “Está feliz?”",
+          "words": [
+            {
+              "id": "you-have",
+              "match": "You have",
+              "meaning": "você tem"
+            },
+            {
+              "id": "a-lot-of-gold",
+              "match": "a lot of gold",
+              "meaning": "muito ouro"
+            },
+            {
+              "id": "said-the-stranger",
+              "match": "said the stranger",
+              "meaning": "disse o desconhecido"
+            },
+            {
+              "id": "are-you-happy",
+              "match": "Are you happy?",
+              "meaning": "você está feliz?"
+            }
+          ]
+        },
+        {
+          "id": "not-yet-said-the-king",
+          "en": "“Not yet,” said the king. “I want more.”",
+          "pt": "“Ainda não”, disse o rei. “Quero mais.”",
+          "words": [
+            {
+              "id": "not-yet",
+              "match": "Not yet",
+              "meaning": "ainda não"
+            },
+            {
+              "id": "said-the-king",
+              "match": "said the king",
+              "meaning": "disse o rei"
+            },
+            {
+              "id": "i-want",
+              "match": "I want",
+              "meaning": "eu quero"
+            },
+            {
+              "id": "more",
+              "match": "more",
+              "meaning": "mais"
+            }
+          ]
+        },
+        {
+          "id": "i-can-give-you-one",
+          "en": "“I can give you one wish,” said the stranger. “What do you want?”",
+          "pt": "“Posso realizar um desejo seu”, disse o desconhecido. “O que você quer?”",
+          "words": [
+            {
+              "id": "i-can-give-you",
+              "match": "I can give you",
+              "meaning": "posso lhe dar"
+            },
+            {
+              "id": "one-wish",
+              "match": "one wish",
+              "meaning": "um desejo"
+            },
+            {
+              "id": "said-the-stranger",
+              "match": "said the stranger",
+              "meaning": "disse o desconhecido"
+            },
+            {
+              "id": "what-do-you-want",
+              "match": "What do you want?",
+              "meaning": "o que você quer?"
+            }
+          ]
+        },
+        {
+          "id": "midas-thought-for-a-moment",
+          "en": "Midas thought for a moment, and then his eyes shone.",
+          "pt": "Midas pensou um momento, e então seus olhos brilharam.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "pensou (passado de “think”)"
+            },
+            {
+              "id": "for-a-moment",
+              "match": "for a moment",
+              "meaning": "por um momento"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e então"
+            },
+            {
+              "id": "his-eyes",
+              "match": "his eyes",
+              "meaning": "os olhos dele"
+            },
+            {
+              "id": "shone",
+              "match": "shone",
+              "meaning": "brilharam (passado de “shine”)"
+            }
+          ]
+        },
+        {
+          "id": "i-want-everything-i-touch",
+          "en": "“I want everything I touch to turn into gold!”",
+          "pt": "“Quero que tudo o que eu tocar vire ouro!”",
+          "words": [
+            {
+              "id": "i-want",
+              "match": "I want",
+              "meaning": "eu quero"
+            },
+            {
+              "id": "everything-i-touch",
+              "match": "everything I touch",
+              "meaning": "tudo o que eu tocar"
+            },
+            {
+              "id": "to-turn-into-gold",
+              "match": "to turn into gold",
+              "meaning": "que vire ouro (“turn into” = transformar-se em)"
+            }
+          ]
+        },
+        {
+          "id": "are-you-sure-asked-the",
+          "en": "“Are you sure?” asked the stranger. “You won’t be sorry?”",
+          "pt": "“Tem certeza?”, perguntou o desconhecido. “Não vai se arrepender?”",
+          "words": [
+            {
+              "id": "are-you-sure",
+              "match": "Are you sure?",
+              "meaning": "você tem certeza?"
+            },
+            {
+              "id": "asked-the-stranger",
+              "match": "asked the stranger",
+              "meaning": "perguntou o desconhecido"
+            },
+            {
+              "id": "you-wont-be-sorry",
+              "match": "You won’t be sorry?",
+              "meaning": "você não vai se arrepender?"
+            }
+          ]
+        },
+        {
+          "id": "never-said-midas",
+          "en": "“Never!” said Midas.",
+          "pt": "“Nunca!”, disse Midas.",
+          "words": [
+            {
+              "id": "never",
+              "match": "Never",
+              "meaning": "nunca"
+            },
+            {
+              "id": "said-midas",
+              "match": "said Midas",
+              "meaning": "disse Midas"
+            }
+          ]
+        },
+        {
+          "id": "very-well-when-the-sun",
+          "en": "“Very well. When the sun comes up, you will have the Golden Touch.”",
+          "pt": "“Muito bem. Quando o sol nascer, você terá o Toque de Ouro.”",
+          "words": [
+            {
+              "id": "very-well",
+              "match": "Very well",
+              "meaning": "muito bem"
+            },
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-sun-comes-up",
+              "match": "the sun comes up",
+              "meaning": "o sol nascer"
+            },
+            {
+              "id": "you-will-have",
+              "match": "you will have",
+              "meaning": "você terá"
+            },
+            {
+              "id": "the-golden-touch",
+              "match": "the Golden Touch",
+              "meaning": "o Toque de Ouro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roses-of-gold",
+      "title": "Roses of Gold",
+      "titlePt": "Rosas de ouro",
+      "image": "roses-of-gold",
+      "sentences": [
+        {
+          "id": "the-next-morning-midas-woke",
+          "en": "The next morning, Midas woke up early and touched his blanket.",
+          "pt": "Na manhã seguinte, Midas acordou cedo e tocou no cobertor.",
+          "words": [
+            {
+              "id": "the-next-morning",
+              "match": "The next morning",
+              "meaning": "na manhã seguinte"
+            },
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou (passado de “wake up”)"
+            },
+            {
+              "id": "early",
+              "match": "early",
+              "meaning": "cedo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "touched",
+              "match": "touched",
+              "meaning": "tocou em"
+            },
+            {
+              "id": "his-blanket",
+              "match": "his blanket",
+              "meaning": "o cobertor dele"
+            }
+          ]
+        },
+        {
+          "id": "at-once-it-turned-into",
+          "en": "At once, it turned into gold!",
+          "pt": "Na mesma hora, o cobertor virou ouro!",
+          "words": [
+            {
+              "id": "at-once",
+              "match": "At once",
+              "meaning": "na mesma hora"
+            },
+            {
+              "id": "it-turned-into-gold",
+              "match": "it turned into gold",
+              "meaning": "ele virou ouro"
+            }
+          ]
+        },
+        {
+          "id": "he-jumped-out-of-bed",
+          "en": "He jumped out of bed and touched a chair, a lamp, and a book.",
+          "pt": "Ele pulou da cama e tocou numa cadeira, numa lamparina e num livro.",
+          "words": [
+            {
+              "id": "he-jumped-out-of-bed",
+              "match": "He jumped out of bed",
+              "meaning": "ele pulou da cama"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "touched",
+              "match": "touched",
+              "meaning": "tocou em"
+            },
+            {
+              "id": "a-chair",
+              "match": "a chair",
+              "meaning": "uma cadeira"
+            },
+            {
+              "id": "a-lamp",
+              "match": "a lamp",
+              "meaning": "uma lamparina"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "a-book",
+              "match": "a book",
+              "meaning": "um livro"
+            }
+          ]
+        },
+        {
+          "id": "each-one-became-shiny-heavy",
+          "en": "Each one became shiny, heavy gold.",
+          "pt": "Cada um virou ouro brilhante e pesado.",
+          "words": [
+            {
+              "id": "each-one",
+              "match": "Each one",
+              "meaning": "cada um"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "virou (passado de “become”)"
+            },
+            {
+              "id": "shiny",
+              "match": "shiny",
+              "meaning": "brilhante"
+            },
+            {
+              "id": "heavy",
+              "match": "heavy",
+              "meaning": "pesado"
+            },
+            {
+              "id": "gold",
+              "match": "gold",
+              "meaning": "ouro"
+            }
+          ]
+        },
+        {
+          "id": "i-am-the-richest-man",
+          "en": "“I am the richest man in the world!” he shouted.",
+          "pt": "“Sou o homem mais rico do mundo!”, gritou ele.",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "the-richest-man",
+              "match": "the richest man",
+              "meaning": "o homem mais rico"
+            },
+            {
+              "id": "in-the-world",
+              "match": "in the world",
+              "meaning": "do mundo"
+            },
+            {
+              "id": "he-shouted",
+              "match": "he shouted",
+              "meaning": "ele gritou"
+            }
+          ]
+        },
+        {
+          "id": "then-he-ran-into-the",
+          "en": "Then he ran into the garden, where the roses smelled sweet.",
+          "pt": "Depois correu para o jardim, onde as rosas tinham um cheiro doce.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "he-ran",
+              "match": "he ran",
+              "meaning": "ele correu (passado de “run”)"
+            },
+            {
+              "id": "into-the-garden",
+              "match": "into the garden",
+              "meaning": "para o jardim"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "the-roses",
+              "match": "the roses",
+              "meaning": "as rosas"
+            },
+            {
+              "id": "smelled-sweet",
+              "match": "smelled sweet",
+              "meaning": "cheiravam bem"
+            }
+          ]
+        },
+        {
+          "id": "i-will-give-marigold-golden",
+          "en": "“I will give Marigold golden roses!”",
+          "pt": "“Vou dar rosas de ouro para a Marigold!”",
+          "words": [
+            {
+              "id": "i-will-give",
+              "match": "I will give",
+              "meaning": "vou dar"
+            },
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "golden-roses",
+              "match": "golden roses",
+              "meaning": "rosas douradas, de ouro"
+            }
+          ]
+        },
+        {
+          "id": "he-touched-them-one-by",
+          "en": "He touched them one by one, until the whole garden was yellow.",
+          "pt": "Ele tocou nelas uma por uma, até o jardim inteiro ficar amarelo.",
+          "words": [
+            {
+              "id": "he-touched-them",
+              "match": "He touched them",
+              "meaning": "ele tocou nelas"
+            },
+            {
+              "id": "one-by-one",
+              "match": "one by one",
+              "meaning": "uma por uma"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "the-whole-garden",
+              "match": "the whole garden",
+              "meaning": "o jardim inteiro"
+            },
+            {
+              "id": "was-yellow",
+              "match": "was yellow",
+              "meaning": "ficou amarelo"
+            }
+          ]
+        },
+        {
+          "id": "soon-marigold-came-outside-and",
+          "en": "Soon Marigold came outside and began to cry.",
+          "pt": "Logo Marigold saiu para o jardim e começou a chorar.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "came-outside",
+              "match": "came outside",
+              "meaning": "saiu lá fora (passado de “come outside”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "began-to-cry",
+              "match": "began to cry",
+              "meaning": "começou a chorar (passado de “begin”)"
+            }
+          ]
+        },
+        {
+          "id": "father-my-roses-are-hard",
+          "en": "“Father, my roses are hard, and they don’t smell anymore!”",
+          "pt": "“Papai, minhas rosas estão duras e não têm mais cheiro!”",
+          "words": [
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "my-roses",
+              "match": "my roses",
+              "meaning": "minhas rosas"
+            },
+            {
+              "id": "are-hard",
+              "match": "are hard",
+              "meaning": "estão duras"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-dont-smell-anymore",
+              "match": "they don’t smell anymore",
+              "meaning": "elas não têm mais cheiro"
+            }
+          ]
+        },
+        {
+          "id": "dont-cry-said-midas-gold",
+          "en": "“Don’t cry,” said Midas. “Gold roses are much better. Let’s have breakfast.”",
+          "pt": "“Não chore”, disse Midas. “Rosas de ouro são muito melhores. Vamos tomar café da manhã.”",
+          "words": [
+            {
+              "id": "dont-cry",
+              "match": "Don’t cry",
+              "meaning": "não chore"
+            },
+            {
+              "id": "said-midas",
+              "match": "said Midas",
+              "meaning": "disse Midas"
+            },
+            {
+              "id": "gold-roses",
+              "match": "Gold roses",
+              "meaning": "rosas de ouro"
+            },
+            {
+              "id": "are-much-better",
+              "match": "are much better",
+              "meaning": "são muito melhores"
+            },
+            {
+              "id": "lets-have-breakfast",
+              "match": "Let’s have breakfast",
+              "meaning": "vamos tomar café da manhã"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-hard-breakfast",
+      "title": "A Hard Breakfast",
+      "titlePt": "Um café da manhã difícil",
+      "image": "a-hard-breakfast",
+      "sentences": [
+        {
+          "id": "on-the-table-there-was",
+          "en": "On the table, there was warm bread, a boiled egg, and fresh milk.",
+          "pt": "Na mesa havia pão quentinho, um ovo cozido e leite fresco.",
+          "words": [
+            {
+              "id": "on-the-table",
+              "match": "On the table",
+              "meaning": "na mesa"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "warm-bread",
+              "match": "warm bread",
+              "meaning": "pão quentinho"
+            },
+            {
+              "id": "a-boiled-egg",
+              "match": "a boiled egg",
+              "meaning": "um ovo cozido"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fresh-milk",
+              "match": "fresh milk",
+              "meaning": "leite fresco"
+            }
+          ]
+        },
+        {
+          "id": "midas-was-very-hungry",
+          "en": "Midas was very hungry.",
+          "pt": "Midas estava com muita fome.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "was-very-hungry",
+              "match": "was very hungry",
+              "meaning": "estava com muita fome"
+            }
+          ]
+        },
+        {
+          "id": "he-picked-up-the-bread",
+          "en": "He picked up the bread, and it turned into gold.",
+          "pt": "Ele pegou o pão, e o pão virou ouro.",
+          "words": [
+            {
+              "id": "he-picked-up",
+              "match": "He picked up",
+              "meaning": "ele pegou"
+            },
+            {
+              "id": "the-bread",
+              "match": "the bread",
+              "meaning": "o pão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "it-turned-into-gold",
+              "match": "it turned into gold",
+              "meaning": "ele virou ouro"
+            }
+          ]
+        },
+        {
+          "id": "it-was-so-hard-that",
+          "en": "It was so hard that he could not bite it.",
+          "pt": "Estava tão duro que ele não conseguiu morder.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "estava"
+            },
+            {
+              "id": "so-hard-that",
+              "match": "so hard that",
+              "meaning": "tão duro que"
+            },
+            {
+              "id": "he-could-not",
+              "match": "he could not",
+              "meaning": "ele não conseguia"
+            },
+            {
+              "id": "bite-it",
+              "match": "bite it",
+              "meaning": "mordê-lo"
+            }
+          ]
+        },
+        {
+          "id": "thats-strange-he-said-and",
+          "en": "“That’s strange,” he said, and he took the egg.",
+          "pt": "“Que estranho”, disse ele, e pegou o ovo.",
+          "words": [
+            {
+              "id": "thats-strange",
+              "match": "That’s strange",
+              "meaning": "que estranho"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-took",
+              "match": "he took",
+              "meaning": "ele pegou (passado de “take”)"
+            },
+            {
+              "id": "the-egg",
+              "match": "the egg",
+              "meaning": "o ovo"
+            }
+          ]
+        },
+        {
+          "id": "the-egg-turned-into-gold",
+          "en": "The egg turned into gold, too.",
+          "pt": "O ovo também virou ouro.",
+          "words": [
+            {
+              "id": "the-egg",
+              "match": "The egg",
+              "meaning": "o ovo"
+            },
+            {
+              "id": "turned-into-gold",
+              "match": "turned into gold",
+              "meaning": "virou ouro"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "he-lifted-the-cup-of",
+          "en": "He lifted the cup of milk to his mouth.",
+          "pt": "Ele levou o copo de leite à boca.",
+          "words": [
+            {
+              "id": "he-lifted",
+              "match": "He lifted",
+              "meaning": "ele levantou"
+            },
+            {
+              "id": "the-cup-of-milk",
+              "match": "the cup of milk",
+              "meaning": "o copo de leite"
+            },
+            {
+              "id": "to-his-mouth",
+              "match": "to his mouth",
+              "meaning": "até a boca"
+            }
+          ]
+        },
+        {
+          "id": "the-milk-became-gold-before",
+          "en": "The milk became gold before he could drink it.",
+          "pt": "O leite virou ouro antes que ele pudesse beber.",
+          "words": [
+            {
+              "id": "the-milk",
+              "match": "The milk",
+              "meaning": "o leite"
+            },
+            {
+              "id": "became-gold",
+              "match": "became gold",
+              "meaning": "virou ouro"
+            },
+            {
+              "id": "before",
+              "match": "before",
+              "meaning": "antes que"
+            },
+            {
+              "id": "he-could-drink-it",
+              "match": "he could drink it",
+              "meaning": "ele pudesse bebê-lo"
+            }
+          ]
+        },
+        {
+          "id": "how-can-i-eat-how",
+          "en": "“How can I eat? How can I drink?” said the king.",
+          "pt": "“Como vou comer? Como vou beber?”, disse o rei.",
+          "words": [
+            {
+              "id": "how-can-i-eat",
+              "match": "How can I eat?",
+              "meaning": "como vou conseguir comer?"
+            },
+            {
+              "id": "how-can-i-drink",
+              "match": "How can I drink?",
+              "meaning": "como vou conseguir beber?"
+            },
+            {
+              "id": "said-the-king",
+              "match": "said the king",
+              "meaning": "disse o rei"
+            }
+          ]
+        },
+        {
+          "id": "there-was-gold-all-around",
+          "en": "There was gold all around him, but he was hungrier than the poorest man.",
+          "pt": "Havia ouro por toda parte, mas ele tinha mais fome que o homem mais pobre.",
+          "words": [
+            {
+              "id": "there-was",
+              "match": "There was",
+              "meaning": "havia"
+            },
+            {
+              "id": "gold",
+              "match": "gold",
+              "meaning": "ouro"
+            },
+            {
+              "id": "all-around-him",
+              "match": "all around him",
+              "meaning": "em toda a volta dele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-was-hungrier-than",
+              "match": "he was hungrier than",
+              "meaning": "ele tinha mais fome que"
+            },
+            {
+              "id": "the-poorest-man",
+              "match": "the poorest man",
+              "meaning": "o homem mais pobre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-golden-hug",
+      "title": "A Golden Hug",
+      "titlePt": "Um abraço de ouro",
+      "image": "a-golden-hug",
+      "sentences": [
+        {
+          "id": "marigold-saw-that-her-father",
+          "en": "Marigold saw that her father was sad.",
+          "pt": "Marigold viu que o pai estava triste.",
+          "words": [
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "saw-that",
+              "match": "saw that",
+              "meaning": "viu que (passado de “see”)"
+            },
+            {
+              "id": "her-father",
+              "match": "her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "was-sad",
+              "match": "was sad",
+              "meaning": "estava triste"
+            }
+          ]
+        },
+        {
+          "id": "whats-wrong-father-she-asked",
+          "en": "“What’s wrong, Father?” she asked.",
+          "pt": "“O que foi, papai?”, perguntou ela.",
+          "words": [
+            {
+              "id": "whats-wrong",
+              "match": "What’s wrong",
+              "meaning": "o que foi, qual é o problema"
+            },
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            }
+          ]
+        },
+        {
+          "id": "she-ran-to-him-and",
+          "en": "She ran to him and put her arms around him.",
+          "pt": "Ela correu até ele e o abraçou.",
+          "words": [
+            {
+              "id": "she-ran-to-him",
+              "match": "She ran to him",
+              "meaning": "ela correu até ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "put-her-arms-around-him",
+              "match": "put her arms around him",
+              "meaning": "pôs os braços em volta dele (abraçou-o)"
+            }
+          ]
+        },
+        {
+          "id": "midas-forgot-about-the-golden",
+          "en": "Midas forgot about the Golden Touch and kissed the top of her head.",
+          "pt": "Midas se esqueceu do Toque de Ouro e beijou o alto da cabeça dela.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "forgot-about",
+              "match": "forgot about",
+              "meaning": "esqueceu-se de (passado de “forget”)"
+            },
+            {
+              "id": "the-golden-touch",
+              "match": "the Golden Touch",
+              "meaning": "o Toque de Ouro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "kissed",
+              "match": "kissed",
+              "meaning": "beijou"
+            },
+            {
+              "id": "the-top-of-her-head",
+              "match": "the top of her head",
+              "meaning": "o alto da cabeça dela"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-marigold-stopped-moving",
+          "en": "Suddenly, Marigold stopped moving.",
+          "pt": "De repente, Marigold parou de se mexer.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "stopped-moving",
+              "match": "stopped moving",
+              "meaning": "parou de se mexer"
+            }
+          ]
+        },
+        {
+          "id": "her-warm-skin-became-cold",
+          "en": "Her warm skin became cold and hard.",
+          "pt": "A pele quente dela ficou fria e dura.",
+          "words": [
+            {
+              "id": "her-warm-skin",
+              "match": "Her warm skin",
+              "meaning": "a pele quente dela"
+            },
+            {
+              "id": "became",
+              "match": "became",
+              "meaning": "ficou (passado de “become”)"
+            },
+            {
+              "id": "cold",
+              "match": "cold",
+              "meaning": "fria"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "hard",
+              "match": "hard",
+              "meaning": "dura"
+            }
+          ]
+        },
+        {
+          "id": "her-dark-hair-and-blue",
+          "en": "Her dark hair and blue dress turned into gold.",
+          "pt": "Seu cabelo escuro e seu vestido azul viraram ouro.",
+          "words": [
+            {
+              "id": "her-dark-hair",
+              "match": "Her dark hair",
+              "meaning": "o cabelo escuro dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "blue-dress",
+              "match": "blue dress",
+              "meaning": "vestido azul"
+            },
+            {
+              "id": "turned-into-gold",
+              "match": "turned into gold",
+              "meaning": "viraram ouro"
+            }
+          ]
+        },
+        {
+          "id": "his-little-girl-was-now",
+          "en": "His little girl was now a golden statue.",
+          "pt": "A filhinha dele agora era uma estátua de ouro.",
+          "words": [
+            {
+              "id": "his-little-girl",
+              "match": "His little girl",
+              "meaning": "a filhinha dele"
+            },
+            {
+              "id": "was-now",
+              "match": "was now",
+              "meaning": "agora era"
+            },
+            {
+              "id": "a-golden-statue",
+              "match": "a golden statue",
+              "meaning": "uma estátua de ouro"
+            }
+          ]
+        },
+        {
+          "id": "marigold-marigold-he-cried-but",
+          "en": "“Marigold! Marigold!” he cried, but she could not hear him.",
+          "pt": "“Marigold! Marigold!”, gritou ele, mas ela não podia ouvi-lo.",
+          "words": [
+            {
+              "id": "marigold-marigold",
+              "match": "Marigold! Marigold!",
+              "meaning": "Marigold! Marigold!"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "ele gritou"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-could-not",
+              "match": "she could not",
+              "meaning": "ela não podia"
+            },
+            {
+              "id": "hear-him",
+              "match": "hear him",
+              "meaning": "ouvi-lo"
+            }
+          ]
+        },
+        {
+          "id": "the-king-fell-to-his",
+          "en": "The king fell to his knees and cried.",
+          "pt": "O rei caiu de joelhos e chorou.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "fell-to-his-knees",
+              "match": "fell to his knees",
+              "meaning": "caiu de joelhos (passado de “fall”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "chorou"
+            }
+          ]
+        },
+        {
+          "id": "what-have-i-done-he",
+          "en": "“What have I done?” he said.",
+          "pt": "“O que foi que eu fiz?”, disse ele.",
+          "words": [
+            {
+              "id": "what-have-i-done",
+              "match": "What have I done?",
+              "meaning": "o que foi que eu fiz?"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "into-the-river",
+      "title": "Into the River",
+      "titlePt": "Para dentro do rio",
+      "image": "into-the-river",
+      "sentences": [
+        {
+          "id": "then-the-stranger-stood-beside",
+          "en": "Then the stranger stood beside him again.",
+          "pt": "Então o desconhecido apareceu ao lado dele outra vez.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-stranger",
+              "match": "the stranger",
+              "meaning": "o desconhecido"
+            },
+            {
+              "id": "stood-beside-him",
+              "match": "stood beside him",
+              "meaning": "estava de pé ao lado dele"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "well-king-midas-are-you",
+          "en": "“Well, King Midas, are you happy now?” he asked.",
+          "pt": "“E então, rei Midas, está feliz agora?”, perguntou.",
+          "words": [
+            {
+              "id": "well",
+              "match": "Well",
+              "meaning": "e então"
+            },
+            {
+              "id": "king-midas",
+              "match": "King Midas",
+              "meaning": "rei Midas"
+            },
+            {
+              "id": "are-you-happy-now",
+              "match": "are you happy now?",
+              "meaning": "você está feliz agora?"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            }
+          ]
+        },
+        {
+          "id": "i-am-the-saddest-man",
+          "en": "“I am the saddest man in the world,” said Midas.",
+          "pt": "“Sou o homem mais triste do mundo”, disse Midas.",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "the-saddest-man",
+              "match": "the saddest man",
+              "meaning": "o homem mais triste"
+            },
+            {
+              "id": "in-the-world",
+              "match": "in the world",
+              "meaning": "do mundo"
+            },
+            {
+              "id": "said-midas",
+              "match": "said Midas",
+              "meaning": "disse Midas"
+            }
+          ]
+        },
+        {
+          "id": "tell-me-said-the-stranger",
+          "en": "“Tell me,” said the stranger. “Which is better, gold or a piece of bread?”",
+          "pt": "“Diga-me”, falou o desconhecido. “O que é melhor, o ouro ou um pedaço de pão?”",
+          "words": [
+            {
+              "id": "tell-me",
+              "match": "Tell me",
+              "meaning": "diga-me"
+            },
+            {
+              "id": "said-the-stranger",
+              "match": "said the stranger",
+              "meaning": "falou o desconhecido"
+            },
+            {
+              "id": "which-is-better",
+              "match": "Which is better",
+              "meaning": "o que é melhor"
+            },
+            {
+              "id": "gold",
+              "match": "gold",
+              "meaning": "ouro"
+            },
+            {
+              "id": "or",
+              "match": "or",
+              "meaning": "ou"
+            },
+            {
+              "id": "a-piece-of-bread",
+              "match": "a piece of bread",
+              "meaning": "um pedaço de pão"
+            }
+          ]
+        },
+        {
+          "id": "bread-said-the-king",
+          "en": "“Bread!” said the king.",
+          "pt": "“O pão!”, disse o rei.",
+          "words": [
+            {
+              "id": "bread",
+              "match": "Bread",
+              "meaning": "pão"
+            },
+            {
+              "id": "said-the-king",
+              "match": "said the king",
+              "meaning": "disse o rei"
+            }
+          ]
+        },
+        {
+          "id": "and-which-is-worth-more",
+          "en": "“And which is worth more, all your gold or your daughter?”",
+          "pt": "“E o que vale mais, todo o seu ouro ou a sua filha?”",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "which-is-worth-more",
+              "match": "which is worth more",
+              "meaning": "o que vale mais"
+            },
+            {
+              "id": "all-your-gold",
+              "match": "all your gold",
+              "meaning": "todo o seu ouro"
+            },
+            {
+              "id": "or",
+              "match": "or",
+              "meaning": "ou"
+            },
+            {
+              "id": "your-daughter",
+              "match": "your daughter",
+              "meaning": "a sua filha"
+            }
+          ]
+        },
+        {
+          "id": "my-daughter-she-is-worth",
+          "en": "“My daughter! She is worth more than all the gold in the world!”",
+          "pt": "“A minha filha! Ela vale mais do que todo o ouro do mundo!”",
+          "words": [
+            {
+              "id": "my-daughter",
+              "match": "My daughter",
+              "meaning": "minha filha"
+            },
+            {
+              "id": "she-is-worth",
+              "match": "She is worth",
+              "meaning": "ela vale"
+            },
+            {
+              "id": "more-than",
+              "match": "more than",
+              "meaning": "mais do que"
+            },
+            {
+              "id": "all-the-gold",
+              "match": "all the gold",
+              "meaning": "todo o ouro"
+            },
+            {
+              "id": "in-the-world",
+              "match": "in the world",
+              "meaning": "do mundo"
+            }
+          ]
+        },
+        {
+          "id": "the-stranger-smiled-now-you",
+          "en": "The stranger smiled. “Now you are wiser,” he said.",
+          "pt": "O desconhecido sorriu. “Agora você está mais sábio”, disse.",
+          "words": [
+            {
+              "id": "the-stranger",
+              "match": "The stranger",
+              "meaning": "o desconhecido"
+            },
+            {
+              "id": "smiled",
+              "match": "smiled",
+              "meaning": "sorriu"
+            },
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "you-are-wiser",
+              "match": "you are wiser",
+              "meaning": "você está mais sábio"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "disse ele"
+            }
+          ]
+        },
+        {
+          "id": "wash-in-the-river-and",
+          "en": "“Wash in the river and fill a jar with its water.”",
+          "pt": "“Lave-se no rio e encha um jarro com a água dele.”",
+          "words": [
+            {
+              "id": "wash-in-the-river",
+              "match": "Wash in the river",
+              "meaning": "lave-se no rio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fill",
+              "match": "fill",
+              "meaning": "encha"
+            },
+            {
+              "id": "a-jar",
+              "match": "a jar",
+              "meaning": "um jarro"
+            },
+            {
+              "id": "with-its-water",
+              "match": "with its water",
+              "meaning": "com a água dele"
+            }
+          ]
+        },
+        {
+          "id": "midas-picked-up-a-clay",
+          "en": "Midas picked up a clay jar, and it turned into gold.",
+          "pt": "Midas pegou um jarro de barro, e o jarro virou ouro.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "picked-up",
+              "match": "picked up",
+              "meaning": "pegou"
+            },
+            {
+              "id": "a-clay-jar",
+              "match": "a clay jar",
+              "meaning": "um jarro de barro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "it-turned-into-gold",
+              "match": "it turned into gold",
+              "meaning": "ele virou ouro"
+            }
+          ]
+        },
+        {
+          "id": "he-ran-to-the-river",
+          "en": "He ran to the river and jumped in with his clothes and shoes on.",
+          "pt": "Correu até o rio e pulou dentro de roupa e sandálias.",
+          "words": [
+            {
+              "id": "he-ran",
+              "match": "He ran",
+              "meaning": "ele correu (passado de “run”)"
+            },
+            {
+              "id": "to-the-river",
+              "match": "to the river",
+              "meaning": "até o rio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "jumped-in",
+              "match": "jumped in",
+              "meaning": "pulou dentro"
+            },
+            {
+              "id": "with-his-clothes-and-shoes-on",
+              "match": "with his clothes and shoes on",
+              "meaning": "de roupa e calçado"
+            }
+          ]
+        },
+        {
+          "id": "the-cold-water-washed-the",
+          "en": "The cold water washed the Golden Touch away.",
+          "pt": "A água fria levou embora o Toque de Ouro.",
+          "words": [
+            {
+              "id": "the-cold-water",
+              "match": "The cold water",
+              "meaning": "a água fria"
+            },
+            {
+              "id": "washed",
+              "match": "washed",
+              "meaning": "lavou (com “away”, levou embora)"
+            },
+            {
+              "id": "the-golden-touch",
+              "match": "the Golden Touch",
+              "meaning": "o Toque de Ouro"
+            },
+            {
+              "id": "away",
+              "match": "away",
+              "meaning": "embora"
+            }
+          ]
+        },
+        {
+          "id": "when-he-filled-the-jar",
+          "en": "When he filled the jar, it was just clay again.",
+          "pt": "Quando ele encheu o jarro, ele já era de barro outra vez.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "he-filled",
+              "match": "he filled",
+              "meaning": "ele encheu"
+            },
+            {
+              "id": "the-jar",
+              "match": "the jar",
+              "meaning": "o jarro"
+            },
+            {
+              "id": "it-was",
+              "match": "it was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "just-clay",
+              "match": "just clay",
+              "meaning": "apenas barro"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marigold-wakes-up",
+      "title": "Marigold Wakes Up",
+      "titlePt": "Marigold acorda",
+      "image": "marigold-wakes-up",
+      "sentences": [
+        {
+          "id": "midas-ran-home-with-the",
+          "en": "Midas ran home with the heavy jar.",
+          "pt": "Midas correu para casa com o jarro pesado.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "ran-home",
+              "match": "ran home",
+              "meaning": "correu para casa (passado de “run”)"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "the-heavy-jar",
+              "match": "the heavy jar",
+              "meaning": "o jarro pesado"
+            }
+          ]
+        },
+        {
+          "id": "gently-he-poured-the-water",
+          "en": "Gently, he poured the water over the golden statue.",
+          "pt": "Com cuidado, ele derramou a água sobre a estátua de ouro.",
+          "words": [
+            {
+              "id": "gently",
+              "match": "Gently",
+              "meaning": "com cuidado"
+            },
+            {
+              "id": "he-poured",
+              "match": "he poured",
+              "meaning": "ele derramou"
+            },
+            {
+              "id": "the-water",
+              "match": "the water",
+              "meaning": "a água"
+            },
+            {
+              "id": "over",
+              "match": "over",
+              "meaning": "sobre"
+            },
+            {
+              "id": "the-golden-statue",
+              "match": "the golden statue",
+              "meaning": "a estátua de ouro"
+            }
+          ]
+        },
+        {
+          "id": "first-marigolds-hair-became-dark",
+          "en": "First, Marigold’s hair became dark again.",
+          "pt": "Primeiro, o cabelo de Marigold voltou a ficar escuro.",
+          "words": [
+            {
+              "id": "first",
+              "match": "First",
+              "meaning": "primeiro"
+            },
+            {
+              "id": "marigolds-hair",
+              "match": "Marigold’s hair",
+              "meaning": "o cabelo de Marigold"
+            },
+            {
+              "id": "became-dark-again",
+              "match": "became dark again",
+              "meaning": "voltou a ficar escuro"
+            }
+          ]
+        },
+        {
+          "id": "then-her-cheeks-turned-pink",
+          "en": "Then her cheeks turned pink, and her dress turned blue.",
+          "pt": "Depois suas bochechas ficaram rosadas, e o vestido ficou azul.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "her-cheeks",
+              "match": "her cheeks",
+              "meaning": "as bochechas dela"
+            },
+            {
+              "id": "turned-pink",
+              "match": "turned pink",
+              "meaning": "ficaram rosadas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-dress",
+              "match": "her dress",
+              "meaning": "o vestido dela"
+            },
+            {
+              "id": "turned-blue",
+              "match": "turned blue",
+              "meaning": "ficou azul"
+            }
+          ]
+        },
+        {
+          "id": "finally-she-opened-her-eyes",
+          "en": "Finally, she opened her eyes and sneezed.",
+          "pt": "Por fim, ela abriu os olhos e espirrou.",
+          "words": [
+            {
+              "id": "finally",
+              "match": "Finally",
+              "meaning": "por fim"
+            },
+            {
+              "id": "she-opened-her-eyes",
+              "match": "she opened her eyes",
+              "meaning": "ela abriu os olhos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sneezed",
+              "match": "sneezed",
+              "meaning": "espirrou"
+            }
+          ]
+        },
+        {
+          "id": "father-why-are-you-throwing",
+          "en": "“Father, why are you throwing water on me?” she asked.",
+          "pt": "“Papai, por que você está jogando água em mim?”, perguntou ela.",
+          "words": [
+            {
+              "id": "father",
+              "match": "Father",
+              "meaning": "papai"
+            },
+            {
+              "id": "why",
+              "match": "why",
+              "meaning": "por que"
+            },
+            {
+              "id": "are-you-throwing",
+              "match": "are you throwing",
+              "meaning": "você está jogando"
+            },
+            {
+              "id": "water",
+              "match": "water",
+              "meaning": "água"
+            },
+            {
+              "id": "on-me",
+              "match": "on me",
+              "meaning": "em mim"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            }
+          ]
+        },
+        {
+          "id": "my-new-dress-is-all",
+          "en": "“My new dress is all wet!”",
+          "pt": "“Meu vestido novo está todo molhado!”",
+          "words": [
+            {
+              "id": "my-new-dress",
+              "match": "My new dress",
+              "meaning": "meu vestido novo"
+            },
+            {
+              "id": "is-all-wet",
+              "match": "is all wet",
+              "meaning": "está todo molhado"
+            }
+          ]
+        },
+        {
+          "id": "marigold-did-not-remember-anything",
+          "en": "Marigold did not remember anything.",
+          "pt": "Marigold não se lembrava de nada.",
+          "words": [
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "did-not-remember-anything",
+              "match": "did not remember anything",
+              "meaning": "não se lembrava de nada"
+            }
+          ]
+        },
+        {
+          "id": "midas-laughed-and-cried-at",
+          "en": "Midas laughed and cried at the same time.",
+          "pt": "Midas ria e chorava ao mesmo tempo.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "laughed",
+              "match": "laughed",
+              "meaning": "riu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "chorou"
+            },
+            {
+              "id": "at-the-same-time",
+              "match": "at the same time",
+              "meaning": "ao mesmo tempo"
+            }
+          ]
+        },
+        {
+          "id": "he-held-her-close-and",
+          "en": "He held her close, and she stayed warm and soft.",
+          "pt": "Ele a abraçou bem forte, e ela continuou quente e macia.",
+          "words": [
+            {
+              "id": "he-held-her-close",
+              "match": "He held her close",
+              "meaning": "ele a abraçou junto de si (passado de “hold”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "she-stayed",
+              "match": "she stayed",
+              "meaning": "ela continuou"
+            },
+            {
+              "id": "warm-and-soft",
+              "match": "warm and soft",
+              "meaning": "quente e macia"
+            }
+          ],
+          "speech": "He held her [close](/klˈOs/), and she stayed warm and soft."
+        }
+      ]
+    },
+    {
+      "id": "the-best-treasure",
+      "title": "The Best Treasure",
+      "titlePt": "O maior tesouro",
+      "image": "the-best-treasure",
+      "sentences": [
+        {
+          "id": "next-midas-poured-the-water",
+          "en": "Next, Midas poured the water on the roses.",
+          "pt": "Depois, Midas derramou a água nas rosas.",
+          "words": [
+            {
+              "id": "next",
+              "match": "Next",
+              "meaning": "em seguida"
+            },
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "poured",
+              "match": "poured",
+              "meaning": "derramou"
+            },
+            {
+              "id": "the-water",
+              "match": "the water",
+              "meaning": "a água"
+            },
+            {
+              "id": "on-the-roses",
+              "match": "on the roses",
+              "meaning": "nas rosas"
+            }
+          ]
+        },
+        {
+          "id": "soon-they-were-red-again",
+          "en": "Soon they were red again, and they smelled sweet.",
+          "pt": "Logo elas ficaram vermelhas outra vez e voltaram a cheirar bem.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "they-were-red-again",
+              "match": "they were red again",
+              "meaning": "elas voltaram a ser vermelhas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-smelled-sweet",
+              "match": "they smelled sweet",
+              "meaning": "elas cheiravam bem"
+            }
+          ]
+        },
+        {
+          "id": "then-father-and-daughter-sat",
+          "en": "Then father and daughter sat down to breakfast together.",
+          "pt": "Então pai e filha se sentaram juntos para tomar café da manhã.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "father-and-daughter",
+              "match": "father and daughter",
+              "meaning": "pai e filha"
+            },
+            {
+              "id": "sat-down-to-breakfast",
+              "match": "sat down to breakfast",
+              "meaning": "sentaram-se para o café da manhã (passado de “sit down”)"
+            },
+            {
+              "id": "together",
+              "match": "together",
+              "meaning": "juntos"
+            }
+          ]
+        },
+        {
+          "id": "the-bread-was-soft-and",
+          "en": "The bread was soft, and the milk was fresh.",
+          "pt": "O pão estava macio, e o leite, fresco.",
+          "words": [
+            {
+              "id": "the-bread",
+              "match": "The bread",
+              "meaning": "o pão"
+            },
+            {
+              "id": "was-soft",
+              "match": "was soft",
+              "meaning": "estava macio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-milk",
+              "match": "the milk",
+              "meaning": "o leite"
+            },
+            {
+              "id": "was-fresh",
+              "match": "was fresh",
+              "meaning": "estava fresco"
+            }
+          ]
+        },
+        {
+          "id": "everything-tasted-wonderful",
+          "en": "Everything tasted wonderful.",
+          "pt": "Tudo estava uma delícia.",
+          "words": [
+            {
+              "id": "everything",
+              "match": "Everything",
+              "meaning": "tudo"
+            },
+            {
+              "id": "tasted-wonderful",
+              "match": "tasted wonderful",
+              "meaning": "tinha um gosto maravilhoso"
+            }
+          ]
+        },
+        {
+          "id": "midas-did-not-go-to",
+          "en": "Midas did not go to his gold room that day.",
+          "pt": "Midas não foi à sala do ouro naquele dia.",
+          "words": [
+            {
+              "id": "midas",
+              "match": "Midas",
+              "meaning": "Midas (nome do rei)"
+            },
+            {
+              "id": "did-not-go",
+              "match": "did not go",
+              "meaning": "não foi"
+            },
+            {
+              "id": "to-his-gold-room",
+              "match": "to his gold room",
+              "meaning": "à sua sala do ouro"
+            },
+            {
+              "id": "that-day",
+              "match": "that day",
+              "meaning": "naquele dia"
+            }
+          ]
+        },
+        {
+          "id": "he-stayed-in-the-garden",
+          "en": "He stayed in the garden and played with Marigold all afternoon.",
+          "pt": "Ficou no jardim brincando com Marigold a tarde toda.",
+          "words": [
+            {
+              "id": "he-stayed",
+              "match": "He stayed",
+              "meaning": "ele ficou"
+            },
+            {
+              "id": "in-the-garden",
+              "match": "in the garden",
+              "meaning": "no jardim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "played-with",
+              "match": "played with",
+              "meaning": "brincou com"
+            },
+            {
+              "id": "marigold",
+              "match": "Marigold",
+              "meaning": "Marigold (nome de menina)"
+            },
+            {
+              "id": "all-afternoon",
+              "match": "all afternoon",
+              "meaning": "a tarde toda"
+            }
+          ]
+        },
+        {
+          "id": "after-that-day-the-only",
+          "en": "After that day, the only gold that he loved was the sunshine on her hair.",
+          "pt": "Depois daquele dia, o único ouro que ele amava era o brilho do sol no cabelo dela.",
+          "words": [
+            {
+              "id": "after-that-day",
+              "match": "After that day",
+              "meaning": "depois daquele dia"
+            },
+            {
+              "id": "the-only-gold",
+              "match": "the only gold",
+              "meaning": "o único ouro"
+            },
+            {
+              "id": "that-he-loved",
+              "match": "that he loved",
+              "meaning": "que ele amava"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "the-sunshine",
+              "match": "the sunshine",
+              "meaning": "a luz do sol"
+            },
+            {
+              "id": "on-her-hair",
+              "match": "on her hair",
+              "meaning": "no cabelo dela"
+            }
+          ]
+        },
+        {
+          "id": "now-he-knew-the-best",
+          "en": "Now he knew: the best treasure is not made of gold.",
+          "pt": "Agora ele sabia: o maior tesouro não é feito de ouro.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "he-knew",
+              "match": "he knew",
+              "meaning": "ele sabia (passado de “know”)"
+            },
+            {
+              "id": "the-best-treasure",
+              "match": "the best treasure",
+              "meaning": "o maior tesouro"
+            },
+            {
+              "id": "is-not-made-of-gold",
+              "match": "is not made of gold",
+              "meaning": "não é feito de ouro"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
