@@ -2,6 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { Clip, Sentence, Story, Word } from './content.generated'
 import Artwork from './Artwork.vue'
+import ContactDialog from './ContactDialog.vue'
 import Icon from './Icon.vue'
 import ReadingHelp from './ReadingHelp.vue'
 import TitleButton from './TitleButton.vue'
@@ -163,6 +164,7 @@ function navigatePages(event: KeyboardEvent) {
   if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
   // As palavras já trataram suas setas antes de o evento chegar ao documento.
   if (!isPlainKey(event) || event.repeat || lookup.value || window.getSelection()?.isCollapsed === false) return
+  if (document.querySelector('dialog[open]')) return
   const target = event.target
   if (target instanceof HTMLElement && (target.isContentEditable || target.closest('input, select, textarea'))) return
   event.preventDefault()
@@ -352,6 +354,7 @@ function clock(seconds: number) {
         </nav>
       </div>
     </section>
+    <ContactDialog :book="{ title: story.title, page: chapter + 1, version: story.version }" />
     <details class="shortcuts">
       <summary>Atalhos de teclado</summary>
       <dl>

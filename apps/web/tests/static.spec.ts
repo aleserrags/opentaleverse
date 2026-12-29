@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import type { APIRequestContext, Page } from '@playwright/test'
+import type { APIRequestContext, Locator, Page } from '@playwright/test'
 import type { Catalog, Clip, Story } from '../src/content.generated'
 import { bookPath, pageTitle, site, storyTitle } from '../src/config'
 
@@ -195,7 +195,68 @@ test('página de privacidade abre por URL direta e pelo rodapé', async ({ page 
   expect(response?.status()).toBe(200)
   await expect(page.getByRole('heading', { name: 'Privacidade', level: 1 })).toBeVisible()
   await expect(page).toHaveTitle(/^Privacidade/)
+  await expect(page.getByRole('link', { name: site.contact })).toHaveAttribute('href', /^mailto:/)
   expect(traffic).not.toContain('/catalog.json')
+})
+
+// O leitor de e-mail não abre no teste; confere-se o que o link entregaria a ele.
+async function readMailLink(link: Locator) {
+  const url = new URL((await link.getAttribute('href'))!)
+  return { to: url.pathname, subject: url.searchParams.get('subject'), body: url.searchParams.get('body') }
+}
+
+test.describe('contato por e-mail', () => {
+  test.use({ permissions: ['clipboard-read', 'clipboard-write'] })
+
+  test('o relato de um livro leva história, página e versão, sem virar a página por baixo', async ({ page, request }) => {
+    const { story, pagePath } = await firstStory(request)
+    test.skip(story.scenes.length < 2, 'Exige pelo menos duas páginas')
+    const number = 2
+    await page.setViewportSize({ width: 320, height: 700 })
+    await page.goto(`${pagePath}?pagina=${number}`)
+    const trigger = page.getByRole('button', { name: 'Informar um problema' })
+    const dialog = page.getByRole('dialog', { name: 'Informar um problema' })
+    await trigger.click()
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByRole('listitem')).toHaveCount(7)
+    const mail = await readMailLink(dialog.getByRole('link', { name: 'Erro na tradução' }))
+    expect(mail.to).toBe(site.contact)
+    expect(mail.subject).toBe(`[OTV Tradução] ${story.title} - Página ${number}`)
+    expect(mail.body).toContain(`História: ${story.title}\r\nPágina: ${number}\r\nVersão: ${story.version}\r\nAssunto: Erro na tradução`)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+
+    const clipboard = () => page.evaluate(() => navigator.clipboard.readText())
+    await dialog.getByRole('button', { name: 'Copiar endereço de e-mail' }).click()
+    await expect.poll(clipboard).toBe(site.contact)
+    await dialog.getByRole('button', { name: 'Copiar dados da página' }).click()
+    await expect.poll(clipboard).toContain(`[OTV Contato] ${story.title} - Página ${number}\n`)
+
+    await page.keyboard.press('ArrowRight')
+    await page.keyboard.press('ArrowLeft')
+    await expect(page.locator('#scene-title')).toHaveAccessibleDescription(`Página ${number} de ${story.scenes.length}`)
+    await page.keyboard.press('Escape')
+    await expect(dialog).toHaveCount(0)
+    await expect(trigger).toBeFocused()
+  })
+
+  test('o rodapé abre o contato geral, que fecha pelo botão e pelo fundo', async ({ page }) => {
+    await page.goto('/')
+    const trigger = page.getByRole('contentinfo').getByRole('button', { name: 'Fale conosco' })
+    const dialog = page.getByRole('dialog', { name: 'Fale conosco' })
+    await trigger.click()
+    await expect(dialog.getByRole('listitem')).toHaveCount(5)
+    await expect(dialog.getByRole('button', { name: 'Copiar dados da página' })).toHaveCount(0)
+    const mail = await readMailLink(dialog.getByRole('link', { name: 'Privacidade e dados pessoais' }))
+    expect(mail.subject).toBe('[OTV Privacidade] Privacidade e dados pessoais')
+    expect(mail.body).toBeNull()
+    await dialog.getByRole('button', { name: 'Fechar' }).click()
+    await expect(dialog).toHaveCount(0)
+    await expect(trigger).toBeFocused()
+
+    await trigger.click()
+    await page.mouse.click(5, 5)
+    await expect(dialog).toHaveCount(0)
+  })
 })
 
 async function holdRequest(page: Page, url: string) {

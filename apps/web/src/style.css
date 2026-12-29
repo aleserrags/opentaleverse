@@ -571,6 +571,33 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; }
 .footer-inner nav { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
 .footer-inner a { padding-block: .6rem; }
+.footer-action { padding: .6rem 0; border: 0; background: transparent; color: var(--accent); font-weight: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.report-trigger { display: flex; width: fit-content; margin: .85rem auto 0; border-color: transparent; background: transparent; color: var(--muted); font-size: .86rem; }
+.contact {
+  width: min(100% - 2rem, 28rem);
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--surface-radius);
+  color: var(--text);
+  background: var(--paper);
+  box-shadow: 0 14px 34px -12px var(--shadow);
+  line-height: 1.45;
+}
+.contact::backdrop { background: #08111f99; }
+.contact-panel { padding: 0 1.1rem 1.1rem; }
+.contact header { position: sticky; top: 0; display: flex; align-items: center; gap: .5rem; padding-block: .7rem .25rem; background: var(--paper); }
+.contact h2 { color: var(--accent); font: 670 1.3rem/1.2 var(--display); }
+.contact header button { margin-inline: auto -.35rem; border-color: transparent; }
+.contact p + p { margin-top: .6rem; }
+.contact ul { display: grid; gap: .35rem; margin: .6rem 0; padding: 0; list-style: none; }
+.contact li a { display: flex; align-items: center; min-height: 2.75rem; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: var(--control-radius); font-weight: 700; text-decoration: none; }
+.contact li a:hover { background: var(--accent-soft); }
+.contact-note { color: var(--muted); font-size: .85rem; }
+.contact-address { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: .9rem; }
+.contact-address strong { overflow-wrap: anywhere; user-select: all; }
 .story-index { max-width: 55rem; margin-top: clamp(1.5rem, 4vw, 3rem); }
 .story-index h1 { font: 700 clamp(1.85rem, 4vw, 2.6rem)/1.2 var(--display); letter-spacing: -.035em; }
 .story-index > p { margin-top: .4rem; font-size: 1rem; }

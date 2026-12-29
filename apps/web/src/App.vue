@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import type { Catalog, Story } from './content.generated'
+import ContactDialog from './ContactDialog.vue'
 import Icon from './Icon.vue'
 import Library from './Library.vue'
 import Privacy from './Privacy.vue'
@@ -119,6 +120,7 @@ onMounted(load)
       <span><Icon name="book" /> Ler. Ouvir. Descobrir.</span>
       <nav aria-label="Rodapé">
         <a :href="site.directory" :aria-current="directory ? 'page' : undefined">{{ site.pages.directory.heading }}</a>
+        <ContactDialog />
         <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>
       </nav>
     </div>

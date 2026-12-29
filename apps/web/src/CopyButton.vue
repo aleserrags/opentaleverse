@@ -18,7 +18,8 @@ async function writeClipboard(text: string) {
     field.value = text
     field.readOnly = true
     field.className = 'clipboard-field'
-    document.body.append(field)
+    // Com uma janela modal aberta, o restante da página fica inerte e não aceita seleção.
+    ;(focused?.closest('dialog') ?? document.body).append(field)
     field.select()
     field.setSelectionRange(0, text.length)
     const success = document.execCommand('copy')

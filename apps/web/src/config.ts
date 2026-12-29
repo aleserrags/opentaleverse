@@ -8,8 +8,14 @@ export const site = {
   icon: '/favicon.svg',
   privacy: '/privacidade/',
   owner: 'Alexandre Serra',
-  contact: 'https://github.com/aleserrags/opentaleverse',
-  contactLabel: 'github.com/aleserrags/opentaleverse',
+  contact: 'opentaleverse@gmail.com',
+}
+
+/** Os filtros da caixa de entrada separam as mensagens por “OTV <marcador>” no assunto. */
+export function mailLink(tag: string, subject: string, body: string[] = []) {
+  const query = [`subject=${encodeURIComponent(`[OTV ${tag}] ${subject}`)}`]
+  if (body.length) query.push(`body=${encodeURIComponent(body.join('\r\n'))}`)
+  return `mailto:${site.contact}?${query.join('&')}`
 }
 
 export function bookPath(id: string) {
