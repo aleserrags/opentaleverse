@@ -10,7 +10,20 @@ const contactLink = mailLink('Privacidade', 'Privacidade e dados pessoais')
     <p>Para pais, mães e responsáveis. Atualizada em 29 de dezembro de 2026.</p>
 
     <h2>Em resumo</h2>
-    <p>O {{ site.name }} é uma biblioteca gratuita de histórias em inglês para crianças. Não pede cadastro, não tem publicidade, compras nem ferramentas de rastreamento, e não usa câmera ou microfone. A narração é feita por voz sintética, gerada antes da publicação.</p>
+    <p>O {{ site.name }} é uma biblioteca gratuita de histórias em inglês para crianças. Não pede cadastro, não tem publicidade, compras nem ferramentas de rastreamento, e não usa câmera ou microfone.</p>
+
+    <h2>Sobre as histórias</h2>
+    <p>São adaptações curtas, em inglês simples, de contos, fábulas e livros clássicos. Como nos originais, algumas têm vilões, perigos e momentos de susto ou tristeza. Para uma criança pequena ou sensível, vale ler a sinopse em <a :href="site.directory">“{{ site.pages.directory.heading }}”</a> ou ler o conto antes.</p>
+    <p>Os textos e as ilustrações são criados com ajuda de inteligência artificial, e a narração é uma voz sintética, gerada antes da publicação.</p>
+
+    <h2>Idade e nível de inglês</h2>
+    <p>As histórias são pensadas para crianças de 4 a 10 anos. O selo A1 ou A2 indica a dificuldade do inglês, não a idade: uma história A1 também pode ter cenas que assustem os menores.</p>
+
+    <h2>Lendo juntos</h2>
+    <p>Recomendamos que um adulto acompanhe a leitura. Ao tocar numa palavra, vocês veem o sentido e podem ouvir a pronúncia.</p>
+
+    <h2>Encontrou um problema?</h2>
+    <p>Se algo estiver errado ou não parecer adequado, use “Informar um problema”, no livro, ou “Fale conosco”, no rodapé.</p>
 
     <h2>O que fica no seu aparelho</h2>
     <ul>
@@ -33,7 +46,7 @@ const contactLink = mailLink('Privacidade', 'Privacidade e dados pessoais')
     </ul>
 
     <h2>Crianças e adolescentes</h2>
-    <p>Para ler e ouvir, não pedimos nome, idade, e-mail, foto ou qualquer outro dado da criança. Recomendamos que um adulto acompanhe a leitura. Mensagens para nós devem ser enviadas por um adulto, sem fotos, documentos nem dados pessoais de crianças.</p>
+    <p>Para ler e ouvir, não pedimos nome, idade, e-mail, foto ou qualquer outro dado da criança. Mensagens para nós devem ser enviadas por um adulto, sem fotos, documentos nem dados pessoais de crianças.</p>
 
     <h2>Seus direitos e contato</h2>
     <p>A Lei Geral de Proteção de Dados (LGPD) permite, entre outros pedidos, saber se há tratamento de dados, acessá-los, corrigi-los ou pedir a exclusão. Não mantemos cadastro nem banco de dados de leitores. Se você nos escreveu, pode pedir para consultar, corrigir ou apagar a mensagem.</p>

@@ -9,6 +9,7 @@ export const site = {
   privacy: '/privacidade/',
   owner: 'Alexandre Serra',
   contact: 'opentaleverse@gmail.com',
+  repository: 'https://github.com/aleserrags/opentaleverse',
 }
 
 /** Os filtros da caixa de entrada separam as mensagens por “OTV <marcador>” no assunto. */

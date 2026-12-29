@@ -569,8 +569,11 @@ svg { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
 .valley-bridge { display: block; width: 11rem; height: auto; margin: -2.9rem auto 0; background: var(--canvas); color: var(--accent); }
 .footer-inner svg { margin-right: .25rem; color: var(--accent); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; }
-.footer-inner nav { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+.footer-inner nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 1.25rem; }
 .footer-inner a { padding-block: .6rem; }
+.footer-repo { display: inline-flex; justify-content: center; min-width: 2rem; }
+.footer-inner .footer-repo svg { margin: 0; color: var(--muted); }
+.footer-inner .footer-repo:hover svg { color: var(--accent); }
 .footer-action { padding: .6rem 0; border: 0; background: transparent; color: var(--accent); font-weight: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .report-trigger { display: flex; width: fit-content; margin: .85rem auto 0; border-color: transparent; background: transparent; color: var(--muted); font-size: .86rem; }
 .contact {

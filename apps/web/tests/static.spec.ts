@@ -241,6 +241,9 @@ test.describe('contato por e-mail', () => {
 
   test('o rodapé abre o contato geral, que fecha pelo botão e pelo fundo', async ({ page }) => {
     await page.goto('/')
+    const repository = page.getByRole('contentinfo').getByRole('link', { name: 'Código do projeto no GitHub' })
+    await expect(repository).toHaveAttribute('href', site.repository)
+    await expect(repository).toHaveAttribute('target', '_blank')
     const trigger = page.getByRole('contentinfo').getByRole('button', { name: 'Fale conosco' })
     const dialog = page.getByRole('dialog', { name: 'Fale conosco' })
     await trigger.click()

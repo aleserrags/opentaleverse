@@ -122,6 +122,7 @@ onMounted(load)
         <a :href="site.directory" :aria-current="directory ? 'page' : undefined">{{ site.pages.directory.heading }}</a>
         <ContactDialog />
         <a :href="site.privacy" :aria-current="privacy ? 'page' : undefined">Privacidade</a>
+        <a class="footer-repo" :href="site.repository" target="_blank" rel="noopener noreferrer" aria-label="Código do projeto no GitHub (abre em outra aba)" title="Código do projeto no GitHub (abre em outra aba)"><Icon name="github" /></a>
       </nav>
     </div>
   </footer>
