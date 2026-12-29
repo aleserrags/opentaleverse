@@ -1,6 +1,6 @@
 # O Leão e o Rato · storyboard e continuidade
 
-Adaptação A1 para crianças, com frases curtas e diálogos em inglês americano. A criança compara o tamanho dos dois e associa pegar, soltar, puxar e roer ao que vê. O desfecho mostra que um amigo pequeno também pode ajudar. A [fábula histórica](https://read.gov/aesop/007.html) serviu de referência de enredo; a direção de arte é própria. Em relação a ela, a adaptação não ameaça matar o ratinho, não mostra caçador nem armas e trata o rato como *he*, para acompanhar o título em português.
+Adaptação A1 para crianças de 4 a 8 anos, com frases curtas e diálogos em inglês americano. A criança compara o tamanho dos dois e associa pegar, soltar, puxar e roer ao que vê. O desfecho mostra que um amigo pequeno também pode ajudar. A [fábula histórica](https://read.gov/aesop/007.html) serviu de referência de enredo; a direção de arte é própria. Em relação a ela, a adaptação não ameaça matar o ratinho, não mostra caçador nem armas e trata o rato como *he*, para acompanhar o título em português.
 
 Gere na ordem abaixo. Para cada pedido, abra o prompt, anexe os PNGs indicados (ou continue no mesmo chat, que já os contém) e cole o bloco **Copie e cole no ChatGPT**. Confira composição, proporção, resolução e continuidade antes de usar uma imagem como referência. Guarde os originais em `content-source/the-lion-and-the-mouse/originals/`.
 

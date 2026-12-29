@@ -1,6 +1,6 @@
 # A Lebre e a Tartaruga · storyboard e continuidade
 
-Adaptação A1 para crianças, com frases curtas e diálogos em inglês americano. A criança acompanha quem está à frente e associa as ações de correr, cochilar e continuar andando ao que vê. O desfecho mostra as duas aceitando o resultado da corrida. A [fábula histórica](https://read.gov/aesop/025.html) serviu de referência de enredo; a direção de arte é própria.
+Adaptação A1 para crianças de 4 a 8 anos, com frases curtas e diálogos em inglês americano. A criança acompanha quem está à frente e associa as ações de correr, cochilar e continuar andando ao que vê. O desfecho mostra as duas aceitando o resultado da corrida. A [fábula histórica](https://read.gov/aesop/025.html) serviu de referência de enredo; a direção de arte é própria.
 
 Gere na ordem abaixo. Para cada pedido, abra o prompt, anexe os PNGs indicados e cole o bloco **Copie e cole no ChatGPT**. Confira composição, proporção, resolução e continuidade antes de usar uma imagem como referência. Guarde os originais em `content-source/the-tortoise-and-the-hare/originals/`.
 

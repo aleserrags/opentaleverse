@@ -1,5 +1,7 @@
 # Os Três Porquinhos · storyboard e continuidade
 
+Adaptação A1 em inglês americano para crianças de 4 a 8 anos.
+
 No ChatGPT, gere uma imagem por pedido, na ordem abaixo. Abra o arquivo, anexe as versões escolhidas e cole o bloco **Copie e cole no ChatGPT**. Baixe o resultado e confira proporção, resolução e continuidade visual antes de usá-lo como referência. Os arquivos de entrega ficam em `content-source/the-three-little-pigs/originals/`.
 
 | Ordem e prompt | O que a criança pode inferir | Anexos | PNG de entrega |
