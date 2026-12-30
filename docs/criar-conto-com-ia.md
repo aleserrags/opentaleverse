@@ -6,6 +6,8 @@ Comece com **“Qual conto podemos criar?”** ou **“Crie uma adaptação de �
 
 Se o pedido for de sugestões, consulte os títulos, as sinopses e as fontes em `content-source/` para evitar repetições, inclusive versões da mesma obra com outro nome. Procure variedade de temas, origens, protagonistas e cenários. Se o pedido indicar um nível, concentre as sugestões nele. Caso contrário, considere oportunidades em toda a [escala de A1 a C2](texto-e-traducao.md#inglês-americano-e-ritmo), inclusive níveis ainda ausentes da estante.
 
+**Comece pelo que as famílias já conhecem.** Enquanto houver histórias famosas fora da estante e livres para adaptar, sugira primeiro essas, que uma criança ou um adulto brasileiro reconhece pelo título. A variedade e o nível ajudam a escolher entre elas. Conforme as mais populares forem entrando no acervo, abra espaço para outras, avisando quando forem pouco conhecidas.
+
 Apresente cerca de cinco opções entre clássicos, fábulas com uma moral, contos populares, lendas e aventuras. Confira a [fonte e os direitos](texto-e-traducao.md#fonte-e-adaptação) antes de recomendar cada adaptação. Para cada opção, dê:
 
 - título em inglês e em português, autor ou tradição e link para a edição consultada;
