@@ -49,6 +49,8 @@ Ao tocar em uma palavra, a criança deve entender o que ela significa **ali**. C
 | I can open the can. | `can` (verbo) | consigo |
 | I can open the can. | `can` (substantivo) | lata |
 
+Quando a própria tradução for uma palavra que uma criança brasileira provavelmente não conhece, acrescente entre parênteses o que ela é, em poucas e simples palavras: `a spindle` → `um fuso (pino pontudo de fazer fio)`. É uma exceção; palavra comum em português fica só com a tradução. A explicação entra apenas no significado da palavra, e não na tradução da frase nem nos títulos, e se repete em cada ocorrência, porque a criança pode tocar qualquer uma.
+
 Preserve contrações como `can't` e `it's`. Explique ambiguidades em poucas palavras quando isso ajudar. Em ironias e jogos de palavras, preserve o efeito na tradução e use a anotação para esclarecer o duplo sentido sem antecipar a descoberta. Evite traduzir uma frase inteira como um único trecho quando há unidades úteis menores.
 
 Confira também a pronúncia no contexto e no clipe isolado, especialmente em nomes, contrações e palavras como `read` no presente e no passado. Veja [seletores e ocorrências](conteudo.md#arquivos-de-uma-história) e [controles de síntese](conteudo.md#áudio).
