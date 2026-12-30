@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1816,
+    "height": 2270,
+    "alt": "Sentada na borda de um velho poço de pedra, na floresta, a princesa segura a bola de ouro no colo; ao lado, um sapo verde olha para ela."
+  },
+  "the-golden-ball": {
+    "prompt": "prompts/02-the-golden-ball.md",
+    "original": "the-golden-ball.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Perto do poço, sob uma grande árvore, a princesa joga a bola de ouro para o alto e sorri, de mãos prontas para pegá-la."
+  },
+  "splash": {
+    "prompt": "prompts/03-splash.md",
+    "original": "splash.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "A água do poço respinga onde a bola de ouro afundou; a princesa, de joelhos, chora com uma das mãos na borda, e um sapo põe a cabeça para fora da água."
+  },
+  "a-promise": {
+    "prompt": "prompts/04-a-promise.md",
+    "original": "a-promise.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Ajoelhada junto ao poço, a princesa põe a mão no peito e faz uma promessa ao sapo, sentado na borda."
+  },
+  "wait-for-me": {
+    "prompt": "prompts/05-wait-for-me.md",
+    "original": "wait-for-me.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "A princesa, de costas, corre pelo caminho rumo ao castelo com a bola de ouro; na borda do poço, o sapo estica a pata e a chama."
+  },
+  "a-knock-at-the-door": {
+    "prompt": "prompts/06-a-knock-at-the-door.md",
+    "original": "a-knock-at-the-door.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Na sala de jantar, a princesa abre a porta e se assusta ao ver o sapo na soleira; o rei olha da mesa."
+  },
+  "keep-your-word": {
+    "prompt": "prompts/07-keep-your-word.md",
+    "original": "keep-your-word.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Sobre a mesa, o sapo come uma ervilha do prato da princesa, que está emburrada; o rei ergue o dedo e pede que ela cumpra a palavra."
+  },
+  "three-nights": {
+    "prompt": "prompts/08-three-nights.md",
+    "original": "three-nights.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "À noite, à luz de vela, o sapo conta uma história em cima do travesseiro, e a princesa, sentada na cama, ri."
+  },
+  "a-surprise": {
+    "prompt": "prompts/09-a-surprise.md",
+    "original": "a-surprise.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "De manhã, no quarto, um rapaz de casaco verde e olhos dourados faz uma reverência junto à janela; a princesa o olha, surpresa."
+  },
+  "happily-ever-after": {
+    "prompt": "prompts/10-happily-ever-after.md",
+    "original": "happily-ever-after.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Junto ao poço enfeitado de flores, o príncipe segura a bola de ouro ao lado da noiva, e o rei sorri: é o casamento."
+  }
+}

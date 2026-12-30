@@ -1,0 +1,2073 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-frog-prince",
+  "title": "The Frog Prince",
+  "titlePt": "O Príncipe Sapo",
+  "level": "A2",
+  "description": "Uma princesa perde sua bola de ouro num poço e promete tudo a um sapo para tê-la de volta. Será que ela vai cumprir a promessa?",
+  "sources": [
+    {
+      "title": "The Frog-Prince — Irmãos Grimm, tradução de Edgar Taylor, em Grimms' Fairy Tales, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2591",
+      "license": "Conto recolhido por Jacob (1785–1863) e Wilhelm Grimm (1786–1859), em domínio público; consultado como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "the-golden-ball",
+      "title": "The Golden Ball",
+      "titlePt": "A bola de ouro",
+      "image": "the-golden-ball",
+      "sentences": [
+        {
+          "id": "once-upon-a-time-a",
+          "en": "Once upon a time, a young princess lived in a castle near a big, dark forest.",
+          "pt": "Era uma vez uma jovem princesa que morava num castelo perto de uma floresta grande e escura.",
+          "words": [
+            {
+              "id": "once-upon-a-time",
+              "match": "Once upon a time",
+              "meaning": "era uma vez"
+            },
+            {
+              "id": "a-young-princess",
+              "match": "a young princess",
+              "meaning": "uma jovem princesa"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "morava"
+            },
+            {
+              "id": "in-a-castle",
+              "match": "in a castle",
+              "meaning": "num castelo"
+            },
+            {
+              "id": "near",
+              "match": "near",
+              "meaning": "perto de"
+            },
+            {
+              "id": "a-big",
+              "match": "a big",
+              "meaning": "uma grande"
+            },
+            {
+              "id": "dark-forest",
+              "match": "dark forest",
+              "meaning": "floresta escura"
+            }
+          ]
+        },
+        {
+          "id": "in-the-forest-there-was",
+          "en": "In the forest, there was an old well under a tall tree.",
+          "pt": "Na floresta, havia um velho poço debaixo de uma árvore alta.",
+          "words": [
+            {
+              "id": "in-the-forest",
+              "match": "In the forest",
+              "meaning": "na floresta"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "havia"
+            },
+            {
+              "id": "an-old-well",
+              "match": "an old well",
+              "meaning": "um velho poço (aqui, “well” é poço, e não “bem”)"
+            },
+            {
+              "id": "under",
+              "match": "under",
+              "meaning": "debaixo de"
+            },
+            {
+              "id": "a-tall-tree",
+              "match": "a tall tree",
+              "meaning": "uma árvore alta"
+            }
+          ]
+        },
+        {
+          "id": "on-hot-days-the-princess",
+          "en": "On hot days, the princess liked to sit there.",
+          "pt": "Nos dias quentes, a princesa gostava de se sentar ali.",
+          "words": [
+            {
+              "id": "on-hot-days",
+              "match": "On hot days",
+              "meaning": "nos dias quentes"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "liked-to-sit",
+              "match": "liked to sit",
+              "meaning": "gostava de se sentar"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "ali"
+            }
+          ]
+        },
+        {
+          "id": "she-had-a-golden-ball",
+          "en": "She had a golden ball, and it was her favorite thing in the world.",
+          "pt": "Ela tinha uma bola de ouro, que era a coisa de que mais gostava no mundo.",
+          "words": [
+            {
+              "id": "she-had",
+              "match": "She had",
+              "meaning": "ela tinha"
+            },
+            {
+              "id": "a-golden-ball",
+              "match": "a golden ball",
+              "meaning": "uma bola de ouro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "it-was",
+              "match": "it was",
+              "meaning": "ela era"
+            },
+            {
+              "id": "her-favorite-thing",
+              "match": "her favorite thing",
+              "meaning": "a coisa favorita dela"
+            },
+            {
+              "id": "in-the-world",
+              "match": "in the world",
+              "meaning": "no mundo"
+            }
+          ]
+        },
+        {
+          "id": "she-threw-it-up-high",
+          "en": "She threw it up high and caught it, again and again.",
+          "pt": "Ela a jogava bem alto e a pegava, muitas e muitas vezes.",
+          "words": [
+            {
+              "id": "she-threw-it",
+              "match": "She threw it",
+              "meaning": "ela a jogava (passado de “throw”, jogar)"
+            },
+            {
+              "id": "up-high",
+              "match": "up high",
+              "meaning": "bem alto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "caught-it",
+              "match": "caught it",
+              "meaning": "a pegava (passado de “catch”, pegar no ar)"
+            },
+            {
+              "id": "again-and-again",
+              "match": "again and again",
+              "meaning": "muitas e muitas vezes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "splash",
+      "title": "Splash!",
+      "titlePt": "Tchibum!",
+      "image": "splash",
+      "sentences": [
+        {
+          "id": "one-day-she-threw-the",
+          "en": "One day, she threw the ball too high, and she did not catch it.",
+          "pt": "Um dia, ela jogou a bola alto demais e não a pegou.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "she-threw-the-ball",
+              "match": "she threw the ball",
+              "meaning": "ela jogou a bola"
+            },
+            {
+              "id": "too-high",
+              "match": "too high",
+              "meaning": "alto demais"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-did-not-catch-it",
+              "match": "she did not catch it",
+              "meaning": "ela não a pegou"
+            }
+          ]
+        },
+        {
+          "id": "the-ball-rolled-across-the",
+          "en": "The ball rolled across the grass and fell into the well.",
+          "pt": "A bola rolou pela grama e caiu no poço.",
+          "words": [
+            {
+              "id": "the-ball",
+              "match": "The ball",
+              "meaning": "a bola"
+            },
+            {
+              "id": "rolled",
+              "match": "rolled",
+              "meaning": "rolou"
+            },
+            {
+              "id": "across-the-grass",
+              "match": "across the grass",
+              "meaning": "pela grama"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fell-into",
+              "match": "fell into",
+              "meaning": "caiu dentro de (passado de “fall into”)"
+            },
+            {
+              "id": "the-well",
+              "match": "the well",
+              "meaning": "o poço"
+            }
+          ]
+        },
+        {
+          "id": "splash",
+          "en": "Splash!",
+          "pt": "Tchibum!",
+          "words": [
+            {
+              "id": "splash",
+              "match": "Splash",
+              "meaning": "tchibum (barulho de algo caindo na água)"
+            }
+          ]
+        },
+        {
+          "id": "the-well-was-very-deep",
+          "en": "The well was very deep, and she could not see the bottom.",
+          "pt": "O poço era muito fundo, e ela não conseguia ver o fundo.",
+          "words": [
+            {
+              "id": "the-well",
+              "match": "The well",
+              "meaning": "o poço"
+            },
+            {
+              "id": "was-very-deep",
+              "match": "was very deep",
+              "meaning": "era muito fundo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-could-not-see",
+              "match": "she could not see",
+              "meaning": "ela não conseguia ver"
+            },
+            {
+              "id": "the-bottom",
+              "match": "the bottom",
+              "meaning": "o fundo (a parte de baixo)"
+            }
+          ]
+        },
+        {
+          "id": "the-princess-sat-down-and",
+          "en": "The princess sat down and started to cry.",
+          "pt": "A princesa se sentou e começou a chorar.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "sat-down",
+              "match": "sat down",
+              "meaning": "sentou-se (passado de “sit down”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "started-to-cry",
+              "match": "started to cry",
+              "meaning": "começou a chorar"
+            }
+          ]
+        },
+        {
+          "id": "why-are-you-crying-someone",
+          "en": "“Why are you crying?” someone asked.",
+          "pt": "“Por que você está chorando?”, perguntou alguém.",
+          "words": [
+            {
+              "id": "why",
+              "match": "Why",
+              "meaning": "por que"
+            },
+            {
+              "id": "are-you-crying",
+              "match": "are you crying",
+              "meaning": "você está chorando"
+            },
+            {
+              "id": "someone-asked",
+              "match": "someone asked",
+              "meaning": "alguém perguntou"
+            }
+          ]
+        },
+        {
+          "id": "she-looked-around-and-saw",
+          "en": "She looked around and saw a green frog in the water.",
+          "pt": "Ela olhou em volta e viu um sapo verde na água.",
+          "words": [
+            {
+              "id": "she-looked-around",
+              "match": "She looked around",
+              "meaning": "ela olhou em volta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu (passado de “see”)"
+            },
+            {
+              "id": "a-green-frog",
+              "match": "a green frog",
+              "meaning": "um sapo verde"
+            },
+            {
+              "id": "in-the-water",
+              "match": "in the water",
+              "meaning": "na água"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-promise",
+      "title": "A Promise",
+      "titlePt": "Uma promessa",
+      "image": "a-promise",
+      "sentences": [
+        {
+          "id": "my-golden-ball-fell-into",
+          "en": "“My golden ball fell into the well,” she said.",
+          "pt": "“Minha bola de ouro caiu no poço”, disse ela.",
+          "words": [
+            {
+              "id": "my-golden-ball",
+              "match": "My golden ball",
+              "meaning": "minha bola de ouro"
+            },
+            {
+              "id": "fell-into",
+              "match": "fell into",
+              "meaning": "caiu dentro de"
+            },
+            {
+              "id": "the-well",
+              "match": "the well",
+              "meaning": "o poço"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ]
+        },
+        {
+          "id": "i-can-get-it-for",
+          "en": "“I can get it for you,” said the frog, “but what will you give me?”",
+          "pt": "“Eu posso pegá-la para você”, disse o sapo, “mas o que você vai me dar?”",
+          "words": [
+            {
+              "id": "i-can-get-it",
+              "match": "I can get it",
+              "meaning": "eu posso pegá-la"
+            },
+            {
+              "id": "for-you",
+              "match": "for you",
+              "meaning": "para você"
+            },
+            {
+              "id": "said-the-frog",
+              "match": "said the frog",
+              "meaning": "disse o sapo"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "what",
+              "match": "what",
+              "meaning": "o que"
+            },
+            {
+              "id": "will-you-give-me",
+              "match": "will you give me",
+              "meaning": "você vai me dar"
+            }
+          ]
+        },
+        {
+          "id": "my-dresses-my-pearls-or",
+          "en": "“My dresses, my pearls, or even my crown!”",
+          "pt": "“Meus vestidos, minhas pérolas ou até a minha coroa!”",
+          "words": [
+            {
+              "id": "my-dresses",
+              "match": "My dresses",
+              "meaning": "meus vestidos"
+            },
+            {
+              "id": "my-pearls",
+              "match": "my pearls",
+              "meaning": "minhas pérolas"
+            },
+            {
+              "id": "or-even",
+              "match": "or even",
+              "meaning": "ou até"
+            },
+            {
+              "id": "my-crown",
+              "match": "my crown",
+              "meaning": "minha coroa"
+            }
+          ]
+        },
+        {
+          "id": "i-dont-want-your-things",
+          "en": "“I don't want your things,” said the frog.",
+          "pt": "“Eu não quero as suas coisas”, disse o sapo.",
+          "words": [
+            {
+              "id": "i-dont-want",
+              "match": "I don't want",
+              "meaning": "eu não quero"
+            },
+            {
+              "id": "your-things",
+              "match": "your things",
+              "meaning": "as suas coisas"
+            },
+            {
+              "id": "said-the-frog",
+              "match": "said the frog",
+              "meaning": "disse o sapo"
+            }
+          ]
+        },
+        {
+          "id": "i-want-to-be-your",
+          "en": "“I want to be your friend, sit next to you, eat from your plate, and sleep on your pillow.”",
+          "pt": "“Quero ser seu amigo, sentar ao seu lado, comer do seu prato e dormir no seu travesseiro.”",
+          "words": [
+            {
+              "id": "i-want-to-be",
+              "match": "I want to be",
+              "meaning": "eu quero ser"
+            },
+            {
+              "id": "your-friend",
+              "match": "your friend",
+              "meaning": "seu amigo"
+            },
+            {
+              "id": "sit-next-to-you",
+              "match": "sit next to you",
+              "meaning": "sentar ao seu lado"
+            },
+            {
+              "id": "eat-from-your-plate",
+              "match": "eat from your plate",
+              "meaning": "comer do seu prato"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sleep-on-your-pillow",
+              "match": "sleep on your pillow",
+              "meaning": "dormir no seu travesseiro"
+            }
+          ]
+        },
+        {
+          "id": "yes-yes-i-promise-she",
+          "en": "“Yes, yes, I promise!” she said.",
+          "pt": "“Sim, sim, eu prometo!”, disse ela.",
+          "words": [
+            {
+              "id": "yes",
+              "match": "Yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "yes-2",
+              "match": "yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "i-promise",
+              "match": "I promise",
+              "meaning": "eu prometo"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ]
+        },
+        {
+          "id": "but-she-thought-silly-frog",
+          "en": "But she thought, “Silly frog! He lives in the water, so he can't come to my castle.”",
+          "pt": "Mas ela pensou: “Sapo bobo! Ele vive na água, então não pode vir ao meu castelo.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "ela pensou (passado de “think”)"
+            },
+            {
+              "id": "silly-frog",
+              "match": "Silly frog",
+              "meaning": "sapo bobo"
+            },
+            {
+              "id": "he-lives",
+              "match": "He lives",
+              "meaning": "ele vive",
+              "phonemes": "hi lˈɪvz"
+            },
+            {
+              "id": "in-the-water",
+              "match": "in the water",
+              "meaning": "na água"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-cant-come",
+              "match": "he can't come",
+              "meaning": "ele não pode vir"
+            },
+            {
+              "id": "to-my-castle",
+              "match": "to my castle",
+              "meaning": "ao meu castelo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wait-for-me",
+      "title": "Wait for Me!",
+      "titlePt": "Espere por mim!",
+      "image": "wait-for-me",
+      "sentences": [
+        {
+          "id": "the-frog-dove-deep-into",
+          "en": "The frog dove deep into the well.",
+          "pt": "O sapo mergulhou fundo no poço.",
+          "speech": "The frog [dove](/dˈOv/) deep into the well.",
+          "words": [
+            {
+              "id": "the-frog",
+              "match": "The frog",
+              "meaning": "o sapo"
+            },
+            {
+              "id": "dove",
+              "match": "dove",
+              "meaning": "mergulhou (passado de “dive”)",
+              "phonemes": "dˈOv"
+            },
+            {
+              "id": "deep",
+              "match": "deep",
+              "meaning": "fundo"
+            },
+            {
+              "id": "into-the-well",
+              "match": "into the well",
+              "meaning": "para dentro do poço"
+            }
+          ]
+        },
+        {
+          "id": "soon-he-came-back-with",
+          "en": "Soon, he came back with the golden ball in his mouth, and he dropped it on the grass.",
+          "pt": "Logo, ele voltou com a bola de ouro na boca e a soltou na grama.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "he-came-back",
+              "match": "he came back",
+              "meaning": "ele voltou"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "the-golden-ball",
+              "match": "the golden ball",
+              "meaning": "a bola de ouro"
+            },
+            {
+              "id": "in-his-mouth",
+              "match": "in his mouth",
+              "meaning": "na boca dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-dropped-it",
+              "match": "he dropped it",
+              "meaning": "ele a soltou"
+            },
+            {
+              "id": "on-the-grass",
+              "match": "on the grass",
+              "meaning": "na grama"
+            }
+          ]
+        },
+        {
+          "id": "the-princess-was-very-happy",
+          "en": "The princess was very happy.",
+          "pt": "A princesa ficou muito feliz.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "was-very-happy",
+              "match": "was very happy",
+              "meaning": "ficou muito feliz"
+            }
+          ]
+        },
+        {
+          "id": "she-picked-up-her-ball",
+          "en": "She picked up her ball and ran home.",
+          "pt": "Ela pegou a bola e correu para casa.",
+          "words": [
+            {
+              "id": "she-picked-up",
+              "match": "She picked up",
+              "meaning": "ela pegou do chão (passado de “pick up”)"
+            },
+            {
+              "id": "her-ball",
+              "match": "her ball",
+              "meaning": "a bola dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "ran-home",
+              "match": "ran home",
+              "meaning": "correu para casa (passado de “run”)"
+            }
+          ]
+        },
+        {
+          "id": "wait-for-me-cried-the",
+          "en": "“Wait for me!” cried the frog.",
+          "pt": "“Espere por mim!”, gritou o sapo.",
+          "words": [
+            {
+              "id": "wait-for-me",
+              "match": "Wait for me",
+              "meaning": "espere por mim"
+            },
+            {
+              "id": "cried-the-frog",
+              "match": "cried the frog",
+              "meaning": "gritou o sapo (aqui, “cry” é gritar)"
+            }
+          ]
+        },
+        {
+          "id": "i-cant-run-as-fast",
+          "en": "“I can't run as fast as you!”",
+          "pt": "“Não consigo correr tão rápido quanto você!”",
+          "words": [
+            {
+              "id": "i-cant-run",
+              "match": "I can't run",
+              "meaning": "eu não consigo correr"
+            },
+            {
+              "id": "as-fast-as-you",
+              "match": "as fast as you",
+              "meaning": "tão rápido quanto você"
+            }
+          ]
+        },
+        {
+          "id": "but-she-did-not-stop",
+          "en": "But she did not stop.",
+          "pt": "Mas ela não parou.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-did-not-stop",
+              "match": "she did not stop",
+              "meaning": "ela não parou"
+            }
+          ]
+        },
+        {
+          "id": "soon-she-forgot-all-about",
+          "en": "Soon, she forgot all about him.",
+          "pt": "Logo, ela se esqueceu completamente dele.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "she-forgot",
+              "match": "she forgot",
+              "meaning": "ela esqueceu (passado de “forget”)"
+            },
+            {
+              "id": "all-about-him",
+              "match": "all about him",
+              "meaning": "tudo sobre ele, ou seja, ele por completo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-knock-at-the-door",
+      "title": "A Knock at the Door",
+      "titlePt": "Uma batida na porta",
+      "image": "a-knock-at-the-door",
+      "sentences": [
+        {
+          "id": "the-next-evening-the-princess",
+          "en": "The next evening, the princess was having dinner with her father, the king.",
+          "pt": "Na noite seguinte, a princesa estava jantando com o pai, o rei.",
+          "words": [
+            {
+              "id": "the-next-evening",
+              "match": "The next evening",
+              "meaning": "na noite seguinte"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "was-having-dinner",
+              "match": "was having dinner",
+              "meaning": "estava jantando"
+            },
+            {
+              "id": "with-her-father",
+              "match": "with her father",
+              "meaning": "com o pai dela"
+            },
+            {
+              "id": "the-king",
+              "match": "the king",
+              "meaning": "o rei"
+            }
+          ]
+        },
+        {
+          "id": "then-she-heard-a-strange",
+          "en": "Then she heard a strange noise on the stairs.",
+          "pt": "Então ela ouviu um barulho estranho na escada.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-heard",
+              "match": "she heard",
+              "meaning": "ela ouviu (passado de “hear”)"
+            },
+            {
+              "id": "a-strange-noise",
+              "match": "a strange noise",
+              "meaning": "um barulho estranho"
+            },
+            {
+              "id": "on-the-stairs",
+              "match": "on the stairs",
+              "meaning": "na escada"
+            }
+          ]
+        },
+        {
+          "id": "splish-splash-splish-splash",
+          "en": "Splish, splash! Splish, splash!",
+          "pt": "Chlape, chlape! Chlape, chlape!",
+          "words": [
+            {
+              "id": "splish-splash",
+              "match": "Splish, splash",
+              "meaning": "chlape, chlape (passos molhados)",
+              "occurrence": 1
+            },
+            {
+              "id": "splish-splash-2",
+              "match": "Splish, splash",
+              "meaning": "chlape, chlape (passos molhados)",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "someone-knocked-on-the-door",
+          "en": "Someone knocked on the door and called, “Princess, princess, open the door! Remember the promise you made before.”",
+          "pt": "Alguém bateu à porta e chamou: “Princesa, princesa, abra a porta! Lembre-se da promessa que você fez.”",
+          "words": [
+            {
+              "id": "someone",
+              "match": "Someone",
+              "meaning": "alguém"
+            },
+            {
+              "id": "knocked-on-the-door",
+              "match": "knocked on the door",
+              "meaning": "bateu à porta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "called",
+              "match": "called",
+              "meaning": "chamou"
+            },
+            {
+              "id": "princess",
+              "match": "Princess",
+              "meaning": "princesa"
+            },
+            {
+              "id": "princess-2",
+              "match": "princess",
+              "meaning": "princesa"
+            },
+            {
+              "id": "open-the-door",
+              "match": "open the door",
+              "meaning": "abra a porta"
+            },
+            {
+              "id": "remember",
+              "match": "Remember",
+              "meaning": "lembre-se de"
+            },
+            {
+              "id": "the-promise",
+              "match": "the promise",
+              "meaning": "a promessa"
+            },
+            {
+              "id": "you-made-before",
+              "match": "you made before",
+              "meaning": "que você fez antes"
+            }
+          ]
+        },
+        {
+          "id": "she-opened-the-door-and",
+          "en": "She opened the door, and there was the frog!",
+          "pt": "Ela abriu a porta, e lá estava o sapo!",
+          "words": [
+            {
+              "id": "she-opened",
+              "match": "She opened",
+              "meaning": "ela abriu"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "lá estava"
+            },
+            {
+              "id": "the-frog",
+              "match": "the frog",
+              "meaning": "o sapo"
+            }
+          ]
+        },
+        {
+          "id": "she-shut-the-door-quickly",
+          "en": "She shut the door quickly and ran back to her chair.",
+          "pt": "Ela fechou a porta depressa e voltou correndo para a cadeira.",
+          "words": [
+            {
+              "id": "she-shut",
+              "match": "She shut",
+              "meaning": "ela fechou"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "quickly",
+              "match": "quickly",
+              "meaning": "depressa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "ran-back",
+              "match": "ran back",
+              "meaning": "voltou correndo"
+            },
+            {
+              "id": "to-her-chair",
+              "match": "to her chair",
+              "meaning": "para a cadeira dela"
+            }
+          ]
+        },
+        {
+          "id": "whats-wrong-asked-the-king",
+          "en": "“What's wrong?” asked the king.",
+          "pt": "“O que foi?”, perguntou o rei.",
+          "words": [
+            {
+              "id": "whats-wrong",
+              "match": "What's wrong",
+              "meaning": "o que há de errado"
+            },
+            {
+              "id": "asked-the-king",
+              "match": "asked the king",
+              "meaning": "perguntou o rei"
+            }
+          ]
+        },
+        {
+          "id": "she-told-him-about-the",
+          "en": "She told him about the ball, the frog, and her promise.",
+          "pt": "Ela contou a ele sobre a bola, o sapo e a promessa que fez.",
+          "words": [
+            {
+              "id": "she-told-him",
+              "match": "She told him",
+              "meaning": "ela contou a ele"
+            },
+            {
+              "id": "about-the-ball",
+              "match": "about the ball",
+              "meaning": "sobre a bola"
+            },
+            {
+              "id": "the-frog",
+              "match": "the frog",
+              "meaning": "o sapo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-promise",
+              "match": "her promise",
+              "meaning": "a promessa dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keep-your-word",
+      "title": "Keep Your Word",
+      "titlePt": "Cumpra sua palavra",
+      "image": "keep-your-word",
+      "sentences": [
+        {
+          "id": "you-made-a-promise-said",
+          "en": "“You made a promise,” said the king. “Now you must keep it.”",
+          "pt": "“Você fez uma promessa”, disse o rei. “Agora precisa cumpri-la.”",
+          "words": [
+            {
+              "id": "you-made-a-promise",
+              "match": "You made a promise",
+              "meaning": "você fez uma promessa"
+            },
+            {
+              "id": "said-the-king",
+              "match": "said the king",
+              "meaning": "disse o rei"
+            },
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "you-must",
+              "match": "you must",
+              "meaning": "você precisa"
+            },
+            {
+              "id": "keep-it",
+              "match": "keep it",
+              "meaning": "cumpri-la (“keep a promise” é cumprir uma promessa)"
+            }
+          ]
+        },
+        {
+          "id": "but-he-is-cold-and",
+          "en": "“But he is cold and wet!” said the princess.",
+          "pt": "“Mas ele é frio e molhado!”, disse a princesa.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-is",
+              "match": "he is",
+              "meaning": "ele é"
+            },
+            {
+              "id": "cold-and-wet",
+              "match": "cold and wet",
+              "meaning": "frio e molhado"
+            },
+            {
+              "id": "said-the-princess",
+              "match": "said the princess",
+              "meaning": "disse a princesa"
+            }
+          ]
+        },
+        {
+          "id": "he-helped-you-when-you",
+          "en": "“He helped you when you needed help,” said the king. “Go and let him in.”",
+          "pt": "“Ele ajudou você quando você precisou de ajuda”, disse o rei. “Vá e deixe-o entrar.”",
+          "words": [
+            {
+              "id": "he-helped-you",
+              "match": "He helped you",
+              "meaning": "ele ajudou você"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "you-needed-help",
+              "match": "you needed help",
+              "meaning": "você precisou de ajuda"
+            },
+            {
+              "id": "said-the-king",
+              "match": "said the king",
+              "meaning": "disse o rei"
+            },
+            {
+              "id": "go",
+              "match": "Go",
+              "meaning": "vá"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "let-him-in",
+              "match": "let him in",
+              "meaning": "deixe-o entrar"
+            }
+          ]
+        },
+        {
+          "id": "the-frog-hopped-into-the",
+          "en": "The frog hopped into the room.",
+          "pt": "O sapo entrou na sala aos pulos.",
+          "words": [
+            {
+              "id": "the-frog",
+              "match": "The frog",
+              "meaning": "o sapo"
+            },
+            {
+              "id": "hopped-into",
+              "match": "hopped into",
+              "meaning": "entrou pulando em"
+            },
+            {
+              "id": "the-room",
+              "match": "the room",
+              "meaning": "a sala"
+            }
+          ]
+        },
+        {
+          "id": "please-lift-me-up-he",
+          "en": "“Please lift me up,” he said. “I want to sit next to you.”",
+          "pt": "“Por favor, me levante”, disse ele. “Quero sentar ao seu lado.”",
+          "words": [
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "lift-me-up",
+              "match": "lift me up",
+              "meaning": "me levante (erga)"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "i-want-to-sit",
+              "match": "I want to sit",
+              "meaning": "eu quero sentar"
+            },
+            {
+              "id": "next-to-you",
+              "match": "next to you",
+              "meaning": "ao seu lado"
+            }
+          ]
+        },
+        {
+          "id": "then-he-said-please-move",
+          "en": "Then he said, “Please move your plate closer.”",
+          "pt": "Depois ele disse: “Por favor, chegue o seu prato mais perto.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "depois"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "move",
+              "match": "move",
+              "meaning": "mova, chegue"
+            },
+            {
+              "id": "your-plate",
+              "match": "your plate",
+              "meaning": "o seu prato"
+            },
+            {
+              "id": "closer",
+              "match": "closer",
+              "meaning": "mais perto"
+            }
+          ]
+        },
+        {
+          "id": "he-ate-and-ate-but",
+          "en": "He ate and ate, but the princess could not eat anything.",
+          "pt": "Ele comeu sem parar, mas a princesa não conseguia comer nada.",
+          "words": [
+            {
+              "id": "he-ate-and-ate",
+              "match": "He ate and ate",
+              "meaning": "ele comeu sem parar (passado de “eat”)"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "could-not-eat",
+              "match": "could not eat",
+              "meaning": "não conseguia comer"
+            },
+            {
+              "id": "anything",
+              "match": "anything",
+              "meaning": "nada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-nights",
+      "title": "Three Nights",
+      "titlePt": "Três noites",
+      "image": "three-nights",
+      "sentences": [
+        {
+          "id": "now-i-am-tired-said",
+          "en": "“Now I am tired,” said the frog.",
+          "pt": "“Agora estou cansado”, disse o sapo.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "i-am-tired",
+              "match": "I am tired",
+              "meaning": "estou cansado"
+            },
+            {
+              "id": "said-the-frog",
+              "match": "said the frog",
+              "meaning": "disse o sapo"
+            }
+          ]
+        },
+        {
+          "id": "the-princess-carried-him-upstairs",
+          "en": "The princess carried him upstairs and put him on her pillow.",
+          "pt": "A princesa o levou para o andar de cima e o colocou no travesseiro dela.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "carried-him",
+              "match": "carried him",
+              "meaning": "o carregou"
+            },
+            {
+              "id": "upstairs",
+              "match": "upstairs",
+              "meaning": "para o andar de cima"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "put-him",
+              "match": "put him",
+              "meaning": "o colocou"
+            },
+            {
+              "id": "on-her-pillow",
+              "match": "on her pillow",
+              "meaning": "no travesseiro dela"
+            }
+          ]
+        },
+        {
+          "id": "in-the-morning-the-frog",
+          "en": "In the morning, the frog hopped away.",
+          "pt": "De manhã, o sapo foi embora aos pulos.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "the-frog",
+              "match": "the frog",
+              "meaning": "o sapo"
+            },
+            {
+              "id": "hopped-away",
+              "match": "hopped away",
+              "meaning": "foi embora pulando"
+            }
+          ]
+        },
+        {
+          "id": "at-last-she-thought",
+          "en": "“At last!” she thought.",
+          "pt": "“Até que enfim!”, pensou ela.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "até que enfim"
+            },
+            {
+              "id": "she-thought",
+              "match": "she thought",
+              "meaning": "ela pensou"
+            }
+          ]
+        },
+        {
+          "id": "but-that-night-he-came",
+          "en": "But that night, he came back and called, “Princess, princess, open the door!”",
+          "pt": "Mas naquela noite ele voltou e chamou: “Princesa, princesa, abra a porta!”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "that-night",
+              "match": "that night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "he-came-back",
+              "match": "he came back",
+              "meaning": "ele voltou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "called",
+              "match": "called",
+              "meaning": "chamou"
+            },
+            {
+              "id": "princess",
+              "match": "Princess",
+              "meaning": "princesa"
+            },
+            {
+              "id": "princess-2",
+              "match": "princess",
+              "meaning": "princesa"
+            },
+            {
+              "id": "open-the-door",
+              "match": "open the door",
+              "meaning": "abra a porta"
+            }
+          ]
+        },
+        {
+          "id": "this-time-he-told-her",
+          "en": "This time, he told her funny stories about the forest, and she laughed.",
+          "pt": "Dessa vez, ele contou a ela histórias engraçadas sobre a floresta, e ela riu.",
+          "words": [
+            {
+              "id": "this-time",
+              "match": "This time",
+              "meaning": "dessa vez"
+            },
+            {
+              "id": "he-told-her",
+              "match": "he told her",
+              "meaning": "ele contou a ela"
+            },
+            {
+              "id": "funny-stories",
+              "match": "funny stories",
+              "meaning": "histórias engraçadas"
+            },
+            {
+              "id": "about-the-forest",
+              "match": "about the forest",
+              "meaning": "sobre a floresta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-laughed",
+              "match": "she laughed",
+              "meaning": "ela riu"
+            }
+          ]
+        },
+        {
+          "id": "on-the-third-night-she",
+          "en": "On the third night, she opened the door before he knocked.",
+          "pt": "Na terceira noite, ela abriu a porta antes que ele batesse.",
+          "words": [
+            {
+              "id": "on-the-third-night",
+              "match": "On the third night",
+              "meaning": "na terceira noite"
+            },
+            {
+              "id": "she-opened",
+              "match": "she opened",
+              "meaning": "ela abriu"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "before",
+              "match": "before",
+              "meaning": "antes que"
+            },
+            {
+              "id": "he-knocked",
+              "match": "he knocked",
+              "meaning": "ele batesse"
+            }
+          ]
+        },
+        {
+          "id": "i-was-waiting-for-you",
+          "en": "“I was waiting for you,” she said.",
+          "pt": "“Eu estava esperando você”, disse ela.",
+          "words": [
+            {
+              "id": "i-was-waiting",
+              "match": "I was waiting",
+              "meaning": "eu estava esperando"
+            },
+            {
+              "id": "for-you",
+              "match": "for you",
+              "meaning": "por você"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ]
+        },
+        {
+          "id": "good-night-my-friend",
+          "en": "“Good night, my friend.”",
+          "pt": "“Boa noite, meu amigo.”",
+          "words": [
+            {
+              "id": "good-night",
+              "match": "Good night",
+              "meaning": "boa noite"
+            },
+            {
+              "id": "my-friend",
+              "match": "my friend",
+              "meaning": "meu amigo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-surprise",
+      "title": "A Surprise",
+      "titlePt": "Uma surpresa",
+      "image": "a-surprise",
+      "sentences": [
+        {
+          "id": "the-next-morning-the-princess",
+          "en": "The next morning, the princess woke up and looked at her pillow.",
+          "pt": "Na manhã seguinte, a princesa acordou e olhou para o travesseiro.",
+          "words": [
+            {
+              "id": "the-next-morning",
+              "match": "The next morning",
+              "meaning": "na manhã seguinte"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou (passado de “wake up”)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "looked-at",
+              "match": "looked at",
+              "meaning": "olhou para"
+            },
+            {
+              "id": "her-pillow",
+              "match": "her pillow",
+              "meaning": "o travesseiro dela"
+            }
+          ]
+        },
+        {
+          "id": "the-frog-was-not-there",
+          "en": "The frog was not there.",
+          "pt": "O sapo não estava lá.",
+          "words": [
+            {
+              "id": "the-frog",
+              "match": "The frog",
+              "meaning": "o sapo"
+            },
+            {
+              "id": "was-not-there",
+              "match": "was not there",
+              "meaning": "não estava lá"
+            }
+          ]
+        },
+        {
+          "id": "a-young-man-was-standing",
+          "en": "A young man was standing by the window.",
+          "pt": "Um rapaz estava de pé junto à janela.",
+          "words": [
+            {
+              "id": "a-young-man",
+              "match": "A young man",
+              "meaning": "um rapaz"
+            },
+            {
+              "id": "was-standing",
+              "match": "was standing",
+              "meaning": "estava de pé"
+            },
+            {
+              "id": "by-the-window",
+              "match": "by the window",
+              "meaning": "junto à janela"
+            }
+          ]
+        },
+        {
+          "id": "he-had-a-green-coat",
+          "en": "He had a green coat and big golden eyes.",
+          "pt": "Ele usava um casaco verde e tinha grandes olhos dourados.",
+          "words": [
+            {
+              "id": "he-had",
+              "match": "He had",
+              "meaning": "ele tinha"
+            },
+            {
+              "id": "a-green-coat",
+              "match": "a green coat",
+              "meaning": "um casaco verde"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "big-golden-eyes",
+              "match": "big golden eyes",
+              "meaning": "grandes olhos dourados"
+            }
+          ]
+        },
+        {
+          "id": "who-are-you-she-asked",
+          "en": "“Who are you?” she asked.",
+          "pt": "“Quem é você?”, perguntou ela.",
+          "words": [
+            {
+              "id": "who-are-you",
+              "match": "Who are you",
+              "meaning": "quem é você"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            }
+          ]
+        },
+        {
+          "id": "then-she-looked-at-his",
+          "en": "Then she looked at his eyes, and she knew.",
+          "pt": "Então ela olhou nos olhos dele e entendeu.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "she-looked-at",
+              "match": "she looked at",
+              "meaning": "ela olhou para"
+            },
+            {
+              "id": "his-eyes",
+              "match": "his eyes",
+              "meaning": "os olhos dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-knew",
+              "match": "she knew",
+              "meaning": "ela soube quem era (passado de “know”)"
+            }
+          ]
+        },
+        {
+          "id": "i-am-a-prince-he",
+          "en": "“I am a prince,” he said. “A bad fairy turned me into a frog.”",
+          "pt": "“Eu sou um príncipe”, disse ele. “Uma fada má me transformou em sapo.”",
+          "words": [
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "a-prince",
+              "match": "a prince",
+              "meaning": "um príncipe"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "a-bad-fairy",
+              "match": "A bad fairy",
+              "meaning": "uma fada má"
+            },
+            {
+              "id": "turned-me-into",
+              "match": "turned me into",
+              "meaning": "me transformou em"
+            },
+            {
+              "id": "a-frog",
+              "match": "a frog",
+              "meaning": "um sapo"
+            }
+          ]
+        },
+        {
+          "id": "you-kept-your-promise-for",
+          "en": "“You kept your promise for three nights, and you broke the spell.”",
+          "pt": "“Você cumpriu sua promessa por três noites e quebrou o feitiço.”",
+          "words": [
+            {
+              "id": "you-kept",
+              "match": "You kept",
+              "meaning": "você cumpriu (passado de “keep”)"
+            },
+            {
+              "id": "your-promise",
+              "match": "your promise",
+              "meaning": "sua promessa"
+            },
+            {
+              "id": "for-three-nights",
+              "match": "for three nights",
+              "meaning": "por três noites"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "you-broke",
+              "match": "you broke",
+              "meaning": "você quebrou (passado de “break”)"
+            },
+            {
+              "id": "the-spell",
+              "match": "the spell",
+              "meaning": "o feitiço"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "happily-ever-after",
+      "title": "Happily Ever After",
+      "titlePt": "Felizes para sempre",
+      "image": "happily-ever-after",
+      "sentences": [
+        {
+          "id": "from-that-day-on-the",
+          "en": "From that day on, the prince and the princess walked and talked together, and soon they fell in love.",
+          "pt": "A partir daquele dia, o príncipe e a princesa passeavam e conversavam juntos, e logo se apaixonaram.",
+          "words": [
+            {
+              "id": "from-that-day-on",
+              "match": "From that day on",
+              "meaning": "a partir daquele dia"
+            },
+            {
+              "id": "the-prince",
+              "match": "the prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "walked",
+              "match": "walked",
+              "meaning": "passeavam"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "talked-together",
+              "match": "talked together",
+              "meaning": "conversavam juntos"
+            },
+            {
+              "id": "and-3",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 3
+            },
+            {
+              "id": "soon",
+              "match": "soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "they-fell-in-love",
+              "match": "they fell in love",
+              "meaning": "eles se apaixonaram"
+            }
+          ]
+        },
+        {
+          "id": "will-you-marry-me-he",
+          "en": "“Will you marry me?” he asked.",
+          "pt": "“Quer se casar comigo?”, perguntou ele.",
+          "words": [
+            {
+              "id": "will-you-marry-me",
+              "match": "Will you marry me",
+              "meaning": "quer se casar comigo"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            }
+          ]
+        },
+        {
+          "id": "yes-she-said-and-this",
+          "en": "“Yes,” she said, “and this is a promise I will never forget.”",
+          "pt": "“Sim”, disse ela, “e essa é uma promessa que nunca vou esquecer.”",
+          "words": [
+            {
+              "id": "yes",
+              "match": "Yes",
+              "meaning": "sim"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "this-is",
+              "match": "this is",
+              "meaning": "esta é"
+            },
+            {
+              "id": "a-promise",
+              "match": "a promise",
+              "meaning": "uma promessa"
+            },
+            {
+              "id": "i-will-never-forget",
+              "match": "I will never forget",
+              "meaning": "que eu nunca vou esquecer"
+            }
+          ]
+        },
+        {
+          "id": "they-got-married-near-the",
+          "en": "They got married near the old well, where they first met.",
+          "pt": "Eles se casaram perto do velho poço, onde se conheceram.",
+          "words": [
+            {
+              "id": "they-got-married",
+              "match": "They got married",
+              "meaning": "eles se casaram"
+            },
+            {
+              "id": "near",
+              "match": "near",
+              "meaning": "perto de"
+            },
+            {
+              "id": "the-old-well",
+              "match": "the old well",
+              "meaning": "o velho poço"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "they-first-met",
+              "match": "they first met",
+              "meaning": "eles se conheceram"
+            }
+          ]
+        },
+        {
+          "id": "the-king-was-very-happy",
+          "en": "The king was very happy, and everyone danced.",
+          "pt": "O rei ficou muito feliz, e todos dançaram.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "was-very-happy",
+              "match": "was very happy",
+              "meaning": "ficou muito feliz"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "everyone-danced",
+              "match": "everyone danced",
+              "meaning": "todos dançaram"
+            }
+          ]
+        },
+        {
+          "id": "the-princess-threw-her-golden",
+          "en": "The princess threw her golden ball up high, and the prince caught it.",
+          "pt": "A princesa jogou a bola de ouro bem alto, e o príncipe a pegou.",
+          "words": [
+            {
+              "id": "the-princess",
+              "match": "The princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "threw",
+              "match": "threw",
+              "meaning": "jogou"
+            },
+            {
+              "id": "her-golden-ball",
+              "match": "her golden ball",
+              "meaning": "a bola de ouro dela"
+            },
+            {
+              "id": "up-high",
+              "match": "up high",
+              "meaning": "bem alto"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-prince",
+              "match": "the prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "caught-it",
+              "match": "caught it",
+              "meaning": "a pegou"
+            }
+          ]
+        },
+        {
+          "id": "and-they-lived-happily-ever",
+          "en": "And they lived happily ever after.",
+          "pt": "E eles viveram felizes para sempre.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "they-lived",
+              "match": "they lived",
+              "meaning": "eles viveram"
+            },
+            {
+              "id": "happily-ever-after",
+              "match": "happily ever after",
+              "meaning": "felizes para sempre"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
