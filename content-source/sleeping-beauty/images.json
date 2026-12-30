@@ -1,0 +1,79 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1816,
+    "height": 2270,
+    "alt": "Rosa dorme na cama do quarto da torre, com um cachorrinho aos pés, cercada por galhos cheios de rosas."
+  },
+  "a-baby-girl": {
+    "prompt": "prompts/02-a-baby-girl.md",
+    "original": "a-baby-girl.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "No salão do castelo, uma bebê sorri no berço, cercada por fadas de vestidos coloridos; o rei e a rainha olham felizes, e a mesa está posta com pratos de ouro."
+  },
+  "the-angry-fairy": {
+    "prompt": "prompts/03-the-angry-fairy.md",
+    "original": "the-angry-fairy.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Uma fada de vestido roxo e cara zangada entra pela porta e aponta a varinha para o berço; a fada de amarelo fica na frente, o rei se preocupa e a rainha leva as mãos à boca."
+  },
+  "no-more-spindles": {
+    "prompt": "prompts/04-no-more-spindles.md",
+    "original": "no-more-spindles.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Diante do castelo, o rei aponta para uma fogueira de rocas, enquanto dois criados trazem mais rocas."
+  },
+  "the-little-door": {
+    "prompt": "prompts/05-the-little-door.md",
+    "original": "the-little-door.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Rosa abre a portinha da torre e vê uma velhinha sorridente sentada ao lado de uma roca."
+  },
+  "ouch": {
+    "prompt": "prompts/06-ouch.md",
+    "original": "ouch.png",
+    "width": 1280,
+    "height": 960,
+    "alt": "Surpresa, Rosa toca com o dedo a ponta do fuso, onde brilha uma estrelinha de luz; a velhinha olha assustada."
+  },
+  "the-sleeping-castle": {
+    "prompt": "prompts/07-the-sleeping-castle.md",
+    "original": "the-sleeping-castle.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "No salão silencioso, o rei e a rainha dormem nos tronos, o cozinheiro cochila com a colher na mão, o cachorro dorme no chão, duas moscas estão paradas na parede e o fogo se apagou."
+  },
+  "a-hundred-years": {
+    "prompt": "prompts/08-a-hundred-years.md",
+    "original": "a-hundred-years.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Um príncipe de capa vermelha coça a cabeça diante de um enorme emaranhado de espinhos que esconde o castelo; só aparecem os telhados."
+  },
+  "thorns-into-roses": {
+    "prompt": "prompts/09-thorns-into-roses.md",
+    "original": "thorns-into-roses.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Os espinheiros se enchem de rosas e se abrem, mostrando o portão do castelo; um príncipe de casaco azul sorri no caminho."
+  },
+  "wake-up": {
+    "prompt": "prompts/10-wake-up.md",
+    "original": "wake-up.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Rosa se espreguiça sorrindo na beira da cama, de olhos abertos; na porta, o príncipe segura uma rosa, e roseiras entram pela janela."
+  },
+  "the-wedding": {
+    "prompt": "prompts/11-the-wedding.md",
+    "original": "the-wedding.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Diante do castelo enfeitado de rosas, Rosa, de vestido branco e coroa de flores, dá a mão ao príncipe; o rei e a rainha dançam, e o cachorro pula de alegria."
+  }
+}

@@ -1,0 +1,1688 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "sleeping-beauty",
+  "title": "Sleeping Beauty",
+  "titlePt": "A Bela Adormecida",
+  "level": "A1",
+  "description": "Uma fada zangada lança um feitiço sobre a princesa Rosa. Será que o castelo vai dormir para sempre?",
+  "sources": [
+    {
+      "title": "Dornröschen (KHM 50) — Irmãos Grimm, 7ª edição, 1857, Wikisource",
+      "url": "https://de.wikisource.org/wiki/Dornr%C3%B6schen_(1857)",
+      "license": "Conto recolhido por Jacob (1785–1863) e Wilhelm Grimm (1786–1859), em domínio público; consultado como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-baby-girl",
+      "title": "A Baby Girl",
+      "titlePt": "Nasce uma menina",
+      "image": "a-baby-girl",
+      "sentences": [
+        {
+          "id": "a-king-and-a-queen",
+          "en": "A king and a queen want a child very much.",
+          "pt": "Um rei e uma rainha querem muito ter um filho.",
+          "words": [
+            {
+              "id": "a-king",
+              "match": "A king",
+              "meaning": "um rei"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-queen",
+              "match": "a queen",
+              "meaning": "uma rainha"
+            },
+            {
+              "id": "want",
+              "match": "want",
+              "meaning": "querem"
+            },
+            {
+              "id": "a-child",
+              "match": "a child",
+              "meaning": "um filho (uma criança)"
+            },
+            {
+              "id": "very-much",
+              "match": "very much",
+              "meaning": "muito"
+            }
+          ]
+        },
+        {
+          "id": "at-last-they-have-a",
+          "en": "At last, they have a baby girl named Rose.",
+          "pt": "Por fim, eles têm uma menina chamada Rosa.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "they-have",
+              "match": "they have",
+              "meaning": "eles têm"
+            },
+            {
+              "id": "a-baby-girl",
+              "match": "a baby girl",
+              "meaning": "uma bebê menina"
+            },
+            {
+              "id": "named",
+              "match": "named",
+              "meaning": "chamada"
+            },
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa (nome da princesa)"
+            }
+          ]
+        },
+        {
+          "id": "the-king-is-very-happy",
+          "en": "The king is very happy, so he has a big party.",
+          "pt": "O rei fica muito feliz, então dá uma grande festa.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "is",
+              "match": "is",
+              "meaning": "fica"
+            },
+            {
+              "id": "very-happy",
+              "match": "very happy",
+              "meaning": "muito feliz"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-has",
+              "match": "he has",
+              "meaning": "ele dá (faz)"
+            },
+            {
+              "id": "a-big-party",
+              "match": "a big party",
+              "meaning": "uma grande festa"
+            }
+          ]
+        },
+        {
+          "id": "there-are-thirteen-fairies-but",
+          "en": "There are thirteen fairies, but he has only twelve gold plates.",
+          "pt": "Há treze fadas, mas ele só tem doze pratos de ouro.",
+          "words": [
+            {
+              "id": "there-are",
+              "match": "There are",
+              "meaning": "há"
+            },
+            {
+              "id": "thirteen",
+              "match": "thirteen",
+              "meaning": "treze"
+            },
+            {
+              "id": "fairies",
+              "match": "fairies",
+              "meaning": "fadas"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-has",
+              "match": "he has",
+              "meaning": "ele tem"
+            },
+            {
+              "id": "only",
+              "match": "only",
+              "meaning": "só"
+            },
+            {
+              "id": "twelve",
+              "match": "twelve",
+              "meaning": "doze"
+            },
+            {
+              "id": "gold-plates",
+              "match": "gold plates",
+              "meaning": "pratos de ouro"
+            }
+          ]
+        },
+        {
+          "id": "so-he-invites-only-twelve",
+          "en": "So he invites only twelve fairies.",
+          "pt": "Então ele convida apenas doze fadas.",
+          "words": [
+            {
+              "id": "so",
+              "match": "So",
+              "meaning": "então"
+            },
+            {
+              "id": "he-invites",
+              "match": "he invites",
+              "meaning": "ele convida"
+            },
+            {
+              "id": "only",
+              "match": "only",
+              "meaning": "apenas"
+            },
+            {
+              "id": "twelve",
+              "match": "twelve",
+              "meaning": "doze"
+            },
+            {
+              "id": "fairies",
+              "match": "fairies",
+              "meaning": "fadas"
+            }
+          ]
+        },
+        {
+          "id": "the-fairies-give-rose-beautiful",
+          "en": "The fairies give Rose beautiful gifts.",
+          "pt": "As fadas dão belos presentes à Rosa.",
+          "words": [
+            {
+              "id": "the-fairies",
+              "match": "The fairies",
+              "meaning": "as fadas"
+            },
+            {
+              "id": "give",
+              "match": "give",
+              "meaning": "dão"
+            },
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "beautiful",
+              "match": "beautiful",
+              "meaning": "belos"
+            },
+            {
+              "id": "gifts",
+              "match": "gifts",
+              "meaning": "presentes"
+            }
+          ]
+        },
+        {
+          "id": "be-kind-says-one-be",
+          "en": "“Be kind,” says one. “Be happy,” says another.",
+          "pt": "“Seja gentil”, diz uma. “Seja feliz”, diz outra.",
+          "words": [
+            {
+              "id": "be-kind",
+              "match": "Be kind",
+              "meaning": "seja gentil"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz",
+              "occurrence": 1
+            },
+            {
+              "id": "one",
+              "match": "one",
+              "meaning": "uma"
+            },
+            {
+              "id": "be-happy",
+              "match": "Be happy",
+              "meaning": "seja feliz"
+            },
+            {
+              "id": "says-2",
+              "match": "says",
+              "meaning": "diz",
+              "occurrence": 2
+            },
+            {
+              "id": "another",
+              "match": "another",
+              "meaning": "outra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-angry-fairy",
+      "title": "The Angry Fairy",
+      "titlePt": "A fada zangada",
+      "image": "the-angry-fairy",
+      "sentences": [
+        {
+          "id": "suddenly-the-door-opens-bang",
+          "en": "Suddenly, the door opens. Bang!",
+          "pt": "De repente, a porta se abre. Bum!",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "opens",
+              "match": "opens",
+              "meaning": "se abre"
+            },
+            {
+              "id": "bang",
+              "match": "Bang",
+              "meaning": "bum (barulho forte)"
+            }
+          ]
+        },
+        {
+          "id": "it-is-the-thirteenth-fairy",
+          "en": "It is the thirteenth fairy, and she is very angry.",
+          "pt": "É a décima terceira fada, e ela está muito brava.",
+          "words": [
+            {
+              "id": "it-is",
+              "match": "It is",
+              "meaning": "é"
+            },
+            {
+              "id": "the-thirteenth-fairy",
+              "match": "the thirteenth fairy",
+              "meaning": "a décima terceira fada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-is",
+              "match": "she is",
+              "meaning": "ela está"
+            },
+            {
+              "id": "very-angry",
+              "match": "very angry",
+              "meaning": "muito brava"
+            }
+          ]
+        },
+        {
+          "id": "on-her-eighteenth-birthday-rose",
+          "en": "“On her eighteenth birthday, Rose will prick her finger on a spindle!”",
+          "pt": "“No aniversário de dezoito anos, Rosa vai furar o dedo num fuso!”",
+          "words": [
+            {
+              "id": "on-her-eighteenth-birthday",
+              "match": "On her eighteenth birthday",
+              "meaning": "no aniversário de dezoito anos dela"
+            },
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "will-prick",
+              "match": "will prick",
+              "meaning": "vai furar"
+            },
+            {
+              "id": "her-finger",
+              "match": "her finger",
+              "meaning": "o dedo dela"
+            },
+            {
+              "id": "on-a-spindle",
+              "match": "on a spindle",
+              "meaning": "num fuso (pino pontudo de fazer fio)"
+            }
+          ]
+        },
+        {
+          "id": "and-she-will-die",
+          "en": "“And she will die!”",
+          "pt": "“E ela vai morrer!”",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "she-will-die",
+              "match": "she will die",
+              "meaning": "ela vai morrer"
+            }
+          ]
+        },
+        {
+          "id": "but-one-good-fairy-still",
+          "en": "But one good fairy still has a gift to give.",
+          "pt": "Mas uma fada boa ainda tem um presente para dar.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "one-good-fairy",
+              "match": "one good fairy",
+              "meaning": "uma fada boa"
+            },
+            {
+              "id": "still",
+              "match": "still",
+              "meaning": "ainda"
+            },
+            {
+              "id": "has",
+              "match": "has",
+              "meaning": "tem"
+            },
+            {
+              "id": "a-gift",
+              "match": "a gift",
+              "meaning": "um presente"
+            },
+            {
+              "id": "to-give",
+              "match": "to give",
+              "meaning": "para dar"
+            }
+          ]
+        },
+        {
+          "id": "i-cannot-stop-the-magic",
+          "en": "“I cannot stop the magic, but I can change it,” she says.",
+          "pt": "“Não posso parar a magia, mas posso mudá-la”, diz ela.",
+          "words": [
+            {
+              "id": "i-cannot-stop",
+              "match": "I cannot stop",
+              "meaning": "não posso parar"
+            },
+            {
+              "id": "the-magic",
+              "match": "the magic",
+              "meaning": "a magia"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-can-change-it",
+              "match": "I can change it",
+              "meaning": "eu posso mudá-la"
+            },
+            {
+              "id": "she-says",
+              "match": "she says",
+              "meaning": "ela diz"
+            }
+          ]
+        },
+        {
+          "id": "rose-will-not-die-she",
+          "en": "“Rose will not die. She will sleep for a hundred years.”",
+          "pt": "“Rosa não vai morrer. Ela vai dormir por cem anos.”",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "will-not-die",
+              "match": "will not die",
+              "meaning": "não vai morrer"
+            },
+            {
+              "id": "she-will-sleep",
+              "match": "She will sleep",
+              "meaning": "ela vai dormir"
+            },
+            {
+              "id": "for",
+              "match": "for",
+              "meaning": "por"
+            },
+            {
+              "id": "a-hundred-years",
+              "match": "a hundred years",
+              "meaning": "cem anos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-more-spindles",
+      "title": "No More Spindles",
+      "titlePt": "Nada de fusos",
+      "image": "no-more-spindles",
+      "sentences": [
+        {
+          "id": "the-king-wants-to-keep",
+          "en": "The king wants to keep his daughter safe.",
+          "pt": "O rei quer proteger a filha.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "wants-to-keep",
+              "match": "wants to keep",
+              "meaning": "quer manter"
+            },
+            {
+              "id": "his-daughter",
+              "match": "his daughter",
+              "meaning": "a filha dele"
+            },
+            {
+              "id": "safe",
+              "match": "safe",
+              "meaning": "a salvo"
+            }
+          ]
+        },
+        {
+          "id": "burn-all-the-spindles-he",
+          "en": "“Burn all the spindles!” he says.",
+          "pt": "“Queimem todos os fusos!”, ele diz.",
+          "words": [
+            {
+              "id": "burn",
+              "match": "Burn",
+              "meaning": "queimem"
+            },
+            {
+              "id": "all-the-spindles",
+              "match": "all the spindles",
+              "meaning": "todos os fusos (pinos pontudos de fazer fio)"
+            },
+            {
+              "id": "he-says",
+              "match": "he says",
+              "meaning": "ele diz"
+            }
+          ]
+        },
+        {
+          "id": "his-men-make-a-big",
+          "en": "His men make a big fire.",
+          "pt": "Os homens dele fazem uma grande fogueira.",
+          "words": [
+            {
+              "id": "his-men",
+              "match": "His men",
+              "meaning": "os homens dele"
+            },
+            {
+              "id": "make",
+              "match": "make",
+              "meaning": "fazem"
+            },
+            {
+              "id": "a-big-fire",
+              "match": "a big fire",
+              "meaning": "uma grande fogueira"
+            }
+          ]
+        },
+        {
+          "id": "now-the-king-thinks-all",
+          "en": "Now the king thinks all the spindles are gone.",
+          "pt": "Agora o rei acha que todos os fusos sumiram.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "the-king",
+              "match": "the king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "thinks",
+              "match": "thinks",
+              "meaning": "acha"
+            },
+            {
+              "id": "all-the-spindles",
+              "match": "all the spindles",
+              "meaning": "todos os fusos (pinos pontudos de fazer fio)"
+            },
+            {
+              "id": "are-gone",
+              "match": "are gone",
+              "meaning": "sumiram (não existem mais)"
+            }
+          ]
+        },
+        {
+          "id": "rose-grows-up-she-is",
+          "en": "Rose grows up. She is kind, clever, and happy.",
+          "pt": "Rosa cresce. Ela é gentil, esperta e feliz.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "grows-up",
+              "match": "grows up",
+              "meaning": "cresce"
+            },
+            {
+              "id": "she-is",
+              "match": "She is",
+              "meaning": "ela é"
+            },
+            {
+              "id": "kind",
+              "match": "kind",
+              "meaning": "gentil"
+            },
+            {
+              "id": "clever",
+              "match": "clever",
+              "meaning": "esperta"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "happy",
+              "match": "happy",
+              "meaning": "feliz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-little-door",
+      "title": "The Little Door",
+      "titlePt": "A portinha",
+      "image": "the-little-door",
+      "sentences": [
+        {
+          "id": "it-is-roses-eighteenth-birthday",
+          "en": "It is Rose's eighteenth birthday.",
+          "pt": "É o aniversário de dezoito anos da Rosa.",
+          "words": [
+            {
+              "id": "it-is",
+              "match": "It is",
+              "meaning": "é"
+            },
+            {
+              "id": "roses",
+              "match": "Rose's",
+              "meaning": "da Rosa"
+            },
+            {
+              "id": "eighteenth-birthday",
+              "match": "eighteenth birthday",
+              "meaning": "aniversário de dezoito anos"
+            }
+          ]
+        },
+        {
+          "id": "she-walks-around-the-castle",
+          "en": "She walks around the castle and finds an old tower.",
+          "pt": "Ela passeia pelo castelo e encontra uma torre antiga.",
+          "words": [
+            {
+              "id": "she-walks-around",
+              "match": "She walks around",
+              "meaning": "ela passeia por"
+            },
+            {
+              "id": "the-castle",
+              "match": "the castle",
+              "meaning": "o castelo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "finds",
+              "match": "finds",
+              "meaning": "encontra"
+            },
+            {
+              "id": "an-old-tower",
+              "match": "an old tower",
+              "meaning": "uma torre antiga"
+            }
+          ]
+        },
+        {
+          "id": "she-goes-up-up-up",
+          "en": "She goes up, up, up the stairs.",
+          "pt": "Ela sobe, sobe, sobe as escadas.",
+          "words": [
+            {
+              "id": "she-goes-up",
+              "match": "She goes up",
+              "meaning": "ela sobe"
+            },
+            {
+              "id": "up",
+              "match": "up",
+              "meaning": "sobe",
+              "occurrence": 2
+            },
+            {
+              "id": "up-2",
+              "match": "up",
+              "meaning": "sobe",
+              "occurrence": 3
+            },
+            {
+              "id": "the-stairs",
+              "match": "the stairs",
+              "meaning": "as escadas"
+            }
+          ]
+        },
+        {
+          "id": "at-the-top-there-is",
+          "en": "At the top, there is a little door.",
+          "pt": "Lá no alto, há uma portinha.",
+          "words": [
+            {
+              "id": "at-the-top",
+              "match": "At the top",
+              "meaning": "no alto"
+            },
+            {
+              "id": "there-is",
+              "match": "there is",
+              "meaning": "há"
+            },
+            {
+              "id": "a-little-door",
+              "match": "a little door",
+              "meaning": "uma portinha"
+            }
+          ]
+        },
+        {
+          "id": "inside-an-old-woman-is",
+          "en": "Inside, an old woman is spinning.",
+          "pt": "Lá dentro, uma velhinha está fiando.",
+          "words": [
+            {
+              "id": "inside",
+              "match": "Inside",
+              "meaning": "lá dentro"
+            },
+            {
+              "id": "an-old-woman",
+              "match": "an old woman",
+              "meaning": "uma velhinha"
+            },
+            {
+              "id": "is-spinning",
+              "match": "is spinning",
+              "meaning": "está fiando (fazendo fio)"
+            }
+          ]
+        },
+        {
+          "id": "what-are-you-doing-asks",
+          "en": "“What are you doing?” asks Rose.",
+          "pt": "“O que a senhora está fazendo?”, pergunta Rosa.",
+          "words": [
+            {
+              "id": "what",
+              "match": "What",
+              "meaning": "o que"
+            },
+            {
+              "id": "are-you-doing",
+              "match": "are you doing",
+              "meaning": "você está fazendo"
+            },
+            {
+              "id": "asks",
+              "match": "asks",
+              "meaning": "pergunta"
+            },
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            }
+          ]
+        },
+        {
+          "id": "i-am-spinning-says-the",
+          "en": "“I am spinning,” says the old woman.",
+          "pt": "“Estou fiando”, diz a velhinha.",
+          "words": [
+            {
+              "id": "i-am-spinning",
+              "match": "I am spinning",
+              "meaning": "estou fiando (fazendo fio)"
+            },
+            {
+              "id": "says",
+              "match": "says",
+              "meaning": "diz"
+            },
+            {
+              "id": "the-old-woman",
+              "match": "the old woman",
+              "meaning": "a velhinha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ouch",
+      "title": "Ouch!",
+      "titlePt": "Ai!",
+      "image": "ouch",
+      "sentences": [
+        {
+          "id": "rose-has-never-seen-a",
+          "en": "Rose has never seen a spindle before.",
+          "pt": "Rosa nunca tinha visto um fuso.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "has-never-seen",
+              "match": "has never seen",
+              "meaning": "nunca viu"
+            },
+            {
+              "id": "a-spindle",
+              "match": "a spindle",
+              "meaning": "um fuso (pino pontudo de fazer fio)"
+            },
+            {
+              "id": "before",
+              "match": "before",
+              "meaning": "antes"
+            }
+          ]
+        },
+        {
+          "id": "can-i-try-she-asks",
+          "en": "“Can I try?” she asks.",
+          "pt": "“Posso tentar?”, ela pergunta.",
+          "words": [
+            {
+              "id": "can-i-try",
+              "match": "Can I try",
+              "meaning": "posso tentar"
+            },
+            {
+              "id": "she-asks",
+              "match": "she asks",
+              "meaning": "ela pergunta"
+            }
+          ]
+        },
+        {
+          "id": "she-touches-the-spindle-ouch",
+          "en": "She touches the spindle. Ouch!",
+          "pt": "Ela toca no fuso. Ai!",
+          "words": [
+            {
+              "id": "she-touches",
+              "match": "She touches",
+              "meaning": "ela toca"
+            },
+            {
+              "id": "the-spindle",
+              "match": "the spindle",
+              "meaning": "o fuso (pino pontudo de fazer fio)"
+            },
+            {
+              "id": "ouch",
+              "match": "Ouch",
+              "meaning": "ai"
+            }
+          ]
+        },
+        {
+          "id": "it-pricks-her-finger",
+          "en": "It pricks her finger.",
+          "pt": "O fuso fura o dedo dela.",
+          "words": [
+            {
+              "id": "it-pricks",
+              "match": "It pricks",
+              "meaning": "ele fura"
+            },
+            {
+              "id": "her-finger",
+              "match": "her finger",
+              "meaning": "o dedo dela"
+            }
+          ]
+        },
+        {
+          "id": "rose-lies-down-on-the",
+          "en": "Rose lies down on the bed and closes her eyes.",
+          "pt": "Rosa se deita na cama e fecha os olhos.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "lies-down",
+              "match": "lies down",
+              "meaning": "se deita"
+            },
+            {
+              "id": "on-the-bed",
+              "match": "on the bed",
+              "meaning": "na cama"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "closes-her-eyes",
+              "match": "closes her eyes",
+              "meaning": "fecha os olhos"
+            }
+          ]
+        },
+        {
+          "id": "she-is-fast-asleep",
+          "en": "She is fast asleep.",
+          "pt": "Ela está num sono profundo.",
+          "words": [
+            {
+              "id": "she-is",
+              "match": "She is",
+              "meaning": "ela está"
+            },
+            {
+              "id": "fast-asleep",
+              "match": "fast asleep",
+              "meaning": "em sono profundo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sleeping-castle",
+      "title": "The Sleeping Castle",
+      "titlePt": "O castelo adormecido",
+      "image": "the-sleeping-castle",
+      "sentences": [
+        {
+          "id": "then-everyone-in-the-castle",
+          "en": "Then everyone in the castle falls asleep.",
+          "pt": "Então todos no castelo adormecem.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "in-the-castle",
+              "match": "in the castle",
+              "meaning": "no castelo"
+            },
+            {
+              "id": "falls-asleep",
+              "match": "falls asleep",
+              "meaning": "adormece"
+            }
+          ]
+        },
+        {
+          "id": "the-king-and-the-queen",
+          "en": "The king and the queen sleep on their chairs.",
+          "pt": "O rei e a rainha dormem nas cadeiras.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-queen",
+              "match": "the queen",
+              "meaning": "a rainha"
+            },
+            {
+              "id": "sleep",
+              "match": "sleep",
+              "meaning": "dormem"
+            },
+            {
+              "id": "on-their-chairs",
+              "match": "on their chairs",
+              "meaning": "nas cadeiras deles"
+            }
+          ]
+        },
+        {
+          "id": "the-dog-sleeps-on-the",
+          "en": "The dog sleeps on the floor.",
+          "pt": "O cachorro dorme no chão.",
+          "words": [
+            {
+              "id": "the-dog",
+              "match": "The dog",
+              "meaning": "o cachorro"
+            },
+            {
+              "id": "sleeps",
+              "match": "sleeps",
+              "meaning": "dorme"
+            },
+            {
+              "id": "on-the-floor",
+              "match": "on the floor",
+              "meaning": "no chão"
+            }
+          ]
+        },
+        {
+          "id": "the-flies-sleep-on-the",
+          "en": "The flies sleep on the wall.",
+          "pt": "As moscas dormem na parede.",
+          "words": [
+            {
+              "id": "the-flies",
+              "match": "The flies",
+              "meaning": "as moscas"
+            },
+            {
+              "id": "sleep",
+              "match": "sleep",
+              "meaning": "dormem"
+            },
+            {
+              "id": "on-the-wall",
+              "match": "on the wall",
+              "meaning": "na parede"
+            }
+          ]
+        },
+        {
+          "id": "the-cook-sleeps-with-a",
+          "en": "The cook sleeps with a spoon in his hand.",
+          "pt": "O cozinheiro dorme com uma colher na mão.",
+          "words": [
+            {
+              "id": "the-cook",
+              "match": "The cook",
+              "meaning": "o cozinheiro"
+            },
+            {
+              "id": "sleeps",
+              "match": "sleeps",
+              "meaning": "dorme"
+            },
+            {
+              "id": "with-a-spoon",
+              "match": "with a spoon",
+              "meaning": "com uma colher"
+            },
+            {
+              "id": "in-his-hand",
+              "match": "in his hand",
+              "meaning": "na mão dele"
+            }
+          ]
+        },
+        {
+          "id": "even-the-fire-goes-to",
+          "en": "Even the fire goes to sleep.",
+          "pt": "Até o fogo vai dormir.",
+          "words": [
+            {
+              "id": "even",
+              "match": "Even",
+              "meaning": "até"
+            },
+            {
+              "id": "the-fire",
+              "match": "the fire",
+              "meaning": "o fogo"
+            },
+            {
+              "id": "goes-to-sleep",
+              "match": "goes to sleep",
+              "meaning": "vai dormir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-hundred-years",
+      "title": "A Hundred Years",
+      "titlePt": "Cem anos",
+      "image": "a-hundred-years",
+      "sentences": [
+        {
+          "id": "thorns-grow-all-around-the",
+          "en": "Thorns grow all around the castle.",
+          "pt": "Espinheiros crescem em volta de todo o castelo.",
+          "words": [
+            {
+              "id": "thorns",
+              "match": "Thorns",
+              "meaning": "espinhos (plantas espinhosas)"
+            },
+            {
+              "id": "grow",
+              "match": "grow",
+              "meaning": "crescem"
+            },
+            {
+              "id": "all-around",
+              "match": "all around",
+              "meaning": "em toda a volta de"
+            },
+            {
+              "id": "the-castle",
+              "match": "the castle",
+              "meaning": "o castelo"
+            }
+          ]
+        },
+        {
+          "id": "every-year-they-get-taller",
+          "en": "Every year, they get taller and taller.",
+          "pt": "A cada ano, eles ficam mais e mais altos.",
+          "words": [
+            {
+              "id": "every-year",
+              "match": "Every year",
+              "meaning": "a cada ano"
+            },
+            {
+              "id": "they-get",
+              "match": "they get",
+              "meaning": "eles ficam"
+            },
+            {
+              "id": "taller-and-taller",
+              "match": "taller and taller",
+              "meaning": "cada vez mais altos"
+            }
+          ]
+        },
+        {
+          "id": "soon-we-can-only-see",
+          "en": "Soon, we can only see the roofs.",
+          "pt": "Logo só conseguimos ver os telhados.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "we-can-only-see",
+              "match": "we can only see",
+              "meaning": "só conseguimos ver"
+            },
+            {
+              "id": "the-roofs",
+              "match": "the roofs",
+              "meaning": "os telhados"
+            }
+          ]
+        },
+        {
+          "id": "many-princes-try-to-get",
+          "en": "Many princes try to get in, but they cannot.",
+          "pt": "Muitos príncipes tentam entrar, mas não conseguem.",
+          "words": [
+            {
+              "id": "many-princes",
+              "match": "Many princes",
+              "meaning": "muitos príncipes"
+            },
+            {
+              "id": "try-to-get-in",
+              "match": "try to get in",
+              "meaning": "tentam entrar"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-cannot",
+              "match": "they cannot",
+              "meaning": "eles não conseguem"
+            }
+          ]
+        },
+        {
+          "id": "rose-sleeps-and-sleeps-for",
+          "en": "Rose sleeps and sleeps for a hundred years.",
+          "pt": "Rosa dorme e dorme por cem anos.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "sleeps",
+              "match": "sleeps",
+              "meaning": "dorme",
+              "occurrence": 1
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sleeps-2",
+              "match": "sleeps",
+              "meaning": "dorme",
+              "occurrence": 2
+            },
+            {
+              "id": "for",
+              "match": "for",
+              "meaning": "por"
+            },
+            {
+              "id": "a-hundred-years",
+              "match": "a hundred years",
+              "meaning": "cem anos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thorns-into-roses",
+      "title": "Flowers!",
+      "titlePt": "Flores!",
+      "image": "thorns-into-roses",
+      "sentences": [
+        {
+          "id": "one-day-a-brave-young",
+          "en": "One day, a brave young prince comes.",
+          "pt": "Um dia, chega um jovem príncipe corajoso.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "a-brave",
+              "match": "a brave",
+              "meaning": "um corajoso"
+            },
+            {
+              "id": "young-prince",
+              "match": "young prince",
+              "meaning": "jovem príncipe"
+            },
+            {
+              "id": "comes",
+              "match": "comes",
+              "meaning": "chega"
+            }
+          ]
+        },
+        {
+          "id": "i-am-not-afraid-of",
+          "en": "“I am not afraid of thorns,” he says.",
+          "pt": "“Não tenho medo de espinhos”, ele diz.",
+          "words": [
+            {
+              "id": "i-am-not-afraid",
+              "match": "I am not afraid",
+              "meaning": "não tenho medo"
+            },
+            {
+              "id": "of-thorns",
+              "match": "of thorns",
+              "meaning": "de espinhos"
+            },
+            {
+              "id": "he-says",
+              "match": "he says",
+              "meaning": "ele diz"
+            }
+          ]
+        },
+        {
+          "id": "it-is-the-right-day",
+          "en": "It is the right day. The hundred years are over!",
+          "pt": "É o dia certo. Os cem anos acabaram!",
+          "words": [
+            {
+              "id": "it-is",
+              "match": "It is",
+              "meaning": "é"
+            },
+            {
+              "id": "the-right-day",
+              "match": "the right day",
+              "meaning": "o dia certo"
+            },
+            {
+              "id": "the-hundred-years",
+              "match": "The hundred years",
+              "meaning": "os cem anos"
+            },
+            {
+              "id": "are-over",
+              "match": "are over",
+              "meaning": "acabaram"
+            }
+          ]
+        },
+        {
+          "id": "the-thorns-turn-into-big",
+          "en": "The thorns turn into big, beautiful flowers.",
+          "pt": "Os espinheiros viram flores grandes e lindas.",
+          "words": [
+            {
+              "id": "the-thorns",
+              "match": "The thorns",
+              "meaning": "os espinheiros"
+            },
+            {
+              "id": "turn-into",
+              "match": "turn into",
+              "meaning": "viram (se transformam em)"
+            },
+            {
+              "id": "big",
+              "match": "big",
+              "meaning": "grandes"
+            },
+            {
+              "id": "beautiful",
+              "match": "beautiful",
+              "meaning": "lindas"
+            },
+            {
+              "id": "flowers",
+              "match": "flowers",
+              "meaning": "flores"
+            }
+          ]
+        },
+        {
+          "id": "the-flowers-open-and-let",
+          "en": "The flowers open and let him in.",
+          "pt": "As flores se abrem e o deixam entrar.",
+          "words": [
+            {
+              "id": "the-flowers",
+              "match": "The flowers",
+              "meaning": "as flores"
+            },
+            {
+              "id": "open",
+              "match": "open",
+              "meaning": "se abrem"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "let-him-in",
+              "match": "let him in",
+              "meaning": "o deixam entrar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wake-up",
+      "title": "Wake Up!",
+      "titlePt": "Acorde!",
+      "image": "wake-up",
+      "sentences": [
+        {
+          "id": "the-prince-finds-rose-in",
+          "en": "The prince finds Rose in the tower.",
+          "pt": "O príncipe encontra Rosa na torre.",
+          "words": [
+            {
+              "id": "the-prince",
+              "match": "The prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "finds",
+              "match": "finds",
+              "meaning": "encontra"
+            },
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "in-the-tower",
+              "match": "in the tower",
+              "meaning": "na torre"
+            }
+          ]
+        },
+        {
+          "id": "he-gives-her-a-gentle",
+          "en": "He gives her a gentle kiss.",
+          "pt": "Ele lhe dá um beijo delicado.",
+          "words": [
+            {
+              "id": "he-gives-her",
+              "match": "He gives her",
+              "meaning": "ele dá a ela"
+            },
+            {
+              "id": "a-gentle-kiss",
+              "match": "a gentle kiss",
+              "meaning": "um beijo delicado"
+            }
+          ]
+        },
+        {
+          "id": "rose-opens-her-eyes-and",
+          "en": "Rose opens her eyes and smiles.",
+          "pt": "Rosa abre os olhos e sorri.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "opens-her-eyes",
+              "match": "opens her eyes",
+              "meaning": "abre os olhos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "smiles",
+              "match": "smiles",
+              "meaning": "sorri"
+            }
+          ]
+        },
+        {
+          "id": "good-morning-she-says",
+          "en": "“Good morning!” she says.",
+          "pt": "“Bom dia!”, ela diz.",
+          "words": [
+            {
+              "id": "good-morning",
+              "match": "Good morning",
+              "meaning": "bom dia"
+            },
+            {
+              "id": "she-says",
+              "match": "she says",
+              "meaning": "ela diz"
+            }
+          ]
+        },
+        {
+          "id": "downstairs-everyone-wakes-up-too",
+          "en": "Downstairs, everyone wakes up, too!",
+          "pt": "Lá embaixo, todo mundo acorda também!",
+          "words": [
+            {
+              "id": "downstairs",
+              "match": "Downstairs",
+              "meaning": "lá embaixo"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todo mundo"
+            },
+            {
+              "id": "wakes-up",
+              "match": "wakes up",
+              "meaning": "acorda"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-wedding",
+      "title": "The Wedding",
+      "titlePt": "O casamento",
+      "image": "the-wedding",
+      "sentences": [
+        {
+          "id": "soon-there-is-a-big",
+          "en": "Soon, there is a big wedding.",
+          "pt": "Logo há um grande casamento.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "there-is",
+              "match": "there is",
+              "meaning": "há"
+            },
+            {
+              "id": "a-big-wedding",
+              "match": "a big wedding",
+              "meaning": "um grande casamento"
+            }
+          ]
+        },
+        {
+          "id": "rose-and-the-prince-are",
+          "en": "Rose and the prince are very happy.",
+          "pt": "Rosa e o príncipe estão muito felizes.",
+          "words": [
+            {
+              "id": "rose",
+              "match": "Rose",
+              "meaning": "Rosa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-prince",
+              "match": "the prince",
+              "meaning": "o príncipe"
+            },
+            {
+              "id": "are",
+              "match": "are",
+              "meaning": "estão"
+            },
+            {
+              "id": "very-happy",
+              "match": "very happy",
+              "meaning": "muito felizes"
+            }
+          ]
+        },
+        {
+          "id": "the-king-and-the-queen",
+          "en": "The king and the queen dance, and the dog jumps.",
+          "pt": "O rei e a rainha dançam, e o cachorro pula.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "the-queen",
+              "match": "the queen",
+              "meaning": "a rainha"
+            },
+            {
+              "id": "dance",
+              "match": "dance",
+              "meaning": "dançam"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "the-dog",
+              "match": "the dog",
+              "meaning": "o cachorro"
+            },
+            {
+              "id": "jumps",
+              "match": "jumps",
+              "meaning": "pula"
+            }
+          ]
+        },
+        {
+          "id": "and-they-all-live-happily",
+          "en": "And they all live happily ever after.",
+          "pt": "E todos vivem felizes para sempre.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "they-all",
+              "match": "they all",
+              "meaning": "todos eles"
+            },
+            {
+              "id": "live",
+              "match": "live",
+              "meaning": "vivem",
+              "phonemes": "lˈɪv"
+            },
+            {
+              "id": "happily-ever-after",
+              "match": "happily ever after",
+              "meaning": "felizes para sempre"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
