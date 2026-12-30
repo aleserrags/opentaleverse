@@ -4,7 +4,7 @@ Planeje a capa e as páginas como uma sequência. Na estante, a criança deve re
 
 ## Identidade da coleção
 
-Use aquarela, guache fosco e lápis de cor sobre papel de grão fino em tom quente. O traço suave, as formas arredondadas, as silhuetas claras e a luz natural dão unidade à coleção. A paleta e a composição acompanham cada história.
+Use guache fosco, textura de aquarela e lápis de cor sobre papel de grão fino. O traço suave, as formas arredondadas, as silhuetas claras, as cores vivas e a luz quente dão unidade à coleção. A paleta e a composição acompanham cada história, sem tons pálidos ou desbotados, inclusive em cenas de noite e inverno.
 
 O parágrafo **Art direction** do [exemplo completo](#exemplo-de-bloco-completo-para-uma-cena) é o texto comum para **cada prompt enviado**, inclusive referências e correções. Copie-o por extenso ao montar os pedidos.
 
@@ -116,16 +116,18 @@ Anexos: `bridge-base.png` (lugar), `cover.png` (personagem e chave). Destino: `o
 ```text
 Illustrate the instant just after a small brass key falls into a stream.
 
-Art direction: Original children's picture-book illustration with soft
-watercolor washes, matte gouache and delicate colored-pencil details on
-warm, fine-grained paper. Use rounded forms, soft dark-brown pencil
-outlines and clear silhouettes. Give any characters expressive faces
-and natural poses. Use atmospheric light, subtle shadows and harmonious
-colors. Give the setting depth through overlapping shapes, varied textures
-and a few carefully observed details. Keep the focal point easy to read
-on a phone. Use original designs and a traditional hand-painted finish.
-No photorealism, 3D rendering, text, lettering, logos, watermarks,
-signatures or borders.
+Art direction: Original children's picture-book illustration with matte
+gouache, watercolor texture and delicate colored-pencil details on
+fine-grained paper. Use rounded forms, soft dark-brown pencil outlines
+and clear silhouettes. Give any characters expressive faces and natural
+poses. Use rich, saturated colors with dense pigment covering the whole
+surface, luminous warm light, colored shadows and clear contrast. Night
+and winter scenes may be cool but stay deep and saturated. Never pale,
+pastel, faded, sepia or washed-out. Give the setting depth through
+overlapping shapes, varied textures and a few carefully observed details.
+Keep the focal point easy to read on a phone. Use original designs and a
+traditional hand-painted finish. No photorealism, 3D rendering, text,
+lettering, logos, watermarks, signatures or borders.
 
 Image 1 establishes the old oak footbridge, its low wooden rail and the
 willow rooted beside the far end. Move closer and look diagonally down
