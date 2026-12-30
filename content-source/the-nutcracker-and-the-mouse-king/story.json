@@ -1,0 +1,4875 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-nutcracker-and-the-mouse-king",
+  "title": "The Nutcracker and the Mouse King",
+  "titlePt": "O Quebra-Nozes e o Rei dos Camundongos",
+  "level": "B1",
+  "description": "Na noite de Natal, Marie ganha um quebra-nozes que parece ter algo de especial. Quando o Rei dos Camundongos ataca à meia-noite, quem vai acreditar nela?",
+  "sources": [
+    {
+      "title": "Nutcracker and Mouse-King — E. T. A. Hoffmann (1816), tradução de Mrs. St. Simon (1853), Wikisource",
+      "url": "https://en.wikisource.org/wiki/Nutcracker_and_Mouse-King",
+      "license": "Conto de E. T. A. Hoffmann (1776–1822), em domínio público; tradução inglesa de 1853 consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "christmas-eve",
+      "title": "Christmas Eve",
+      "titlePt": "A véspera de Natal",
+      "image": "christmas-eve",
+      "sentences": [
+        {
+          "id": "it-was-christmas-eve-and",
+          "en": "It was Christmas Eve, and Marie Stahlbaum could hardly wait.",
+          "pt": "Era véspera de Natal, e Marie Stahlbaum mal podia esperar.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "christmas-eve",
+              "match": "Christmas Eve",
+              "meaning": "véspera de Natal"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "marie-stahlbaum",
+              "match": "Marie Stahlbaum",
+              "meaning": "Marie Stahlbaum (o nome da menina)"
+            },
+            {
+              "id": "could-hardly-wait",
+              "match": "could hardly wait",
+              "meaning": "mal podia esperar"
+            }
+          ]
+        },
+        {
+          "id": "she-and-her-brother-fritz",
+          "en": "She and her brother Fritz had been sitting in the dark hall for hours.",
+          "pt": "Ela e o irmão, Fritz, estavam sentados no corredor escuro havia horas.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-brother-fritz",
+              "match": "her brother Fritz",
+              "meaning": "o irmão dela, Fritz"
+            },
+            {
+              "id": "had-been-sitting",
+              "match": "had been sitting",
+              "meaning": "estavam sentados (já fazia tempo)"
+            },
+            {
+              "id": "in-the-dark-hall",
+              "match": "in the dark hall",
+              "meaning": "no corredor escuro"
+            },
+            {
+              "id": "for-hours",
+              "match": "for hours",
+              "meaning": "fazia horas"
+            }
+          ]
+        },
+        {
+          "id": "behind-the-closed-door-their",
+          "en": "Behind the closed door, their parents were decorating the tree.",
+          "pt": "Atrás da porta fechada, os pais deles enfeitavam a árvore.",
+          "words": [
+            {
+              "id": "behind",
+              "match": "Behind",
+              "meaning": "atrás de"
+            },
+            {
+              "id": "the-closed-door",
+              "match": "the closed door",
+              "meaning": "a porta fechada"
+            },
+            {
+              "id": "their-parents",
+              "match": "their parents",
+              "meaning": "os pais deles"
+            },
+            {
+              "id": "were-decorating",
+              "match": "were decorating",
+              "meaning": "estavam enfeitando"
+            },
+            {
+              "id": "the-tree",
+              "match": "the tree",
+              "meaning": "a árvore"
+            }
+          ]
+        },
+        {
+          "id": "what-do-you-think-godfather",
+          "en": "“What do you think Godfather Drosselmeier will bring us this year?” asked Marie.",
+          "pt": "“O que você acha que o padrinho Drosselmeier vai trazer para nós este ano?”, perguntou Marie.",
+          "words": [
+            {
+              "id": "what",
+              "match": "What",
+              "meaning": "o que"
+            },
+            {
+              "id": "do-you-think",
+              "match": "do you think",
+              "meaning": "você acha que"
+            },
+            {
+              "id": "godfather-drosselmeier",
+              "match": "Godfather Drosselmeier",
+              "meaning": "o padrinho Drosselmeier"
+            },
+            {
+              "id": "will-bring-us",
+              "match": "will bring us",
+              "meaning": "vai trazer para nós"
+            },
+            {
+              "id": "this-year",
+              "match": "this year",
+              "meaning": "este ano"
+            },
+            {
+              "id": "asked",
+              "match": "asked",
+              "meaning": "perguntou"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            }
+          ]
+        },
+        {
+          "id": "their-godfather-was-a-small",
+          "en": "Their godfather was a small, thin man with a black patch over one eye.",
+          "pt": "O padrinho deles era um homem baixo e magro, com um tapa-olho preto.",
+          "words": [
+            {
+              "id": "their-godfather",
+              "match": "Their godfather",
+              "meaning": "o padrinho deles"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-small",
+              "match": "a small",
+              "meaning": "um pequeno"
+            },
+            {
+              "id": "thin",
+              "match": "thin",
+              "meaning": "magro"
+            },
+            {
+              "id": "man",
+              "match": "man",
+              "meaning": "homem"
+            },
+            {
+              "id": "with",
+              "match": "with",
+              "meaning": "com"
+            },
+            {
+              "id": "a-black-patch",
+              "match": "a black patch",
+              "meaning": "um tapa-olho preto"
+            },
+            {
+              "id": "over-one-eye",
+              "match": "over one eye",
+              "meaning": "sobre um dos olhos"
+            }
+          ]
+        },
+        {
+          "id": "he-could-repair-any-clock",
+          "en": "He could repair any clock, and every Christmas he made them a wonderful toy.",
+          "pt": "Ele sabia consertar qualquer relógio e, todo Natal, fazia para eles um brinquedo maravilhoso.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "could-repair",
+              "match": "could repair",
+              "meaning": "sabia consertar"
+            },
+            {
+              "id": "any-clock",
+              "match": "any clock",
+              "meaning": "qualquer relógio"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "every-christmas",
+              "match": "every Christmas",
+              "meaning": "todo Natal"
+            },
+            {
+              "id": "he-made-them",
+              "match": "he made them",
+              "meaning": "ele fazia para eles"
+            },
+            {
+              "id": "a-wonderful-toy",
+              "match": "a wonderful toy",
+              "meaning": "um brinquedo maravilhoso"
+            }
+          ]
+        },
+        {
+          "id": "i-hope-its-a-fort",
+          "en": "“I hope it’s a fort full of soldiers,” said Fritz.",
+          "pt": "“Tomara que seja um forte cheio de soldados”, disse Fritz.",
+          "words": [
+            {
+              "id": "i-hope",
+              "match": "I hope",
+              "meaning": "tomara que"
+            },
+            {
+              "id": "its",
+              "match": "it’s",
+              "meaning": "seja"
+            },
+            {
+              "id": "a-fort",
+              "match": "a fort",
+              "meaning": "um forte"
+            },
+            {
+              "id": "full-of-soldiers",
+              "match": "full of soldiers",
+              "meaning": "cheio de soldados"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "fritz",
+              "match": "Fritz",
+              "meaning": "Fritz"
+            }
+          ]
+        },
+        {
+          "id": "at-last-a-bell-rang",
+          "en": "At last, a bell rang, and the door swung open.",
+          "pt": "Por fim, um sino tocou, e a porta se abriu.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "a-bell",
+              "match": "a bell",
+              "meaning": "um sino"
+            },
+            {
+              "id": "rang",
+              "match": "rang",
+              "meaning": "tocou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-door",
+              "match": "the door",
+              "meaning": "a porta"
+            },
+            {
+              "id": "swung-open",
+              "match": "swung open",
+              "meaning": "se abriu"
+            }
+          ]
+        },
+        {
+          "id": "the-whole-room-was-shining",
+          "en": "The whole room was shining with candles, and the children stood still in surprise.",
+          "pt": "A sala inteira brilhava com a luz das velas, e as crianças ficaram paradas de tanta surpresa.",
+          "words": [
+            {
+              "id": "the-whole-room",
+              "match": "The whole room",
+              "meaning": "a sala inteira"
+            },
+            {
+              "id": "was-shining",
+              "match": "was shining",
+              "meaning": "estava brilhando"
+            },
+            {
+              "id": "with-candles",
+              "match": "with candles",
+              "meaning": "com velas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-children",
+              "match": "the children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "stood-still",
+              "match": "stood still",
+              "meaning": "ficaram paradas"
+            },
+            {
+              "id": "in-surprise",
+              "match": "in surprise",
+              "meaning": "de surpresa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-strange-little-man",
+      "title": "A Strange Little Man",
+      "titlePt": "Um homenzinho diferente",
+      "image": "a-strange-little-man",
+      "sentences": [
+        {
+          "id": "there-were-dolls-books-soldiers",
+          "en": "There were dolls, books, soldiers, and sweets under the tree.",
+          "pt": "Havia bonecas, livros, soldados e doces debaixo da árvore.",
+          "words": [
+            {
+              "id": "there-were",
+              "match": "There were",
+              "meaning": "havia"
+            },
+            {
+              "id": "dolls",
+              "match": "dolls",
+              "meaning": "bonecas"
+            },
+            {
+              "id": "books",
+              "match": "books",
+              "meaning": "livros"
+            },
+            {
+              "id": "soldiers",
+              "match": "soldiers",
+              "meaning": "soldados"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sweets",
+              "match": "sweets",
+              "meaning": "doces"
+            },
+            {
+              "id": "under-the-tree",
+              "match": "under the tree",
+              "meaning": "debaixo da árvore"
+            }
+          ]
+        },
+        {
+          "id": "then-marie-noticed-a-little",
+          "en": "Then Marie noticed a little wooden man standing quietly behind a branch.",
+          "pt": "Então Marie reparou num homenzinho de madeira, parado quietinho atrás de um galho.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "noticed",
+              "match": "noticed",
+              "meaning": "reparou em"
+            },
+            {
+              "id": "a-little-wooden-man",
+              "match": "a little wooden man",
+              "meaning": "um homenzinho de madeira"
+            },
+            {
+              "id": "standing-quietly",
+              "match": "standing quietly",
+              "meaning": "parado quietinho"
+            },
+            {
+              "id": "behind-a-branch",
+              "match": "behind a branch",
+              "meaning": "atrás de um galho"
+            }
+          ]
+        },
+        {
+          "id": "his-head-was-too-big",
+          "en": "His head was too big, and his legs were too thin.",
+          "pt": "A cabeça dele era grande demais, e as pernas eram finas demais.",
+          "words": [
+            {
+              "id": "his-head",
+              "match": "His head",
+              "meaning": "a cabeça dele"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "too-big",
+              "match": "too big",
+              "meaning": "grande demais"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "his-legs",
+              "match": "his legs",
+              "meaning": "as pernas dele"
+            },
+            {
+              "id": "were",
+              "match": "were",
+              "meaning": "eram"
+            },
+            {
+              "id": "too-thin",
+              "match": "too thin",
+              "meaning": "finas demais"
+            }
+          ]
+        },
+        {
+          "id": "he-was-wearing-a-purple",
+          "en": "He was wearing a purple jacket, shiny boots, and a small wooden cape.",
+          "pt": "Ele usava uma jaqueta roxa, botas brilhantes e uma capinha de madeira.",
+          "words": [
+            {
+              "id": "he-was-wearing",
+              "match": "He was wearing",
+              "meaning": "ele vestia"
+            },
+            {
+              "id": "a-purple-jacket",
+              "match": "a purple jacket",
+              "meaning": "uma jaqueta roxa"
+            },
+            {
+              "id": "shiny-boots",
+              "match": "shiny boots",
+              "meaning": "botas brilhantes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-small-wooden-cape",
+              "match": "a small wooden cape",
+              "meaning": "uma capinha de madeira"
+            }
+          ]
+        },
+        {
+          "id": "he-isnt-very-handsome-said",
+          "en": "“He isn’t very handsome,” said her mother with a smile.",
+          "pt": "“Ele não é muito bonito”, disse a mãe dela com um sorriso.",
+          "words": [
+            {
+              "id": "he-isnt",
+              "match": "He isn’t",
+              "meaning": "ele não é"
+            },
+            {
+              "id": "very-handsome",
+              "match": "very handsome",
+              "meaning": "muito bonito"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "her-mother",
+              "match": "her mother",
+              "meaning": "a mãe dela"
+            },
+            {
+              "id": "with-a-smile",
+              "match": "with a smile",
+              "meaning": "com um sorriso"
+            }
+          ]
+        },
+        {
+          "id": "but-he-has-such-kind",
+          "en": "“But he has such kind eyes,” Marie answered. “Who is he?”",
+          "pt": "“Mas ele tem um olhar tão bondoso”, respondeu Marie. “Quem é ele?”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-has",
+              "match": "he has",
+              "meaning": "ele tem"
+            },
+            {
+              "id": "such-kind-eyes",
+              "match": "such kind eyes",
+              "meaning": "olhos tão bondosos"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "answered",
+              "match": "answered",
+              "meaning": "respondeu"
+            },
+            {
+              "id": "who",
+              "match": "Who",
+              "meaning": "quem"
+            },
+            {
+              "id": "is-he",
+              "match": "is he",
+              "meaning": "é ele"
+            }
+          ]
+        },
+        {
+          "id": "her-father-explained-that-he",
+          "en": "Her father explained that he was a nutcracker, so he would crack nuts for the whole family.",
+          "pt": "O pai dela explicou que ele era um quebra-nozes e que quebraria nozes para a família toda.",
+          "words": [
+            {
+              "id": "her-father",
+              "match": "Her father",
+              "meaning": "o pai dela"
+            },
+            {
+              "id": "explained",
+              "match": "explained",
+              "meaning": "explicou"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-was",
+              "match": "he was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "a-nutcracker",
+              "match": "a nutcracker",
+              "meaning": "um quebra-nozes"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-would-crack-nuts",
+              "match": "he would crack nuts",
+              "meaning": "ele quebraria nozes"
+            },
+            {
+              "id": "for-the-whole-family",
+              "match": "for the whole family",
+              "meaning": "para a família toda"
+            }
+          ]
+        },
+        {
+          "id": "marie-picked-him-up-very",
+          "en": "Marie picked him up very gently, as if he could feel it.",
+          "pt": "Marie o pegou com muito cuidado, como se ele pudesse sentir.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "picked-him-up",
+              "match": "picked him up",
+              "meaning": "o pegou no colo"
+            },
+            {
+              "id": "very-gently",
+              "match": "very gently",
+              "meaning": "com muito cuidado"
+            },
+            {
+              "id": "as-if",
+              "match": "as if",
+              "meaning": "como se"
+            },
+            {
+              "id": "he-could-feel-it",
+              "match": "he could feel it",
+              "meaning": "ele pudesse sentir"
+            }
+          ]
+        },
+        {
+          "id": "from-that-moment-on-he",
+          "en": "From that moment on, he was her favorite present.",
+          "pt": "Daquele momento em diante, ele foi o presente favorito dela.",
+          "words": [
+            {
+              "id": "from-that-moment-on",
+              "match": "From that moment on",
+              "meaning": "daquele momento em diante"
+            },
+            {
+              "id": "he-was",
+              "match": "he was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "her-favorite-present",
+              "match": "her favorite present",
+              "meaning": "o presente favorito dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broken-teeth",
+      "title": "Broken Teeth",
+      "titlePt": "Dentes quebrados",
+      "image": "broken-teeth",
+      "sentences": [
+        {
+          "id": "marie-gave-the-nutcracker-only",
+          "en": "Marie gave the Nutcracker only the smallest nuts, so that he wouldn’t get hurt.",
+          "pt": "Marie dava ao Quebra-Nozes só as nozes menores, para que ele não se machucasse.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "gave",
+              "match": "gave",
+              "meaning": "dava"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "ao Quebra-Nozes"
+            },
+            {
+              "id": "only",
+              "match": "only",
+              "meaning": "só"
+            },
+            {
+              "id": "the-smallest-nuts",
+              "match": "the smallest nuts",
+              "meaning": "as nozes menores"
+            },
+            {
+              "id": "so-that",
+              "match": "so that",
+              "meaning": "para que"
+            },
+            {
+              "id": "he-wouldnt-get-hurt",
+              "match": "he wouldn’t get hurt",
+              "meaning": "ele não se machucasse"
+            }
+          ]
+        },
+        {
+          "id": "but-fritz-wanted-to-try",
+          "en": "But Fritz wanted to try him too.",
+          "pt": "Mas Fritz também quis experimentar o boneco.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "fritz",
+              "match": "Fritz",
+              "meaning": "Fritz"
+            },
+            {
+              "id": "wanted-to-try-him",
+              "match": "wanted to try him",
+              "meaning": "quis experimentar ele"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "a-real-soldier-can-crack",
+          "en": "“A real soldier can crack anything!” he shouted.",
+          "pt": "“Um soldado de verdade quebra qualquer coisa!”, gritou ele.",
+          "words": [
+            {
+              "id": "a-real-soldier",
+              "match": "A real soldier",
+              "meaning": "um soldado de verdade"
+            },
+            {
+              "id": "can-crack",
+              "match": "can crack",
+              "meaning": "consegue quebrar"
+            },
+            {
+              "id": "anything",
+              "match": "anything",
+              "meaning": "qualquer coisa"
+            },
+            {
+              "id": "he-shouted",
+              "match": "he shouted",
+              "meaning": "ele gritou"
+            }
+          ]
+        },
+        {
+          "id": "he-pushed-the-biggest-nut",
+          "en": "He pushed the biggest nut into the little man’s mouth and pulled his wooden cape.",
+          "pt": "Ele enfiou a maior noz na boca do homenzinho e puxou a capa de madeira.",
+          "words": [
+            {
+              "id": "he",
+              "match": "He",
+              "meaning": "ele"
+            },
+            {
+              "id": "pushed",
+              "match": "pushed",
+              "meaning": "enfiou"
+            },
+            {
+              "id": "the-biggest-nut",
+              "match": "the biggest nut",
+              "meaning": "a maior noz"
+            },
+            {
+              "id": "into",
+              "match": "into",
+              "meaning": "dentro de"
+            },
+            {
+              "id": "the-little-mans-mouth",
+              "match": "the little man’s mouth",
+              "meaning": "a boca do homenzinho"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "pulled",
+              "match": "pulled",
+              "meaning": "puxou"
+            },
+            {
+              "id": "his-wooden-cape",
+              "match": "his wooden cape",
+              "meaning": "a capa de madeira dele"
+            }
+          ]
+        },
+        {
+          "id": "crack-three-white-teeth-fell",
+          "en": "Crack! Three white teeth fell to the floor.",
+          "pt": "Crec! Três dentes brancos caíram no chão.",
+          "words": [
+            {
+              "id": "crack",
+              "match": "Crack",
+              "meaning": "crec (barulho de algo quebrando)"
+            },
+            {
+              "id": "three-white-teeth",
+              "match": "Three white teeth",
+              "meaning": "três dentes brancos"
+            },
+            {
+              "id": "fell",
+              "match": "fell",
+              "meaning": "caíram"
+            },
+            {
+              "id": "to-the-floor",
+              "match": "to the floor",
+              "meaning": "no chão"
+            }
+          ]
+        },
+        {
+          "id": "stop-youre-hurting-him-cried",
+          "en": "“Stop! You’re hurting him!” cried Marie, and she took the Nutcracker back.",
+          "pt": "“Para! Você está machucando ele!”, gritou Marie, e pegou o Quebra-Nozes de volta.",
+          "words": [
+            {
+              "id": "stop",
+              "match": "Stop",
+              "meaning": "pare"
+            },
+            {
+              "id": "youre-hurting-him",
+              "match": "You’re hurting him",
+              "meaning": "você está machucando ele"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "gritou"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-took",
+              "match": "she took",
+              "meaning": "ela pegou"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "o Quebra-Nozes"
+            },
+            {
+              "id": "back",
+              "match": "back",
+              "meaning": "de volta"
+            }
+          ]
+        },
+        {
+          "id": "fritz-said-that-a-soldier",
+          "en": "Fritz said that a soldier with broken teeth was useless, but Marie didn’t agree.",
+          "pt": "Fritz disse que um soldado com os dentes quebrados não servia para nada, mas Marie não concordava.",
+          "words": [
+            {
+              "id": "fritz",
+              "match": "Fritz",
+              "meaning": "Fritz"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "a-soldier",
+              "match": "a soldier",
+              "meaning": "um soldado"
+            },
+            {
+              "id": "with-broken-teeth",
+              "match": "with broken teeth",
+              "meaning": "com os dentes quebrados"
+            },
+            {
+              "id": "was-useless",
+              "match": "was useless",
+              "meaning": "não servia para nada"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "didnt-agree",
+              "match": "didn’t agree",
+              "meaning": "não concordava"
+            }
+          ]
+        },
+        {
+          "id": "she-wrapped-a-ribbon-from",
+          "en": "She wrapped a ribbon from her dress around his chin, like a bandage.",
+          "pt": "Ela enrolou uma fita do vestido em volta do queixo dele, como um curativo.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela"
+            },
+            {
+              "id": "wrapped",
+              "match": "wrapped",
+              "meaning": "enrolou"
+            },
+            {
+              "id": "a-ribbon",
+              "match": "a ribbon",
+              "meaning": "uma fita"
+            },
+            {
+              "id": "from-her-dress",
+              "match": "from her dress",
+              "meaning": "do vestido dela"
+            },
+            {
+              "id": "around-his-chin",
+              "match": "around his chin",
+              "meaning": "em volta do queixo dele"
+            },
+            {
+              "id": "like-a-bandage",
+              "match": "like a bandage",
+              "meaning": "como um curativo"
+            }
+          ]
+        },
+        {
+          "id": "dont-worry-she-whispered-i",
+          "en": "“Don’t worry,” she whispered. “I will look after you until you feel better.”",
+          "pt": "“Não se preocupe”, sussurrou ela. “Vou cuidar de você até você ficar bom.”",
+          "words": [
+            {
+              "id": "dont-worry",
+              "match": "Don’t worry",
+              "meaning": "não se preocupe"
+            },
+            {
+              "id": "she-whispered",
+              "match": "she whispered",
+              "meaning": "ela sussurrou"
+            },
+            {
+              "id": "i-will-look-after-you",
+              "match": "I will look after you",
+              "meaning": "vou cuidar de você"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até"
+            },
+            {
+              "id": "you-feel-better",
+              "match": "you feel better",
+              "meaning": "você ficar bom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "midnight",
+      "title": "Midnight",
+      "titlePt": "Meia-noite",
+      "image": "midnight",
+      "sentences": [
+        {
+          "id": "that-night-marie-stayed-downstairs",
+          "en": "That night, Marie stayed downstairs to put her new friend to bed.",
+          "pt": "Naquela noite, Marie ficou no andar de baixo para colocar o novo amigo para dormir.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "stayed-downstairs",
+              "match": "stayed downstairs",
+              "meaning": "ficou no andar de baixo"
+            },
+            {
+              "id": "to-put",
+              "match": "to put",
+              "meaning": "para colocar"
+            },
+            {
+              "id": "her-new-friend",
+              "match": "her new friend",
+              "meaning": "o novo amigo dela"
+            },
+            {
+              "id": "to-bed",
+              "match": "to bed",
+              "meaning": "para dormir"
+            }
+          ]
+        },
+        {
+          "id": "she-placed-him-in-a",
+          "en": "She placed him in a doll’s bed inside the glass cabinet, where the toys lived.",
+          "pt": "Ela o deitou numa cama de boneca dentro do armário de vidro, onde moravam os brinquedos.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela"
+            },
+            {
+              "id": "placed-him",
+              "match": "placed him",
+              "meaning": "o colocou"
+            },
+            {
+              "id": "in-a-dolls-bed",
+              "match": "in a doll’s bed",
+              "meaning": "numa cama de boneca"
+            },
+            {
+              "id": "inside-the-glass-cabinet",
+              "match": "inside the glass cabinet",
+              "meaning": "dentro do armário de vidro"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "the-toys",
+              "match": "the toys",
+              "meaning": "os brinquedos"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "moravam"
+            }
+          ]
+        },
+        {
+          "id": "she-was-about-to-go",
+          "en": "She was about to go upstairs when the clock struck twelve.",
+          "pt": "Ela estava prestes a subir quando o relógio bateu meia-noite.",
+          "words": [
+            {
+              "id": "she-was-about-to",
+              "match": "She was about to",
+              "meaning": "ela estava prestes a"
+            },
+            {
+              "id": "go-upstairs",
+              "match": "go upstairs",
+              "meaning": "subir a escada"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-clock",
+              "match": "the clock",
+              "meaning": "o relógio"
+            },
+            {
+              "id": "struck-twelve",
+              "match": "struck twelve",
+              "meaning": "bateu meia-noite"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-she-heard-scratching-and",
+          "en": "Suddenly, she heard scratching and squeaking under the floor.",
+          "pt": "De repente, ela ouviu arranhões e guinchos debaixo do chão.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "she-heard",
+              "match": "she heard",
+              "meaning": "ela ouviu"
+            },
+            {
+              "id": "scratching",
+              "match": "scratching",
+              "meaning": "arranhões"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "squeaking",
+              "match": "squeaking",
+              "meaning": "guinchos"
+            },
+            {
+              "id": "under-the-floor",
+              "match": "under the floor",
+              "meaning": "debaixo do chão"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-of-mice-came-running",
+          "en": "Hundreds of mice came running out from between the boards.",
+          "pt": "Centenas de camundongos saíram correndo do meio das tábuas.",
+          "words": [
+            {
+              "id": "hundreds-of-mice",
+              "match": "Hundreds of mice",
+              "meaning": "centenas de camundongos"
+            },
+            {
+              "id": "came-running-out",
+              "match": "came running out",
+              "meaning": "saíram correndo"
+            },
+            {
+              "id": "from-between-the-boards",
+              "match": "from between the boards",
+              "meaning": "do meio das tábuas"
+            }
+          ]
+        },
+        {
+          "id": "then-the-floor-opened-and",
+          "en": "Then the floor opened, and an enormous mouse with seven heads climbed out.",
+          "pt": "Então o chão se abriu, e um camundongo enorme, com sete cabeças, saiu lá de dentro.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "the-floor",
+              "match": "the floor",
+              "meaning": "o chão"
+            },
+            {
+              "id": "opened",
+              "match": "opened",
+              "meaning": "se abriu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "an-enormous-mouse",
+              "match": "an enormous mouse",
+              "meaning": "um camundongo enorme"
+            },
+            {
+              "id": "with-seven-heads",
+              "match": "with seven heads",
+              "meaning": "com sete cabeças"
+            },
+            {
+              "id": "climbed-out",
+              "match": "climbed out",
+              "meaning": "subiu para fora"
+            }
+          ]
+        },
+        {
+          "id": "each-head-wore-a-little",
+          "en": "Each head wore a little golden crown.",
+          "pt": "Cada cabeça usava uma coroinha de ouro.",
+          "words": [
+            {
+              "id": "each-head",
+              "match": "Each head",
+              "meaning": "cada cabeça"
+            },
+            {
+              "id": "wore",
+              "match": "wore",
+              "meaning": "usava"
+            },
+            {
+              "id": "a-little-golden-crown",
+              "match": "a little golden crown",
+              "meaning": "uma coroinha de ouro"
+            }
+          ]
+        },
+        {
+          "id": "it-was-the-mouse-king",
+          "en": "It was the Mouse King, and he was looking straight at the cabinet.",
+          "pt": "Era o Rei dos Camundongos, e ele olhava bem para o armário.",
+          "words": [
+            {
+              "id": "it-was",
+              "match": "It was",
+              "meaning": "era"
+            },
+            {
+              "id": "the-mouse-king",
+              "match": "the Mouse King",
+              "meaning": "o Rei dos Camundongos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-was-looking",
+              "match": "he was looking",
+              "meaning": "ele olhava"
+            },
+            {
+              "id": "straight-at-the-cabinet",
+              "match": "straight at the cabinet",
+              "meaning": "bem para o armário"
+            }
+          ]
+        },
+        {
+          "id": "maries-heart-was-beating-so",
+          "en": "Marie’s heart was beating so fast that she could not move.",
+          "pt": "O coração de Marie batia tão depressa que ela não conseguia se mexer.",
+          "words": [
+            {
+              "id": "maries-heart",
+              "match": "Marie’s heart",
+              "meaning": "o coração de Marie"
+            },
+            {
+              "id": "was-beating",
+              "match": "was beating",
+              "meaning": "batia"
+            },
+            {
+              "id": "so-fast",
+              "match": "so fast",
+              "meaning": "tão depressa"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "she-could-not-move",
+              "match": "she could not move",
+              "meaning": "ela não conseguia se mexer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-battle",
+      "title": "The Battle",
+      "titlePt": "A batalha",
+      "image": "the-battle",
+      "sentences": [
+        {
+          "id": "then-something-amazing-happened-the",
+          "en": "Then something amazing happened: the Nutcracker jumped out of his little bed.",
+          "pt": "Então aconteceu uma coisa incrível: o Quebra-Nozes pulou da caminha.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "something-amazing",
+              "match": "something amazing",
+              "meaning": "uma coisa incrível"
+            },
+            {
+              "id": "happened",
+              "match": "happened",
+              "meaning": "aconteceu"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "o Quebra-Nozes"
+            },
+            {
+              "id": "jumped-out-of",
+              "match": "jumped out of",
+              "meaning": "pulou para fora de"
+            },
+            {
+              "id": "his-little-bed",
+              "match": "his little bed",
+              "meaning": "a caminha dele"
+            }
+          ]
+        },
+        {
+          "id": "wake-up-my-friends-he",
+          "en": "“Wake up, my friends!” he called. “We have to defend this house!”",
+          "pt": "“Acordem, meus amigos!”, chamou ele. “Temos que defender esta casa!”",
+          "words": [
+            {
+              "id": "wake-up",
+              "match": "Wake up",
+              "meaning": "acordem"
+            },
+            {
+              "id": "my-friends",
+              "match": "my friends",
+              "meaning": "meus amigos"
+            },
+            {
+              "id": "he-called",
+              "match": "he called",
+              "meaning": "ele chamou"
+            },
+            {
+              "id": "we-have-to-defend",
+              "match": "We have to defend",
+              "meaning": "temos que defender"
+            },
+            {
+              "id": "this-house",
+              "match": "this house",
+              "meaning": "esta casa"
+            }
+          ]
+        },
+        {
+          "id": "the-tin-soldiers-marched-off",
+          "en": "The tin soldiers marched off their shelf, and the dolls ran to help.",
+          "pt": "Os soldadinhos de chumbo saíram marchando da prateleira, e as bonecas correram para ajudar.",
+          "words": [
+            {
+              "id": "the-tin-soldiers",
+              "match": "The tin soldiers",
+              "meaning": "os soldadinhos de chumbo"
+            },
+            {
+              "id": "marched-off",
+              "match": "marched off",
+              "meaning": "saíram marchando de"
+            },
+            {
+              "id": "their-shelf",
+              "match": "their shelf",
+              "meaning": "a prateleira deles"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-dolls",
+              "match": "the dolls",
+              "meaning": "as bonecas"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "correram"
+            },
+            {
+              "id": "to-help",
+              "match": "to help",
+              "meaning": "para ajudar"
+            }
+          ]
+        },
+        {
+          "id": "they-fired-peas-and-candies",
+          "en": "They fired peas and candies from their tiny cannons.",
+          "pt": "Eles atiravam ervilhas e balas com os canhõezinhos.",
+          "words": [
+            {
+              "id": "they-fired",
+              "match": "They fired",
+              "meaning": "eles atiravam"
+            },
+            {
+              "id": "peas",
+              "match": "peas",
+              "meaning": "ervilhas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "candies",
+              "match": "candies",
+              "meaning": "balas (doces)"
+            },
+            {
+              "id": "from-their-tiny-cannons",
+              "match": "from their tiny cannons",
+              "meaning": "com os canhõezinhos deles"
+            }
+          ]
+        },
+        {
+          "id": "but-there-were-too-many",
+          "en": "But there were too many mice, and soon the toys were surrounded.",
+          "pt": "Mas havia camundongos demais, e logo os brinquedos foram cercados.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "there-were",
+              "match": "there were",
+              "meaning": "havia"
+            },
+            {
+              "id": "too-many-mice",
+              "match": "too many mice",
+              "meaning": "camundongos demais"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "soon",
+              "match": "soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "the-toys",
+              "match": "the toys",
+              "meaning": "os brinquedos"
+            },
+            {
+              "id": "were-surrounded",
+              "match": "were surrounded",
+              "meaning": "foram cercados"
+            }
+          ]
+        },
+        {
+          "id": "the-mouse-king-was-getting",
+          "en": "The Mouse King was getting closer and closer to the Nutcracker.",
+          "pt": "O Rei dos Camundongos chegava cada vez mais perto do Quebra-Nozes.",
+          "words": [
+            {
+              "id": "the-mouse-king",
+              "match": "The Mouse King",
+              "meaning": "o Rei dos Camundongos"
+            },
+            {
+              "id": "was-getting-closer-and-closer",
+              "match": "was getting closer and closer",
+              "meaning": "chegava cada vez mais perto"
+            },
+            {
+              "id": "to-the-nutcracker",
+              "match": "to the Nutcracker",
+              "meaning": "do Quebra-Nozes"
+            }
+          ]
+        },
+        {
+          "id": "marie-was-terrified-but-she",
+          "en": "Marie was terrified, but she couldn’t just watch.",
+          "pt": "Marie estava apavorada, mas não podia só ficar olhando.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "was-terrified",
+              "match": "was terrified",
+              "meaning": "estava apavorada"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-couldnt-just-watch",
+              "match": "she couldn’t just watch",
+              "meaning": "ela não podia só ficar olhando"
+            }
+          ]
+        },
+        {
+          "id": "she-took-off-her-shoe",
+          "en": "She took off her shoe and threw it at the Mouse King with all her strength.",
+          "pt": "Ela tirou o sapato e o atirou no Rei dos Camundongos com toda a força.",
+          "words": [
+            {
+              "id": "she",
+              "match": "She",
+              "meaning": "ela"
+            },
+            {
+              "id": "took-off",
+              "match": "took off",
+              "meaning": "tirou"
+            },
+            {
+              "id": "her-shoe",
+              "match": "her shoe",
+              "meaning": "o sapato dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "threw-it",
+              "match": "threw it",
+              "meaning": "o atirou"
+            },
+            {
+              "id": "at-the-mouse-king",
+              "match": "at the Mouse King",
+              "meaning": "no Rei dos Camundongos"
+            },
+            {
+              "id": "with-all-her-strength",
+              "match": "with all her strength",
+              "meaning": "com toda a força dela"
+            }
+          ]
+        },
+        {
+          "id": "everything-went-dark-and-she",
+          "en": "Everything went dark, and she fell to the floor.",
+          "pt": "Tudo ficou escuro, e ela caiu no chão.",
+          "words": [
+            {
+              "id": "everything",
+              "match": "Everything",
+              "meaning": "tudo"
+            },
+            {
+              "id": "went-dark",
+              "match": "went dark",
+              "meaning": "ficou escuro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-fell",
+              "match": "she fell",
+              "meaning": "ela caiu"
+            },
+            {
+              "id": "to-the-floor",
+              "match": "to the floor",
+              "meaning": "no chão"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nobody-believes",
+      "title": "Nobody Believes Her",
+      "titlePt": "Ninguém acredita",
+      "image": "nobody-believes",
+      "sentences": [
+        {
+          "id": "when-marie-opened-her-eyes",
+          "en": "When Marie opened her eyes, she was lying in her own bed.",
+          "pt": "Quando Marie abriu os olhos, estava deitada na própria cama.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "opened-her-eyes",
+              "match": "opened her eyes",
+              "meaning": "abriu os olhos"
+            },
+            {
+              "id": "she-was-lying",
+              "match": "she was lying",
+              "meaning": "ela estava deitada"
+            },
+            {
+              "id": "in-her-own-bed",
+              "match": "in her own bed",
+              "meaning": "na própria cama"
+            }
+          ]
+        },
+        {
+          "id": "she-had-a-fever-and",
+          "en": "She had a fever and a bandage on her arm.",
+          "pt": "Ela estava com febre e com um curativo no braço.",
+          "words": [
+            {
+              "id": "she-had",
+              "match": "She had",
+              "meaning": "ela estava com"
+            },
+            {
+              "id": "a-fever",
+              "match": "a fever",
+              "meaning": "febre"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-bandage",
+              "match": "a bandage",
+              "meaning": "um curativo"
+            },
+            {
+              "id": "on-her-arm",
+              "match": "on her arm",
+              "meaning": "no braço dela"
+            }
+          ]
+        },
+        {
+          "id": "her-mother-told-her-that",
+          "en": "Her mother told her that she had bumped into the glass cabinet.",
+          "pt": "A mãe contou que ela tinha batido no armário de vidro.",
+          "words": [
+            {
+              "id": "her-mother",
+              "match": "Her mother",
+              "meaning": "a mãe dela"
+            },
+            {
+              "id": "told-her",
+              "match": "told her",
+              "meaning": "contou a ela"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "she-had-bumped-into",
+              "match": "she had bumped into",
+              "meaning": "ela tinha batido em"
+            },
+            {
+              "id": "the-glass-cabinet",
+              "match": "the glass cabinet",
+              "meaning": "o armário de vidro"
+            }
+          ]
+        },
+        {
+          "id": "but-what-happened-to-the",
+          "en": "“But what happened to the Nutcracker?” asked Marie. “Did the mice hurt him?”",
+          "pt": "“Mas o que aconteceu com o Quebra-Nozes?”, perguntou Marie. “Os camundongos machucaram ele?”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "what-happened",
+              "match": "what happened",
+              "meaning": "o que aconteceu"
+            },
+            {
+              "id": "to-the-nutcracker",
+              "match": "to the Nutcracker",
+              "meaning": "com o Quebra-Nozes"
+            },
+            {
+              "id": "asked",
+              "match": "asked",
+              "meaning": "perguntou"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "did-the-mice-hurt-him",
+              "match": "Did the mice hurt him",
+              "meaning": "os camundongos machucaram ele"
+            }
+          ]
+        },
+        {
+          "id": "she-described-the-battle-the",
+          "en": "She described the battle, the seven crowns, and the brave little soldier.",
+          "pt": "Ela descreveu a batalha, as sete coroas e o soldadinho corajoso.",
+          "words": [
+            {
+              "id": "she-described",
+              "match": "She described",
+              "meaning": "ela descreveu"
+            },
+            {
+              "id": "the-battle",
+              "match": "the battle",
+              "meaning": "a batalha"
+            },
+            {
+              "id": "the-seven-crowns",
+              "match": "the seven crowns",
+              "meaning": "as sete coroas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-brave-little-soldier",
+              "match": "the brave little soldier",
+              "meaning": "o soldadinho corajoso"
+            }
+          ]
+        },
+        {
+          "id": "her-mother-shook-her-head",
+          "en": "Her mother shook her head and said that it had only been a dream.",
+          "pt": "A mãe balançou a cabeça e disse que tinha sido só um sonho.",
+          "words": [
+            {
+              "id": "her-mother",
+              "match": "Her mother",
+              "meaning": "a mãe dela"
+            },
+            {
+              "id": "shook-her-head",
+              "match": "shook her head",
+              "meaning": "balançou a cabeça (dizendo que não)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "it-had-only-been",
+              "match": "it had only been",
+              "meaning": "tinha sido só"
+            },
+            {
+              "id": "a-dream",
+              "match": "a dream",
+              "meaning": "um sonho"
+            }
+          ]
+        },
+        {
+          "id": "fritz-laughed-and-said-that",
+          "en": "Fritz laughed and said that his soldiers would never lose to mice.",
+          "pt": "Fritz riu e disse que os soldados dele nunca perderiam para camundongos.",
+          "words": [
+            {
+              "id": "fritz",
+              "match": "Fritz",
+              "meaning": "Fritz"
+            },
+            {
+              "id": "laughed",
+              "match": "laughed",
+              "meaning": "riu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "his-soldiers",
+              "match": "his soldiers",
+              "meaning": "os soldados dele"
+            },
+            {
+              "id": "would-never-lose",
+              "match": "would never lose",
+              "meaning": "nunca perderiam"
+            },
+            {
+              "id": "to-mice",
+              "match": "to mice",
+              "meaning": "para camundongos"
+            }
+          ]
+        },
+        {
+          "id": "marie-felt-lonely-because-she",
+          "en": "Marie felt lonely, because she knew that she had not imagined it.",
+          "pt": "Marie se sentiu sozinha, porque sabia que não tinha imaginado aquilo.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "felt-lonely",
+              "match": "felt lonely",
+              "meaning": "se sentiu sozinha"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "she-knew",
+              "match": "she knew",
+              "meaning": "ela sabia"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "she-had-not-imagined-it",
+              "match": "she had not imagined it",
+              "meaning": "ela não tinha imaginado aquilo"
+            }
+          ]
+        },
+        {
+          "id": "that-afternoon-godfather-drosselmeier-arrived",
+          "en": "That afternoon, Godfather Drosselmeier arrived with the Nutcracker, whose teeth were fixed.",
+          "pt": "Naquela tarde, o padrinho Drosselmeier chegou com o Quebra-Nozes, já com os dentes consertados.",
+          "words": [
+            {
+              "id": "that-afternoon",
+              "match": "That afternoon",
+              "meaning": "naquela tarde"
+            },
+            {
+              "id": "godfather-drosselmeier",
+              "match": "Godfather Drosselmeier",
+              "meaning": "o padrinho Drosselmeier"
+            },
+            {
+              "id": "arrived",
+              "match": "arrived",
+              "meaning": "chegou"
+            },
+            {
+              "id": "with-the-nutcracker",
+              "match": "with the Nutcracker",
+              "meaning": "com o Quebra-Nozes"
+            },
+            {
+              "id": "whose-teeth",
+              "match": "whose teeth",
+              "meaning": "cujos dentes"
+            },
+            {
+              "id": "were-fixed",
+              "match": "were fixed",
+              "meaning": "estavam consertados"
+            }
+          ]
+        },
+        {
+          "id": "would-you-like-to-know",
+          "en": "“Would you like to know why he looks like this?” he asked, and he sat down beside her bed.",
+          "pt": "“Você quer saber por que ele tem essa aparência?”, perguntou ele, e se sentou ao lado da cama.",
+          "words": [
+            {
+              "id": "would-you-like",
+              "match": "Would you like",
+              "meaning": "você quer"
+            },
+            {
+              "id": "to-know",
+              "match": "to know",
+              "meaning": "saber"
+            },
+            {
+              "id": "why",
+              "match": "why",
+              "meaning": "por que"
+            },
+            {
+              "id": "he-looks-like-this",
+              "match": "he looks like this",
+              "meaning": "ele tem essa aparência"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-sat-down",
+              "match": "he sat down",
+              "meaning": "ele se sentou"
+            },
+            {
+              "id": "beside-her-bed",
+              "match": "beside her bed",
+              "meaning": "ao lado da cama dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-mouse-queen",
+      "title": "The Angry Mouse Queen",
+      "titlePt": "A furiosa Rainha dos Camundongos",
+      "image": "the-mouse-queen",
+      "sentences": [
+        {
+          "id": "long-ago-he-began-a",
+          "en": "“Long ago,” he began, “a king and a queen had a beautiful baby girl called Pirlipat.”",
+          "pt": "“Há muito tempo”, começou ele, “um rei e uma rainha tiveram uma linda menina chamada Pirlipat.”",
+          "words": [
+            {
+              "id": "long-ago",
+              "match": "Long ago",
+              "meaning": "há muito tempo"
+            },
+            {
+              "id": "he-began",
+              "match": "he began",
+              "meaning": "ele começou"
+            },
+            {
+              "id": "a-king",
+              "match": "a king",
+              "meaning": "um rei"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-queen",
+              "match": "a queen",
+              "meaning": "uma rainha"
+            },
+            {
+              "id": "had",
+              "match": "had",
+              "meaning": "tiveram"
+            },
+            {
+              "id": "a-beautiful-baby-girl",
+              "match": "a beautiful baby girl",
+              "meaning": "uma linda bebê"
+            },
+            {
+              "id": "called",
+              "match": "called",
+              "meaning": "chamada"
+            },
+            {
+              "id": "pirlipat",
+              "match": "Pirlipat",
+              "meaning": "Pirlipat (o nome da princesa)",
+              "phonemes": "pˈɪɹlɪpˌæt"
+            }
+          ],
+          "speech": "“Long ago,” he began, “a king and a queen had a beautiful baby girl called [Pirlipat](/pˈɪɹlɪpˌæt/).”"
+        },
+        {
+          "id": "in-the-same-palace-under",
+          "en": "In the same palace, under the kitchen stove, lived the Mouse Queen and her children.",
+          "pt": "No mesmo palácio, debaixo do fogão da cozinha, moravam a Rainha dos Camundongos e os filhos dela.",
+          "words": [
+            {
+              "id": "in-the-same-palace",
+              "match": "In the same palace",
+              "meaning": "no mesmo palácio"
+            },
+            {
+              "id": "under-the-kitchen-stove",
+              "match": "under the kitchen stove",
+              "meaning": "debaixo do fogão da cozinha"
+            },
+            {
+              "id": "lived",
+              "match": "lived",
+              "meaning": "moravam"
+            },
+            {
+              "id": "the-mouse-queen",
+              "match": "the Mouse Queen",
+              "meaning": "a Rainha dos Camundongos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "her-children",
+              "match": "her children",
+              "meaning": "os filhos dela"
+            }
+          ]
+        },
+        {
+          "id": "one-day-the-mice-ate",
+          "en": "One day, the mice ate the food for the king’s favorite dinner.",
+          "pt": "Um dia, os camundongos comeram a comida do jantar preferido do rei.",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "the-mice",
+              "match": "the mice",
+              "meaning": "os camundongos"
+            },
+            {
+              "id": "ate",
+              "match": "ate",
+              "meaning": "comeram"
+            },
+            {
+              "id": "the-food",
+              "match": "the food",
+              "meaning": "a comida"
+            },
+            {
+              "id": "for-the-kings-favorite-dinner",
+              "match": "for the king’s favorite dinner",
+              "meaning": "do jantar preferido do rei"
+            }
+          ]
+        },
+        {
+          "id": "the-king-was-furious-and",
+          "en": "The king was furious, and he ordered a clockmaker to build traps.",
+          "pt": "O rei ficou furioso e mandou um relojoeiro construir ratoeiras.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "was-furious",
+              "match": "was furious",
+              "meaning": "ficou furioso"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-ordered",
+              "match": "he ordered",
+              "meaning": "ele mandou"
+            },
+            {
+              "id": "a-clockmaker",
+              "match": "a clockmaker",
+              "meaning": "um relojoeiro (quem faz relógios)"
+            },
+            {
+              "id": "to-build",
+              "match": "to build",
+              "meaning": "construir"
+            },
+            {
+              "id": "traps",
+              "match": "traps",
+              "meaning": "ratoeiras"
+            }
+          ]
+        },
+        {
+          "id": "that-clockmaker-was-me",
+          "en": "That clockmaker was me.",
+          "pt": "Aquele relojoeiro era eu.",
+          "words": [
+            {
+              "id": "that-clockmaker",
+              "match": "That clockmaker",
+              "meaning": "aquele relojoeiro"
+            },
+            {
+              "id": "was-me",
+              "match": "was me",
+              "meaning": "era eu"
+            }
+          ]
+        },
+        {
+          "id": "my-traps-worked-so-well",
+          "en": "My traps worked so well that they caught almost all of her children.",
+          "pt": "As minhas ratoeiras funcionaram tão bem que pegaram quase todos os filhos dela.",
+          "words": [
+            {
+              "id": "my-traps",
+              "match": "My traps",
+              "meaning": "as minhas ratoeiras"
+            },
+            {
+              "id": "worked-so-well",
+              "match": "worked so well",
+              "meaning": "funcionaram tão bem"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "they-caught",
+              "match": "they caught",
+              "meaning": "elas pegaram"
+            },
+            {
+              "id": "almost-all",
+              "match": "almost all",
+              "meaning": "quase todos"
+            },
+            {
+              "id": "of-her-children",
+              "match": "of her children",
+              "meaning": "os filhos dela"
+            }
+          ]
+        },
+        {
+          "id": "the-mouse-queen-promised-to",
+          "en": "The Mouse Queen promised to get her revenge.",
+          "pt": "A Rainha dos Camundongos prometeu se vingar.",
+          "words": [
+            {
+              "id": "the-mouse-queen",
+              "match": "The Mouse Queen",
+              "meaning": "a Rainha dos Camundongos"
+            },
+            {
+              "id": "promised",
+              "match": "promised",
+              "meaning": "prometeu"
+            },
+            {
+              "id": "to-get-her-revenge",
+              "match": "to get her revenge",
+              "meaning": "se vingar"
+            }
+          ]
+        },
+        {
+          "id": "that-night-she-crept-into",
+          "en": "That night, she crept into the royal bedroom and put a spell on the baby.",
+          "pt": "Naquela noite, ela entrou de mansinho no quarto real e lançou um feitiço na bebê.",
+          "words": [
+            {
+              "id": "that-night",
+              "match": "That night",
+              "meaning": "naquela noite"
+            },
+            {
+              "id": "she-crept",
+              "match": "she crept",
+              "meaning": "ela entrou de mansinho"
+            },
+            {
+              "id": "into-the-royal-bedroom",
+              "match": "into the royal bedroom",
+              "meaning": "no quarto real"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "put-a-spell",
+              "match": "put a spell",
+              "meaning": "lançou um feitiço"
+            },
+            {
+              "id": "on-the-baby",
+              "match": "on the baby",
+              "meaning": "na bebê"
+            }
+          ]
+        },
+        {
+          "id": "by-morning-the-princess-had",
+          "en": "By morning, the princess had a huge head and a very wide mouth.",
+          "pt": "De manhã, a princesa estava com uma cabeça enorme e uma boca muito larga.",
+          "words": [
+            {
+              "id": "by-morning",
+              "match": "By morning",
+              "meaning": "quando amanheceu"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "had",
+              "match": "had",
+              "meaning": "estava com"
+            },
+            {
+              "id": "a-huge-head",
+              "match": "a huge head",
+              "meaning": "uma cabeça enorme"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-very-wide-mouth",
+              "match": "a very wide mouth",
+              "meaning": "uma boca muito larga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-hard-nut",
+      "title": "The Hard Nut",
+      "titlePt": "A noz dura",
+      "image": "the-hard-nut",
+      "sentences": [
+        {
+          "id": "the-royal-astronomer-said-that",
+          "en": "The royal astronomer said that only one thing could help her: a very hard nut called Krakatuk.",
+          "pt": "O astrônomo do rei disse que só uma coisa podia ajudá-la: uma noz duríssima chamada Krakatuk.",
+          "words": [
+            {
+              "id": "the-royal-astronomer",
+              "match": "The royal astronomer",
+              "meaning": "o astrônomo do rei (quem estuda as estrelas)"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "only-one-thing",
+              "match": "only one thing",
+              "meaning": "só uma coisa"
+            },
+            {
+              "id": "could-help-her",
+              "match": "could help her",
+              "meaning": "podia ajudá-la"
+            },
+            {
+              "id": "a-very-hard-nut",
+              "match": "a very hard nut",
+              "meaning": "uma noz muito dura"
+            },
+            {
+              "id": "called",
+              "match": "called",
+              "meaning": "chamada"
+            },
+            {
+              "id": "krakatuk",
+              "match": "Krakatuk",
+              "meaning": "Krakatuk (o nome da noz mágica)",
+              "phonemes": "kɹˈækətˌʊk"
+            }
+          ],
+          "speech": "The royal astronomer said that only one thing could help her: a very hard nut called [Krakatuk](/kɹˈækətˌʊk/)."
+        },
+        {
+          "id": "a-young-man-had-to",
+          "en": "A boy had to crack it with his teeth and give it to her with his eyes closed.",
+          "pt": "Um menino precisava quebrá-la com os dentes e entregá-la à princesa de olhos fechados.",
+          "words": [
+            {
+              "id": "a-young-man",
+              "match": "A boy",
+              "meaning": "um menino"
+            },
+            {
+              "id": "had-to-crack-it",
+              "match": "had to crack it",
+              "meaning": "precisava quebrá-la"
+            },
+            {
+              "id": "with-his-teeth",
+              "match": "with his teeth",
+              "meaning": "com os dentes"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "give-it-to-her",
+              "match": "give it to her",
+              "meaning": "entregá-la a ela"
+            },
+            {
+              "id": "with-his-eyes-closed",
+              "match": "with his eyes closed",
+              "meaning": "de olhos fechados"
+            }
+          ]
+        },
+        {
+          "id": "after-that-he-had-to",
+          "en": "After that, he had to take seven steps backward without tripping.",
+          "pt": "Depois disso, ele precisava dar sete passos para trás sem tropeçar.",
+          "words": [
+            {
+              "id": "after-that",
+              "match": "After that",
+              "meaning": "depois disso"
+            },
+            {
+              "id": "he-had-to-take",
+              "match": "he had to take",
+              "meaning": "ele precisava dar"
+            },
+            {
+              "id": "seven-steps",
+              "match": "seven steps",
+              "meaning": "sete passos"
+            },
+            {
+              "id": "backward",
+              "match": "backward",
+              "meaning": "para trás"
+            },
+            {
+              "id": "without-tripping",
+              "match": "without tripping",
+              "meaning": "sem tropeçar"
+            }
+          ]
+        },
+        {
+          "id": "many-young-men-tried-but",
+          "en": "Years went by, the princess grew up, and many boys tried, but they only hurt their teeth.",
+          "pt": "Os anos passaram, a princesa cresceu, e muitos meninos tentaram, mas só machucaram os dentes.",
+          "words": [
+            {
+              "id": "years-went-by",
+              "match": "Years went by",
+              "meaning": "os anos passaram"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "grew-up",
+              "match": "grew up",
+              "meaning": "cresceu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "many-young-men",
+              "match": "many boys",
+              "meaning": "muitos meninos"
+            },
+            {
+              "id": "tried",
+              "match": "tried",
+              "meaning": "tentaram"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "they-only-hurt",
+              "match": "they only hurt",
+              "meaning": "eles só machucaram"
+            },
+            {
+              "id": "their-teeth",
+              "match": "their teeth",
+              "meaning": "os próprios dentes"
+            }
+          ]
+        },
+        {
+          "id": "then-my-own-nephew-cracked",
+          "en": "Then my own nephew cracked the nut, and the princess became beautiful again.",
+          "pt": "Então o meu próprio sobrinho quebrou a noz, e a princesa voltou a ser bonita.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "my-own-nephew",
+              "match": "my own nephew",
+              "meaning": "o meu próprio sobrinho"
+            },
+            {
+              "id": "cracked-the-nut",
+              "match": "cracked the nut",
+              "meaning": "quebrou a noz"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            },
+            {
+              "id": "became-beautiful-again",
+              "match": "became beautiful again",
+              "meaning": "voltou a ser bonita"
+            }
+          ]
+        },
+        {
+          "id": "but-on-the-seventh-step",
+          "en": "But on the seventh step, the Mouse Queen ran under his foot, and he tripped.",
+          "pt": "Mas, no sétimo passo, a Rainha dos Camundongos passou correndo debaixo do pé dele, e ele tropeçou.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "on-the-seventh-step",
+              "match": "on the seventh step",
+              "meaning": "no sétimo passo"
+            },
+            {
+              "id": "the-mouse-queen",
+              "match": "the Mouse Queen",
+              "meaning": "a Rainha dos Camundongos"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "passou correndo"
+            },
+            {
+              "id": "under-his-foot",
+              "match": "under his foot",
+              "meaning": "debaixo do pé dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-tripped",
+              "match": "he tripped",
+              "meaning": "ele tropeçou"
+            }
+          ]
+        },
+        {
+          "id": "at-once-the-spell-jumped",
+          "en": "At once, the spell jumped to him, and he turned into a nutcracker.",
+          "pt": "Na mesma hora, o feitiço passou para ele, e ele virou um quebra-nozes.",
+          "words": [
+            {
+              "id": "at-once",
+              "match": "At once",
+              "meaning": "na mesma hora"
+            },
+            {
+              "id": "the-spell",
+              "match": "the spell",
+              "meaning": "o feitiço"
+            },
+            {
+              "id": "jumped-to-him",
+              "match": "jumped to him",
+              "meaning": "passou para ele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-turned-into",
+              "match": "he turned into",
+              "meaning": "ele virou"
+            },
+            {
+              "id": "a-nutcracker",
+              "match": "a nutcracker",
+              "meaning": "um quebra-nozes"
+            }
+          ]
+        },
+        {
+          "id": "take-him-away-hes-too",
+          "en": "“Take him away! He’s too ugly!” shouted the princess.",
+          "pt": "“Levem ele embora! Ele é feio demais!”, gritou a princesa.",
+          "words": [
+            {
+              "id": "take-him-away",
+              "match": "Take him away",
+              "meaning": "levem ele embora"
+            },
+            {
+              "id": "hes",
+              "match": "He’s",
+              "meaning": "ele é"
+            },
+            {
+              "id": "too-ugly",
+              "match": "too ugly",
+              "meaning": "feio demais"
+            },
+            {
+              "id": "shouted",
+              "match": "shouted",
+              "meaning": "gritou"
+            },
+            {
+              "id": "the-princess",
+              "match": "the princess",
+              "meaning": "a princesa"
+            }
+          ]
+        },
+        {
+          "id": "he-can-only-become-himself",
+          "en": "“He can only become himself again if two things happen,” said Drosselmeier.",
+          "pt": "“Ele só pode voltar a ser como era se duas coisas acontecerem”, disse Drosselmeier.",
+          "words": [
+            {
+              "id": "he-can-only",
+              "match": "He can only",
+              "meaning": "ele só pode"
+            },
+            {
+              "id": "become-himself-again",
+              "match": "become himself again",
+              "meaning": "voltar a ser como era"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "two-things",
+              "match": "two things",
+              "meaning": "duas coisas"
+            },
+            {
+              "id": "happen",
+              "match": "happen",
+              "meaning": "acontecerem"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "drosselmeier",
+              "match": "Drosselmeier",
+              "meaning": "Drosselmeier"
+            }
+          ]
+        },
+        {
+          "id": "he-must-defeat-the-mouse",
+          "en": "“He must defeat the Mouse Queen’s son, the Mouse King, and someone must love him just the way he is.”",
+          "pt": "“Ele precisa derrotar o filho da Rainha, o Rei dos Camundongos, e alguém precisa gostar dele do jeito que ele é.”",
+          "words": [
+            {
+              "id": "he-must-defeat",
+              "match": "He must defeat",
+              "meaning": "ele precisa derrotar"
+            },
+            {
+              "id": "the-mouse-queens-son",
+              "match": "the Mouse Queen’s son",
+              "meaning": "o filho da Rainha dos Camundongos"
+            },
+            {
+              "id": "the-mouse-king",
+              "match": "the Mouse King",
+              "meaning": "o Rei dos Camundongos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "someone-must-love-him",
+              "match": "someone must love him",
+              "meaning": "alguém precisa gostar dele"
+            },
+            {
+              "id": "just-the-way-he-is",
+              "match": "just the way he is",
+              "meaning": "do jeito que ele é"
+            }
+          ]
+        },
+        {
+          "id": "that-princess-was-very-unkind",
+          "en": "“That princess was very unkind,” said Marie, holding the Nutcracker close.",
+          "pt": "“Aquela princesa foi muito cruel”, disse Marie, apertando o Quebra-Nozes contra o peito.",
+          "words": [
+            {
+              "id": "that-princess",
+              "match": "That princess",
+              "meaning": "aquela princesa"
+            },
+            {
+              "id": "was-very-unkind",
+              "match": "was very unkind",
+              "meaning": "foi muito cruel"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "holding",
+              "match": "holding",
+              "meaning": "segurando"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "o Quebra-Nozes"
+            },
+            {
+              "id": "close",
+              "match": "close",
+              "meaning": "bem junto ao peito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-night-visitor",
+      "title": "A Night Visitor",
+      "titlePt": "Uma visita à noite",
+      "image": "a-night-visitor",
+      "sentences": [
+        {
+          "id": "a-few-nights-later-a",
+          "en": "A few nights later, a squeaky voice woke Marie up.",
+          "pt": "Algumas noites depois, uma vozinha estridente acordou Marie.",
+          "words": [
+            {
+              "id": "a-few-nights-later",
+              "match": "A few nights later",
+              "meaning": "algumas noites depois"
+            },
+            {
+              "id": "a-squeaky-voice",
+              "match": "a squeaky voice",
+              "meaning": "uma vozinha estridente (bem fina)"
+            },
+            {
+              "id": "woke-marie-up",
+              "match": "woke Marie up",
+              "meaning": "acordou Marie"
+            }
+          ]
+        },
+        {
+          "id": "the-mouse-king-was-sitting",
+          "en": "The Mouse King was sitting at the end of her bed.",
+          "pt": "O Rei dos Camundongos estava sentado nos pés da cama.",
+          "words": [
+            {
+              "id": "the-mouse-king",
+              "match": "The Mouse King",
+              "meaning": "o Rei dos Camundongos"
+            },
+            {
+              "id": "was-sitting",
+              "match": "was sitting",
+              "meaning": "estava sentado"
+            },
+            {
+              "id": "at-the-end-of-her-bed",
+              "match": "at the end of her bed",
+              "meaning": "nos pés da cama dela"
+            }
+          ]
+        },
+        {
+          "id": "give-me-your-sweets-he",
+          "en": "“Give me your sweets,” he hissed, “or I will chew your Nutcracker to pieces!”",
+          "pt": "“Me dê os seus doces”, chiou ele, “senão eu vou roer o seu Quebra-Nozes até ele virar farelo!”",
+          "words": [
+            {
+              "id": "give-me",
+              "match": "Give me",
+              "meaning": "me dê"
+            },
+            {
+              "id": "your-sweets",
+              "match": "your sweets",
+              "meaning": "os seus doces"
+            },
+            {
+              "id": "he-hissed",
+              "match": "he hissed",
+              "meaning": "ele chiou"
+            },
+            {
+              "id": "or",
+              "match": "or",
+              "meaning": "senão"
+            },
+            {
+              "id": "i-will-chew",
+              "match": "I will chew",
+              "meaning": "eu vou roer"
+            },
+            {
+              "id": "your-nutcracker",
+              "match": "your Nutcracker",
+              "meaning": "o seu Quebra-Nozes"
+            },
+            {
+              "id": "to-pieces",
+              "match": "to pieces",
+              "meaning": "até virar pedacinhos"
+            }
+          ]
+        },
+        {
+          "id": "marie-loved-her-sugar-dolls",
+          "en": "Marie loved her sugar dolls, but she loved her friend more.",
+          "pt": "Marie adorava as bonecas de açúcar, mas gostava ainda mais do amigo.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "loved",
+              "match": "loved",
+              "meaning": "adorava",
+              "occurrence": 1
+            },
+            {
+              "id": "her-sugar-dolls",
+              "match": "her sugar dolls",
+              "meaning": "as bonecas de açúcar dela"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-loved",
+              "match": "she loved",
+              "meaning": "ela gostava de"
+            },
+            {
+              "id": "her-friend",
+              "match": "her friend",
+              "meaning": "o amigo dela"
+            },
+            {
+              "id": "more",
+              "match": "more",
+              "meaning": "mais"
+            }
+          ]
+        },
+        {
+          "id": "she-left-them-all-on",
+          "en": "She left them all on the floor by the cabinet.",
+          "pt": "Ela deixou todas no chão, ao lado do armário.",
+          "words": [
+            {
+              "id": "she-left-them-all",
+              "match": "She left them all",
+              "meaning": "ela deixou todas elas"
+            },
+            {
+              "id": "on-the-floor",
+              "match": "on the floor",
+              "meaning": "no chão"
+            },
+            {
+              "id": "by-the-cabinet",
+              "match": "by the cabinet",
+              "meaning": "ao lado do armário"
+            }
+          ]
+        },
+        {
+          "id": "by-morning-every-one-of",
+          "en": "By morning, every one of them had disappeared.",
+          "pt": "Quando amanheceu, todas tinham sumido.",
+          "words": [
+            {
+              "id": "by-morning",
+              "match": "By morning",
+              "meaning": "quando amanheceu"
+            },
+            {
+              "id": "every-one-of-them",
+              "match": "every one of them",
+              "meaning": "todas elas"
+            },
+            {
+              "id": "had-disappeared",
+              "match": "had disappeared",
+              "meaning": "tinham sumido"
+            }
+          ]
+        },
+        {
+          "id": "the-next-night-the-greedy",
+          "en": "The next night, the greedy king came back and asked for even more.",
+          "pt": "Na noite seguinte, o rei guloso voltou e pediu ainda mais.",
+          "words": [
+            {
+              "id": "the-next-night",
+              "match": "The next night",
+              "meaning": "na noite seguinte"
+            },
+            {
+              "id": "the-greedy-king",
+              "match": "the greedy king",
+              "meaning": "o rei guloso"
+            },
+            {
+              "id": "came-back",
+              "match": "came back",
+              "meaning": "voltou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "asked-for",
+              "match": "asked for",
+              "meaning": "pediu"
+            },
+            {
+              "id": "even-more",
+              "match": "even more",
+              "meaning": "ainda mais"
+            }
+          ]
+        },
+        {
+          "id": "if-i-give-him-everything",
+          "en": "“If I give him everything, he will still not be happy,” Marie thought.",
+          "pt": "“Mesmo que eu dê tudo a ele, ele não vai ficar satisfeito”, pensou Marie.",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "mesmo que"
+            },
+            {
+              "id": "i-give-him-everything",
+              "match": "I give him everything",
+              "meaning": "eu dê tudo a ele"
+            },
+            {
+              "id": "he-will-still-not-be-happy",
+              "match": "he will still not be happy",
+              "meaning": "ele não vai ficar satisfeito"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "pensou"
+            }
+          ]
+        },
+        {
+          "id": "she-ran-downstairs-to-the",
+          "en": "She ran downstairs to the cabinet and asked the Nutcracker what she should do.",
+          "pt": "Ela desceu correndo até o armário e perguntou ao Quebra-Nozes o que devia fazer.",
+          "words": [
+            {
+              "id": "she-ran-downstairs",
+              "match": "She ran downstairs",
+              "meaning": "ela desceu a escada correndo"
+            },
+            {
+              "id": "to-the-cabinet",
+              "match": "to the cabinet",
+              "meaning": "até o armário"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "asked",
+              "match": "asked",
+              "meaning": "perguntou"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "ao Quebra-Nozes"
+            },
+            {
+              "id": "what-she-should-do",
+              "match": "what she should do",
+              "meaning": "o que ela devia fazer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-sword",
+      "title": "A Sword for the Nutcracker",
+      "titlePt": "Uma espada para o Quebra-Nozes",
+      "image": "a-sword",
+      "sentences": [
+        {
+          "id": "the-little-wooden-man-moved",
+          "en": "The little wooden man moved his lips.",
+          "pt": "O homenzinho de madeira mexeu os lábios.",
+          "words": [
+            {
+              "id": "the-little-wooden-man",
+              "match": "The little wooden man",
+              "meaning": "o homenzinho de madeira"
+            },
+            {
+              "id": "moved-his-lips",
+              "match": "moved his lips",
+              "meaning": "mexeu os lábios"
+            }
+          ]
+        },
+        {
+          "id": "please-dont-give-him-anything",
+          "en": "“Please don’t give him anything else,” he said quietly.",
+          "pt": "“Por favor, não dê mais nada a ele”, disse baixinho.",
+          "words": [
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "dont-give-him",
+              "match": "don’t give him",
+              "meaning": "não dê a ele"
+            },
+            {
+              "id": "anything-else",
+              "match": "anything else",
+              "meaning": "mais nada"
+            },
+            {
+              "id": "he-said-quietly",
+              "match": "he said quietly",
+              "meaning": "ele disse baixinho"
+            }
+          ]
+        },
+        {
+          "id": "if-i-had-a-sword",
+          "en": "“If I had a sword, I could fight him myself.”",
+          "pt": "“Se eu tivesse uma espada, poderia lutar com ele eu mesmo.”",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "se"
+            },
+            {
+              "id": "i-had",
+              "match": "I had",
+              "meaning": "eu tivesse"
+            },
+            {
+              "id": "a-sword",
+              "match": "a sword",
+              "meaning": "uma espada"
+            },
+            {
+              "id": "i-could-fight-him",
+              "match": "I could fight him",
+              "meaning": "eu poderia lutar com ele"
+            },
+            {
+              "id": "myself",
+              "match": "myself",
+              "meaning": "eu mesmo"
+            }
+          ]
+        },
+        {
+          "id": "marie-didnt-have-a-sword",
+          "en": "Marie didn’t have a sword, but she knew someone who did.",
+          "pt": "Marie não tinha uma espada, mas sabia quem tinha.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "didnt-have",
+              "match": "didn’t have",
+              "meaning": "não tinha"
+            },
+            {
+              "id": "a-sword",
+              "match": "a sword",
+              "meaning": "uma espada"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "she-knew",
+              "match": "she knew",
+              "meaning": "ela conhecia"
+            },
+            {
+              "id": "someone-who-did",
+              "match": "someone who did",
+              "meaning": "alguém que tinha"
+            }
+          ]
+        },
+        {
+          "id": "in-the-morning-she-told",
+          "en": "In the morning, she told Fritz the whole story.",
+          "pt": "De manhã, ela contou a história inteira a Fritz.",
+          "words": [
+            {
+              "id": "in-the-morning",
+              "match": "In the morning",
+              "meaning": "de manhã"
+            },
+            {
+              "id": "she-told-fritz",
+              "match": "she told Fritz",
+              "meaning": "ela contou a Fritz"
+            },
+            {
+              "id": "the-whole-story",
+              "match": "the whole story",
+              "meaning": "a história inteira"
+            }
+          ]
+        },
+        {
+          "id": "this-time-he-didnt-laugh",
+          "en": "This time, he didn’t laugh, because he could see how worried she was.",
+          "pt": "Dessa vez, ele não riu, porque viu como ela estava preocupada.",
+          "words": [
+            {
+              "id": "this-time",
+              "match": "This time",
+              "meaning": "dessa vez"
+            },
+            {
+              "id": "he-didnt-laugh",
+              "match": "he didn’t laugh",
+              "meaning": "ele não riu"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "he-could-see",
+              "match": "he could see",
+              "meaning": "ele percebeu"
+            },
+            {
+              "id": "how-worried-she-was",
+              "match": "how worried she was",
+              "meaning": "como ela estava preocupada"
+            }
+          ]
+        },
+        {
+          "id": "he-chose-the-oldest-colonel",
+          "en": "He chose the oldest colonel of his toy army and took the silver sword from his side.",
+          "pt": "Ele escolheu o coronel mais velho do exército de brinquedo e tirou a espada de prata da cintura dele.",
+          "words": [
+            {
+              "id": "he-chose",
+              "match": "He chose",
+              "meaning": "ele escolheu"
+            },
+            {
+              "id": "the-oldest-colonel",
+              "match": "the oldest colonel",
+              "meaning": "o coronel (chefe de soldados) mais velho"
+            },
+            {
+              "id": "of-his-toy-army",
+              "match": "of his toy army",
+              "meaning": "do exército de brinquedo dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "tirou"
+            },
+            {
+              "id": "the-silver-sword",
+              "match": "the silver sword",
+              "meaning": "a espada de prata"
+            },
+            {
+              "id": "from-his-side",
+              "match": "from his side",
+              "meaning": "da cintura dele"
+            }
+          ]
+        },
+        {
+          "id": "the-colonel-has-retired-so",
+          "en": "“The colonel has retired, so he doesn’t need it anymore,” Fritz explained.",
+          "pt": "“O coronel se aposentou, então não precisa mais dela”, explicou Fritz.",
+          "words": [
+            {
+              "id": "the-colonel",
+              "match": "The colonel",
+              "meaning": "o coronel (chefe de soldados)"
+            },
+            {
+              "id": "has-retired",
+              "match": "has retired",
+              "meaning": "se aposentou"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "então"
+            },
+            {
+              "id": "he-doesnt-need-it",
+              "match": "he doesn’t need it",
+              "meaning": "ele não precisa dela"
+            },
+            {
+              "id": "anymore",
+              "match": "anymore",
+              "meaning": "mais"
+            },
+            {
+              "id": "fritz",
+              "match": "Fritz",
+              "meaning": "Fritz"
+            },
+            {
+              "id": "explained",
+              "match": "explained",
+              "meaning": "explicou"
+            }
+          ]
+        },
+        {
+          "id": "together-they-tied-the-sword",
+          "en": "Together, they tied the sword to the Nutcracker’s belt.",
+          "pt": "Juntos, eles amarraram a espada no cinto do Quebra-Nozes.",
+          "words": [
+            {
+              "id": "together",
+              "match": "Together",
+              "meaning": "juntos"
+            },
+            {
+              "id": "they-tied",
+              "match": "they tied",
+              "meaning": "eles amarraram"
+            },
+            {
+              "id": "the-sword",
+              "match": "the sword",
+              "meaning": "a espada"
+            },
+            {
+              "id": "to-the-nutcrackers-belt",
+              "match": "to the Nutcracker’s belt",
+              "meaning": "no cinto do Quebra-Nozes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven-crowns",
+      "title": "Seven Little Crowns",
+      "titlePt": "Sete coroinhas",
+      "image": "seven-crowns",
+      "sentences": [
+        {
+          "id": "marie-could-not-sleep-that",
+          "en": "Marie could not sleep that night.",
+          "pt": "Marie não conseguiu dormir naquela noite.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "could-not-sleep",
+              "match": "could not sleep",
+              "meaning": "não conseguiu dormir"
+            },
+            {
+              "id": "that-night",
+              "match": "that night",
+              "meaning": "naquela noite"
+            }
+          ]
+        },
+        {
+          "id": "around-midnight-she-heard-a",
+          "en": "Around midnight, she heard a crash, a squeak, and then silence.",
+          "pt": "Perto da meia-noite, ela ouviu um estrondo, um guincho e depois silêncio.",
+          "words": [
+            {
+              "id": "around-midnight",
+              "match": "Around midnight",
+              "meaning": "perto da meia-noite"
+            },
+            {
+              "id": "she-heard",
+              "match": "she heard",
+              "meaning": "ela ouviu"
+            },
+            {
+              "id": "a-crash",
+              "match": "a crash",
+              "meaning": "um estrondo"
+            },
+            {
+              "id": "a-squeak",
+              "match": "a squeak",
+              "meaning": "um guincho"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "then",
+              "match": "then",
+              "meaning": "depois"
+            },
+            {
+              "id": "silence",
+              "match": "silence",
+              "meaning": "silêncio"
+            }
+          ]
+        },
+        {
+          "id": "a-moment-later-someone-knocked",
+          "en": "A moment later, someone knocked softly on her door.",
+          "pt": "Um instante depois, alguém bateu de leve na porta.",
+          "words": [
+            {
+              "id": "a-moment-later",
+              "match": "A moment later",
+              "meaning": "um instante depois"
+            },
+            {
+              "id": "someone",
+              "match": "someone",
+              "meaning": "alguém"
+            },
+            {
+              "id": "knocked-softly",
+              "match": "knocked softly",
+              "meaning": "bateu de leve"
+            },
+            {
+              "id": "on-her-door",
+              "match": "on her door",
+              "meaning": "na porta dela"
+            }
+          ]
+        },
+        {
+          "id": "there-stood-the-nutcracker-holding",
+          "en": "There stood the Nutcracker, holding a candle, with his sword at his side.",
+          "pt": "Lá estava o Quebra-Nozes, segurando uma vela, com a espada na cintura.",
+          "words": [
+            {
+              "id": "there-stood",
+              "match": "There stood",
+              "meaning": "lá estava"
+            },
+            {
+              "id": "the-nutcracker",
+              "match": "the Nutcracker",
+              "meaning": "o Quebra-Nozes"
+            },
+            {
+              "id": "holding-a-candle",
+              "match": "holding a candle",
+              "meaning": "segurando uma vela"
+            },
+            {
+              "id": "with-his-sword",
+              "match": "with his sword",
+              "meaning": "com a espada dele"
+            },
+            {
+              "id": "at-his-side",
+              "match": "at his side",
+              "meaning": "na cintura"
+            }
+          ]
+        },
+        {
+          "id": "seven-tiny-crowns-were-hanging",
+          "en": "Seven tiny crowns were hanging from his arm.",
+          "pt": "Sete coroinhas estavam penduradas no braço dele.",
+          "words": [
+            {
+              "id": "seven-tiny-crowns",
+              "match": "Seven tiny crowns",
+              "meaning": "sete coroinhas"
+            },
+            {
+              "id": "were-hanging",
+              "match": "were hanging",
+              "meaning": "estavam penduradas"
+            },
+            {
+              "id": "from-his-arm",
+              "match": "from his arm",
+              "meaning": "no braço dele"
+            }
+          ]
+        },
+        {
+          "id": "the-mouse-king-will-never",
+          "en": "“The Mouse King will never trouble you again,” he said.",
+          "pt": "“O Rei dos Camundongos nunca mais vai incomodar você”, disse ele.",
+          "words": [
+            {
+              "id": "the-mouse-king",
+              "match": "The Mouse King",
+              "meaning": "o Rei dos Camundongos"
+            },
+            {
+              "id": "will-never-trouble-you",
+              "match": "will never trouble you",
+              "meaning": "nunca vai incomodar você"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "he-knelt-down-and-offered",
+          "en": "He knelt down and offered her the crowns.",
+          "pt": "Ele se ajoelhou e ofereceu as coroas a ela.",
+          "words": [
+            {
+              "id": "he-knelt-down",
+              "match": "He knelt down",
+              "meaning": "ele se ajoelhou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "offered-her",
+              "match": "offered her",
+              "meaning": "ofereceu a ela"
+            },
+            {
+              "id": "the-crowns",
+              "match": "the crowns",
+              "meaning": "as coroas"
+            }
+          ]
+        },
+        {
+          "id": "you-stood-by-me-when",
+          "en": "“You stood by me when nobody else would, and that made me brave.”",
+          "pt": "“Você ficou do meu lado quando ninguém mais ficaria, e isso me deu coragem.”",
+          "words": [
+            {
+              "id": "you-stood-by-me",
+              "match": "You stood by me",
+              "meaning": "você ficou do meu lado"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "nobody-else-would",
+              "match": "nobody else would",
+              "meaning": "ninguém mais ficaria"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "isso"
+            },
+            {
+              "id": "made-me-brave",
+              "match": "made me brave",
+              "meaning": "me deu coragem"
+            }
+          ]
+        },
+        {
+          "id": "now-i-would-like-to",
+          "en": "“Now I would like to show you my own country, if you will come with me.”",
+          "pt": "“Agora eu queria mostrar a você o meu país, se você quiser vir comigo.”",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "i-would-like",
+              "match": "I would like",
+              "meaning": "eu queria"
+            },
+            {
+              "id": "to-show-you",
+              "match": "to show you",
+              "meaning": "mostrar a você"
+            },
+            {
+              "id": "my-own-country",
+              "match": "my own country",
+              "meaning": "o meu próprio país"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "you-will-come-with-me",
+              "match": "you will come with me",
+              "meaning": "você quiser vir comigo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-land-of-sweets",
+      "title": "The Land of Sweets",
+      "titlePt": "O país dos doces",
+      "image": "the-land-of-sweets",
+      "sentences": [
+        {
+          "id": "the-nutcracker-led-her-to",
+          "en": "The Nutcracker led her to the big wardrobe in the hall.",
+          "pt": "O Quebra-Nozes a levou até o guarda-roupa grande do corredor.",
+          "words": [
+            {
+              "id": "the-nutcracker",
+              "match": "The Nutcracker",
+              "meaning": "o Quebra-Nozes"
+            },
+            {
+              "id": "led-her",
+              "match": "led her",
+              "meaning": "levou ela"
+            },
+            {
+              "id": "to-the-big-wardrobe",
+              "match": "to the big wardrobe",
+              "meaning": "até o guarda-roupa grande"
+            },
+            {
+              "id": "in-the-hall",
+              "match": "in the hall",
+              "meaning": "no corredor"
+            }
+          ]
+        },
+        {
+          "id": "he-pulled-a-tassel-on",
+          "en": "He pulled a tassel on her father’s coat, and a little staircase came down from the sleeve.",
+          "pt": "Ele puxou uma borla do casaco do pai dela, e uma escadinha desceu da manga.",
+          "words": [
+            {
+              "id": "he-pulled",
+              "match": "He pulled",
+              "meaning": "ele puxou"
+            },
+            {
+              "id": "a-tassel",
+              "match": "a tassel",
+              "meaning": "uma borla (enfeite de fios)"
+            },
+            {
+              "id": "on-her-fathers-coat",
+              "match": "on her father’s coat",
+              "meaning": "do casaco do pai dela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-little-staircase",
+              "match": "a little staircase",
+              "meaning": "uma escadinha"
+            },
+            {
+              "id": "came-down",
+              "match": "came down",
+              "meaning": "desceu"
+            },
+            {
+              "id": "from-the-sleeve",
+              "match": "from the sleeve",
+              "meaning": "da manga"
+            }
+          ]
+        },
+        {
+          "id": "marie-climbed-up-through-the",
+          "en": "Marie climbed up through the sleeve and stepped out into a meadow that smelled of sugar.",
+          "pt": "Marie subiu por dentro da manga e saiu num campo que cheirava a açúcar.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "climbed-up",
+              "match": "climbed up",
+              "meaning": "subiu"
+            },
+            {
+              "id": "through-the-sleeve",
+              "match": "through the sleeve",
+              "meaning": "por dentro da manga"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "stepped-out-into",
+              "match": "stepped out into",
+              "meaning": "saiu em"
+            },
+            {
+              "id": "a-meadow",
+              "match": "a meadow",
+              "meaning": "um campo florido"
+            },
+            {
+              "id": "that-smelled-of-sugar",
+              "match": "that smelled of sugar",
+              "meaning": "que cheirava a açúcar"
+            }
+          ]
+        },
+        {
+          "id": "in-the-christmas-forest-silver",
+          "en": "In the Christmas Forest, silver fruit and golden nuts were hanging from every tree.",
+          "pt": "Na Floresta de Natal, frutas de prata e nozes de ouro pendiam de todas as árvores.",
+          "words": [
+            {
+              "id": "in-the-christmas-forest",
+              "match": "In the Christmas Forest",
+              "meaning": "na Floresta de Natal"
+            },
+            {
+              "id": "silver-fruit",
+              "match": "silver fruit",
+              "meaning": "frutas de prata"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "golden-nuts",
+              "match": "golden nuts",
+              "meaning": "nozes de ouro"
+            },
+            {
+              "id": "were-hanging",
+              "match": "were hanging",
+              "meaning": "pendiam"
+            },
+            {
+              "id": "from-every-tree",
+              "match": "from every tree",
+              "meaning": "de todas as árvores"
+            }
+          ]
+        },
+        {
+          "id": "they-crossed-a-pink-river",
+          "en": "They crossed a pink river of rose lemonade on a boat shaped like a shell.",
+          "pt": "Eles atravessaram um rio cor-de-rosa de limonada de rosas num barco em forma de concha.",
+          "words": [
+            {
+              "id": "they-crossed",
+              "match": "They crossed",
+              "meaning": "eles atravessaram"
+            },
+            {
+              "id": "a-pink-river",
+              "match": "a pink river",
+              "meaning": "um rio cor-de-rosa"
+            },
+            {
+              "id": "of-rose-lemonade",
+              "match": "of rose lemonade",
+              "meaning": "de limonada de rosas"
+            },
+            {
+              "id": "on-a-boat",
+              "match": "on a boat",
+              "meaning": "num barco"
+            },
+            {
+              "id": "shaped-like-a-shell",
+              "match": "shaped like a shell",
+              "meaning": "em forma de concha"
+            }
+          ]
+        },
+        {
+          "id": "at-last-they-saw-the",
+          "en": "At last, they saw the Marzipan Castle, shining in the distance.",
+          "pt": "Por fim, viram o Castelo de Marzipã brilhando ao longe.",
+          "words": [
+            {
+              "id": "at-last",
+              "match": "At last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "they-saw",
+              "match": "they saw",
+              "meaning": "eles viram"
+            },
+            {
+              "id": "the-marzipan-castle",
+              "match": "the Marzipan Castle",
+              "meaning": "o Castelo de Marzipã (doce de amêndoa)",
+              "phonemes": "ðə mˈɑɹzəpˌæn kˈæsᵊl"
+            },
+            {
+              "id": "shining",
+              "match": "shining",
+              "meaning": "brilhando"
+            },
+            {
+              "id": "in-the-distance",
+              "match": "in the distance",
+              "meaning": "ao longe"
+            }
+          ],
+          "speech": "At last, they saw the [Marzipan](/mˈɑɹzəpˌæn/) Castle, shining in the distance."
+        },
+        {
+          "id": "the-people-of-the-castle",
+          "en": "The people of the castle ran out to welcome their prince.",
+          "pt": "O povo do castelo correu para dar as boas-vindas ao príncipe.",
+          "words": [
+            {
+              "id": "the-people-of-the-castle",
+              "match": "The people of the castle",
+              "meaning": "o povo do castelo"
+            },
+            {
+              "id": "ran-out",
+              "match": "ran out",
+              "meaning": "correu para fora"
+            },
+            {
+              "id": "to-welcome",
+              "match": "to welcome",
+              "meaning": "para dar as boas-vindas a"
+            },
+            {
+              "id": "their-prince",
+              "match": "their prince",
+              "meaning": "o príncipe deles"
+            }
+          ]
+        },
+        {
+          "id": "marie-had-never-seen-anything",
+          "en": "Marie had never seen anything so beautiful, and she wished that she could stay.",
+          "pt": "Marie nunca tinha visto nada tão lindo e desejou poder ficar.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "had-never-seen",
+              "match": "had never seen",
+              "meaning": "nunca tinha visto"
+            },
+            {
+              "id": "anything-so-beautiful",
+              "match": "anything so beautiful",
+              "meaning": "nada tão lindo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "she-wished",
+              "match": "she wished",
+              "meaning": "ela desejou"
+            },
+            {
+              "id": "that-she-could-stay",
+              "match": "that she could stay",
+              "meaning": "poder ficar"
+            }
+          ]
+        },
+        {
+          "id": "but-her-eyes-were-closing",
+          "en": "But her eyes were closing, and the music seemed to carry her away.",
+          "pt": "Mas os olhos dela estavam se fechando, e a música parecia levá-la embora.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "her-eyes",
+              "match": "her eyes",
+              "meaning": "os olhos dela"
+            },
+            {
+              "id": "were-closing",
+              "match": "were closing",
+              "meaning": "estavam se fechando"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-music",
+              "match": "the music",
+              "meaning": "a música"
+            },
+            {
+              "id": "seemed",
+              "match": "seemed",
+              "meaning": "parecia"
+            },
+            {
+              "id": "to-carry-her-away",
+              "match": "to carry her away",
+              "meaning": "levar ela embora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-would-never",
+      "title": "I Would Never",
+      "titlePt": "Eu nunca faria isso",
+      "image": "i-would-never",
+      "sentences": [
+        {
+          "id": "marie-woke-up-in-her",
+          "en": "Marie woke up in her bed again and told everyone about the wonderful country.",
+          "pt": "Marie acordou de novo na cama dela e contou a todos sobre o país maravilhoso.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "woke-up",
+              "match": "woke up",
+              "meaning": "acordou"
+            },
+            {
+              "id": "in-her-bed",
+              "match": "in her bed",
+              "meaning": "na cama dela"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "told-everyone",
+              "match": "told everyone",
+              "meaning": "contou a todos"
+            },
+            {
+              "id": "about-the-wonderful-country",
+              "match": "about the wonderful country",
+              "meaning": "sobre o país maravilhoso"
+            }
+          ]
+        },
+        {
+          "id": "when-she-showed-them-the",
+          "en": "When she showed them the seven crowns, her parents were puzzled.",
+          "pt": "Quando ela mostrou as sete coroas, os pais ficaram intrigados.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "she-showed-them",
+              "match": "she showed them",
+              "meaning": "ela mostrou a eles"
+            },
+            {
+              "id": "the-seven-crowns",
+              "match": "the seven crowns",
+              "meaning": "as sete coroas"
+            },
+            {
+              "id": "her-parents",
+              "match": "her parents",
+              "meaning": "os pais dela"
+            },
+            {
+              "id": "were-puzzled",
+              "match": "were puzzled",
+              "meaning": "ficaram intrigados (sem entender)"
+            }
+          ]
+        },
+        {
+          "id": "however-they-still-did-not",
+          "en": "However, they still did not believe her, and they asked her to stop telling such stories.",
+          "pt": "Mesmo assim, eles não acreditaram nela e pediram que parasse de contar essas histórias.",
+          "words": [
+            {
+              "id": "however",
+              "match": "However",
+              "meaning": "mesmo assim"
+            },
+            {
+              "id": "they-still-did-not-believe-her",
+              "match": "they still did not believe her",
+              "meaning": "eles continuaram sem acreditar nela"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-asked-her",
+              "match": "they asked her",
+              "meaning": "eles pediram a ela"
+            },
+            {
+              "id": "to-stop-telling",
+              "match": "to stop telling",
+              "meaning": "que parasse de contar"
+            },
+            {
+              "id": "such-stories",
+              "match": "such stories",
+              "meaning": "histórias assim"
+            }
+          ]
+        },
+        {
+          "id": "later-marie-sat-alone-in",
+          "en": "Later, Marie sat alone in front of the glass cabinet.",
+          "pt": "Mais tarde, Marie se sentou sozinha em frente ao armário de vidro.",
+          "words": [
+            {
+              "id": "later",
+              "match": "Later",
+              "meaning": "mais tarde"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "sat-alone",
+              "match": "sat alone",
+              "meaning": "sentou-se sozinha"
+            },
+            {
+              "id": "in-front-of",
+              "match": "in front of",
+              "meaning": "em frente a"
+            },
+            {
+              "id": "the-glass-cabinet",
+              "match": "the glass cabinet",
+              "meaning": "o armário de vidro"
+            }
+          ]
+        },
+        {
+          "id": "her-nutcracker-stood-there-as",
+          "en": "Her Nutcracker stood there, as still as any other toy.",
+          "pt": "O Quebra-Nozes estava lá, parado como qualquer outro brinquedo.",
+          "words": [
+            {
+              "id": "her-nutcracker",
+              "match": "Her Nutcracker",
+              "meaning": "o Quebra-Nozes dela"
+            },
+            {
+              "id": "stood-there",
+              "match": "stood there",
+              "meaning": "estava ali"
+            },
+            {
+              "id": "as-still-as",
+              "match": "as still as",
+              "meaning": "tão parado quanto"
+            },
+            {
+              "id": "any-other-toy",
+              "match": "any other toy",
+              "meaning": "qualquer outro brinquedo"
+            }
+          ]
+        },
+        {
+          "id": "i-know-you-are-real",
+          "en": "“I know you are real,” she said softly.",
+          "pt": "“Eu sei que você é de verdade”, disse ela baixinho.",
+          "words": [
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "eu sei"
+            },
+            {
+              "id": "you-are-real",
+              "match": "you are real",
+              "meaning": "você é de verdade"
+            },
+            {
+              "id": "she-said-softly",
+              "match": "she said softly",
+              "meaning": "ela disse baixinho"
+            }
+          ]
+        },
+        {
+          "id": "i-would-never-send-you",
+          "en": "“I would never send you away, as Princess Pirlipat did.”",
+          "pt": "“Eu nunca mandaria você embora, como a princesa Pirlipat fez.”",
+          "words": [
+            {
+              "id": "i-would-never-send-you-away",
+              "match": "I would never send you away",
+              "meaning": "eu nunca mandaria você embora"
+            },
+            {
+              "id": "as",
+              "match": "as",
+              "meaning": "como"
+            },
+            {
+              "id": "princess-pirlipat-did",
+              "match": "Princess Pirlipat did",
+              "meaning": "a princesa Pirlipat fez",
+              "phonemes": "pɹˈɪnsɛs pˈɪɹlɪpˌæt dˈɪd"
+            }
+          ],
+          "speech": "“I would never send you away, as Princess [Pirlipat](/pˈɪɹlɪpˌæt/) did.”"
+        },
+        {
+          "id": "you-are-my-friend-and",
+          "en": "“You are my friend, and I like you just the way you are.”",
+          "pt": "“Você é meu amigo, e eu gosto de você do jeito que você é.”",
+          "words": [
+            {
+              "id": "you-are",
+              "match": "You are",
+              "meaning": "você é"
+            },
+            {
+              "id": "my-friend",
+              "match": "my friend",
+              "meaning": "meu amigo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-like-you",
+              "match": "I like you",
+              "meaning": "eu gosto de você"
+            },
+            {
+              "id": "just-the-way-you-are",
+              "match": "just the way you are",
+              "meaning": "do jeito que você é"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-there-was-a-loud",
+          "en": "Suddenly there was a loud bang, and Marie fell off her chair.",
+          "pt": "De repente, ouviu-se um estrondo, e Marie caiu da cadeira.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "there-was",
+              "match": "there was",
+              "meaning": "houve"
+            },
+            {
+              "id": "a-loud-bang",
+              "match": "a loud bang",
+              "meaning": "um grande estrondo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "fell-off",
+              "match": "fell off",
+              "meaning": "caiu de"
+            },
+            {
+              "id": "her-chair",
+              "match": "her chair",
+              "meaning": "a cadeira dela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-nephew",
+      "title": "The Nephew",
+      "titlePt": "O sobrinho",
+      "image": "the-nephew",
+      "sentences": [
+        {
+          "id": "when-she-got-up-her",
+          "en": "When she got up, her mother was calling her.",
+          "pt": "Quando ela se levantou, a mãe a chamava.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "she-got-up",
+              "match": "she got up",
+              "meaning": "ela se levantou"
+            },
+            {
+              "id": "her-mother",
+              "match": "her mother",
+              "meaning": "a mãe dela"
+            },
+            {
+              "id": "was-calling-her",
+              "match": "was calling her",
+              "meaning": "estava chamando ela"
+            }
+          ]
+        },
+        {
+          "id": "come-and-say-hello-godfather",
+          "en": "“Come and say hello! Godfather Drosselmeier has brought his nephew to visit us.”",
+          "pt": "“Venha cumprimentar! O padrinho Drosselmeier trouxe o sobrinho para nos visitar.”",
+          "words": [
+            {
+              "id": "come",
+              "match": "Come",
+              "meaning": "venha"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "say-hello",
+              "match": "say hello",
+              "meaning": "diga oi"
+            },
+            {
+              "id": "godfather-drosselmeier",
+              "match": "Godfather Drosselmeier",
+              "meaning": "o padrinho Drosselmeier"
+            },
+            {
+              "id": "has-brought",
+              "match": "has brought",
+              "meaning": "trouxe"
+            },
+            {
+              "id": "his-nephew",
+              "match": "his nephew",
+              "meaning": "o sobrinho dele"
+            },
+            {
+              "id": "to-visit-us",
+              "match": "to visit us",
+              "meaning": "para nos visitar"
+            }
+          ]
+        },
+        {
+          "id": "a-friendly-boy-was-standing",
+          "en": "A friendly boy was standing in the doorway, wearing a red coat with golden buttons.",
+          "pt": "Um menino simpático estava na porta, usando um casaco vermelho com botões dourados.",
+          "words": [
+            {
+              "id": "a-friendly-boy",
+              "match": "A friendly boy",
+              "meaning": "um menino simpático"
+            },
+            {
+              "id": "was-standing",
+              "match": "was standing",
+              "meaning": "estava parado"
+            },
+            {
+              "id": "in-the-doorway",
+              "match": "in the doorway",
+              "meaning": "na porta"
+            },
+            {
+              "id": "wearing",
+              "match": "wearing",
+              "meaning": "usando"
+            },
+            {
+              "id": "a-red-coat",
+              "match": "a red coat",
+              "meaning": "um casaco vermelho"
+            },
+            {
+              "id": "with-golden-buttons",
+              "match": "with golden buttons",
+              "meaning": "com botões dourados"
+            }
+          ]
+        },
+        {
+          "id": "he-had-the-same-kind",
+          "en": "He had the same kind eyes as the Nutcracker.",
+          "pt": "Ele tinha os mesmos olhos bondosos do Quebra-Nozes.",
+          "words": [
+            {
+              "id": "he-had",
+              "match": "He had",
+              "meaning": "ele tinha"
+            },
+            {
+              "id": "the-same-kind-eyes",
+              "match": "the same kind eyes",
+              "meaning": "os mesmos olhos bondosos"
+            },
+            {
+              "id": "as-the-nutcracker",
+              "match": "as the Nutcracker",
+              "meaning": "que o Quebra-Nozes"
+            }
+          ]
+        },
+        {
+          "id": "marie-looked-at-the-cabinet",
+          "en": "Marie looked at the cabinet: the little wooden man was gone.",
+          "pt": "Marie olhou para o armário: o homenzinho de madeira tinha sumido.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "looked-at",
+              "match": "looked at",
+              "meaning": "olhou para"
+            },
+            {
+              "id": "the-cabinet",
+              "match": "the cabinet",
+              "meaning": "o armário"
+            },
+            {
+              "id": "the-little-wooden-man",
+              "match": "the little wooden man",
+              "meaning": "o homenzinho de madeira"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha sumido"
+            }
+          ]
+        },
+        {
+          "id": "later-when-they-were-alone",
+          "en": "Later, when they were alone, the boy smiled at her.",
+          "pt": "Mais tarde, quando ficaram a sós, o menino sorriu para ela.",
+          "words": [
+            {
+              "id": "later",
+              "match": "Later",
+              "meaning": "mais tarde"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "they-were-alone",
+              "match": "they were alone",
+              "meaning": "eles ficaram a sós"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "smiled-at-her",
+              "match": "smiled at her",
+              "meaning": "sorriu para ela"
+            }
+          ]
+        },
+        {
+          "id": "you-broke-the-spell-he",
+          "en": "“You broke the spell,” he said. “You liked me when nobody else would look at me.”",
+          "pt": "“Você quebrou o feitiço”, disse ele. “Você gostou de mim quando ninguém mais queria nem olhar para mim.”",
+          "words": [
+            {
+              "id": "you-broke-the-spell",
+              "match": "You broke the spell",
+              "meaning": "você quebrou o feitiço"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "you-liked-me",
+              "match": "You liked me",
+              "meaning": "você gostou de mim"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "nobody-else",
+              "match": "nobody else",
+              "meaning": "ninguém mais"
+            },
+            {
+              "id": "would-look-at-me",
+              "match": "would look at me",
+              "meaning": "queria olhar para mim"
+            }
+          ]
+        },
+        {
+          "id": "marie-blushed-and-asked-him",
+          "en": "Marie blushed and asked him if he could still crack nuts.",
+          "pt": "Marie ficou vermelha e perguntou se ele ainda conseguia quebrar nozes.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "blushed",
+              "match": "blushed",
+              "meaning": "ficou vermelha (de vergonha)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "asked-him",
+              "match": "asked him",
+              "meaning": "perguntou a ele"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "he-could-still",
+              "match": "he could still",
+              "meaning": "ele ainda conseguia"
+            },
+            {
+              "id": "crack-nuts",
+              "match": "crack nuts",
+              "meaning": "quebrar nozes"
+            }
+          ]
+        },
+        {
+          "id": "he-laughed-and-cracked-the",
+          "en": "He laughed and cracked the hardest one in the bowl.",
+          "pt": "Ele riu e quebrou a mais dura da tigela.",
+          "words": [
+            {
+              "id": "he-laughed",
+              "match": "He laughed",
+              "meaning": "ele riu"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "cracked",
+              "match": "cracked",
+              "meaning": "quebrou"
+            },
+            {
+              "id": "the-hardest-one",
+              "match": "the hardest one",
+              "meaning": "a mais dura"
+            },
+            {
+              "id": "in-the-bowl",
+              "match": "in the bowl",
+              "meaning": "da tigela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "years-later",
+      "title": "Years Later",
+      "titlePt": "Anos depois",
+      "image": "years-later",
+      "sentences": [
+        {
+          "id": "marie-and-the-boy-stayed",
+          "en": "Marie and the boy stayed good friends as they grew up.",
+          "pt": "Marie e o menino continuaram grandes amigos enquanto cresciam.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-boy",
+              "match": "the boy",
+              "meaning": "o menino"
+            },
+            {
+              "id": "stayed-good-friends",
+              "match": "stayed good friends",
+              "meaning": "continuaram bons amigos"
+            },
+            {
+              "id": "as-they-grew-up",
+              "match": "as they grew up",
+              "meaning": "enquanto cresciam"
+            }
+          ]
+        },
+        {
+          "id": "every-christmas-he-came-back",
+          "en": "Every Christmas, he came back, and they remembered their adventure together.",
+          "pt": "Todo Natal, ele voltava, e os dois relembravam juntos a aventura.",
+          "words": [
+            {
+              "id": "every-christmas",
+              "match": "Every Christmas",
+              "meaning": "todo Natal"
+            },
+            {
+              "id": "he-came-back",
+              "match": "he came back",
+              "meaning": "ele voltava"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "they-remembered",
+              "match": "they remembered",
+              "meaning": "eles relembravam"
+            },
+            {
+              "id": "their-adventure",
+              "match": "their adventure",
+              "meaning": "a aventura deles"
+            },
+            {
+              "id": "together",
+              "match": "together",
+              "meaning": "juntos"
+            }
+          ]
+        },
+        {
+          "id": "many-years-later-when-they",
+          "en": "Many years later, when they were both grown up, he asked her to marry him.",
+          "pt": "Muitos anos depois, quando os dois já eram adultos, ele a pediu em casamento.",
+          "words": [
+            {
+              "id": "many-years-later",
+              "match": "Many years later",
+              "meaning": "muitos anos depois"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "they-were-both-grown-up",
+              "match": "they were both grown up",
+              "meaning": "os dois já eram adultos"
+            },
+            {
+              "id": "he-asked-her",
+              "match": "he asked her",
+              "meaning": "ele pediu a ela"
+            },
+            {
+              "id": "to-marry-him",
+              "match": "to marry him",
+              "meaning": "que se casasse com ele"
+            }
+          ]
+        },
+        {
+          "id": "marie-said-yes-with-all",
+          "en": "Marie said yes with all her heart.",
+          "pt": "Marie disse sim de todo o coração.",
+          "words": [
+            {
+              "id": "marie",
+              "match": "Marie",
+              "meaning": "Marie"
+            },
+            {
+              "id": "said-yes",
+              "match": "said yes",
+              "meaning": "disse sim"
+            },
+            {
+              "id": "with-all-her-heart",
+              "match": "with all her heart",
+              "meaning": "de todo o coração"
+            }
+          ]
+        },
+        {
+          "id": "a-golden-carriage-pulled-by",
+          "en": "A golden carriage pulled by silver horses took them to his country.",
+          "pt": "Uma carruagem dourada, puxada por cavalos de prata, levou os dois ao país dele.",
+          "words": [
+            {
+              "id": "a-golden-carriage",
+              "match": "A golden carriage",
+              "meaning": "uma carruagem dourada"
+            },
+            {
+              "id": "pulled-by-silver-horses",
+              "match": "pulled by silver horses",
+              "meaning": "puxada por cavalos de prata"
+            },
+            {
+              "id": "took-them",
+              "match": "took them",
+              "meaning": "levou os dois"
+            },
+            {
+              "id": "to-his-country",
+              "match": "to his country",
+              "meaning": "ao país dele"
+            }
+          ]
+        },
+        {
+          "id": "there-she-became-queen-of",
+          "en": "There, she became queen of the Marzipan Castle and the Christmas Forest.",
+          "pt": "Lá, ela se tornou rainha do Castelo de Marzipã e da Floresta de Natal.",
+          "words": [
+            {
+              "id": "there",
+              "match": "There",
+              "meaning": "lá"
+            },
+            {
+              "id": "she-became-queen",
+              "match": "she became queen",
+              "meaning": "ela se tornou rainha"
+            },
+            {
+              "id": "of-the-marzipan-castle",
+              "match": "of the Marzipan Castle",
+              "meaning": "do Castelo de Marzipã (doce de amêndoa)",
+              "phonemes": "ʌv ðə mˈɑɹzəpˌæn kˈæsᵊl"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-christmas-forest",
+              "match": "the Christmas Forest",
+              "meaning": "da Floresta de Natal"
+            }
+          ],
+          "speech": "There, she became queen of the [Marzipan](/mˈɑɹzəpˌæn/) Castle and the Christmas Forest."
+        },
+        {
+          "id": "people-say-that-you-can",
+          "en": "People say that you can still see those wonderful places today.",
+          "pt": "Dizem que ainda hoje dá para ver esses lugares maravilhosos.",
+          "words": [
+            {
+              "id": "people-say",
+              "match": "People say",
+              "meaning": "dizem"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "you-can-still-see",
+              "match": "you can still see",
+              "meaning": "ainda dá para ver"
+            },
+            {
+              "id": "those-wonderful-places",
+              "match": "those wonderful places",
+              "meaning": "esses lugares maravilhosos"
+            },
+            {
+              "id": "today",
+              "match": "today",
+              "meaning": "hoje"
+            }
+          ]
+        },
+        {
+          "id": "but-only-if-you-know",
+          "en": "But only if you know how to look.",
+          "pt": "Mas só para quem sabe olhar.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "only-if",
+              "match": "only if",
+              "meaning": "só se"
+            },
+            {
+              "id": "you-know-how-to-look",
+              "match": "you know how to look",
+              "meaning": "você souber olhar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1816,
+    "height": 2270,
+    "alt": "Marie abraça o Quebra-Nozes diante da árvore de Natal; na parede atrás dela cresce a sombra de um camundongo de sete cabeças coroadas."
+  },
+  "christmas-eve": {
+    "prompt": "prompts/02-christmas-eve.md",
+    "original": "christmas-eve.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "A porta da sala se abre e Marie e Fritz ficam parados, maravilhados, diante da árvore de Natal cheia de velas."
+  },
+  "a-strange-little-man": {
+    "prompt": "prompts/03-a-strange-little-man.md",
+    "original": "a-strange-little-man.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "De joelhos, Marie afasta um galho da árvore de Natal e encontra o Quebra-Nozes, de jaqueta roxa e barba de algodão."
+  },
+  "broken-teeth": {
+    "prompt": "prompts/04-broken-teeth.md",
+    "original": "broken-teeth.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Fritz puxa a capa de madeira do Quebra-Nozes, que tem uma noz enorme na boca, e três dentes caem; Marie grita e estende as mãos."
+  },
+  "midnight": {
+    "prompt": "prompts/05-midnight.md",
+    "original": "midnight.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "À meia-noite, o Rei dos Camundongos, de sete cabeças coroadas, sai de um buraco no chão; Marie, com uma vela, fica paralisada de medo."
+  },
+  "the-battle": {
+    "prompt": "prompts/06-the-battle.md",
+    "original": "the-battle.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Entre soldadinhos, canhõezinhos e camundongos, Marie atira o sapato no Rei dos Camundongos, enquanto o Quebra-Nozes, com uma fita amarrada no queixo, ergue o braço."
+  },
+  "nobody-believes": {
+    "prompt": "prompts/07-nobody-believes.md",
+    "original": "nobody-believes.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Na cama, com o braço enfaixado, Marie sorri ao ver o padrinho Drosselmeier lhe entregar o Quebra-Nozes consertado; a mãe observa preocupada."
+  },
+  "the-mouse-queen": {
+    "prompt": "prompts/08-the-mouse-queen.md",
+    "original": "the-mouse-queen.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "À noite, no palácio, a Rainha dos Camundongos lança um feitiço de faíscas roxas sobre o berço onde dorme uma bebê."
+  },
+  "the-hard-nut": {
+    "prompt": "prompts/09-the-hard-nut.md",
+    "original": "the-hard-nut.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Transformado em quebra-nozes, o menino baixa a cabeça, triste, ao lado da noz partida; a princesa vira o rosto, o rei aponta, zangado, e a Rainha dos Camundongos foge."
+  },
+  "a-night-visitor": {
+    "prompt": "prompts/10-a-night-visitor.md",
+    "original": "a-night-visitor.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Sentado nos pés da cama, o Rei dos Camundongos estende a pata e exige os doces; Marie, aflita, aperta as bonecas de açúcar contra o peito."
+  },
+  "a-sword": {
+    "prompt": "prompts/11-a-sword.md",
+    "original": "a-sword.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Diante do armário de vidro, Fritz prende uma espadinha de prata no cinto do Quebra-Nozes, que Marie segura com cuidado."
+  },
+  "seven-crowns": {
+    "prompt": "prompts/12-seven-crowns.md",
+    "original": "seven-crowns.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Junto à porta do quarto, o Quebra-Nozes se ajoelha e oferece a Marie sete coroinhas de ouro presas numa fita; ela sorri, encantada."
+  },
+  "the-land-of-sweets": {
+    "prompt": "prompts/13-the-land-of-sweets.md",
+    "original": "the-land-of-sweets.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Num barco em forma de concha, Marie e o Quebra-Nozes atravessam um rio cor-de-rosa pela Floresta de Natal rumo ao Castelo de Marzipã."
+  },
+  "i-would-never": {
+    "prompt": "prompts/14-i-would-never.md",
+    "original": "i-would-never.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Sentada em frente ao armário de vidro, com a mão no peito, Marie fala com o Quebra-Nozes parado na prateleira, ao lado das sete coroinhas."
+  },
+  "the-nephew": {
+    "prompt": "prompts/15-the-nephew.md",
+    "original": "the-nephew.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Um menino de casaco vermelho e olhos verdes mostra uma noz quebrada e ri com Marie, enquanto o padrinho olha da porta; no armário, o Quebra-Nozes não está mais."
+  },
+  "years-later": {
+    "prompt": "prompts/16-years-later.md",
+    "original": "years-later.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Já adultos e coroados, Marie e o sobrinho seguem numa carruagem dourada, puxada por cavalos prateados, rumo ao Castelo de Marzipã."
+  }
+}
