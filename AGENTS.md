@@ -1,49 +1,34 @@
 # OpenTaleVerse
 
+Biblioteca de histórias ilustradas para crianças brasileiras lerem e ouvirem inglês. Priorize os fluxos de escolher um livro e ler uma cena em celular e tablet.
+
 ## Estrutura e operação
 
-- `apps/web/`: estante e leitor Vue/TypeScript. Centralize o nome, o endereço público e os títulos das páginas em `src/site.json`, exposto por `src/config.ts` e lido pelo Studio no build. A navegação usa arquivos estáticos e nenhuma história é codificada no leitor.
-- `schemas/content-v1.schema.json`: contrato editorial e público; o Studio valida e o frontend gera os tipos a partir dele.
-- `studio/`: CLI Python/uv; `content-source/<id>/`: texto, storyboard, manifesto, prompts, originais e mídias editoriais.
-- Versione as mídias publicadas em `content-source/<id>/media/` (WebP, MP3 e registros JSON); originais e amostras de voz ficam fora do Git. Antes do commit, remova de `media/` os arquivos que nenhum registro referencia.
-- O código usa MIT (`LICENSE`); o conteúdo, CC BY 4.0 (`LICENSE-CONTENT.md`). Nunca versione credenciais.
-- Use `./run setup`, `./run dev`, `./run studio --help`, `./run check`, `./run build` e `./run down`. Execute as ferramentas no Compose. `.content/` guarda a exportação para desenvolvimento local; `dist/`, a do build. A IA só publica depois de perguntar ao responsável e receber a confirmação.
-- O ambiente local e o site publicado mostram o mesmo conteúdo. Não crie modos de prévia, rascunho ou aprovação à parte: o que é commitado em `content-source/` vai para o build.
-- Consulte `README.md` para operação, `docs/criar-conto-com-ia.md` para iniciar um novo conto e `docs/conteudo.md` para o contrato e as decisões editoriais. Mantenha o `README.md` curto: sem lista de histórias, contagens nem procedimentos de publicação; o catálogo é o site e a pasta `content-source/`.
+- `apps/web/`: estante e leitor em Vue/TypeScript. Centralize nome, endereço público e títulos das páginas em `src/site.json`, exposto por `src/config.ts` e lido pelo Studio no build.
+- `schemas/content-v1.schema.json`: contrato editorial e público. O Studio valida os dados e o frontend gera os tipos a partir dele.
+- `studio/`: CLI Python/uv. `content-source/<id>/`: fonte de cada conto e suas mídias. Adicionar um livro dispensa mudanças no leitor.
+- Use o Compose pelos comandos `./run setup`, `./run dev`, `./run studio --help`, `./run check`, `./run build` e `./run down`. Veja [como rodar o projeto](README.md).
+- O desenvolvimento (`.content/`) e o build (`dist/`) usam o mesmo acervo. Tudo em `content-source/` entra no próximo build. Não crie modos de prévia, rascunho ou aprovação.
+- O site é estático, para Cloudflare Workers Free com Static Assets, sem Worker de aplicação, SSR, APIs de leitura ou IA generativa em execução no site.
 
-## Design e usabilidade
+## Como trabalhar
 
-- Trabalhe primeiro os fluxos de escolher um livro e ler uma cena em celular e tablet. A estante é compacta, como livros lado a lado: capa, título em inglês, tradução e selo de nível, com busca local por título e descrição (sem acentos nem maiúsculas, termo preservado em `?q=`); o leitor mantém a ilustração acima do título e do texto corrido, na mesma página, e preserva a página aberta em `?pagina=N` (sem o parâmetro na primeira). Virar a página substitui o endereço, sem criar histórico, para o botão Voltar sair do livro. Mantenha tipografia confortável, contraste e hierarquia claros nos temas **Sistema**, **Claro** e **Escuro**.
-- Use inglês americano no texto e nos títulos das cenas. Mantenha o texto selecionável, com espaços, pontuação e contrações intactos. Ao tocar no nome da história ou no título da cena, revele a tradução em português brasileiro no balão e ofereça **Ouvir título** quando houver áudio. No topo do leitor ficam só o nome em inglês e o selo de nível, igual ao da estante.
-- Ao tocar numa palavra ou expressão, mostre o sentido naquela ocorrência e ofereça **Ouvir trecho** quando houver áudio. Em **Frase inteira**, mostre o original completo em inglês e, abaixo, a tradução em português brasileiro; ofereça **Ouvir frase** quando disponível. Os balões têm um botão para copiar o texto em inglês (título, trecho ou frase inteira), para usar em outro tradutor. O balão não reorganiza o texto, e fechá-lo preserva o ponto de leitura. Para o leitor descobrir que as palavras são tocáveis, a primeira página mostra um balão de dica (“Toque numa palavra para traduzir”, “Clique…” com mouse) apontando para a primeira palavra ou expressão, que fica em destaque (nunca a frase inteira, para não sugerir que o toque traduz a frase). Ele aparece uma vez por abertura do livro, ocupa o lugar da nota de ajuda sem mover o texto e some ao fechar, ao tocar numa palavra, ao ouvir a página ou ao virar a página, sem guardar nada no aparelho.
-- Use WCAG 2.2 AA como referência: idioma marcado, texto alternativo, foco visível, controles de áudio e navegação por teclado e leitor de tela. No texto, use as setas para navegar pelo vocabulário sem criar uma parada de Tab por palavra. Teste em celular, tablet e desktop, incluindo frases que ocupem várias linhas e ajuda aberta.
-- Inicie áudio apenas por ação do leitor, carregue-o sob demanda e destaque a frase em reprodução. Preserve a leitura quando faltar imagem ou áudio. O site público é estático, sem contas, publicidade, rastreamento, câmera, microfone ou IA generativa.
+- Leia o guia da tarefa antes de começar e siga seus links conforme avançar. Os exemplos no acervo registram decisões de cada história; os guias orientam o trabalho novo.
+- Respeite o escopo do pedido. Uma revisão produz um parecer. Ao corrigir, preserve o que já foi aprovado e atualize apenas o necessário.
+- Mantenha cada regra no guia correspondente. Deixe o `README.md` curto, sem lista de histórias, contagens ou procedimentos de publicação.
+- Código sob [MIT](LICENSE); conteúdo sob [CC BY 4.0](LICENSE-CONTENT.md). Nunca versione credenciais, dados do ambiente pessoal, originais ou amostras de voz.
+- Antes de um commit de conto, aguarde a revisão humana. Publicar exige confirmação explícita do responsável para aquela publicação.
 
-## Hospedagem e desempenho
+## Documentação por tarefa
 
-- Projete para **Cloudflare Workers Free com Static Assets**: sem Worker de aplicação, SSR ou APIs para ler, traduzir ou ouvir o conto. Exiba os livros em lotes e carregue as capas próximas à área visível. Carregue somente a história escolhida e suas mídias sob demanda.
-- Publique **um WebP por ilustração**, com qualidade 80 e proporção preservada: capa 4:5 de até 640 px de largura e cena 4:3 de até 960 px. Preserve os originais e revise os detalhes importantes para o texto em celular e Full HD.
-- Mantenha o MP3 mono do Studio e reaproveite a narração por cena para **Ouvir frase**. Agrupe os clipes Kokoro em blocos de até 96 KiB, sem recompressão, reutilizando clipes idênticos e preservando pronúncias distintas. Se a história passar de 59 arquivos, o Studio aumenta só os blocos das cenas depois da primeira, até 224 KiB, e avisa quando nem assim couber. O leitor baixa o bloco por ação do usuário e extrai o trecho por bytes, sem HTTP Range. Use cache imutável para arquivos identificados por hash.
-- Verifique contagem e tamanho dos ativos ao incluir histórias, com teste de estante para **300 livros**. Preserve as margens de **18.000 arquivos e 20 MiB por arquivo** e confirme os limites vigentes do Workers Free antes de publicar.
-- A prévia da home e da privacidade usa o banner do site em `brand/` (JPEG 1200 × 630, até 250 KiB, importado com `./run studio import-banner`), sem personagens de nenhuma história; cada história mantém a própria capa. Veja `docs/conteudo.md#banner-do-site`.
-- Mantenha a página `/privacidade/` fiel ao que o leitor armazena e ao que a hospedagem processa; atualize-a quando um deles mudar.
-
-## Revisão editorial e publicação
-
-- Nas adaptações, preserve o conceito geral da história: premissa, conflito central, papel dos personagens principais, consequências, desfecho e lição. Simplifique a linguagem, a extensão e os detalhes conforme o nível e a faixa etária, sem inverter ou suavizar a mensagem. Se o original parecer inadequado ao público, aponte o problema e peça a decisão do responsável antes de mudar.
-- As ilustrações fazem parte da imersão e a história tem começo e fim também nas imagens. A da primeira cena apresenta o protagonista, o lugar e a situação de partida. A da última mostra o desfecho: o conflito resolvido e como ficaram os personagens, de modo que o leitor perceba, pela imagem, que a história acabou. Não termine com suspense, plano em andamento ou conflito aberto; se a última cena juntar o clímax e o final, dê ao final uma cena própria ou ilustre o final.
-- Numere os prompts de arte na ordem de geração. Cada prompt é autocontido, com referências, direção de arte, dimensões e destino exatos. A IA gera as ilustrações, examina e corrige cada uma e salva os originais em `originals/`; o responsável vê a arte na revisão final do conto. Preserve os originais e registre origem e direitos ao importar. Não faça commit de arte provisória. Gere áudio apenas com Kokoro. Nos créditos de imagem e áudio, cite apenas a ferramenta e o OpenTaleVerse (por exemplo, “ChatGPT (OpenAI)”), nunca nomes de projetos, contas ou caminhos pessoais: o texto aparece no site.
-- Revise a capa e cada cena no PNG, inteiras e em zoom, antes de importar ou usar como referência, seguindo [`docs/revisao-de-arte.md`](docs/revisao-de-arte.md). Descreva o que vê antes de julgar (“conferido” ou “ok” sem observação concreta não vale), nesta ordem:
-  1. **Cena:** a ação do texto se entende de relance e parece natural no tamanho do leitor. A mão que segura, joga ou abraça mostra como faz isso. A mão parada também fica à vista, numa pose natural (solta ao lado do corpo, na saia, no peito); não a ponha para trás nem a esconda para evitar o erro do gerador. Ela só some quando o corpo, um móvel ou o enquadramento a encobrem como numa foto.
-  2. **Anatomia:** braços, pernas, pés, calçados, asas e patas na quantidade da espécie e bem ligados; nada fundido, duplicado, deformado, flutuante ou atravessando outro corpo.
-  3. **Mãos:** o erro mais comum do gerador é a mão com o lado oposto ao do braço. Em mão aberta, estendida ou vista de lado, anote de que braço ela sai e onde o polegar deve ficar antes de ampliar, e confira com o recorte girado e espelhado. “Luva” sem polegar em mão aberta ou apoiada é defeito. Em mão fechada ou envolvendo algo, o polegar escondido do outro lado não é defeito.
-  4. **Continuidade:** roupas, objetos e cenário iguais entre as cenas.
-- Uma correção só vale se a imagem inteira ficar melhor. Depois de cada uma, reinspecione tudo e compare com a versão anterior no tamanho do leitor. Sem defeito claro, fique com a anterior e mostre a dúvida ao responsável na revisão final.
-- Lugar que se repete (quarto, sala, convés) tem um **fundo base**: uma versão vazia, que fixa móveis, posições e perspectiva de todas as cenas nele, inclusive da que lhe deu origem. Numa imagem que funciona no restante, não gere a cena inteira de novo para corrigir um trecho ou igualar o cenário: o gerador costuma consertar uma coisa e mudar outra. Componha localmente, aproveitando só a área corrigida ou trocando só o fundo pelo fundo base, e preserve o resto pixel a pixel, conforme [`docs/revisao-de-arte.md`](docs/revisao-de-arte.md#fundo-base-e-composição-local).
-- Imagem que a IA aprovou, depois das verificações de defeito, não muda mais por iniciativa dela. O responsável ainda analisa uma a uma e aponta o que corrigir: a IA corrige só as imagens indicadas, só no que foi apontado, e preserva o resto. Se notar outro possível problema numa imagem aprovada, avisa e espera a decisão, sem alterar.
-- No prompt, diga a anatomia esperada, o que se vê da roupa na vista daquela cena e, para cada mão visível, o que ela faz, de que braço sai, a face à vista e o lado do polegar.
-- Confira a continuidade das roupas, dos objetos e do cenário (móveis, degraus, portas, janelas) em todas as cenas, não só em cada imagem; diferença que o leitor percebe é defeito. Registre na ficha visual onde fica cada peça e o que aparece em cada vista (de frente, de perfil, de costas), e monte lado a lado o tronco de cada personagem em todas as cenas, junto com a capa. Bolsos, botões, gola, laços, cintos e bolsas ficam no mesmo lugar do corpo e só aparecem na vista que os mostra: bolso de colete fica na frente, na altura do quadril, ao lado da linha de botões; de costas, não há bolso; de perfil, aparece encurtado na borda da frente; nunca nas costas nem achatado no flanco. O que sai do bolso (pedrinhas, pérolas, pano) só aparece onde o bolso aparece. Peça fora do lugar, em número, altura ou tamanho diferente é defeito.
-- Em cada história, cubra todo o texto clicável com significado contextual e áudio Kokoro por palavra ou expressão. Preserve unidades de sentido (`let me in`, `fall down`) e diferencie sentidos e pronúncias por ocorrência. O nome da história e o título de cada cena também têm áudio; corrija a pronúncia com `titleSpeech`. Regenere o áudio das cenas e dos títulos alterados e confirme a cobertura antes do commit.
-- Antes do commit de um conto, o responsável revisa texto, traduções, arte, áudio por escuta, direitos e adequação infantil. O commit publica o conto no próximo build; não faça commit de conto sem essa revisão.
-- Para preparar um parecer, use a skill `revisao-editorial` em `.agents/skills/` e execute `./run check`. O parecer deve distinguir o que foi verificado, o que precisa de correção e o que depende de confirmação humana.
-- Antes de publicar, revise privacidade e proteção infantil, incluindo LGPD e ECA Digital, e confirme o Workers Free. Só publique depois de perguntar ao responsável.
+| Pedido | Leia primeiro |
+| --- | --- |
+| “Qual conto podemos criar?”, criar ou retomar uma história | [Criação com IA](docs/criar-conto-com-ia.md) |
+| Adaptar, escrever, traduzir ou anotar vocabulário | [Texto e tradução](docs/texto-e-traducao.md) |
+| Planejar o storyboard, escrever prompts ou gerar imagens | [Direção de arte](docs/direcao-de-arte.md) |
+| Examinar ou corrigir uma ilustração | [Revisão de arte](docs/revisao-de-arte.md) |
+| “Revise o conto”, dar parecer ou preparar a revisão humana | [Revisão editorial](docs/revisao-editorial.md) |
+| Editar arquivos do conto, importar arte, gerar áudio ou alterar o Studio | [Contrato de conteúdo](docs/conteudo.md) |
+| Trabalhar na estante, no leitor, na acessibilidade ou na privacidade | [Estante e leitor](docs/leitor.md) |
+| Alterar a prévia do site | [Banner](docs/conteudo.md#banner-do-site) |
+| Preparar o build ou a publicação | [Publicação estática](docs/conteudo.md#publicação-estática) |

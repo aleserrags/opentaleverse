@@ -1,77 +1,78 @@
-# Contrato e fluxo editorial
+# Contrato de conteúdo e Studio
+
+Para produzir um livro, siga o [fluxo de criação](criar-conto-com-ia.md). Este guia descreve o que o Studio lê, valida e publica. Execute os comandos na raiz, substituindo os campos entre `<…>`.
 
 ## Arquivos de uma história
 
-Crie `content-source/<id>/story.json`, `images.json` e `prompts/`. O `story.json` de [Os Três Porquinhos](../content-source/the-three-little-pigs/story.json) é um exemplo validado por `./run studio validate`. Use `schemaVersion: 1` e versione o conteúdo no campo `version`. Preserve IDs ao corrigir texto; uma ocorrência é identificada pela história, cena, frase e ID da anotação.
+Em `content-source/<id>/`, mantenha `story.json`, `storyboard.md`, `images.json`, `prompts/` e `media/`. O [JSON Schema v1](../schemas/content-v1.schema.json) descreve `EditorialStory`, `Story` e `Catalog`. Veja o [exemplo de Os Três Porquinhos](../content-source/the-three-little-pigs/story.json).
 
-- Escreva o `title` de cada cena em inglês e registre a tradução brasileira em `titlePt`. O leitor mostra o título em inglês e, ao tocar nele, revela a tradução e oferece o áudio. O nome da história funciona do mesmo jeito. Sem `titlePt` e sem áudio, o título da cena aparece como texto simples.
-- A frase `en` é exibida integralmente e `pt` contém sua tradução. Cada anotação tem `match` literal e `meaning` contextual; quando o mesmo texto ocorre mais de uma vez na frase, informe `occurrence` (começa em 1). Não sobreponha seletores. Anote como um só trecho expressões como `Let me in`: tocar em qualquer palavra desse trecho abre seu significado completo e o áudio do conjunto.
-- **Traduzir página** (**Traduzir** em telas pequenas) mostra `titlePt` abaixo do título e cada `pt` logo abaixo do respectivo `en`. Mantenha o mesmo trecho em cada par de frases: durante a narração, o leitor destaca o par inteiro.
-- Cubra todas as palavras da história, individualmente ou dentro de expressões anotadas. No ambiente local, palavras ainda fora de `words` abrem a ajuda da frase. `validate` e o build exigem que nenhum trecho de texto alfanumérico fique fora das anotações e que cada anotação tenha seu clipe.
-- `speech` pode conter a forma de síntese da frase, inclusive marcação Kokoro como `[can](/kən/)`. `titleSpeech` faz o mesmo para o nome da história ou o título de uma cena, e `phonemes` pode sobrescrever a pronúncia isolada de uma anotação. Essas instruções não são exportadas para o leitor.
-- O manifesto `images.json` dá a cada imagem um ID, caminho do prompt, original PNG, tamanho desejado e texto alternativo. A capa e cada cena apontam para esses IDs.
-- O [JSON Schema v1](../schemas/content-v1.schema.json) descreve `EditorialStory`, `Story` e `Catalog`. O Studio valida IDs, ocorrências, mídias, hashes, dimensões e marcas de tempo antes da exportação. A projeção pública guarda intervalos de caracteres Unicode `[start,end)`, em vez de inserir marcas no texto.
+- **Identificação:** use `schemaVersion: 1`, `version` no formato `1.0.0` e `id` igual ao nome da pasta. Preserve IDs nas correções. Uma ocorrência é identificada por história, cena, frase e anotação.
+- **Catálogo:** preencha `title`, `titlePt`, `level` ([A1 a C2](texto-e-traducao.md#inglês-americano-e-ritmo)), `description`, `cover`, `license` e `sources`. Cada fonte tem `title`, `url` HTTPS e `license`. Registre as [fontes da adaptação](texto-e-traducao.md#fonte-e-adaptação) e a procedência do áudio.
+- **Cenas:** cada item de `scenes` contém `id`, `title`, `image` e `sentences`. Inclua `titlePt` nas novas cenas. Cada frase tem `id`, original `en`, tradução `pt` e anotações `words`.
+- **Anotações:** use `id`, `match` literal e `meaning` contextual. Para texto repetido na mesma frase, indique `occurrence` em cada uso, contando a partir de 1. Respeite maiúsculas, limites de palavra, apóstrofos e contrações. Não sobreponha seletores. Veja [vocabulário por ocorrência](texto-e-traducao.md#vocabulário-por-ocorrência).
+- **Validação:** `./run studio validate` e o build exigem cobertura de todo texto alfanumérico das frases e um clipe por anotação. O Studio confere IDs, seletores, mídias, hashes, dimensões e marcas de tempo. A projeção pública guarda intervalos Unicode `[start,end)` sem inserir marcas no texto.
 
-## Arte e áudio
+## Ilustrações
 
-1. Escreva storyboard, ficha visual, manifesto e um prompt autocontido para cada imagem. Numere os prompts por ordem de primeira aparição, da capa (`prompts/01-cover.md`) às cenas. Indique os anexos e o papel de cada um, descreva a cena e a direção de arte em um bloco pronto para copiar e inclua formato, dimensões e destino do arquivo. Veja o [storyboard de Os Três Porquinhos](../content-source/the-three-little-pigs/storyboard.md). A IA gera e revisa os PNGs e os salva em `content-source/<id>/originals/`.
-2. Importe cada arquivo, passando a autoria/origem e a licença ou licença de uso verificada. Exemplo de comando (substitua os dois valores):
+`images.json` contém exatamente os IDs referenciados em `cover` e nos campos `image` das cenas. Para cada um, registre `prompt`, `original` (`<id-da-imagem>.png`), `width`, `height` e `alt`. O texto alternativo em português descreve a ação e os detalhes visíveis necessários para compreender a página.
 
-   ```sh
-   ./run studio import-image the-three-little-pigs cover \
-     --credit 'Origem e autoria verificadas' --license 'Licença de publicação verificada'
-   ```
+- Numere os arquivos de `prompts/` pela primeira aparição de cada imagem publicada: `01-cover.md`, `02-<id-da-imagem>.md` e assim por diante. O Studio também aceita nomes antigos sem número.
+- Para referências internas, use `prompts/00-<nome>.md` e `originals/<nome>.png`, fora do manifesto e de `media/`. Registre no storyboard a ordem de geração pelas dependências. Uma referência só precisa estar pronta antes das imagens que a utilizam.
+- Prepare o [prompt completo](direcao-de-arte.md#como-montar-cada-prompt). Salve o PNG estático em `originals/`. Após a [revisão visual](revisao-de-arte.md), importe cada imagem publicada com os créditos e os direitos verificados:
 
-    O Studio mantém o PNG, valida a proporção e a resolução do original e registra SHA-256 e créditos em `media/images/`. Publica um único WebP por ilustração, com qualidade 80 e sem ampliar o original: largura de até 640 px na capa (640 × 800 a 4:5) e 960 px nas cenas (960 × 720 a 4:3).
-3. Compare por escuta `af_heart`, `af_bella` e `am_michael` em `voice-samples/` e gere as cenas com uma única voz; a padrão é `af_heart`. Escute a história inteira, as frases reutilizadas e o vocabulário; confirme contrações, nomes e sentidos com pronúncia diferente. Regere o áudio das cenas sempre que alterar suas frases ou anotações.
+```sh
+./run studio import-image <id> <id-da-imagem> \
+  --credit '…' --license '…'
+```
 
-   O nome da história e os títulos das cenas têm clipes próprios, registrados em `media/audio/_titles.json`. `./run studio audio <id>` gera as cenas e os títulos; `--titles` gera só os títulos, sem tocar na narração, e é o comando a usar depois de mudar um `title` ou `titleSpeech`. O build exige todos.
-4. O Kokoro 0.9.4 usa os pesos v1.0 com revisão `f3ff3571791e39611d31c381e3a41a3af07b4987`, CPU e velocidade 0,92. Gera PCM de 24 kHz por frase; o Studio concatena as frases com 380 ms de pausa, codifica MP3 mono a 48 kbps e verifica a duração PCM ao decodificar. Áudios gerados antes dessa taxa continuam a 64 kbps; cada registro informa a sua em `synthesis.bitrateKbps`. Os marcadores de frase vêm do número de amostras. O JSON editorial de áudio registra fonemas e a estimativa de tempo do último token para inspeção. Essas estimativas podem terminar antes do PCM e não são usadas para destacar palavras.
+O Studio verifica a proporção exata e a resolução mínima do manifesto, preserva o original e registra SHA-256, dimensões e créditos em `media/images/`. Publica um WebP por ilustração, qualidade 80, sem ampliar o original: capa até 640 × 800 px e cena até 960 × 720 px. Confira no leitor se os detalhes importantes permanecem legíveis em celular e Full HD.
 
-A arte original e os áudios sintetizados com Kokoro são publicados sob [CC BY 4.0](../LICENSE-CONTENT.md). Registre a origem e os direitos nos metadados de cada imagem e, para o áudio, nas fontes do conto. Confirme os direitos de materiais de terceiros, quando houver.
+## Áudio
 
-O Git guarda texto, schema, prompts, manifesto e as mídias publicadas em `content-source/<id>/media/`, que são a versão oficial de cada conto. Os originais ficam fora do Git: são necessários para reimportar, mas o build trabalha com as cópias otimizadas.
+Gere a narração e os clipes exclusivamente com Kokoro. Escolha uma voz para todo o conto entre `af_heart` (padrão), `af_bella` e `am_michael`. Para compará-las por escuta, use `./run studio voice-samples <id>` e os arquivos de `voice-samples/`. Mantenha a mesma voz também nas correções.
 
-Ao reimportar uma imagem ou regerar um áudio, o arquivo anterior permanece na pasta. Antes do commit, remova de `media/` os arquivos que nenhum registro JSON referencia. Cada versão commitada continua no histórico do Git.
+| Alteração | Comando |
+| --- | --- |
+| Livro novo ou troca de voz | `./run studio audio <id> --voice <voz>` |
+| Qualquer alteração em `sentences`, inclusive tradução, anotação ou pronúncia | `./run studio audio <id> --voice <voz> --scene <cena>` (repita `--scene` para mais cenas) |
+| `title` ou `titleSpeech` do livro ou de uma cena | `./run studio audio <id> --voice <voz> --titles` |
 
-## Banner do site
+`--scene` e `--titles` são opções mutuamente exclusivas. A geração completa inclui ambos. Os clipes do nome e dos títulos ficam registrados em `media/audio/_titles.json`. O build exige todos.
 
-A prévia da home, do índice e da página de privacidade (WhatsApp, redes sociais e buscadores) usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
+Para corrigir uma pronúncia, use `speech` na frase (por exemplo, `[can](/kən/)`), `titleSpeech` em um título e `phonemes` na anotação isolada. Essas instruções não são exportadas para o leitor.
 
-- `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. A IA gera o PNG e o salva em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
-- `./run studio import-banner --credit '…' --license '…'` publica um único JPEG de **1200 × 630 px** (1,91:1) em `brand/media/`, com no máximo **250 KiB** (limite prático dos apps de mensagem), e registra origem, licença e SHA-256 em `brand/media/banner.json`. Uma nova importação substitui o arquivo anterior.
-- O build publica o JPEG em `/media/` com nome por hash e cache imutável, de modo que trocar o banner troca a URL e os apps leem a imagem nova. `validate` e o build conferem o registro, as dimensões e o tamanho.
-- O texto alternativo fica em `image.alt` no [`site.json`](../apps/web/src/site.json). O `og:image` e o `twitter:image` apontam para o mesmo arquivo; o cartão do X é grande só para imagens largas, e as capas verticais usam o cartão pequeno.
-- Sem banner importado (por exemplo, em um fork), a home, o índice e a privacidade usam a primeira capa do catálogo.
-- O JPEG é exceção à regra de um WebP por ilustração, que continua valendo para as histórias: Facebook, X e LinkedIn não leem WebP de forma consistente.
-
-## Revisão antes do commit
-
-O commit de um conto o inclui no próximo build. Antes dele, o responsável confirma o texto no nível declarado, as traduções, a adequação infantil, a continuidade e a composição da arte, a escuta do áudio e os direitos sobre as mídias.
-
-Em adaptações, confirme que a obra de referência está em domínio público (no Brasil, o prazo do [art. 41 da Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) é de 70 anos após a morte do autor) e registre a referência em `sources` no `story.json`. Escreva texto próprio e não reutilize imagens de edições existentes. Confirme a base de direitos e a licença de cada imagem.
-
-Antes de publicar, revise a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) e o [ECA Digital](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm), incluindo o que a hospedagem registra, a finalidade e retenção desses dados, a comunicação a responsáveis e os controles aplicáveis. A aplicação em si serve conteúdo estático, sem contas, cookies de leitura, publicidade, rastreadores ou acesso à câmera ou microfone. Essa decisão técnica não substitui a revisão para a publicação.
+O Kokoro 0.9.4 usa os pesos v1.0 na revisão `f3ff3571791e39611d31c381e3a41a3af07b4987`, CPU e velocidade 0,92. O Studio concatena o PCM de 24 kHz das frases com 380 ms de pausa, codifica MP3 mono a 48 kbps e verifica a duração PCM ao decodificar. Gravações anteriores a 64 kbps continuam válidas; consulte `synthesis.bitrateKbps`. As marcas de frase vêm da contagem de amostras. `trace` registra os fonemas e a estimativa do fim do último token para inspeção, sem controlar o destaque no leitor.
 
 ## Mídias e distribuição
 
-O repositório contém o código, o conteúdo em texto e as mídias publicadas: imagens WebP, áudios MP3 e seus registros. Um clone traz tudo o que o desenvolvimento local e o build precisam. Os PNGs originais e as amostras de voz não são distribuídos.
+Registre origem e direitos de cada imagem nos metadados e do áudio nas fontes do conto. Nos créditos públicos de geração, cite apenas as ferramentas utilizadas e o OpenTaleVerse. Confira a compatibilidade dos materiais de terceiros com a [licença do conteúdo](../LICENSE-CONTENT.md).
 
-O código usa [MIT](../LICENSE). Textos, traduções, prompts, ilustrações e áudios usam [CC BY 4.0](../LICENSE-CONTENT.md). Confirme os direitos de materiais de terceiros antes de incluí-los.
+Versione juntos os arquivos editoriais e as mídias publicadas em `media/` (WebP, MP3 e registros JSON). Preserve os PNGs e as amostras de voz fora do Git. Um clone contém tudo de que o desenvolvimento e o build precisam; para reimportar uma imagem é necessário o PNG.
+
+Reimportar uma imagem ou gerar áudio novamente deixa a versão anterior na pasta. Antes do commit, remova de `media/` somente os arquivos que nenhum registro JSON referencia. Confira também os clipes compartilhados entre cenas e títulos.
+
+## Banner do site
+
+A prévia da home, do índice e da página de privacidade usa uma imagem que representa o site, sem personagens de nenhuma história. Cada história mantém a própria capa.
+
+- `brand/prompts/01-banner.md` guarda o prompt e a direção de arte. Salve o PNG em `brand/originals/banner.png` (fora do Git, 3:2, no mínimo 1536 × 1024 px), com o essencial na faixa central, porque o Studio recorta do centro.
+- `./run studio import-banner --credit '…' --license '…'` publica um único JPEG de **1200 × 630 px** (1,91:1) em `brand/media/`, com no máximo **250 KiB**, e registra origem, licença e SHA-256 em `brand/media/banner.json`. Uma nova importação substitui o arquivo anterior.
+- O build publica o JPEG em `/media/` com nome por hash e cache imutável. `validate` e o build conferem o registro, as dimensões e o tamanho. O JPEG atende à compatibilidade com prévias de redes sociais e aplicativos de mensagem.
+- O texto alternativo fica em `image.alt` no [`site.json`](../apps/web/src/site.json). `og:image` e `twitter:image` apontam para o mesmo arquivo; o cartão do X é grande para imagens largas e pequeno para as capas verticais.
+- Sem banner importado (por exemplo, em um fork), a home, o índice e a privacidade usam a primeira capa do catálogo.
 
 ## Publicação estática
 
-- `./run build` gera `dist/` com o título, a descrição e a prévia de cada página, o `sitemap.xml` e o `robots.txt`. Os textos das páginas ficam em [`apps/web/src/site.json`](../apps/web/src/site.json).
-- O Studio limita a saída a **18.000 arquivos** e **20 MiB por arquivo**, abaixo dos [limites do Workers Free](https://developers.cloudflare.com/workers/platform/limits/#static-assets).
-- O [`wrangler.jsonc`](../wrangler.jsonc) define como o `dist/` é servido: `html_handling: auto-trailing-slash` e `not_found_handling: 404-page`, com o `404.html` gerado. O build e os testes o validam (`studio/opentaleverse/static.py`): só `name` e `compatibility_date` são livres, e `workers_dev` e `preview_urls` devem ficar desligados, então o site só responde no domínio ligado ao Worker na hospedagem. Quem publicar sem domínio próprio precisa ajustar o arquivo e essa validação. O Studio lê o arquivo como JSON puro: não use comentários.
+`./run build` gera `dist/` com título, descrição e prévia por página, `sitemap.xml` e `robots.txt`. Os textos das páginas ficam em [`apps/web/src/site.json`](../apps/web/src/site.json).
+
+- O Studio limita a saída a **18.000 arquivos** e **20 MiB por arquivo**. Confira contagem e tamanho dos ativos ao incluir histórias. Antes de publicar, confirme o plano Workers Free e seus [limites vigentes](https://developers.cloudflare.com/workers/platform/limits/#static-assets).
+- O [`wrangler.jsonc`](../wrangler.jsonc) define `html_handling: auto-trailing-slash` e `not_found_handling: 404-page`, com o `404.html` gerado. O build e os testes validam a configuração em `studio/opentaleverse/static.py`: só `name` e `compatibility_date` são livres. `workers_dev` e `preview_urls` ficam desligados. Quem publicar sem domínio próprio precisa ajustar o arquivo e essa validação. O Studio lê JSON puro, sem comentários.
+- Verifique a [revisão dos contos](revisao-editorial.md#revisão-humana) e, separadamente, a privacidade e a proteção infantil à luz da [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) e do [ECA Digital](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Confira registros da hospedagem, finalidade, retenção, comunicação a responsáveis e controles aplicáveis. Use fontes oficiais e exponha as pendências antes de pedir autorização.
 
 ## Decisões de arquitetura
 
-- O catálogo (`catalog.json`) referencia capas e um JSON com hash por história. A estante apresenta cinco fileiras por vez, conforme o número de colunas da grade, e carrega capas próximas à área visível. Enquanto houver mais livros, o contador e a barra de progresso acompanham **Mostrar mais livros**. Ao abrir um livro, a estante registra a posição na entrada atual do histórico para restaurá-la ao voltar.
-- A busca local por títulos e descrição (`?q=`) pode ser combinada com o filtro de nível (`nivel`), exibido quando o catálogo tem mais de um nível. Ambos consideram o acervo inteiro e reiniciam a exibição no primeiro lote. O leitor baixa apenas a história escolhida e a imagem da cena atual. As funções de leitura usam apenas Static Assets no Cloudflare Workers Free, com teste de estante para 300 livros.
-- O Studio gera **Todas as histórias** (`/historias/`) em ordem alfabética pelo título em inglês, com tradução, nível e links HTML para cada livro. O título abre o leitor e a seta ao lado revela a sinopse (`description`), já incluída no HTML em um `<details>` fechado. O índice é acessível pelo rodapé e pelo `sitemap.xml`. A lista e as sinopses funcionam sem JavaScript e dispensam o download das capas e do `catalog.json`; abrir o leitor requer JavaScript.
-- A narração é buscada por cena a pedido do leitor. **Ouvir frase** reaproveita o MP3 e usa as marcas de tempo. O Studio agrupa clipes de vocabulário em arquivos binários de até 96 KiB na exportação: cada anotação aponta para um intervalo de bytes em um bloco. Cada história tem um orçamento de 59 arquivos (ilustrações, narrações, blocos, JSON e página), para que 300 caibam no limite do `dist/`. Quando passa disso, o Studio aumenta os blocos das cenas depois da primeira, em passos de 32 KiB até 224 KiB, mantendo a primeira cena e os títulos em 96 KiB; se ainda não couber, a exportação avisa. O leitor baixa o bloco sob demanda e usa `Blob.slice` para tocar os bytes originais do MP3, sem recompressão nem HTTP Range. Clipes maiores podem ser publicados individualmente.
-- Os clipes do nome da história e dos títulos são publicados em blocos como os de vocabulário e baixados só quando o leitor toca em **Ouvir título**. **Ouvir página** narra apenas as frases.
-- Na mesma geração e com a mesma voz, anotações com texto e fonemas idênticos apontam para o mesmo clipe. Formas com pronúncia diferente, como `can` verbo e `can` substantivo, permanecem separadas. A exportação reaproveita clipes idênticos e publica somente arquivos referenciados, com nomes por hash. Acompanhe contagem e tamanho dos ativos por história e valide o `dist/` dentro das margens de [Publicação estática](#publicação-estática).
-- O desenvolvimento local lê `.content/` e o build usa a mesma exportação, exigindo mídias e vocabulário completos. A produção gera HTML de entrada para cada `/historia/<id>/` e um `404.html`, permitindo URLs diretas e erros HTTP reais para recursos ausentes, sem Worker script. O catálogo é revalidado no cache; pacote, história e mídias são imutáveis por hash.
-- O catálogo inclui todos os contos de `content-source/`. O Studio compara a saída a uma lista de arquivos esperados, verifica os limites e registra checksums locais após os testes do build. Adicionar uma história é trabalho de conteúdo, sem mudança de código no leitor.
+- `catalog.json` referencia capas e um JSON com hash por história. O [leitor](leitor.md) baixa apenas a história escolhida e a imagem da cena atual. O Studio gera `/historias/` em HTML e o inclui no `sitemap.xml`. O índice dispensa `catalog.json`; o leitor requer JavaScript.
+- A narração é buscada por cena. **Ouvir frase** reaproveita o MP3 com as marcas de tempo. O Studio agrupa clipes de vocabulário e títulos em blocos de até 96 KiB. Cada clipe tem um intervalo de bytes no bloco. A meta de 59 arquivos por história (ilustrações, narrações, blocos, JSON e página) permite acomodar 300 livros. Se ultrapassada, o Studio aumenta os blocos das cenas depois da primeira em passos de 32 KiB até 224 KiB, mantendo a primeira cena e os títulos em 96 KiB. Se ainda não couber, a exportação avisa.
+- O leitor baixa o bloco sob demanda e usa `Blob.slice` para tocar os bytes originais do MP3, sem recompressão nem HTTP Range. Clipes maiores podem ser publicados individualmente. Na mesma geração e com a mesma voz, texto e fonemas idênticos compartilham o clipe. Pronúncias diferentes ficam separadas.
+- O catálogo é revalidado no cache. Pacote, histórias e mídias identificados por hash usam cache imutável. A produção gera HTML de entrada para cada `/historia/<id>/` e um `404.html`, permitindo URLs diretas e erros HTTP reais.
+- `./run studio export` atualiza `.content/` e tolera mídias ou vocabulário incompletos durante a edição. O build exige conteúdo completo, publica somente arquivos referenciados, compara a saída com a lista esperada, verifica os limites e registra checksums locais após os testes.

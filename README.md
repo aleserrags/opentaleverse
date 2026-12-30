@@ -19,7 +19,7 @@ Com Docker e Compose (Linux x86-64):
 
 ## Criar uma história
 
-Siga o [guia de criação com IA](docs/criar-conto-com-ia.md). O [guia de conteúdo](docs/conteudo.md) descreve o formato, a arte, o áudio e a revisão.
+Comece pelo [guia de criação com IA](docs/criar-conto-com-ia.md), da escolha do conto à revisão no leitor. Consulte o [contrato de conteúdo](docs/conteudo.md) para os arquivos, as mídias e os comandos do Studio.
 
 ## Gerar o site
 

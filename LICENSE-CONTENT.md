@@ -25,7 +25,7 @@ Os registros das mídias e as fontes de cada conto documentam a origem do materi
 
 ## Conteúdo gerado por IA
 
-As ilustrações foram geradas no ChatGPT (OpenAI), e os áudios foram sintetizados com Kokoro. A proteção por direito autoral de material gerado por IA é incerta e varia entre países. A CC BY 4.0 se aplica aos direitos que existirem; quando um material não tiver proteção, esta licença não cria restrições sobre ele.
+Os registros de cada ilustração identificam as ferramentas usadas na geração. Os áudios foram sintetizados com Kokoro. A proteção por direito autoral de material gerado por IA é incerta e varia entre países. A CC BY 4.0 se aplica aos direitos que existirem; quando um material não tiver proteção, esta licença não cria restrições sobre ele.
 
 ## O que não está incluído
 

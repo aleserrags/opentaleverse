@@ -1,44 +1,45 @@
 # Como criar um conto com IA
 
-Use este roteiro no OpenCode para criar um conto no padrão de [Os Três Porquinhos](../content-source/the-three-little-pigs/story.json). O [guia de conteúdo](conteudo.md) detalha o contrato editorial e os comandos do Studio.
+Comece com **“Qual conto podemos criar?”** ou **“Crie uma adaptação de …”**. O responsável escolhe a história e o gerador de imagens e recebe o livro inteiro para revisão no leitor. A IA cuida das decisões editoriais e da produção entre essas etapas.
 
-## 1. Comece pelo briefing
+## 1. Sugerir e escolher
 
-Copie o pedido abaixo, preencha os campos e envie à IA:
+Se o pedido for de sugestões, consulte os títulos, as sinopses e as fontes em `content-source/` para evitar repetições, inclusive versões da mesma obra com outro nome. Procure variedade de temas, origens, protagonistas e cenários. Se o pedido indicar um nível, concentre as sugestões nele. Caso contrário, considere oportunidades em toda a [escala de A1 a C2](texto-e-traducao.md#inglês-americano-e-ritmo), inclusive níveis ainda ausentes da estante.
 
-```text
-Prepare um conto ilustrado para o OpenTaleVerse seguindo AGENTS.md e docs/criar-conto-com-ia.md.
+Apresente cerca de cinco opções entre clássicos, fábulas com uma moral, contos populares, lendas e aventuras. Confira a [fonte e os direitos](texto-e-traducao.md#fonte-e-adaptação) antes de recomendar cada adaptação. Para cada opção, dê:
 
-Ideia ou título provisório: [...]
-Tipo: original ou adaptação de [...]
-Fonte e base de direitos (se for adaptação): [...]
-Faixa etária: [...]
-Nível de inglês (CEFR): [...]
-Objetivo de aprendizagem (vocabulário, expressões ou estruturas): [...]
-Tom e extensão desejados: [...]
+- título em inglês e em português, autor ou tradição e link para a edição consultada;
+- premissa, tema ou lição e por que pode interessar à criança;
+- faixa etária, nível de inglês sugerido, oportunidade de aprendizagem e uma ideia visual.
 
-Comece com uma sinopse e uma proposta de cenas. Indique dúvidas de direitos
-ou de adequação ao público antes de avançar para os arquivos editoriais.
-```
+Recomende uma opção, explique o motivo em uma frase e aguarde a escolha. Um pedido de sugestões termina aqui. Se o responsável já pediu um conto específico ou uma história original, siga direto para o planejamento.
 
-A faixa etária orienta a adequação do conteúdo; o nível de inglês orienta a linguagem. Use Os Três Porquinhos como referência de qualidade. A quantidade de cenas e o estilo visual dependem do conto.
+## 2. Planejar o livro
 
-## 2. Prepare o texto e a arte
+Respeite as preferências já informadas. Decida os demais detalhes sem pedir o preenchimento de um formulário. Consulte [texto e tradução](texto-e-traducao.md) e [direção de arte](direcao-de-arte.md). Registre em `content-source/<id>/storyboard.md`:
 
-Nas adaptações, preserve o conceito geral da história, conforme a regra de [revisão editorial](../AGENTS.md#revisão-editorial-e-publicação).
+1. Sinopse com o desfecho, fonte, decisões de adaptação, faixa etária, nível e foco de aprendizagem.
+2. Proposta visual do livro e ficha dos personagens, objetos e lugares recorrentes.
+3. Sequência de cenas e referências necessárias. Uma linha por cena costuma bastar:
 
-1. **Texto e vocabulário.** Em `content-source/<id>/story.json`, escreva títulos e frases em inglês americano com traduções naturais em português brasileiro. Preserve IDs em revisões e anote todo o texto clicável com significado contextual. Agrupe expressões que perdem o sentido palavra por palavra e diferencie sentidos por ocorrência, como `can` em “I can build” e “a can of paint”.
-2. **Storyboard e prompts.** Crie `storyboard.md`, `images.json` e `prompts/`. Para cada cena, indique o que a criança deve conseguir inferir pela imagem e escreva um texto alternativo. Defina a ficha visual dos personagens e cenários. Para cada lugar que se repete, planeje um [fundo base](revisao-de-arte.md#fundo-base-e-composição-local), gerado antes das cenas que o usam. Planeje a primeira e a última imagem como começo e fim: a última mostra o desfecho, sem suspense nem conflito aberto, para o leitor perceber pela imagem que a história acabou, mesmo que o texto já diga isso ([regra](../AGENTS.md#revisão-editorial-e-publicação)). Numere os prompts a partir da capa (`01-cover.md`); cada bloco deve funcionar sozinho e indicar os anexos exatos, o que preservar deles, a direção de arte e o arquivo de entrega. Veja o [storyboard de Os Três Porquinhos](../content-source/the-three-little-pigs/storyboard.md).
-3. **Imagens geradas pela IA.** A IA gera os PNGs, um por prompt e na ordem, e os salva em `originals/`: capa 4:5 (referência: **1200 × 1500 px**) e cenas 4:3 (referência: **1440 × 1080 px**), conforme `images.json`. Antes de importar ou usar uma imagem como referência, siga o [roteiro de revisão de arte](revisao-de-arte.md): ação natural e legível, anatomia em zoom, com o lado das mãos abertas, e continuidade de roupas e cenário entre as cenas. Importe com `./run studio import-image <id> <imagem> --credit '…' --license '…'`, preenchendo o crédito, a origem e a licença verificados. O Studio preserva os originais e gera um WebP otimizado por ilustração. Não faça commit de arte provisória.
+| Cena | O que acontece e o que a criança pode inferir | Emoção e gesto | Enquadramento | Referências e mudanças |
+| --- | --- | --- | --- | --- |
+| `lost-key` | A chave cai no riacho e afunda | Susto, olhos abertos e olhar para baixo | Vista elevada da ponte | `bridge-base.png` e capa; chave sob a água |
 
-## 3. Gere o áudio e valide
+Escolha o número de cenas pelo ritmo da história. Confira se cada virada de página traz uma descoberta, ação ou consequência. Se duas cenas dizem e mostram a mesma coisa, combine-as ou mude o momento ilustrado.
 
-Use `./run studio voice-samples <id>` para comparar as vozes do Kokoro e `./run studio audio <id> --voice <voz>` para gerar a narração, as pronúncias e o áudio do nome da história e dos títulos com uma voz consistente. Se o texto ou o vocabulário mudar, regenere as cenas afetadas com `--scene <cena>`; se mudar o nome da história ou um título, use `--titles`. Corrija a pronúncia de um título com `titleSpeech`.
+## 3. Produzir sem aprovações intermediárias
 
-Rode `./run dev` e abra o conto no leitor: confira o nome e os títulos, com tradução e **Ouvir título**, o apoio visual, **Ouvir trecho** e **Frase inteira** com inglês e português. Depois rode `./run check` e use a skill `revisao-editorial` para preparar o parecer.
+1. **Texto.** Prepare `story.json` segundo o [contrato](conteudo.md#arquivos-de-uma-história). Releia a narrativa inteira em cada idioma, confira o nível e complete o vocabulário antes de sintetizar a fala.
+2. **Arte.** Prepare `images.json` e os [prompts](direcao-de-arte.md#como-montar-cada-prompt). Antes da primeira geração, confirme a escolha do gerador uma vez, se ainda estiver em aberto. Siga a ordem de dependências do storyboard. Faça a [revisão visual](revisao-de-arte.md) de cada resultado antes de usá-lo como referência ou [importá-lo](conteudo.md#ilustrações). Ajuste o texto alternativo à imagem aceita.
+3. **Narração.** Gere [áudio com Kokoro](conteudo.md#áudio) para o livro completo. Confira a cobertura e trate as dúvidas de pronúncia.
+4. **Leitor.** Rode `./run dev` e abra `/historia/<id>/`. Confira a sequência de páginas, ilustrações, títulos, traduções, balões e controles de áudio. Resolva problemas encontrados na produção e limpe [mídias sem referência](conteudo.md#mídias-e-distribuição).
+5. **Entrega.** Faça a [revisão editorial](revisao-editorial.md) e entregue o link local direto para o livro com o parecer curto. Se precisar corrigir um bloqueio durante a produção, atualize os itens afetados e repita as verificações pertinentes antes de entregar.
 
-## 4. Revise e faça o commit
+Não pare para aprovar sinopse, texto, voz, storyboard, capa ou cenas. Interrompa apenas por uma decisão indispensável, como direitos incertos, conflito entre fidelidade e adequação infantil ou um impedimento técnico que exija intervenção. Apresente o problema concreto e as alternativas de uma vez.
 
-1. **Revisão.** O responsável confere os itens da [revisão antes do commit](conteudo.md#revisão-antes-do-commit). O commit inclui o conto no próximo build.
-2. **Limpeza.** Remova de `media/` os arquivos que nenhum registro JSON referencia.
-3. **Commit.** Versione juntos o conteúdo do conto e a pasta `media/`. Os PNGs originais e as amostras de voz ficam fora do Git.
+## 4. Incorporar o retorno
+
+Ao retomar, leia os arquivos existentes e identifique o que falta. Preserve os IDs e as versões aceitas. Para ajustes solicitados, confira as dependências: uma frase pode afetar tradução, vocabulário e áudio; uma ilustração pode afetar prompt, texto alternativo e registro de mídia. Evite refazer etapas independentes.
+
+Entregue o livro atualizado para a [revisão humana](revisao-editorial.md#revisão-humana). O trabalho de criação termina antes do commit e da publicação.
