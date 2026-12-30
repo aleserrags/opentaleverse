@@ -98,23 +98,27 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(files[packed["large"]], clips["large"])
 
     def test_audio_packs_grow_only_after_the_first_scene_to_fit_the_story_budget(self):
-        groups = [{f"{group}-{index}": b"abcd" for index in range(4)} for group in ("first", "later", "titles")]
-        # Com 10 arquivos fora dos blocos: 16 com blocos de 8 ou 12 bytes e 15 com blocos de 16.
-        cases = ((16, [8] * 6, ""), (15, [8, 8, 16, 8, 8], "blocos de áudio"), (14, [8, 8, 16, 8, 8], "Aviso:"))
-        for budget, sizes, message in cases:
-            with self.subTest(budget=budget):
+        groups = [{f"{group}-{index}": bytes([index]) * (56 * 1024) for index in range(4)}
+                  for group in ("first", "later", "titles")]
+        # A primeira cena e os títulos mantêm quatro blocos cada. Só a cena intermediária varia.
+        cases = (
+            (53, [56] * 4, ""),  # 65 arquivos sem agrupar
+            (55, [112, 112], "128 KiB (65 arquivos)"),
+            (56, [224], "224 KiB (65 arquivos)"),
+            (57, [224], "Aviso: story usa 66 arquivos, acima de 65"),
+        )
+        for other_files, middle_sizes, message in cases:
+            with self.subTest(other_files=other_files):
                 blocks = []
 
                 def emit(_directory, _prefix, _extension, data):
                     blocks.append(data)
                     return str(len(blocks))
 
-                with (patch("opentaleverse.sound.MAX_PACK_BYTES", 8),
-                      patch("opentaleverse.sound.ADAPTIVE_PACK_BYTES", (12, 16)),
-                      patch("opentaleverse.sound.STORY_MAX_FILES", budget),
-                      redirect_stdout(io.StringIO()) as output):
-                    published = publish_vocabulary(groups, emit, 10, "story")
-                self.assertEqual([len(block) for block in blocks], sizes)
+                with redirect_stdout(io.StringIO()) as output:
+                    published = publish_vocabulary(groups, emit, other_files, "story")
+                sizes = [56] * 4 + middle_sizes + [56] * 4
+                self.assertEqual([len(block) for block in blocks], [size * 1024 for size in sizes])
                 self.assertEqual(published.keys(), {key for group in groups for key in group})
                 if message:
                     self.assertIn(message, output.getvalue())
@@ -194,6 +198,17 @@ class EditorialTests(unittest.TestCase):
             # A verificação do build refaz as páginas a partir do index.html já preenchido.
             write(output / "index.html", files["index.html"])
             self.assertEqual(generated(output), files)
+
+    def test_static_scan_counts_shared_files_toward_the_build_limit(self):
+        with tempfile.TemporaryDirectory() as temporary, patch("opentaleverse.static.MAX_FILES", 2):
+            output = Path(temporary)
+            write(output / "historia/sample/index.html", TEMPLATE)
+            write(output / "media/sample.webp", b"image")
+            files, _ = scan(output)
+            self.assertEqual(len(files), 2)
+            write(output / "catalog.json", b"{}")
+            with self.assertRaisesRegex(InvalidContent, "Dist excede 2 arquivos"):
+                scan(output)
 
     def test_static_scan_rejects_private_files_and_credentials(self):
         with tempfile.TemporaryDirectory() as temporary:

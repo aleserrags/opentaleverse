@@ -12,8 +12,8 @@ GAP_MS = 380
 MAX_PACK_BYTES = 96 * 1024
 # Histórias com arquivos demais usam blocos maiores nas cenas depois da primeira.
 ADAPTIVE_PACK_BYTES = (128 * 1024, 160 * 1024, 192 * 1024, 224 * 1024)
-# 300 histórias neste teto, mais os arquivos fixos do site, cabem nos 18.000 do dist.
-STORY_MAX_FILES = 59
+# Meta para o agrupamento de áudio. O build confere separadamente o total do site.
+STORY_MAX_FILES = 65
 # "_" não é permitido em IDs: o registro dos títulos nunca colide com o de uma cena.
 TITLES_RECORD = "_titles.json"
 

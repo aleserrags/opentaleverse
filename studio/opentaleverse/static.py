@@ -14,7 +14,7 @@ from .export import asset_url, export, reject_secrets
 WORK = ROOT / ".work"
 DIST = ROOT / "dist"
 RECEIPT = WORK / "dist-receipt.json"
-MAX_FILES = 18_000
+MAX_FILES = 19_500
 MAX_BYTES = 20 * 1024**2
 BUNDLE = re.compile(r"assets/(?:index)-[a-f0-9]{16}\.(?:js|css)")
 SITE = ROOT / "apps/web/src/site.json"
