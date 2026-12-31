@@ -1,0 +1,114 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 1816,
+    "height": 2270,
+    "alt": "Aquiles, de armadura de bronze, segura o elmo de penacho branco e dá as costas às muralhas de Troia, com os navios negros ao lado."
+  },
+  "nine-long-years": {
+    "prompt": "prompts/02-nine-long-years.md",
+    "original": "nine-long-years.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Aquiles observa do alto de uma duna as muralhas de Troia, com o acampamento e os navios negros dos gregos abaixo."
+  },
+  "the-quarrel": {
+    "prompt": "prompts/03-the-quarrel.md",
+    "original": "the-quarrel.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Aquiles começa a sacar a espada diante de Agamêmnon, e Atena o segura por uma mecha do cabelo."
+  },
+  "briseis": {
+    "prompt": "prompts/04-briseis.md",
+    "original": "briseis.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Briseida é levada por dois mensageiros e olha para trás, enquanto Aquiles cerra os punhos diante da tenda."
+  },
+  "a-voice-from-the-sea": {
+    "prompt": "prompts/05-a-voice-from-the-sea.md",
+    "original": "a-voice-from-the-sea.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Sentado numa pedra à beira-mar, Aquiles é consolado pela mãe, Tétis, que surge das ondas."
+  },
+  "hectors-helmet": {
+    "prompt": "prompts/06-hectors-helmet.md",
+    "original": "hectors-helmet.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "No alto da muralha, o bebê se assusta com o elmo de penacho vermelho de Heitor e se agarra a Andrômaca."
+  },
+  "three-visitors": {
+    "prompt": "prompts/07-three-visitors.md",
+    "original": "three-visitors.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Na tenda, Aquiles segura a lira de rosto fechado, enquanto três visitantes pedem que ele volte."
+  },
+  "fire-at-the-ships": {
+    "prompt": "prompts/08-fire-at-the-ships.md",
+    "original": "fire-at-the-ships.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Chorando, Pátroclo suplica a Aquiles, enquanto um navio pega fogo ao fundo."
+  },
+  "the-armor": {
+    "prompt": "prompts/09-the-armor.md",
+    "original": "the-armor.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Pátroclo, de armadura de bronze, segura o elmo de penacho branco, e Aquiles o segura pelos ombros."
+  },
+  "too-far": {
+    "prompt": "prompts/10-too-far.md",
+    "original": "too-far.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "O elmo de penacho branco está caído na poeira diante das muralhas, e um carro vazio se afasta."
+  },
+  "the-terrible-news": {
+    "prompt": "prompts/11-the-terrible-news.md",
+    "original": "the-terrible-news.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Aquiles, de joelhos na areia, derrama poeira na cabeça, e Tétis corre do mar até ele."
+  },
+  "the-great-shield": {
+    "prompt": "prompts/12-the-great-shield.md",
+    "original": "the-great-shield.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Ao amanhecer, Tétis apresenta a Aquiles um grande escudo dourado e uma armadura nova."
+  },
+  "around-the-walls": {
+    "prompt": "prompts/13-around-the-walls.md",
+    "original": "around-the-walls.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Heitor corre assustado ao pé das muralhas, perseguido por Aquiles de armadura dourada."
+  },
+  "hector-stands": {
+    "prompt": "prompts/14-hector-stands.md",
+    "original": "hector-stands.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "Heitor olha para o lado e vê que está sozinho; uma coruja voa para longe, e Aquiles o espera mais adiante."
+  },
+  "the-old-king": {
+    "prompt": "prompts/15-the-old-king.md",
+    "original": "the-old-king.png",
+    "width": 2336,
+    "height": 1752,
+    "alt": "O velho rei Príamo, ajoelhado na tenda, segura a mão de Aquiles, que tem os olhos cheios de lágrimas."
+  },
+  "eleven-quiet-days": {
+    "prompt": "prompts/16-eleven-quiet-days.md",
+    "original": "eleven-quiet-days.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Ao amanhecer, Aquiles, sem armadura, segura a mão do velho Príamo, sentado na carroça pronta para voltar a Troia."
+  }
+}

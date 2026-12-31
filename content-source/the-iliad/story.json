@@ -1,0 +1,6029 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-iliad",
+  "title": "The Iliad",
+  "titlePt": "A Ilíada",
+  "level": "B1",
+  "description": "Aquiles é o maior guerreiro dos gregos, mas fica tão furioso com o próprio rei que se recusa a lutar. Enquanto isso, o exército de Troia avança. O que vai ser preciso para a raiva dele passar?",
+  "sources": [
+    {
+      "title": "The Iliad — Homero, tradução de Andrew Lang, Walter Leaf e Ernest Myers, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3059",
+      "license": "Poema atribuído a Homero, em domínio público; tradução inglesa em prosa de Lang (1844–1912), Leaf (1852–1927) e Myers (1844–1921), também em domínio público, consultada como referência de enredo. Adaptação reduzida, com cortes para o público infantil. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento de ilustrações."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "nine-long-years",
+      "title": "Nine Long Years",
+      "titlePt": "Nove longos anos",
+      "image": "nine-long-years",
+      "sentences": [
+        {
+          "id": "this-is-the-story-of",
+          "en": "This is the story of a great warrior and his terrible anger.",
+          "pt": "Esta é a história de um grande guerreiro e da sua raiva terrível.",
+          "words": [
+            {
+              "id": "this-is",
+              "match": "This is",
+              "meaning": "esta é"
+            },
+            {
+              "id": "the-story",
+              "match": "the story",
+              "meaning": "a história"
+            },
+            {
+              "id": "of-a-great-warrior",
+              "match": "of a great warrior",
+              "meaning": "de um grande guerreiro"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "his-terrible-anger",
+              "match": "his terrible anger",
+              "meaning": "sua raiva terrível"
+            }
+          ]
+        },
+        {
+          "id": "for-nine-years-a-war",
+          "en": "For nine years, a war had been going on outside the walls of Troy.",
+          "pt": "Havia nove anos que uma guerra acontecia do lado de fora das muralhas de Troia.",
+          "words": [
+            {
+              "id": "for-nine-years",
+              "match": "For nine years",
+              "meaning": "fazia nove anos"
+            },
+            {
+              "id": "a-war",
+              "match": "a war",
+              "meaning": "uma guerra"
+            },
+            {
+              "id": "had-been-going-on",
+              "match": "had been going on",
+              "meaning": "vinha acontecendo"
+            },
+            {
+              "id": "outside",
+              "match": "outside",
+              "meaning": "do lado de fora de"
+            },
+            {
+              "id": "the-walls",
+              "match": "the walls",
+              "meaning": "as muralhas"
+            },
+            {
+              "id": "of-troy",
+              "match": "of Troy",
+              "meaning": "de Troia"
+            }
+          ]
+        },
+        {
+          "id": "it-had-all-begun-when",
+          "en": "It had all begun when Paris, a Trojan prince, took Helen, the wife of a Greek king, home with him.",
+          "pt": "Tudo tinha começado quando Páris, um príncipe troiano, levou para casa Helena, a esposa de um rei grego.",
+          "words": [
+            {
+              "id": "it-had-all-begun",
+              "match": "It had all begun",
+              "meaning": "tudo tinha começado"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "paris",
+              "match": "Paris",
+              "meaning": "Páris"
+            },
+            {
+              "id": "a-trojan-prince",
+              "match": "a Trojan prince",
+              "meaning": "um príncipe troiano (de Troia)"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "levou"
+            },
+            {
+              "id": "helen",
+              "match": "Helen",
+              "meaning": "Helena"
+            },
+            {
+              "id": "the-wife",
+              "match": "the wife",
+              "meaning": "a esposa"
+            },
+            {
+              "id": "of-a-greek-king",
+              "match": "of a Greek king",
+              "meaning": "de um rei grego"
+            },
+            {
+              "id": "home",
+              "match": "home",
+              "meaning": "para casa"
+            },
+            {
+              "id": "with-him",
+              "match": "with him",
+              "meaning": "com ele"
+            }
+          ]
+        },
+        {
+          "id": "the-greeks-sailed-across-the",
+          "en": "The Greeks sailed across the sea in hundreds of black ships to bring her back.",
+          "pt": "Os gregos atravessaram o mar em centenas de navios negros para trazê-la de volta.",
+          "words": [
+            {
+              "id": "the-greeks",
+              "match": "The Greeks",
+              "meaning": "os gregos"
+            },
+            {
+              "id": "sailed",
+              "match": "sailed",
+              "meaning": "navegaram"
+            },
+            {
+              "id": "across-the-sea",
+              "match": "across the sea",
+              "meaning": "através do mar"
+            },
+            {
+              "id": "in-hundreds",
+              "match": "in hundreds",
+              "meaning": "em centenas"
+            },
+            {
+              "id": "of-black-ships",
+              "match": "of black ships",
+              "meaning": "de navios negros"
+            },
+            {
+              "id": "to-bring-her-back",
+              "match": "to bring her back",
+              "meaning": "para trazê-la de volta"
+            }
+          ]
+        },
+        {
+          "id": "their-leader-was-king-agamemnon",
+          "en": "Their leader was King Agamemnon, the brother of Helen’s husband.",
+          "pt": "O líder deles era o rei Agamêmnon, irmão do marido de Helena.",
+          "words": [
+            {
+              "id": "their-leader",
+              "match": "Their leader",
+              "meaning": "o líder deles"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "king-agamemnon",
+              "match": "King Agamemnon",
+              "meaning": "o rei Agamêmnon"
+            },
+            {
+              "id": "the-brother",
+              "match": "the brother",
+              "meaning": "o irmão"
+            },
+            {
+              "id": "of-helens-husband",
+              "match": "of Helen’s husband",
+              "meaning": "do marido de Helena"
+            }
+          ]
+        },
+        {
+          "id": "their-best-warrior-was-achilles",
+          "en": "Their best warrior was Achilles, the son of a man and a goddess of the sea.",
+          "pt": "O melhor guerreiro deles era Aquiles, filho de um homem e de uma deusa do mar.",
+          "words": [
+            {
+              "id": "their-best-warrior",
+              "match": "Their best warrior",
+              "meaning": "o melhor guerreiro deles"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "the-son",
+              "match": "the son",
+              "meaning": "o filho"
+            },
+            {
+              "id": "of-a-man",
+              "match": "of a man",
+              "meaning": "de um homem"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "a-goddess",
+              "match": "a goddess",
+              "meaning": "uma deusa"
+            },
+            {
+              "id": "of-the-sea",
+              "match": "of the sea",
+              "meaning": "do mar"
+            }
+          ]
+        },
+        {
+          "id": "he-was-young-proud-and",
+          "en": "He was young, proud, and faster than anyone else on the battlefield.",
+          "pt": "Ele era jovem, orgulhoso e mais rápido do que qualquer outro no campo de batalha.",
+          "words": [
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele era"
+            },
+            {
+              "id": "young",
+              "match": "young",
+              "meaning": "jovem"
+            },
+            {
+              "id": "proud",
+              "match": "proud",
+              "meaning": "orgulhoso"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "faster",
+              "match": "faster",
+              "meaning": "mais rápido"
+            },
+            {
+              "id": "than-anyone-else",
+              "match": "than anyone else",
+              "meaning": "do que qualquer outra pessoa"
+            },
+            {
+              "id": "on-the-battlefield",
+              "match": "on the battlefield",
+              "meaning": "no campo de batalha"
+            }
+          ]
+        },
+        {
+          "id": "the-trojans-had-a-great",
+          "en": "The Trojans had a great hero too: Hector, the bravest son of old King Priam.",
+          "pt": "Os troianos também tinham um grande herói: Heitor, o filho mais corajoso do velho rei Príamo.",
+          "words": [
+            {
+              "id": "the-trojans",
+              "match": "The Trojans",
+              "meaning": "os troianos (o povo de Troia)"
+            },
+            {
+              "id": "had",
+              "match": "had",
+              "meaning": "tinham"
+            },
+            {
+              "id": "a-great-hero",
+              "match": "a great hero",
+              "meaning": "um grande herói"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "the-bravest-son",
+              "match": "the bravest son",
+              "meaning": "o filho mais corajoso"
+            },
+            {
+              "id": "of-old-king-priam",
+              "match": "of old King Priam",
+              "meaning": "do velho rei Príamo"
+            }
+          ]
+        },
+        {
+          "id": "as-long-as-hector-was",
+          "en": "As long as Hector was alive, the city seemed safe.",
+          "pt": "Enquanto Heitor estivesse vivo, a cidade parecia segura.",
+          "words": [
+            {
+              "id": "as-long-as",
+              "match": "As long as",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "was-alive",
+              "match": "was alive",
+              "meaning": "estivesse vivo"
+            },
+            {
+              "id": "the-city",
+              "match": "the city",
+              "meaning": "a cidade"
+            },
+            {
+              "id": "seemed",
+              "match": "seemed",
+              "meaning": "parecia"
+            },
+            {
+              "id": "safe",
+              "match": "safe",
+              "meaning": "segura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-quarrel",
+      "title": "The Quarrel",
+      "titlePt": "A briga",
+      "image": "the-quarrel",
+      "sentences": [
+        {
+          "id": "that-year-a-terrible-sickness",
+          "en": "That year, a terrible sickness spread through the Greek camp.",
+          "pt": "Naquele ano, uma doença terrível se espalhou pelo acampamento grego.",
+          "words": [
+            {
+              "id": "that-year",
+              "match": "That year",
+              "meaning": "naquele ano"
+            },
+            {
+              "id": "a-terrible-sickness",
+              "match": "a terrible sickness",
+              "meaning": "uma doença terrível"
+            },
+            {
+              "id": "spread",
+              "match": "spread",
+              "meaning": "se espalhou"
+            },
+            {
+              "id": "through-the-greek-camp",
+              "match": "through the Greek camp",
+              "meaning": "pelo acampamento grego"
+            }
+          ]
+        },
+        {
+          "id": "agamemnon-had-taken-a-priests",
+          "en": "Agamemnon had taken a priest’s daughter as a prisoner, and the god Apollo was angry.",
+          "pt": "Agamêmnon tinha feito prisioneira a filha de um sacerdote, e o deus Apolo estava furioso.",
+          "words": [
+            {
+              "id": "agamemnon",
+              "match": "Agamemnon",
+              "meaning": "Agamêmnon"
+            },
+            {
+              "id": "had-taken",
+              "match": "had taken",
+              "meaning": "tinha levado"
+            },
+            {
+              "id": "a-priests-daughter",
+              "match": "a priest’s daughter",
+              "meaning": "a filha de um sacerdote (quem cuida de um templo)"
+            },
+            {
+              "id": "as-a-prisoner",
+              "match": "as a prisoner",
+              "meaning": "como prisioneira"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-god-apollo",
+              "match": "the god Apollo",
+              "meaning": "o deus Apolo"
+            },
+            {
+              "id": "was-angry",
+              "match": "was angry",
+              "meaning": "estava furioso"
+            }
+          ]
+        },
+        {
+          "id": "achilles-said-that-the-girl",
+          "en": "Achilles said that the girl had to go back to her father.",
+          "pt": "Aquiles disse que a moça precisava voltar para o pai.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "the-girl",
+              "match": "the girl",
+              "meaning": "a moça"
+            },
+            {
+              "id": "had-to",
+              "match": "had to",
+              "meaning": "tinha que"
+            },
+            {
+              "id": "go-back",
+              "match": "go back",
+              "meaning": "voltar"
+            },
+            {
+              "id": "to-her-father",
+              "match": "to her father",
+              "meaning": "para o pai dela"
+            }
+          ]
+        },
+        {
+          "id": "all-right-ill-send-her",
+          "en": "“All right, I’ll send her home,” said Agamemnon coldly.",
+          "pt": "“Muito bem, vou mandá-la para casa”, disse Agamêmnon friamente.",
+          "words": [
+            {
+              "id": "all-right",
+              "match": "All right",
+              "meaning": "muito bem"
+            },
+            {
+              "id": "ill-send",
+              "match": "I’ll send",
+              "meaning": "vou mandar"
+            },
+            {
+              "id": "her",
+              "match": "her",
+              "meaning": "ela"
+            },
+            {
+              "id": "home",
+              "match": "home",
+              "meaning": "para casa"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "agamemnon",
+              "match": "Agamemnon",
+              "meaning": "Agamêmnon"
+            },
+            {
+              "id": "coldly",
+              "match": "coldly",
+              "meaning": "friamente"
+            }
+          ]
+        },
+        {
+          "id": "but-then-ill-take-briseis",
+          "en": "“But then I’ll take Briseis, the young woman who is a prisoner in your tent.”",
+          "pt": "“Mas então vou ficar com Briseida, a jovem que é prisioneira na sua tenda.”",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "then",
+              "match": "then",
+              "meaning": "então"
+            },
+            {
+              "id": "ill-take",
+              "match": "I’ll take",
+              "meaning": "vou pegar"
+            },
+            {
+              "id": "briseis",
+              "match": "Briseis",
+              "meaning": "Briseida",
+              "phonemes": "bɹIsˈiɪs"
+            },
+            {
+              "id": "the-young-woman",
+              "match": "the young woman",
+              "meaning": "a jovem"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "is",
+              "match": "is",
+              "meaning": "é"
+            },
+            {
+              "id": "a-prisoner",
+              "match": "a prisoner",
+              "meaning": "uma prisioneira"
+            },
+            {
+              "id": "in-your-tent",
+              "match": "in your tent",
+              "meaning": "na sua tenda"
+            }
+          ],
+          "speech": "“But then I’ll take [Briseis](/bɹIsˈiɪs/), the young woman who is a prisoner in your tent.”"
+        },
+        {
+          "id": "that-way-everyone-will-know",
+          "en": "“That way, everyone will know that I am the most powerful man here!”",
+          "pt": "“Assim, todos vão saber que eu sou o homem mais poderoso daqui!”",
+          "words": [
+            {
+              "id": "that-way",
+              "match": "That way",
+              "meaning": "desse jeito"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "will-know",
+              "match": "will know",
+              "meaning": "vão saber"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "i-am",
+              "match": "I am",
+              "meaning": "eu sou"
+            },
+            {
+              "id": "the-most-powerful-man",
+              "match": "the most powerful man",
+              "meaning": "o homem mais poderoso"
+            },
+            {
+              "id": "here",
+              "match": "here",
+              "meaning": "daqui"
+            }
+          ]
+        },
+        {
+          "id": "achilles-was-so-furious-that",
+          "en": "Achilles was so furious that he started to pull out his sword.",
+          "pt": "Aquiles ficou tão furioso que começou a puxar a espada.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "ficou"
+            },
+            {
+              "id": "so-furious",
+              "match": "so furious",
+              "meaning": "tão furioso"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-started",
+              "match": "he started",
+              "meaning": "ele começou"
+            },
+            {
+              "id": "to-pull-out",
+              "match": "to pull out",
+              "meaning": "a puxar para fora"
+            },
+            {
+              "id": "his-sword",
+              "match": "his sword",
+              "meaning": "a espada dele"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-someone-caught-him-by",
+          "en": "Suddenly, someone caught him by his golden hair: it was Athena, the goddess of wisdom.",
+          "pt": "De repente, alguém o segurou pelos cabelos dourados: era Atena, a deusa da sabedoria.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "someone",
+              "match": "someone",
+              "meaning": "alguém"
+            },
+            {
+              "id": "caught-him",
+              "match": "caught him",
+              "meaning": "o segurou"
+            },
+            {
+              "id": "by-his-golden-hair",
+              "match": "by his golden hair",
+              "meaning": "pelos cabelos dourados"
+            },
+            {
+              "id": "it-was",
+              "match": "it was",
+              "meaning": "era"
+            },
+            {
+              "id": "athena",
+              "match": "Athena",
+              "meaning": "Atena"
+            },
+            {
+              "id": "the-goddess",
+              "match": "the goddess",
+              "meaning": "a deusa"
+            },
+            {
+              "id": "of-wisdom",
+              "match": "of wisdom",
+              "meaning": "da sabedoria"
+            }
+          ]
+        },
+        {
+          "id": "only-achilles-could-see-her",
+          "en": "Only Achilles could see her.",
+          "pt": "Só Aquiles conseguia vê-la.",
+          "words": [
+            {
+              "id": "only",
+              "match": "Only",
+              "meaning": "só"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "could-see",
+              "match": "could see",
+              "meaning": "conseguia ver"
+            },
+            {
+              "id": "her",
+              "match": "her",
+              "meaning": "ela"
+            }
+          ]
+        },
+        {
+          "id": "use-angry-words-if-you",
+          "en": "“Use angry words if you like, but put your sword away,” she said.",
+          "pt": "“Use palavras duras, se quiser, mas guarde a espada”, ela disse.",
+          "words": [
+            {
+              "id": "use",
+              "match": "Use",
+              "meaning": "use"
+            },
+            {
+              "id": "angry-words",
+              "match": "angry words",
+              "meaning": "palavras de raiva"
+            },
+            {
+              "id": "if-you-like",
+              "match": "if you like",
+              "meaning": "se quiser"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "put-your-sword-away",
+              "match": "put your sword away",
+              "meaning": "guarde a sua espada"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ]
+        },
+        {
+          "id": "achilles-obeyed-her-and-then",
+          "en": "Achilles obeyed her, and then he made a promise.",
+          "pt": "Aquiles obedeceu e então fez uma promessa.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "obeyed-her",
+              "match": "obeyed her",
+              "meaning": "obedeceu a ela"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e então"
+            },
+            {
+              "id": "he-made-a-promise",
+              "match": "he made a promise",
+              "meaning": "ele fez uma promessa"
+            }
+          ]
+        },
+        {
+          "id": "one-day-you-will-need",
+          "en": "“One day you will need me, Agamemnon, and I will not be there.”",
+          "pt": "“Um dia você vai precisar de mim, Agamêmnon, e eu não vou estar lá.”",
+          "words": [
+            {
+              "id": "one-day",
+              "match": "One day",
+              "meaning": "um dia"
+            },
+            {
+              "id": "you-will-need-me",
+              "match": "you will need me",
+              "meaning": "você vai precisar de mim"
+            },
+            {
+              "id": "agamemnon",
+              "match": "Agamemnon",
+              "meaning": "Agamêmnon"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "i-will-not-be",
+              "match": "I will not be",
+              "meaning": "eu não vou estar"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "lá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "briseis",
+      "title": "Briseis",
+      "titlePt": "Briseida",
+      "image": "briseis",
+      "sentences": [
+        {
+          "id": "soon-two-messengers-came-to",
+          "en": "Soon two messengers came to Achilles’ tent.",
+          "pt": "Logo dois mensageiros chegaram à tenda de Aquiles.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "two-messengers",
+              "match": "two messengers",
+              "meaning": "dois mensageiros"
+            },
+            {
+              "id": "came",
+              "match": "came",
+              "meaning": "vieram"
+            },
+            {
+              "id": "to-achilles-tent",
+              "match": "to Achilles’ tent",
+              "meaning": "até a tenda de Aquiles"
+            }
+          ]
+        },
+        {
+          "id": "they-looked-ashamed-because-they",
+          "en": "They looked ashamed, because they did not like their orders.",
+          "pt": "Eles pareciam envergonhados, porque não gostavam da ordem que tinham recebido.",
+          "words": [
+            {
+              "id": "they-looked",
+              "match": "They looked",
+              "meaning": "eles pareciam"
+            },
+            {
+              "id": "ashamed",
+              "match": "ashamed",
+              "meaning": "envergonhados"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "they-did-not-like",
+              "match": "they did not like",
+              "meaning": "eles não gostavam"
+            },
+            {
+              "id": "their-orders",
+              "match": "their orders",
+              "meaning": "das ordens deles"
+            }
+          ]
+        },
+        {
+          "id": "dont-be-afraid-achilles-told",
+          "en": "“Don’t be afraid,” Achilles told them. “You are not the ones who wronged me.”",
+          "pt": "“Não tenham medo”, disse Aquiles. “Não foram vocês que me fizeram mal.”",
+          "words": [
+            {
+              "id": "dont-be-afraid",
+              "match": "Don’t be afraid",
+              "meaning": "não tenham medo"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "told-them",
+              "match": "told them",
+              "meaning": "disse a eles"
+            },
+            {
+              "id": "you-are-not",
+              "match": "You are not",
+              "meaning": "vocês não são"
+            },
+            {
+              "id": "the-ones",
+              "match": "the ones",
+              "meaning": "aqueles"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "wronged-me",
+              "match": "wronged me",
+              "meaning": "me fizeram mal"
+            }
+          ]
+        },
+        {
+          "id": "he-asked-his-best-friend",
+          "en": "He asked his best friend, Patroclus, to bring Briseis outside.",
+          "pt": "Ele pediu ao melhor amigo, Pátroclo, que trouxesse Briseida para fora.",
+          "words": [
+            {
+              "id": "he-asked",
+              "match": "He asked",
+              "meaning": "ele pediu a"
+            },
+            {
+              "id": "his-best-friend",
+              "match": "his best friend",
+              "meaning": "seu melhor amigo"
+            },
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "to-bring",
+              "match": "to bring",
+              "meaning": "que trouxesse"
+            },
+            {
+              "id": "briseis",
+              "match": "Briseis",
+              "meaning": "Briseida",
+              "phonemes": "bɹIsˈiɪs"
+            },
+            {
+              "id": "outside",
+              "match": "outside",
+              "meaning": "para fora"
+            }
+          ],
+          "speech": "He asked his best friend, Patroclus, to bring [Briseis](/bɹIsˈiɪs/) outside."
+        },
+        {
+          "id": "i-dont-want-to-go",
+          "en": "“I don’t want to go,” said Briseis.",
+          "pt": "“Eu não quero ir”, disse Briseida.",
+          "words": [
+            {
+              "id": "i-dont-want",
+              "match": "I don’t want",
+              "meaning": "eu não quero"
+            },
+            {
+              "id": "to-go",
+              "match": "to go",
+              "meaning": "ir"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "briseis",
+              "match": "Briseis",
+              "meaning": "Briseida",
+              "phonemes": "bɹIsˈiɪs"
+            }
+          ],
+          "speech": "“I don’t want to go,” said [Briseis](/bɹIsˈiɪs/)."
+        },
+        {
+          "id": "i-have-already-lost-my",
+          "en": "“I have already lost my home once. Must I be taken away again?”",
+          "pt": "“Já perdi minha casa uma vez. Preciso ser levada embora de novo?”",
+          "words": [
+            {
+              "id": "i-have-already-lost",
+              "match": "I have already lost",
+              "meaning": "eu já perdi"
+            },
+            {
+              "id": "my-home",
+              "match": "my home",
+              "meaning": "meu lar"
+            },
+            {
+              "id": "once",
+              "match": "once",
+              "meaning": "uma vez"
+            },
+            {
+              "id": "must-i",
+              "match": "Must I",
+              "meaning": "será que eu preciso"
+            },
+            {
+              "id": "be-taken-away",
+              "match": "be taken away",
+              "meaning": "ser levada embora"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            }
+          ]
+        },
+        {
+          "id": "nobody-had-an-answer-for",
+          "en": "Nobody had an answer for her.",
+          "pt": "Ninguém tinha uma resposta para ela.",
+          "words": [
+            {
+              "id": "nobody",
+              "match": "Nobody",
+              "meaning": "ninguém"
+            },
+            {
+              "id": "had",
+              "match": "had",
+              "meaning": "tinha"
+            },
+            {
+              "id": "an-answer",
+              "match": "an answer",
+              "meaning": "uma resposta"
+            },
+            {
+              "id": "for-her",
+              "match": "for her",
+              "meaning": "para ela"
+            }
+          ]
+        },
+        {
+          "id": "she-walked-away-slowly-with",
+          "en": "She walked away slowly with the messengers, looking back over her shoulder.",
+          "pt": "Ela se afastou devagar com os mensageiros, olhando para trás por cima do ombro.",
+          "words": [
+            {
+              "id": "she-walked-away",
+              "match": "She walked away",
+              "meaning": "ela foi se afastando"
+            },
+            {
+              "id": "slowly",
+              "match": "slowly",
+              "meaning": "devagar"
+            },
+            {
+              "id": "with-the-messengers",
+              "match": "with the messengers",
+              "meaning": "com os mensageiros"
+            },
+            {
+              "id": "looking-back",
+              "match": "looking back",
+              "meaning": "olhando para trás"
+            },
+            {
+              "id": "over-her-shoulder",
+              "match": "over her shoulder",
+              "meaning": "por cima do ombro"
+            }
+          ]
+        },
+        {
+          "id": "achilles-clenched-his-fists",
+          "en": "Achilles clenched his fists.",
+          "pt": "Aquiles cerrou os punhos.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "clenched",
+              "match": "clenched",
+              "meaning": "apertou com força"
+            },
+            {
+              "id": "his-fists",
+              "match": "his fists",
+              "meaning": "os punhos (as mãos fechadas)"
+            }
+          ]
+        },
+        {
+          "id": "from-that-day-on-he",
+          "en": "From that day on, he refused to fight.",
+          "pt": "Daquele dia em diante, ele se recusou a lutar.",
+          "words": [
+            {
+              "id": "from-that-day-on",
+              "match": "From that day on",
+              "meaning": "daquele dia em diante"
+            },
+            {
+              "id": "he-refused",
+              "match": "he refused",
+              "meaning": "ele se recusou"
+            },
+            {
+              "id": "to-fight",
+              "match": "to fight",
+              "meaning": "a lutar"
+            }
+          ]
+        }
+      ],
+      "titleSpeech": "[Briseis](/bɹIsˈiɪs/)"
+    },
+    {
+      "id": "a-voice-from-the-sea",
+      "title": "A Voice from the Sea",
+      "titlePt": "Uma voz que vem do mar",
+      "image": "a-voice-from-the-sea",
+      "sentences": [
+        {
+          "id": "achilles-went-to-the-shore",
+          "en": "Achilles went to the shore and sat alone beside the dark sea.",
+          "pt": "Aquiles foi até a praia e se sentou sozinho à beira do mar escuro.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "went",
+              "match": "went",
+              "meaning": "foi"
+            },
+            {
+              "id": "to-the-shore",
+              "match": "to the shore",
+              "meaning": "até a praia"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sat",
+              "match": "sat",
+              "meaning": "se sentou"
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinho"
+            },
+            {
+              "id": "beside",
+              "match": "beside",
+              "meaning": "ao lado de"
+            },
+            {
+              "id": "the-dark-sea",
+              "match": "the dark sea",
+              "meaning": "o mar escuro"
+            }
+          ]
+        },
+        {
+          "id": "there-he-called-for-his",
+          "en": "There, he called for his mother, Thetis.",
+          "pt": "Ali, ele chamou a mãe, Tétis.",
+          "words": [
+            {
+              "id": "there",
+              "match": "There",
+              "meaning": "ali"
+            },
+            {
+              "id": "he-called-for",
+              "match": "he called for",
+              "meaning": "ele chamou"
+            },
+            {
+              "id": "his-mother",
+              "match": "his mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "thetis",
+              "match": "Thetis",
+              "meaning": "Tétis"
+            }
+          ]
+        },
+        {
+          "id": "she-rose-from-the-waves",
+          "en": "She rose from the waves like a silver mist and sat down next to him.",
+          "pt": "Ela surgiu das ondas como uma névoa prateada e se sentou ao lado dele.",
+          "words": [
+            {
+              "id": "she-rose",
+              "match": "She rose",
+              "meaning": "ela subiu"
+            },
+            {
+              "id": "from-the-waves",
+              "match": "from the waves",
+              "meaning": "das ondas"
+            },
+            {
+              "id": "like",
+              "match": "like",
+              "meaning": "como"
+            },
+            {
+              "id": "a-silver-mist",
+              "match": "a silver mist",
+              "meaning": "uma névoa prateada"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "sat-down",
+              "match": "sat down",
+              "meaning": "se sentou"
+            },
+            {
+              "id": "next-to-him",
+              "match": "next to him",
+              "meaning": "ao lado dele"
+            }
+          ]
+        },
+        {
+          "id": "my-child-why-are-you",
+          "en": "“My child, why are you crying?” she asked, stroking his hair.",
+          "pt": "“Meu filho, por que você está chorando?”, ela perguntou, acariciando o cabelo dele.",
+          "words": [
+            {
+              "id": "my-child",
+              "match": "My child",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "why",
+              "match": "why",
+              "meaning": "por que"
+            },
+            {
+              "id": "are-you-crying",
+              "match": "are you crying",
+              "meaning": "você está chorando"
+            },
+            {
+              "id": "she-asked",
+              "match": "she asked",
+              "meaning": "ela perguntou"
+            },
+            {
+              "id": "stroking",
+              "match": "stroking",
+              "meaning": "acariciando"
+            },
+            {
+              "id": "his-hair",
+              "match": "his hair",
+              "meaning": "o cabelo dele"
+            }
+          ]
+        },
+        {
+          "id": "he-told-her-everything-that",
+          "en": "He told her everything that had happened.",
+          "pt": "Ele contou a ela tudo o que tinha acontecido.",
+          "words": [
+            {
+              "id": "he-told-her",
+              "match": "He told her",
+              "meaning": "ele contou a ela"
+            },
+            {
+              "id": "everything",
+              "match": "everything",
+              "meaning": "tudo"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "had-happened",
+              "match": "had happened",
+              "meaning": "tinha acontecido"
+            }
+          ]
+        },
+        {
+          "id": "please-ask-zeus-the-king",
+          "en": "“Please ask Zeus, the king of the gods, to help the Trojans for a while,” he said.",
+          "pt": "“Por favor, peça a Zeus, o rei dos deuses, que ajude os troianos por um tempo”, ele disse.",
+          "words": [
+            {
+              "id": "please",
+              "match": "Please",
+              "meaning": "por favor"
+            },
+            {
+              "id": "ask",
+              "match": "ask",
+              "meaning": "peça a"
+            },
+            {
+              "id": "zeus",
+              "match": "Zeus",
+              "meaning": "Zeus"
+            },
+            {
+              "id": "the-king",
+              "match": "the king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "of-the-gods",
+              "match": "of the gods",
+              "meaning": "dos deuses"
+            },
+            {
+              "id": "to-help",
+              "match": "to help",
+              "meaning": "que ajude"
+            },
+            {
+              "id": "the-trojans",
+              "match": "the Trojans",
+              "meaning": "os troianos"
+            },
+            {
+              "id": "for-a-while",
+              "match": "for a while",
+              "meaning": "por um tempo"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "if-the-greeks-start-losing",
+          "en": "“If the Greeks start losing, Agamemnon will understand how much he needs me.”",
+          "pt": "“Se os gregos começarem a perder, Agamêmnon vai entender o quanto precisa de mim.”",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "se"
+            },
+            {
+              "id": "the-greeks",
+              "match": "the Greeks",
+              "meaning": "os gregos"
+            },
+            {
+              "id": "start-losing",
+              "match": "start losing",
+              "meaning": "começarem a perder"
+            },
+            {
+              "id": "agamemnon",
+              "match": "Agamemnon",
+              "meaning": "Agamêmnon"
+            },
+            {
+              "id": "will-understand",
+              "match": "will understand",
+              "meaning": "vai entender"
+            },
+            {
+              "id": "how-much",
+              "match": "how much",
+              "meaning": "o quanto"
+            },
+            {
+              "id": "he-needs-me",
+              "match": "he needs me",
+              "meaning": "ele precisa de mim"
+            }
+          ]
+        },
+        {
+          "id": "thetis-looked-worried-because-this",
+          "en": "Thetis looked worried, because this wish could bring trouble to many people.",
+          "pt": "Tétis pareceu preocupada, porque esse desejo podia trazer sofrimento a muita gente.",
+          "words": [
+            {
+              "id": "thetis",
+              "match": "Thetis",
+              "meaning": "Tétis"
+            },
+            {
+              "id": "looked-worried",
+              "match": "looked worried",
+              "meaning": "pareceu preocupada"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "this-wish",
+              "match": "this wish",
+              "meaning": "este desejo"
+            },
+            {
+              "id": "could-bring",
+              "match": "could bring",
+              "meaning": "poderia trazer"
+            },
+            {
+              "id": "trouble",
+              "match": "trouble",
+              "meaning": "problemas"
+            },
+            {
+              "id": "to-many-people",
+              "match": "to many people",
+              "meaning": "para muitas pessoas"
+            }
+          ]
+        },
+        {
+          "id": "still-she-loved-her-son",
+          "en": "Still, she loved her son, so she flew up to Mount Olympus, the home of the gods.",
+          "pt": "Mesmo assim, ela amava o filho, por isso voou até o monte Olimpo, a morada dos deuses.",
+          "words": [
+            {
+              "id": "still",
+              "match": "Still",
+              "meaning": "mesmo assim"
+            },
+            {
+              "id": "she-loved",
+              "match": "she loved",
+              "meaning": "ela amava"
+            },
+            {
+              "id": "her-son",
+              "match": "her son",
+              "meaning": "o filho dela"
+            },
+            {
+              "id": "so",
+              "match": "so",
+              "meaning": "por isso"
+            },
+            {
+              "id": "she-flew-up",
+              "match": "she flew up",
+              "meaning": "ela voou para o alto"
+            },
+            {
+              "id": "to-mount-olympus",
+              "match": "to Mount Olympus",
+              "meaning": "até o monte Olimpo"
+            },
+            {
+              "id": "the-home",
+              "match": "the home",
+              "meaning": "o lar"
+            },
+            {
+              "id": "of-the-gods",
+              "match": "of the gods",
+              "meaning": "dos deuses"
+            }
+          ]
+        },
+        {
+          "id": "zeus-listened-to-her-and",
+          "en": "Zeus listened to her and nodded his great head.",
+          "pt": "Zeus a escutou e concordou com a enorme cabeça.",
+          "words": [
+            {
+              "id": "zeus",
+              "match": "Zeus",
+              "meaning": "Zeus"
+            },
+            {
+              "id": "listened-to-her",
+              "match": "listened to her",
+              "meaning": "a escutou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "nodded",
+              "match": "nodded",
+              "meaning": "balançou (dizendo que sim)"
+            },
+            {
+              "id": "his-great-head",
+              "match": "his great head",
+              "meaning": "sua enorme cabeça"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hectors-helmet",
+      "title": "Hector’s Helmet",
+      "titlePt": "O elmo de Heitor",
+      "image": "hectors-helmet",
+      "sentences": [
+        {
+          "id": "meanwhile-hector-came-back-to",
+          "en": "Meanwhile, Hector came back to the city for a short rest.",
+          "pt": "Enquanto isso, Heitor voltou à cidade para um breve descanso.",
+          "words": [
+            {
+              "id": "meanwhile",
+              "match": "Meanwhile",
+              "meaning": "enquanto isso"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "came-back",
+              "match": "came back",
+              "meaning": "voltou"
+            },
+            {
+              "id": "to-the-city",
+              "match": "to the city",
+              "meaning": "para a cidade"
+            },
+            {
+              "id": "for-a-short-rest",
+              "match": "for a short rest",
+              "meaning": "para um breve descanso"
+            }
+          ]
+        },
+        {
+          "id": "he-found-his-wife-andromache",
+          "en": "He found his wife, Andromache, crying on the high wall with their baby son.",
+          "pt": "Ele encontrou a esposa, Andrômaca, chorando no alto da muralha, com o filhinho deles.",
+          "words": [
+            {
+              "id": "he-found",
+              "match": "He found",
+              "meaning": "ele encontrou"
+            },
+            {
+              "id": "his-wife",
+              "match": "his wife",
+              "meaning": "sua esposa"
+            },
+            {
+              "id": "andromache",
+              "match": "Andromache",
+              "meaning": "Andrômaca"
+            },
+            {
+              "id": "crying",
+              "match": "crying",
+              "meaning": "chorando"
+            },
+            {
+              "id": "on-the-high-wall",
+              "match": "on the high wall",
+              "meaning": "na muralha alta"
+            },
+            {
+              "id": "with-their-baby-son",
+              "match": "with their baby son",
+              "meaning": "com o filho bebê deles"
+            }
+          ]
+        },
+        {
+          "id": "stay-here-with-us-she",
+          "en": "“Stay here with us,” she begged. “If you die, we will have nobody.”",
+          "pt": "“Fique aqui conosco”, ela implorou. “Se você morrer, não teremos ninguém.”",
+          "words": [
+            {
+              "id": "stay",
+              "match": "Stay",
+              "meaning": "fique"
+            },
+            {
+              "id": "here",
+              "match": "here",
+              "meaning": "aqui"
+            },
+            {
+              "id": "with-us",
+              "match": "with us",
+              "meaning": "conosco"
+            },
+            {
+              "id": "she-begged",
+              "match": "she begged",
+              "meaning": "ela implorou"
+            },
+            {
+              "id": "if-you-die",
+              "match": "If you die",
+              "meaning": "se você morrer"
+            },
+            {
+              "id": "we-will-have",
+              "match": "we will have",
+              "meaning": "nós vamos ter"
+            },
+            {
+              "id": "nobody",
+              "match": "nobody",
+              "meaning": "ninguém"
+            }
+          ]
+        },
+        {
+          "id": "i-cant-hide-while-others",
+          "en": "“I can’t hide while others fight for our city,” said Hector gently.",
+          "pt": "“Não posso me esconder enquanto outros lutam pela nossa cidade”, disse Heitor com doçura.",
+          "words": [
+            {
+              "id": "i-cant-hide",
+              "match": "I can’t hide",
+              "meaning": "não posso me esconder"
+            },
+            {
+              "id": "while",
+              "match": "while",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "others",
+              "match": "others",
+              "meaning": "outros"
+            },
+            {
+              "id": "fight",
+              "match": "fight",
+              "meaning": "lutam"
+            },
+            {
+              "id": "for-our-city",
+              "match": "for our city",
+              "meaning": "pela nossa cidade"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "gently",
+              "match": "gently",
+              "meaning": "com delicadeza"
+            }
+          ]
+        },
+        {
+          "id": "then-he-held-out-his",
+          "en": "Then he held out his arms to take the baby.",
+          "pt": "Então ele estendeu os braços para pegar o bebê.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-held-out",
+              "match": "he held out",
+              "meaning": "ele estendeu"
+            },
+            {
+              "id": "his-arms",
+              "match": "his arms",
+              "meaning": "os braços"
+            },
+            {
+              "id": "to-take",
+              "match": "to take",
+              "meaning": "para pegar"
+            },
+            {
+              "id": "the-baby",
+              "match": "the baby",
+              "meaning": "o bebê"
+            }
+          ]
+        },
+        {
+          "id": "but-the-little-boy-screamed",
+          "en": "But the little boy screamed and turned away.",
+          "pt": "Mas o menininho gritou e virou o rosto.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "the-little-boy",
+              "match": "the little boy",
+              "meaning": "o menininho"
+            },
+            {
+              "id": "screamed",
+              "match": "screamed",
+              "meaning": "gritou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "turned-away",
+              "match": "turned away",
+              "meaning": "se virou para o outro lado"
+            }
+          ]
+        },
+        {
+          "id": "he-was-frightened-by-his",
+          "en": "He was frightened by his father’s shining helmet and its long red plume.",
+          "pt": "Ele se assustou com o elmo brilhante do pai e o longo penacho vermelho.",
+          "words": [
+            {
+              "id": "he-was-frightened",
+              "match": "He was frightened",
+              "meaning": "ele se assustou"
+            },
+            {
+              "id": "by-his-fathers-shining-helmet",
+              "match": "by his father’s shining helmet",
+              "meaning": "com o elmo brilhante do pai (capacete de guerreiro)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "its-long-red-plume",
+              "match": "its long red plume",
+              "meaning": "o longo penacho vermelho dele (enfeite no alto do elmo)"
+            }
+          ]
+        },
+        {
+          "id": "hector-and-andromache-couldnt-help",
+          "en": "Hector and Andromache couldn’t help laughing.",
+          "pt": "Heitor e Andrômaca não conseguiram segurar o riso.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "andromache",
+              "match": "Andromache",
+              "meaning": "Andrômaca"
+            },
+            {
+              "id": "couldnt-help-laughing",
+              "match": "couldn’t help laughing",
+              "meaning": "não conseguiram segurar o riso"
+            }
+          ]
+        },
+        {
+          "id": "hector-took-off-the-helmet",
+          "en": "Hector took off the helmet, put it on the ground, and kissed his son.",
+          "pt": "Heitor tirou o elmo, colocou-o no chão e beijou o filho.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "took-off",
+              "match": "took off",
+              "meaning": "tirou"
+            },
+            {
+              "id": "the-helmet",
+              "match": "the helmet",
+              "meaning": "o elmo"
+            },
+            {
+              "id": "put-it",
+              "match": "put it",
+              "meaning": "o colocou"
+            },
+            {
+              "id": "on-the-ground",
+              "match": "on the ground",
+              "meaning": "no chão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "kissed",
+              "match": "kissed",
+              "meaning": "beijou"
+            },
+            {
+              "id": "his-son",
+              "match": "his son",
+              "meaning": "o filho dele"
+            }
+          ]
+        },
+        {
+          "id": "may-he-grow-up-to",
+          "en": "“May he grow up to be even braver than I am,” he prayed.",
+          "pt": "“Que ele cresça e seja ainda mais corajoso do que eu”, rezou.",
+          "words": [
+            {
+              "id": "may-he-grow-up",
+              "match": "May he grow up",
+              "meaning": "que ele cresça"
+            },
+            {
+              "id": "to-be",
+              "match": "to be",
+              "meaning": "para ser"
+            },
+            {
+              "id": "even-braver",
+              "match": "even braver",
+              "meaning": "ainda mais corajoso"
+            },
+            {
+              "id": "than-i-am",
+              "match": "than I am",
+              "meaning": "do que eu"
+            },
+            {
+              "id": "he-prayed",
+              "match": "he prayed",
+              "meaning": "ele rezou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-visitors",
+      "title": "Three Visitors",
+      "titlePt": "Três visitantes",
+      "image": "three-visitors",
+      "sentences": [
+        {
+          "id": "after-that-the-war-went",
+          "en": "After that, the war went badly for the Greeks.",
+          "pt": "Depois disso, a guerra foi mal para os gregos.",
+          "words": [
+            {
+              "id": "after-that",
+              "match": "After that",
+              "meaning": "depois disso"
+            },
+            {
+              "id": "the-war",
+              "match": "the war",
+              "meaning": "a guerra"
+            },
+            {
+              "id": "went-badly",
+              "match": "went badly",
+              "meaning": "foi mal"
+            },
+            {
+              "id": "for-the-greeks",
+              "match": "for the Greeks",
+              "meaning": "para os gregos"
+            }
+          ]
+        },
+        {
+          "id": "the-trojans-pushed-them-back",
+          "en": "The Trojans pushed them back toward the beach, closer and closer to their ships.",
+          "pt": "Os troianos os empurraram de volta para a praia, cada vez mais perto dos navios.",
+          "words": [
+            {
+              "id": "the-trojans",
+              "match": "The Trojans",
+              "meaning": "os troianos"
+            },
+            {
+              "id": "pushed-them-back",
+              "match": "pushed them back",
+              "meaning": "os empurraram de volta"
+            },
+            {
+              "id": "toward-the-beach",
+              "match": "toward the beach",
+              "meaning": "em direção à praia"
+            },
+            {
+              "id": "closer-and-closer",
+              "match": "closer and closer",
+              "meaning": "cada vez mais perto"
+            },
+            {
+              "id": "to-their-ships",
+              "match": "to their ships",
+              "meaning": "dos navios deles"
+            }
+          ]
+        },
+        {
+          "id": "one-night-agamemnon-admitted-that",
+          "en": "One night, Agamemnon admitted that he had made a mistake.",
+          "pt": "Certa noite, Agamêmnon admitiu que tinha cometido um erro.",
+          "words": [
+            {
+              "id": "one-night",
+              "match": "One night",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "agamemnon",
+              "match": "Agamemnon",
+              "meaning": "Agamêmnon"
+            },
+            {
+              "id": "admitted",
+              "match": "admitted",
+              "meaning": "admitiu"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-had-made-a-mistake",
+              "match": "he had made a mistake",
+              "meaning": "ele tinha cometido um erro"
+            }
+          ]
+        },
+        {
+          "id": "he-sent-three-visitors-to",
+          "en": "He sent three visitors to Achilles: clever Odysseus, mighty Ajax, and old Phoenix, who had taught Achilles as a boy.",
+          "pt": "Ele mandou três visitantes até Aquiles: o esperto Odisseu, o poderoso Ájax e o velho Fênix, que tinha sido professor de Aquiles na infância.",
+          "words": [
+            {
+              "id": "he-sent",
+              "match": "He sent",
+              "meaning": "ele mandou"
+            },
+            {
+              "id": "three-visitors",
+              "match": "three visitors",
+              "meaning": "três visitantes"
+            },
+            {
+              "id": "to-achilles",
+              "match": "to Achilles",
+              "meaning": "até Aquiles"
+            },
+            {
+              "id": "clever-odysseus",
+              "match": "clever Odysseus",
+              "meaning": "o esperto Odisseu",
+              "phonemes": "klˈɛvəɹ Odˈɪsiəs"
+            },
+            {
+              "id": "mighty-ajax",
+              "match": "mighty Ajax",
+              "meaning": "o poderoso Ájax"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "old-phoenix",
+              "match": "old Phoenix",
+              "meaning": "o velho Fênix"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "had-taught",
+              "match": "had taught",
+              "meaning": "tinha ensinado"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles",
+              "occurrence": 2
+            },
+            {
+              "id": "as-a-boy",
+              "match": "as a boy",
+              "meaning": "quando ele era menino"
+            }
+          ],
+          "speech": "He sent three visitors to Achilles: clever [Odysseus](/Odˈɪsiəs/), mighty Ajax, and old Phoenix, who had taught Achilles as a boy."
+        },
+        {
+          "id": "they-found-achilles-playing-the",
+          "en": "They found Achilles playing the lyre and singing about heroes of long ago.",
+          "pt": "Eles encontraram Aquiles tocando lira e cantando sobre heróis de antigamente.",
+          "words": [
+            {
+              "id": "they-found",
+              "match": "They found",
+              "meaning": "eles encontraram"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "playing",
+              "match": "playing",
+              "meaning": "tocando"
+            },
+            {
+              "id": "the-lyre",
+              "match": "the lyre",
+              "meaning": "a lira (instrumento de cordas, como uma pequena harpa)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "singing-about",
+              "match": "singing about",
+              "meaning": "cantando sobre"
+            },
+            {
+              "id": "heroes",
+              "match": "heroes",
+              "meaning": "heróis"
+            },
+            {
+              "id": "of-long-ago",
+              "match": "of long ago",
+              "meaning": "de muito tempo atrás"
+            }
+          ]
+        },
+        {
+          "id": "the-king-will-give-briseis",
+          "en": "“The king will give Briseis back, with gold, horses, and many other gifts,” said Odysseus. “Come back and save us!”",
+          "pt": "“O rei vai devolver Briseida, com ouro, cavalos e muitos outros presentes”, disse Odisseu. “Volte e nos salve!”",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "will-give-briseis-back",
+              "match": "will give Briseis back",
+              "meaning": "vai devolver Briseida",
+              "phonemes": "wɪl ɡˈɪv bɹIsˈiɪs bˈæk"
+            },
+            {
+              "id": "with-gold",
+              "match": "with gold",
+              "meaning": "com ouro"
+            },
+            {
+              "id": "horses",
+              "match": "horses",
+              "meaning": "cavalos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "many-other-gifts",
+              "match": "many other gifts",
+              "meaning": "muitos outros presentes"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "odysseus",
+              "match": "Odysseus",
+              "meaning": "Odisseu",
+              "phonemes": "Odˈɪsiəs"
+            },
+            {
+              "id": "come-back",
+              "match": "Come back",
+              "meaning": "volte"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "save-us",
+              "match": "save us",
+              "meaning": "salve-nos"
+            }
+          ],
+          "speech": "“The king will give [Briseis](/bɹIsˈiɪs/) back, with gold, horses, and many other gifts,” said [Odysseus](/Odˈɪsiəs/). “Come back and save us!”"
+        },
+        {
+          "id": "achilles-welcomed-them-as-friends",
+          "en": "Achilles welcomed them as friends, but he shook his head.",
+          "pt": "Aquiles os recebeu como amigos, mas balançou a cabeça.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "welcomed-them",
+              "match": "welcomed them",
+              "meaning": "os recebeu bem"
+            },
+            {
+              "id": "as-friends",
+              "match": "as friends",
+              "meaning": "como amigos"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-shook-his-head",
+              "match": "he shook his head",
+              "meaning": "ele balançou a cabeça (dizendo que não)"
+            }
+          ]
+        },
+        {
+          "id": "my-mother-once-told-me",
+          "en": "“My mother once told me that I have two roads in front of me,” he said.",
+          "pt": "“Minha mãe me disse uma vez que eu tenho dois caminhos pela frente”, ele disse.",
+          "words": [
+            {
+              "id": "my-mother",
+              "match": "My mother",
+              "meaning": "minha mãe"
+            },
+            {
+              "id": "once",
+              "match": "once",
+              "meaning": "uma vez"
+            },
+            {
+              "id": "told-me",
+              "match": "told me",
+              "meaning": "me disse"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "i-have",
+              "match": "I have",
+              "meaning": "eu tenho"
+            },
+            {
+              "id": "two-roads",
+              "match": "two roads",
+              "meaning": "dois caminhos"
+            },
+            {
+              "id": "in-front-of-me",
+              "match": "in front of me",
+              "meaning": "na minha frente"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "if-i-stay-and-fight",
+          "en": "“If I stay and fight, I will die young, but people will remember my name forever.”",
+          "pt": "“Se eu ficar e lutar, vou morrer jovem, mas as pessoas vão se lembrar do meu nome para sempre.”",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "se"
+            },
+            {
+              "id": "i-stay",
+              "match": "I stay",
+              "meaning": "eu ficar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "fight",
+              "match": "fight",
+              "meaning": "lutar"
+            },
+            {
+              "id": "i-will-die",
+              "match": "I will die",
+              "meaning": "eu vou morrer"
+            },
+            {
+              "id": "young",
+              "match": "young",
+              "meaning": "jovem"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "people",
+              "match": "people",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "will-remember",
+              "match": "will remember",
+              "meaning": "vão se lembrar"
+            },
+            {
+              "id": "my-name",
+              "match": "my name",
+              "meaning": "meu nome"
+            },
+            {
+              "id": "forever",
+              "match": "forever",
+              "meaning": "para sempre"
+            }
+          ]
+        },
+        {
+          "id": "if-i-go-home-i",
+          "en": "“If I go home, I will live a long, quiet life.”",
+          "pt": "“Se eu voltar para casa, vou ter uma vida longa e tranquila.”",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "se"
+            },
+            {
+              "id": "i-go-home",
+              "match": "I go home",
+              "meaning": "eu for para casa"
+            },
+            {
+              "id": "i-will-live",
+              "match": "I will live",
+              "meaning": "eu vou viver"
+            },
+            {
+              "id": "a-long-quiet-life",
+              "match": "a long, quiet life",
+              "meaning": "uma vida longa e tranquila"
+            }
+          ]
+        },
+        {
+          "id": "why-should-i-die-for",
+          "en": "“Why should I die for a king who doesn’t respect me?”",
+          "pt": "“Por que eu deveria morrer por um rei que não me respeita?”",
+          "words": [
+            {
+              "id": "why",
+              "match": "Why",
+              "meaning": "por que"
+            },
+            {
+              "id": "should-i-die",
+              "match": "should I die",
+              "meaning": "eu deveria morrer"
+            },
+            {
+              "id": "for-a-king",
+              "match": "for a king",
+              "meaning": "por um rei"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "doesnt-respect-me",
+              "match": "doesn’t respect me",
+              "meaning": "não me respeita"
+            }
+          ]
+        },
+        {
+          "id": "the-three-men-went-back",
+          "en": "The three men went back sadly without him.",
+          "pt": "Os três homens voltaram tristes, sem ele.",
+          "words": [
+            {
+              "id": "the-three-men",
+              "match": "The three men",
+              "meaning": "os três homens"
+            },
+            {
+              "id": "went-back",
+              "match": "went back",
+              "meaning": "voltaram"
+            },
+            {
+              "id": "sadly",
+              "match": "sadly",
+              "meaning": "tristes"
+            },
+            {
+              "id": "without-him",
+              "match": "without him",
+              "meaning": "sem ele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire-at-the-ships",
+      "title": "Fire at the Ships",
+      "titlePt": "Fogo nos navios",
+      "image": "fire-at-the-ships",
+      "sentences": [
+        {
+          "id": "soon-hector-broke-through-the",
+          "en": "Soon Hector broke through the wall that the Greeks had built around their camp.",
+          "pt": "Logo Heitor rompeu o muro que os gregos tinham construído em volta do acampamento.",
+          "words": [
+            {
+              "id": "soon",
+              "match": "Soon",
+              "meaning": "logo"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "broke-through",
+              "match": "broke through",
+              "meaning": "atravessou quebrando"
+            },
+            {
+              "id": "the-wall",
+              "match": "the wall",
+              "meaning": "o muro"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "the-greeks",
+              "match": "the Greeks",
+              "meaning": "os gregos"
+            },
+            {
+              "id": "had-built",
+              "match": "had built",
+              "meaning": "tinham construído"
+            },
+            {
+              "id": "around-their-camp",
+              "match": "around their camp",
+              "meaning": "em volta do acampamento deles"
+            }
+          ]
+        },
+        {
+          "id": "before-long-one-of-the",
+          "en": "Before long, one of the ships was on fire.",
+          "pt": "Em pouco tempo, um dos navios estava em chamas.",
+          "words": [
+            {
+              "id": "before-long",
+              "match": "Before long",
+              "meaning": "em pouco tempo"
+            },
+            {
+              "id": "one-of-the-ships",
+              "match": "one of the ships",
+              "meaning": "um dos navios"
+            },
+            {
+              "id": "was-on-fire",
+              "match": "was on fire",
+              "meaning": "estava pegando fogo"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-ran-to-achilles-with",
+          "en": "Patroclus ran to Achilles with tears running down his face.",
+          "pt": "Pátroclo correu até Aquiles com lágrimas escorrendo pelo rosto.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "ran",
+              "match": "ran",
+              "meaning": "correu"
+            },
+            {
+              "id": "to-achilles",
+              "match": "to Achilles",
+              "meaning": "até Aquiles"
+            },
+            {
+              "id": "with-tears",
+              "match": "with tears",
+              "meaning": "com lágrimas"
+            },
+            {
+              "id": "running-down",
+              "match": "running down",
+              "meaning": "escorrendo por"
+            },
+            {
+              "id": "his-face",
+              "match": "his face",
+              "meaning": "o rosto dele"
+            }
+          ]
+        },
+        {
+          "id": "our-friends-are-hurt-and",
+          "en": "“Our friends are hurt, and the ships are burning!” he cried.",
+          "pt": "“Nossos amigos estão feridos, e os navios estão queimando!”, ele gritou.",
+          "words": [
+            {
+              "id": "our-friends",
+              "match": "Our friends",
+              "meaning": "nossos amigos"
+            },
+            {
+              "id": "are-hurt",
+              "match": "are hurt",
+              "meaning": "estão feridos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-ships",
+              "match": "the ships",
+              "meaning": "os navios"
+            },
+            {
+              "id": "are-burning",
+              "match": "are burning",
+              "meaning": "estão queimando"
+            },
+            {
+              "id": "he-cried",
+              "match": "he cried",
+              "meaning": "ele gritou"
+            }
+          ]
+        },
+        {
+          "id": "is-your-anger-more-important",
+          "en": "“Is your anger more important than their lives?”",
+          "pt": "“A sua raiva é mais importante do que a vida deles?”",
+          "words": [
+            {
+              "id": "is",
+              "match": "Is",
+              "meaning": "é"
+            },
+            {
+              "id": "your-anger",
+              "match": "your anger",
+              "meaning": "a sua raiva"
+            },
+            {
+              "id": "more-important",
+              "match": "more important",
+              "meaning": "mais importante"
+            },
+            {
+              "id": "than-their-lives",
+              "match": "than their lives",
+              "meaning": "do que a vida deles"
+            }
+          ]
+        },
+        {
+          "id": "achilles-turned-away-but-he",
+          "en": "Achilles turned away, but he could not stop looking at the smoke.",
+          "pt": "Aquiles virou o rosto, mas não conseguia parar de olhar para a fumaça.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "turned-away",
+              "match": "turned away",
+              "meaning": "virou o rosto"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-could-not-stop",
+              "match": "he could not stop",
+              "meaning": "ele não conseguia parar"
+            },
+            {
+              "id": "looking-at",
+              "match": "looking at",
+              "meaning": "de olhar para"
+            },
+            {
+              "id": "the-smoke",
+              "match": "the smoke",
+              "meaning": "a fumaça"
+            }
+          ]
+        },
+        {
+          "id": "i-swore-that-i-would",
+          "en": "“I swore that I would not fight until the battle reached my own ships,” he said.",
+          "pt": "“Jurei que não lutaria até a batalha chegar aos meus próprios navios”, ele disse.",
+          "words": [
+            {
+              "id": "i-swore",
+              "match": "I swore",
+              "meaning": "eu jurei"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "i-would-not-fight",
+              "match": "I would not fight",
+              "meaning": "eu não lutaria"
+            },
+            {
+              "id": "until",
+              "match": "until",
+              "meaning": "até que"
+            },
+            {
+              "id": "the-battle",
+              "match": "the battle",
+              "meaning": "a batalha"
+            },
+            {
+              "id": "reached",
+              "match": "reached",
+              "meaning": "chegasse a"
+            },
+            {
+              "id": "my-own-ships",
+              "match": "my own ships",
+              "meaning": "meus próprios navios"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "then-let-me-go-in",
+          "en": "“Then let me go in your place,” said Patroclus. “Lend me your armor.”",
+          "pt": "“Então me deixe ir no seu lugar”, disse Pátroclo. “Me empreste a sua armadura.”",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "let-me-go",
+              "match": "let me go",
+              "meaning": "me deixe ir"
+            },
+            {
+              "id": "in-your-place",
+              "match": "in your place",
+              "meaning": "no seu lugar"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "lend-me",
+              "match": "Lend me",
+              "meaning": "me empreste"
+            },
+            {
+              "id": "your-armor",
+              "match": "your armor",
+              "meaning": "a sua armadura"
+            }
+          ]
+        },
+        {
+          "id": "if-the-trojans-think-that",
+          "en": "“If the Trojans think that I am you, they will run away.”",
+          "pt": "“Se os troianos pensarem que eu sou você, eles vão fugir.”",
+          "words": [
+            {
+              "id": "if",
+              "match": "If",
+              "meaning": "se"
+            },
+            {
+              "id": "the-trojans",
+              "match": "the Trojans",
+              "meaning": "os troianos"
+            },
+            {
+              "id": "think",
+              "match": "think",
+              "meaning": "pensarem"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "i-am-you",
+              "match": "I am you",
+              "meaning": "eu sou você"
+            },
+            {
+              "id": "they-will-run-away",
+              "match": "they will run away",
+              "meaning": "eles vão fugir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-armor",
+      "title": "The Armor",
+      "titlePt": "A armadura",
+      "image": "the-armor",
+      "sentences": [
+        {
+          "id": "achilles-thought-for-a-long",
+          "en": "Achilles thought for a long time, and at last he agreed.",
+          "pt": "Aquiles pensou por muito tempo e, por fim, concordou.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "thought",
+              "match": "thought",
+              "meaning": "pensou"
+            },
+            {
+              "id": "for-a-long-time",
+              "match": "for a long time",
+              "meaning": "por muito tempo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "at-last",
+              "match": "at last",
+              "meaning": "por fim"
+            },
+            {
+              "id": "he-agreed",
+              "match": "he agreed",
+              "meaning": "ele concordou"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-put-on-the-bronze",
+          "en": "Patroclus put on the bronze armor that everyone in Troy had learned to fear.",
+          "pt": "Pátroclo vestiu a armadura de bronze que todos em Troia tinham aprendido a temer.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "put-on",
+              "match": "put on",
+              "meaning": "vestiu"
+            },
+            {
+              "id": "the-bronze-armor",
+              "match": "the bronze armor",
+              "meaning": "a armadura de bronze"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "in-troy",
+              "match": "in Troy",
+              "meaning": "em Troia"
+            },
+            {
+              "id": "had-learned",
+              "match": "had learned",
+              "meaning": "tinham aprendido"
+            },
+            {
+              "id": "to-fear",
+              "match": "to fear",
+              "meaning": "a temer"
+            }
+          ]
+        },
+        {
+          "id": "on-his-head-he-wore",
+          "en": "On his head, he wore the famous helmet with the white plume.",
+          "pt": "Na cabeça, ele usava o famoso elmo de penacho branco.",
+          "words": [
+            {
+              "id": "on-his-head",
+              "match": "On his head",
+              "meaning": "na cabeça"
+            },
+            {
+              "id": "he-wore",
+              "match": "he wore",
+              "meaning": "ele usava"
+            },
+            {
+              "id": "the-famous-helmet",
+              "match": "the famous helmet",
+              "meaning": "o famoso elmo"
+            },
+            {
+              "id": "with-the-white-plume",
+              "match": "with the white plume",
+              "meaning": "com o penacho branco"
+            }
+          ]
+        },
+        {
+          "id": "achilles-gave-him-his-own",
+          "en": "Achilles gave him his own horses and his own soldiers, too.",
+          "pt": "Aquiles também lhe deu os próprios cavalos e os próprios soldados.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "gave-him",
+              "match": "gave him",
+              "meaning": "deu a ele"
+            },
+            {
+              "id": "his-own-horses",
+              "match": "his own horses",
+              "meaning": "os próprios cavalos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "his-own-soldiers",
+              "match": "his own soldiers",
+              "meaning": "os próprios soldados"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "listen-carefully-he-said-holding",
+          "en": "“Listen carefully,” he said, holding his friend by the shoulders.",
+          "pt": "“Escute com atenção”, disse ele, segurando o amigo pelos ombros.",
+          "words": [
+            {
+              "id": "listen",
+              "match": "Listen",
+              "meaning": "escute"
+            },
+            {
+              "id": "carefully",
+              "match": "carefully",
+              "meaning": "com atenção"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "holding",
+              "match": "holding",
+              "meaning": "segurando"
+            },
+            {
+              "id": "his-friend",
+              "match": "his friend",
+              "meaning": "o amigo"
+            },
+            {
+              "id": "by-the-shoulders",
+              "match": "by the shoulders",
+              "meaning": "pelos ombros"
+            }
+          ]
+        },
+        {
+          "id": "drive-the-trojans-away-from",
+          "en": "“Drive the Trojans away from the ships, and then come back at once.”",
+          "pt": "“Afaste os troianos dos navios e depois volte imediatamente.”",
+          "words": [
+            {
+              "id": "drive-the-trojans-away",
+              "match": "Drive the Trojans away",
+              "meaning": "afaste os troianos"
+            },
+            {
+              "id": "from-the-ships",
+              "match": "from the ships",
+              "meaning": "dos navios"
+            },
+            {
+              "id": "and-then",
+              "match": "and then",
+              "meaning": "e depois"
+            },
+            {
+              "id": "come-back",
+              "match": "come back",
+              "meaning": "volte"
+            },
+            {
+              "id": "at-once",
+              "match": "at once",
+              "meaning": "imediatamente"
+            }
+          ]
+        },
+        {
+          "id": "dont-follow-them-to-the",
+          "en": "“Don’t follow them to the city, because without me it’s too dangerous there.”",
+          "pt": "“Não os siga até a cidade, porque sem mim é perigoso demais lá.”",
+          "words": [
+            {
+              "id": "dont-follow-them",
+              "match": "Don’t follow them",
+              "meaning": "não os siga"
+            },
+            {
+              "id": "to-the-city",
+              "match": "to the city",
+              "meaning": "até a cidade"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "without-me",
+              "match": "without me",
+              "meaning": "sem mim"
+            },
+            {
+              "id": "its",
+              "match": "it’s",
+              "meaning": "é"
+            },
+            {
+              "id": "too-dangerous",
+              "match": "too dangerous",
+              "meaning": "perigoso demais"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "lá"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-promised-that-he-would",
+          "en": "Patroclus promised that he would be careful.",
+          "pt": "Pátroclo prometeu que teria cuidado.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "promised",
+              "match": "promised",
+              "meaning": "prometeu"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-would-be-careful",
+              "match": "he would be careful",
+              "meaning": "ele teria cuidado"
+            }
+          ]
+        },
+        {
+          "id": "then-achilles-raised-a-cup",
+          "en": "Then Achilles raised a cup and asked Zeus to bring his friend back safely.",
+          "pt": "Então Aquiles ergueu uma taça e pediu a Zeus que trouxesse o amigo de volta são e salvo.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "raised",
+              "match": "raised",
+              "meaning": "ergueu"
+            },
+            {
+              "id": "a-cup",
+              "match": "a cup",
+              "meaning": "uma taça"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "asked-zeus",
+              "match": "asked Zeus",
+              "meaning": "pediu a Zeus"
+            },
+            {
+              "id": "to-bring-his-friend-back",
+              "match": "to bring his friend back",
+              "meaning": "que trouxesse o amigo de volta"
+            },
+            {
+              "id": "safely",
+              "match": "safely",
+              "meaning": "em segurança"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "too-far",
+      "title": "Too Far",
+      "titlePt": "Longe demais",
+      "image": "too-far",
+      "sentences": [
+        {
+          "id": "when-the-trojans-saw-the",
+          "en": "When the Trojans saw the white plume, they thought that Achilles had returned.",
+          "pt": "Quando os troianos viram o penacho branco, pensaram que Aquiles tinha voltado.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "the-trojans",
+              "match": "the Trojans",
+              "meaning": "os troianos"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viram"
+            },
+            {
+              "id": "the-white-plume",
+              "match": "the white plume",
+              "meaning": "o penacho branco"
+            },
+            {
+              "id": "they-thought",
+              "match": "they thought",
+              "meaning": "eles pensaram"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "had-returned",
+              "match": "had returned",
+              "meaning": "tinha voltado"
+            }
+          ]
+        },
+        {
+          "id": "they-ran-in-terror-and",
+          "en": "They ran in terror, and the fire at the ships was soon put out.",
+          "pt": "Eles fugiram apavorados, e o fogo nos navios logo foi apagado.",
+          "words": [
+            {
+              "id": "they-ran",
+              "match": "They ran",
+              "meaning": "eles correram"
+            },
+            {
+              "id": "in-terror",
+              "match": "in terror",
+              "meaning": "apavorados"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-fire",
+              "match": "the fire",
+              "meaning": "o fogo"
+            },
+            {
+              "id": "at-the-ships",
+              "match": "at the ships",
+              "meaning": "nos navios"
+            },
+            {
+              "id": "was-soon-put-out",
+              "match": "was soon put out",
+              "meaning": "logo foi apagado"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-had-done-exactly-what",
+          "en": "Patroclus had done exactly what he had promised to do.",
+          "pt": "Pátroclo tinha feito exatamente o que havia prometido.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "had-done",
+              "match": "had done",
+              "meaning": "tinha feito"
+            },
+            {
+              "id": "exactly",
+              "match": "exactly",
+              "meaning": "exatamente"
+            },
+            {
+              "id": "what",
+              "match": "what",
+              "meaning": "o que"
+            },
+            {
+              "id": "he-had-promised",
+              "match": "he had promised",
+              "meaning": "ele tinha prometido"
+            },
+            {
+              "id": "to-do",
+              "match": "to do",
+              "meaning": "fazer"
+            }
+          ]
+        },
+        {
+          "id": "but-winning-felt-wonderful-and",
+          "en": "But winning felt wonderful, and he forgot his friend’s warning.",
+          "pt": "Mas vencer era maravilhoso, e ele se esqueceu do aviso do amigo.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "winning",
+              "match": "winning",
+              "meaning": "vencer"
+            },
+            {
+              "id": "felt-wonderful",
+              "match": "felt wonderful",
+              "meaning": "era uma sensação maravilhosa"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-forgot",
+              "match": "he forgot",
+              "meaning": "ele esqueceu"
+            },
+            {
+              "id": "his-friends-warning",
+              "match": "his friend’s warning",
+              "meaning": "o aviso do amigo"
+            }
+          ]
+        },
+        {
+          "id": "he-chased-the-trojans-across",
+          "en": "He chased the Trojans across the plain, right up to the walls of the city.",
+          "pt": "Ele perseguiu os troianos pela planície, até as muralhas da cidade.",
+          "words": [
+            {
+              "id": "he-chased",
+              "match": "He chased",
+              "meaning": "ele perseguiu"
+            },
+            {
+              "id": "the-trojans",
+              "match": "the Trojans",
+              "meaning": "os troianos"
+            },
+            {
+              "id": "across-the-plain",
+              "match": "across the plain",
+              "meaning": "através da planície"
+            },
+            {
+              "id": "right-up-to",
+              "match": "right up to",
+              "meaning": "até junto de"
+            },
+            {
+              "id": "the-walls",
+              "match": "the walls",
+              "meaning": "as muralhas"
+            },
+            {
+              "id": "of-the-city",
+              "match": "of the city",
+              "meaning": "da cidade"
+            }
+          ]
+        },
+        {
+          "id": "three-times-he-tried-to",
+          "en": "Three times he tried to climb the wall, and three times the god Apollo pushed him back.",
+          "pt": "Três vezes ele tentou escalar a muralha, e três vezes o deus Apolo o empurrou para trás.",
+          "words": [
+            {
+              "id": "three-times",
+              "match": "Three times",
+              "meaning": "três vezes"
+            },
+            {
+              "id": "he-tried",
+              "match": "he tried",
+              "meaning": "ele tentou"
+            },
+            {
+              "id": "to-climb",
+              "match": "to climb",
+              "meaning": "escalar"
+            },
+            {
+              "id": "the-wall",
+              "match": "the wall",
+              "meaning": "a muralha"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "three-times-2",
+              "match": "three times",
+              "meaning": "três vezes"
+            },
+            {
+              "id": "the-god-apollo",
+              "match": "the god Apollo",
+              "meaning": "o deus Apolo"
+            },
+            {
+              "id": "pushed-him-back",
+              "match": "pushed him back",
+              "meaning": "o empurrou para trás"
+            }
+          ]
+        },
+        {
+          "id": "then-apollo-struck-him-from",
+          "en": "Then Apollo struck him from behind, and the helmet rolled in the dust under the horses’ feet.",
+          "pt": "Então Apolo o atingiu pelas costas, e o elmo rolou na poeira, debaixo das patas dos cavalos.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "apollo",
+              "match": "Apollo",
+              "meaning": "Apolo"
+            },
+            {
+              "id": "struck-him",
+              "match": "struck him",
+              "meaning": "o atingiu"
+            },
+            {
+              "id": "from-behind",
+              "match": "from behind",
+              "meaning": "por trás"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-helmet",
+              "match": "the helmet",
+              "meaning": "o elmo"
+            },
+            {
+              "id": "rolled",
+              "match": "rolled",
+              "meaning": "rolou"
+            },
+            {
+              "id": "in-the-dust",
+              "match": "in the dust",
+              "meaning": "na poeira"
+            },
+            {
+              "id": "under-the-horses-feet",
+              "match": "under the horses’ feet",
+              "meaning": "debaixo das patas dos cavalos"
+            }
+          ]
+        },
+        {
+          "id": "now-everyone-could-see-that",
+          "en": "Now everyone could see that this was not Achilles.",
+          "pt": "Agora todos podiam ver que aquele não era Aquiles.",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "everyone",
+              "match": "everyone",
+              "meaning": "todos"
+            },
+            {
+              "id": "could-see",
+              "match": "could see",
+              "meaning": "podiam ver"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "this-was-not",
+              "match": "this was not",
+              "meaning": "este não era"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-was-weak-and-alone",
+          "en": "Patroclus was weak and alone when Hector found him, and there he died.",
+          "pt": "Pátroclo estava fraco e sozinho quando Heitor o encontrou, e ali ele morreu.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "estava"
+            },
+            {
+              "id": "weak",
+              "match": "weak",
+              "meaning": "fraco"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "alone",
+              "match": "alone",
+              "meaning": "sozinho"
+            },
+            {
+              "id": "when",
+              "match": "when",
+              "meaning": "quando"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "found-him",
+              "match": "found him",
+              "meaning": "o encontrou"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "ali"
+            },
+            {
+              "id": "he-died",
+              "match": "he died",
+              "meaning": "ele morreu"
+            }
+          ]
+        },
+        {
+          "id": "hector-took-the-armor-as",
+          "en": "Hector took the armor as a prize of war.",
+          "pt": "Heitor levou a armadura como troféu de guerra.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "pegou"
+            },
+            {
+              "id": "the-armor",
+              "match": "the armor",
+              "meaning": "a armadura"
+            },
+            {
+              "id": "as-a-prize",
+              "match": "as a prize",
+              "meaning": "como prêmio"
+            },
+            {
+              "id": "of-war",
+              "match": "of war",
+              "meaning": "de guerra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-terrible-news",
+      "title": "The Terrible News",
+      "titlePt": "A notícia terrível",
+      "image": "the-terrible-news",
+      "sentences": [
+        {
+          "id": "a-young-soldier-ran-back",
+          "en": "A young soldier ran back to the camp to tell Achilles what had happened.",
+          "pt": "Um jovem soldado correu de volta ao acampamento para contar a Aquiles o que tinha acontecido.",
+          "words": [
+            {
+              "id": "a-young-soldier",
+              "match": "A young soldier",
+              "meaning": "um jovem soldado"
+            },
+            {
+              "id": "ran-back",
+              "match": "ran back",
+              "meaning": "correu de volta"
+            },
+            {
+              "id": "to-the-camp",
+              "match": "to the camp",
+              "meaning": "para o acampamento"
+            },
+            {
+              "id": "to-tell-achilles",
+              "match": "to tell Achilles",
+              "meaning": "para contar a Aquiles"
+            },
+            {
+              "id": "what",
+              "match": "what",
+              "meaning": "o que"
+            },
+            {
+              "id": "had-happened",
+              "match": "had happened",
+              "meaning": "tinha acontecido"
+            }
+          ]
+        },
+        {
+          "id": "when-achilles-heard-the-news",
+          "en": "When Achilles heard the news, he fell to his knees.",
+          "pt": "Quando ouviu a notícia, Aquiles caiu de joelhos.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "heard",
+              "match": "heard",
+              "meaning": "ouviu"
+            },
+            {
+              "id": "the-news",
+              "match": "the news",
+              "meaning": "a notícia"
+            },
+            {
+              "id": "he-fell-to-his-knees",
+              "match": "he fell to his knees",
+              "meaning": "ele caiu de joelhos"
+            }
+          ]
+        },
+        {
+          "id": "he-poured-dark-dust-over",
+          "en": "He poured dark dust over his head and cried aloud.",
+          "pt": "Ele despejou poeira escura sobre a cabeça e chorou alto.",
+          "words": [
+            {
+              "id": "he-poured",
+              "match": "He poured",
+              "meaning": "ele despejou"
+            },
+            {
+              "id": "dark-dust",
+              "match": "dark dust",
+              "meaning": "poeira escura"
+            },
+            {
+              "id": "over-his-head",
+              "match": "over his head",
+              "meaning": "sobre a cabeça"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "cried-aloud",
+              "match": "cried aloud",
+              "meaning": "chorou bem alto"
+            }
+          ]
+        },
+        {
+          "id": "his-mother-heard-him-from",
+          "en": "His mother heard him from the bottom of the sea and came at once.",
+          "pt": "A mãe o ouviu do fundo do mar e veio imediatamente.",
+          "words": [
+            {
+              "id": "his-mother",
+              "match": "His mother",
+              "meaning": "a mãe dele"
+            },
+            {
+              "id": "heard-him",
+              "match": "heard him",
+              "meaning": "o ouviu"
+            },
+            {
+              "id": "from-the-bottom",
+              "match": "from the bottom",
+              "meaning": "do fundo"
+            },
+            {
+              "id": "of-the-sea",
+              "match": "of the sea",
+              "meaning": "do mar"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "came",
+              "match": "came",
+              "meaning": "veio"
+            },
+            {
+              "id": "at-once",
+              "match": "at once",
+              "meaning": "imediatamente"
+            }
+          ]
+        },
+        {
+          "id": "patroclus-went-to-fight-because",
+          "en": "“Patroclus went to fight because I did not,” he said.",
+          "pt": "“Pátroclo foi lutar porque eu não fui”, ele disse.",
+          "words": [
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "went-to-fight",
+              "match": "went to fight",
+              "meaning": "foi lutar"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "i-did-not",
+              "match": "I did not",
+              "meaning": "eu não fui"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "my-anger-was-as-sweet",
+          "en": "“My anger was as sweet as honey, but it filled my heart like smoke.”",
+          "pt": "“Minha raiva era doce como mel, mas encheu meu coração como fumaça.”",
+          "words": [
+            {
+              "id": "my-anger",
+              "match": "My anger",
+              "meaning": "minha raiva"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "as-sweet-as-honey",
+              "match": "as sweet as honey",
+              "meaning": "tão doce quanto mel"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-filled",
+              "match": "it filled",
+              "meaning": "ela encheu"
+            },
+            {
+              "id": "my-heart",
+              "match": "my heart",
+              "meaning": "meu coração"
+            },
+            {
+              "id": "like-smoke",
+              "match": "like smoke",
+              "meaning": "como fumaça"
+            }
+          ]
+        },
+        {
+          "id": "now-i-am-going-to",
+          "en": "“Now I am going to fight Hector.”",
+          "pt": "“Agora vou lutar contra Heitor.”",
+          "words": [
+            {
+              "id": "now",
+              "match": "Now",
+              "meaning": "agora"
+            },
+            {
+              "id": "i-am-going-to-fight",
+              "match": "I am going to fight",
+              "meaning": "vou lutar contra"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            }
+          ]
+        },
+        {
+          "id": "my-son-thetis-whispered-if",
+          "en": "“My son,” Thetis whispered, “if Hector dies, your own death will not be far away.”",
+          "pt": "“Meu filho”, Tétis sussurrou, “se Heitor morrer, a sua própria morte não estará longe.”",
+          "words": [
+            {
+              "id": "my-son",
+              "match": "My son",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "thetis",
+              "match": "Thetis",
+              "meaning": "Tétis"
+            },
+            {
+              "id": "whispered",
+              "match": "whispered",
+              "meaning": "sussurrou"
+            },
+            {
+              "id": "if",
+              "match": "if",
+              "meaning": "se"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "dies",
+              "match": "dies",
+              "meaning": "morrer"
+            },
+            {
+              "id": "your-own-death",
+              "match": "your own death",
+              "meaning": "a sua própria morte"
+            },
+            {
+              "id": "will-not-be",
+              "match": "will not be",
+              "meaning": "não vai estar"
+            },
+            {
+              "id": "far-away",
+              "match": "far away",
+              "meaning": "longe"
+            }
+          ]
+        },
+        {
+          "id": "i-know-said-achilles-but",
+          "en": "“I know,” said Achilles, “but I cannot sit here while the man who killed my friend is alive.”",
+          "pt": "“Eu sei”, disse Aquiles, “mas não posso ficar sentado aqui enquanto o homem que matou meu amigo está vivo.”",
+          "words": [
+            {
+              "id": "i-know",
+              "match": "I know",
+              "meaning": "eu sei"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "i-cannot-sit",
+              "match": "I cannot sit",
+              "meaning": "não posso ficar sentado"
+            },
+            {
+              "id": "here",
+              "match": "here",
+              "meaning": "aqui"
+            },
+            {
+              "id": "while",
+              "match": "while",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "the-man",
+              "match": "the man",
+              "meaning": "o homem"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "killed",
+              "match": "killed",
+              "meaning": "matou"
+            },
+            {
+              "id": "my-friend",
+              "match": "my friend",
+              "meaning": "meu amigo"
+            },
+            {
+              "id": "is-alive",
+              "match": "is alive",
+              "meaning": "está vivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-great-shield",
+      "title": "The Great Shield",
+      "titlePt": "O grande escudo",
+      "image": "the-great-shield",
+      "sentences": [
+        {
+          "id": "since-achilles-had-no-armor",
+          "en": "Since Achilles had no armor, Thetis went to Hephaestus, the blacksmith of the gods.",
+          "pt": "Como Aquiles não tinha armadura, Tétis foi procurar Hefesto, o ferreiro dos deuses.",
+          "words": [
+            {
+              "id": "since",
+              "match": "Since",
+              "meaning": "como (já que)"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "had-no-armor",
+              "match": "had no armor",
+              "meaning": "não tinha armadura"
+            },
+            {
+              "id": "thetis",
+              "match": "Thetis",
+              "meaning": "Tétis"
+            },
+            {
+              "id": "went-to",
+              "match": "went to",
+              "meaning": "foi até"
+            },
+            {
+              "id": "hephaestus",
+              "match": "Hephaestus",
+              "meaning": "Hefesto"
+            },
+            {
+              "id": "the-blacksmith",
+              "match": "the blacksmith",
+              "meaning": "o ferreiro (quem molda metal no fogo)"
+            },
+            {
+              "id": "of-the-gods",
+              "match": "of the gods",
+              "meaning": "dos deuses"
+            }
+          ]
+        },
+        {
+          "id": "he-worked-all-night-at",
+          "en": "He worked all night at his fire and made new armor for her son.",
+          "pt": "Ele trabalhou a noite toda junto ao fogo e fez uma armadura nova para o filho dela.",
+          "words": [
+            {
+              "id": "he-worked",
+              "match": "He worked",
+              "meaning": "ele trabalhou"
+            },
+            {
+              "id": "all-night",
+              "match": "all night",
+              "meaning": "a noite toda"
+            },
+            {
+              "id": "at-his-fire",
+              "match": "at his fire",
+              "meaning": "junto ao fogo dele"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "made",
+              "match": "made",
+              "meaning": "fez"
+            },
+            {
+              "id": "new-armor",
+              "match": "new armor",
+              "meaning": "uma armadura nova"
+            },
+            {
+              "id": "for-her-son",
+              "match": "for her son",
+              "meaning": "para o filho dela"
+            }
+          ]
+        },
+        {
+          "id": "the-most-wonderful-piece-was",
+          "en": "The most wonderful piece was a huge round shield.",
+          "pt": "A peça mais maravilhosa era um enorme escudo redondo.",
+          "words": [
+            {
+              "id": "the-most-wonderful-piece",
+              "match": "The most wonderful piece",
+              "meaning": "a peça mais maravilhosa"
+            },
+            {
+              "id": "was",
+              "match": "was",
+              "meaning": "era"
+            },
+            {
+              "id": "a-huge-round-shield",
+              "match": "a huge round shield",
+              "meaning": "um enorme escudo redondo"
+            }
+          ]
+        },
+        {
+          "id": "on-it-you-could-see",
+          "en": "On it, you could see the sun, the moon, the stars, and the sea.",
+          "pt": "Nele, dava para ver o sol, a lua, as estrelas e o mar.",
+          "words": [
+            {
+              "id": "on-it",
+              "match": "On it",
+              "meaning": "nele"
+            },
+            {
+              "id": "you-could-see",
+              "match": "you could see",
+              "meaning": "dava para ver"
+            },
+            {
+              "id": "the-sun",
+              "match": "the sun",
+              "meaning": "o sol"
+            },
+            {
+              "id": "the-moon",
+              "match": "the moon",
+              "meaning": "a lua"
+            },
+            {
+              "id": "the-stars",
+              "match": "the stars",
+              "meaning": "as estrelas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-sea",
+              "match": "the sea",
+              "meaning": "o mar"
+            }
+          ]
+        },
+        {
+          "id": "there-was-a-city-at",
+          "en": "There was a city at war, but there was also a city where people were dancing at a wedding.",
+          "pt": "Havia uma cidade em guerra, mas havia também uma cidade onde as pessoas dançavam num casamento.",
+          "words": [
+            {
+              "id": "there-was",
+              "match": "There was",
+              "meaning": "havia"
+            },
+            {
+              "id": "a-city",
+              "match": "a city",
+              "meaning": "uma cidade",
+              "occurrence": 1
+            },
+            {
+              "id": "at-war",
+              "match": "at war",
+              "meaning": "em guerra"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "there-was-also",
+              "match": "there was also",
+              "meaning": "havia também"
+            },
+            {
+              "id": "a-city-2",
+              "match": "a city",
+              "meaning": "uma cidade",
+              "occurrence": 2
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "people",
+              "match": "people",
+              "meaning": "as pessoas"
+            },
+            {
+              "id": "were-dancing",
+              "match": "were dancing",
+              "meaning": "estavam dançando"
+            },
+            {
+              "id": "at-a-wedding",
+              "match": "at a wedding",
+              "meaning": "num casamento"
+            }
+          ]
+        },
+        {
+          "id": "at-dawn-thetis-brought-the",
+          "en": "At dawn, Thetis brought the shining armor to the beach.",
+          "pt": "Ao amanhecer, Tétis levou a armadura reluzente até a praia.",
+          "words": [
+            {
+              "id": "at-dawn",
+              "match": "At dawn",
+              "meaning": "ao amanhecer"
+            },
+            {
+              "id": "thetis",
+              "match": "Thetis",
+              "meaning": "Tétis"
+            },
+            {
+              "id": "brought",
+              "match": "brought",
+              "meaning": "trouxe"
+            },
+            {
+              "id": "the-shining-armor",
+              "match": "the shining armor",
+              "meaning": "a armadura reluzente"
+            },
+            {
+              "id": "to-the-beach",
+              "match": "to the beach",
+              "meaning": "até a praia"
+            }
+          ]
+        },
+        {
+          "id": "then-achilles-called-the-greeks",
+          "en": "Then Achilles called the Greeks together and made peace with Agamemnon.",
+          "pt": "Então Aquiles reuniu os gregos e fez as pazes com Agamêmnon.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "called-the-greeks-together",
+              "match": "called the Greeks together",
+              "meaning": "reuniu os gregos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "made-peace",
+              "match": "made peace",
+              "meaning": "fez as pazes"
+            },
+            {
+              "id": "with-agamemnon",
+              "match": "with Agamemnon",
+              "meaning": "com Agamêmnon"
+            }
+          ]
+        },
+        {
+          "id": "the-king-said-that-he",
+          "en": "The king said that he was sorry, and he sent Briseis back.",
+          "pt": "O rei pediu desculpas e mandou Briseida de volta.",
+          "words": [
+            {
+              "id": "the-king",
+              "match": "The king",
+              "meaning": "o rei"
+            },
+            {
+              "id": "said-that-he-was-sorry",
+              "match": "said that he was sorry",
+              "meaning": "pediu desculpas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-sent-briseis-back",
+              "match": "he sent Briseis back",
+              "meaning": "ele mandou Briseida de volta",
+              "phonemes": "hi sˈɛnt bɹIsˈiɪs bˈæk"
+            }
+          ],
+          "speech": "The king said that he was sorry, and he sent [Briseis](/bɹIsˈiɪs/) back."
+        },
+        {
+          "id": "when-she-heard-that-patroclus",
+          "en": "When she heard that Patroclus was dead, she cried bitterly.",
+          "pt": "Quando soube que Pátroclo tinha morrido, ela chorou amargamente.",
+          "words": [
+            {
+              "id": "when",
+              "match": "When",
+              "meaning": "quando"
+            },
+            {
+              "id": "she-heard",
+              "match": "she heard",
+              "meaning": "ela soube"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "patroclus",
+              "match": "Patroclus",
+              "meaning": "Pátroclo"
+            },
+            {
+              "id": "was-dead",
+              "match": "was dead",
+              "meaning": "estava morto"
+            },
+            {
+              "id": "she-cried",
+              "match": "she cried",
+              "meaning": "ela chorou"
+            },
+            {
+              "id": "bitterly",
+              "match": "bitterly",
+              "meaning": "amargamente"
+            }
+          ]
+        },
+        {
+          "id": "he-was-always-kind-to",
+          "en": "“He was always kind to me,” she said.",
+          "pt": "“Ele sempre foi bondoso comigo”, ela disse.",
+          "words": [
+            {
+              "id": "he-was",
+              "match": "He was",
+              "meaning": "ele foi"
+            },
+            {
+              "id": "always",
+              "match": "always",
+              "meaning": "sempre"
+            },
+            {
+              "id": "kind-to-me",
+              "match": "kind to me",
+              "meaning": "bondoso comigo"
+            },
+            {
+              "id": "she-said",
+              "match": "she said",
+              "meaning": "ela disse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "around-the-walls",
+      "title": "Around the Walls",
+      "titlePt": "Em volta das muralhas",
+      "image": "around-the-walls",
+      "sentences": [
+        {
+          "id": "that-day-achilles-fought-like",
+          "en": "That day, Achilles fought like a fire in a dry forest.",
+          "pt": "Naquele dia, Aquiles lutou como o fogo numa floresta seca.",
+          "words": [
+            {
+              "id": "that-day",
+              "match": "That day",
+              "meaning": "naquele dia"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "fought",
+              "match": "fought",
+              "meaning": "lutou"
+            },
+            {
+              "id": "like",
+              "match": "like",
+              "meaning": "como"
+            },
+            {
+              "id": "a-fire",
+              "match": "a fire",
+              "meaning": "um incêndio"
+            },
+            {
+              "id": "in-a-dry-forest",
+              "match": "in a dry forest",
+              "meaning": "numa floresta seca"
+            }
+          ]
+        },
+        {
+          "id": "the-frightened-trojans-ran-back",
+          "en": "The frightened Trojans ran back into the city and shut the great gates.",
+          "pt": "Os troianos assustados correram de volta para a cidade e fecharam os grandes portões.",
+          "words": [
+            {
+              "id": "the-frightened-trojans",
+              "match": "The frightened Trojans",
+              "meaning": "os troianos assustados"
+            },
+            {
+              "id": "ran-back",
+              "match": "ran back",
+              "meaning": "correram de volta"
+            },
+            {
+              "id": "into-the-city",
+              "match": "into the city",
+              "meaning": "para dentro da cidade"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "shut",
+              "match": "shut",
+              "meaning": "fecharam"
+            },
+            {
+              "id": "the-great-gates",
+              "match": "the great gates",
+              "meaning": "os grandes portões"
+            }
+          ]
+        },
+        {
+          "id": "only-hector-stayed-outside",
+          "en": "Only Hector stayed outside.",
+          "pt": "Só Heitor ficou do lado de fora.",
+          "words": [
+            {
+              "id": "only",
+              "match": "Only",
+              "meaning": "só"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "stayed",
+              "match": "stayed",
+              "meaning": "ficou"
+            },
+            {
+              "id": "outside",
+              "match": "outside",
+              "meaning": "do lado de fora"
+            }
+          ]
+        },
+        {
+          "id": "come-inside-his-parents-shouted",
+          "en": "“Come inside!” his parents shouted from the wall. “You cannot beat him!”",
+          "pt": "“Entre!”, gritaram os pais do alto da muralha. “Você não pode vencê-lo!”",
+          "words": [
+            {
+              "id": "come-inside",
+              "match": "Come inside",
+              "meaning": "entre"
+            },
+            {
+              "id": "his-parents",
+              "match": "his parents",
+              "meaning": "os pais dele"
+            },
+            {
+              "id": "shouted",
+              "match": "shouted",
+              "meaning": "gritaram"
+            },
+            {
+              "id": "from-the-wall",
+              "match": "from the wall",
+              "meaning": "da muralha"
+            },
+            {
+              "id": "you-cannot-beat-him",
+              "match": "You cannot beat him",
+              "meaning": "você não consegue vencê-lo"
+            }
+          ]
+        },
+        {
+          "id": "but-hector-felt-that-it",
+          "en": "But Hector felt that it was his duty to wait.",
+          "pt": "Mas Heitor sentia que era seu dever esperar.",
+          "words": [
+            {
+              "id": "but",
+              "match": "But",
+              "meaning": "mas"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "felt",
+              "match": "felt",
+              "meaning": "sentia"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "it-was",
+              "match": "it was",
+              "meaning": "era"
+            },
+            {
+              "id": "his-duty",
+              "match": "his duty",
+              "meaning": "o dever dele"
+            },
+            {
+              "id": "to-wait",
+              "match": "to wait",
+              "meaning": "esperar"
+            }
+          ]
+        },
+        {
+          "id": "then-he-saw-achilles-coming",
+          "en": "Then he saw Achilles coming across the plain, with his new armor shining like the sun.",
+          "pt": "Então ele viu Aquiles vindo pela planície, com a armadura nova brilhando como o sol.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "he-saw",
+              "match": "he saw",
+              "meaning": "ele viu"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "coming",
+              "match": "coming",
+              "meaning": "vindo"
+            },
+            {
+              "id": "across-the-plain",
+              "match": "across the plain",
+              "meaning": "através da planície"
+            },
+            {
+              "id": "with-his-new-armor",
+              "match": "with his new armor",
+              "meaning": "com a armadura nova"
+            },
+            {
+              "id": "shining",
+              "match": "shining",
+              "meaning": "brilhando"
+            },
+            {
+              "id": "like-the-sun",
+              "match": "like the sun",
+              "meaning": "como o sol"
+            }
+          ]
+        },
+        {
+          "id": "suddenly-even-brave-hector-was",
+          "en": "Suddenly, even brave Hector was afraid, and he began to run.",
+          "pt": "De repente, até o corajoso Heitor sentiu medo e começou a correr.",
+          "words": [
+            {
+              "id": "suddenly",
+              "match": "Suddenly",
+              "meaning": "de repente"
+            },
+            {
+              "id": "even",
+              "match": "even",
+              "meaning": "até mesmo"
+            },
+            {
+              "id": "brave-hector",
+              "match": "brave Hector",
+              "meaning": "o corajoso Heitor"
+            },
+            {
+              "id": "was-afraid",
+              "match": "was afraid",
+              "meaning": "sentiu medo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-began",
+              "match": "he began",
+              "meaning": "ele começou"
+            },
+            {
+              "id": "to-run",
+              "match": "to run",
+              "meaning": "a correr"
+            }
+          ]
+        },
+        {
+          "id": "he-ran-past-the-old",
+          "en": "He ran past the old fig tree, where children used to play before the war.",
+          "pt": "Ele passou correndo pela velha figueira, onde as crianças costumavam brincar antes da guerra.",
+          "words": [
+            {
+              "id": "he-ran-past",
+              "match": "He ran past",
+              "meaning": "ele passou correndo por"
+            },
+            {
+              "id": "the-old-fig-tree",
+              "match": "the old fig tree",
+              "meaning": "a velha figueira (árvore que dá figos)"
+            },
+            {
+              "id": "where",
+              "match": "where",
+              "meaning": "onde"
+            },
+            {
+              "id": "children",
+              "match": "children",
+              "meaning": "as crianças"
+            },
+            {
+              "id": "used-to-play",
+              "match": "used to play",
+              "meaning": "costumavam brincar"
+            },
+            {
+              "id": "before-the-war",
+              "match": "before the war",
+              "meaning": "antes da guerra"
+            }
+          ]
+        },
+        {
+          "id": "achilles-ran-after-him-like",
+          "en": "Achilles ran after him like a hawk chasing a dove.",
+          "pt": "Aquiles correu atrás dele como um gavião perseguindo uma pomba.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "ran-after-him",
+              "match": "ran after him",
+              "meaning": "correu atrás dele"
+            },
+            {
+              "id": "like-a-hawk",
+              "match": "like a hawk",
+              "meaning": "como um gavião"
+            },
+            {
+              "id": "chasing",
+              "match": "chasing",
+              "meaning": "perseguindo"
+            },
+            {
+              "id": "a-dove",
+              "match": "a dove",
+              "meaning": "uma pomba"
+            }
+          ]
+        },
+        {
+          "id": "three-times-they-raced-around",
+          "en": "Three times they raced around the walls of Troy, while both armies watched.",
+          "pt": "Três vezes eles deram a volta nas muralhas de Troia, enquanto os dois exércitos assistiam.",
+          "words": [
+            {
+              "id": "three-times",
+              "match": "Three times",
+              "meaning": "três vezes"
+            },
+            {
+              "id": "they-raced",
+              "match": "they raced",
+              "meaning": "eles correram disparados"
+            },
+            {
+              "id": "around-the-walls",
+              "match": "around the walls",
+              "meaning": "em volta das muralhas"
+            },
+            {
+              "id": "of-troy",
+              "match": "of Troy",
+              "meaning": "de Troia"
+            },
+            {
+              "id": "while",
+              "match": "while",
+              "meaning": "enquanto"
+            },
+            {
+              "id": "both-armies",
+              "match": "both armies",
+              "meaning": "os dois exércitos"
+            },
+            {
+              "id": "watched",
+              "match": "watched",
+              "meaning": "assistiam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hector-stands",
+      "title": "Hector Stands",
+      "titlePt": "Heitor enfrenta Aquiles",
+      "image": "hector-stands",
+      "sentences": [
+        {
+          "id": "then-hector-saw-his-brother",
+          "en": "Then Hector saw his brother Deiphobus standing beside him.",
+          "pt": "Então Heitor viu o irmão Deífobo parado ao seu lado.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "saw",
+              "match": "saw",
+              "meaning": "viu"
+            },
+            {
+              "id": "his-brother-deiphobus",
+              "match": "his brother Deiphobus",
+              "meaning": "o irmão dele, Deífobo",
+              "phonemes": "hɪz bɹˈʌðəɹ diˈɪfəbəs"
+            },
+            {
+              "id": "standing",
+              "match": "standing",
+              "meaning": "parado em pé"
+            },
+            {
+              "id": "beside-him",
+              "match": "beside him",
+              "meaning": "ao lado dele"
+            }
+          ],
+          "speech": "Then Hector saw his brother [Deiphobus](/diˈɪfəbəs/) standing beside him."
+        },
+        {
+          "id": "we-will-face-him-together",
+          "en": "“We will face him together,” said his brother.",
+          "pt": "“Vamos enfrentá-lo juntos”, disse o irmão.",
+          "words": [
+            {
+              "id": "we-will-face-him",
+              "match": "We will face him",
+              "meaning": "vamos enfrentá-lo"
+            },
+            {
+              "id": "together",
+              "match": "together",
+              "meaning": "juntos"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "his-brother",
+              "match": "his brother",
+              "meaning": "o irmão dele"
+            }
+          ]
+        },
+        {
+          "id": "hector-felt-brave-again-and",
+          "en": "Hector felt brave again and stopped running.",
+          "pt": "Heitor se sentiu corajoso de novo e parou de correr.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "felt-brave",
+              "match": "felt brave",
+              "meaning": "se sentiu corajoso"
+            },
+            {
+              "id": "again",
+              "match": "again",
+              "meaning": "de novo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "stopped-running",
+              "match": "stopped running",
+              "meaning": "parou de correr"
+            }
+          ]
+        },
+        {
+          "id": "let-us-promise-one-thing",
+          "en": "“Let us promise one thing,” he said to Achilles. “The winner will give the other man’s body back to his family.”",
+          "pt": "“Vamos prometer uma coisa”, disse ele a Aquiles. “O vencedor vai devolver o corpo do outro à família dele.”",
+          "words": [
+            {
+              "id": "let-us-promise",
+              "match": "Let us promise",
+              "meaning": "vamos prometer"
+            },
+            {
+              "id": "one-thing",
+              "match": "one thing",
+              "meaning": "uma coisa"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "to-achilles",
+              "match": "to Achilles",
+              "meaning": "a Aquiles"
+            },
+            {
+              "id": "the-winner",
+              "match": "The winner",
+              "meaning": "o vencedor"
+            },
+            {
+              "id": "will-give",
+              "match": "will give",
+              "meaning": "vai devolver (junto com back)"
+            },
+            {
+              "id": "the-other-mans-body",
+              "match": "the other man’s body",
+              "meaning": "o corpo do outro"
+            },
+            {
+              "id": "back",
+              "match": "back",
+              "meaning": "de volta"
+            },
+            {
+              "id": "to-his-family",
+              "match": "to his family",
+              "meaning": "à família dele"
+            }
+          ]
+        },
+        {
+          "id": "there-can-be-no-promises",
+          "en": "“There can be no promises between us,” answered Achilles.",
+          "pt": "“Não pode haver promessas entre nós”, respondeu Aquiles.",
+          "words": [
+            {
+              "id": "there-can-be-no-promises",
+              "match": "There can be no promises",
+              "meaning": "não pode haver promessas"
+            },
+            {
+              "id": "between-us",
+              "match": "between us",
+              "meaning": "entre nós"
+            },
+            {
+              "id": "answered",
+              "match": "answered",
+              "meaning": "respondeu"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            }
+          ]
+        },
+        {
+          "id": "hector-threw-his-spear-but",
+          "en": "Hector threw his spear, but it bounced off the great shield.",
+          "pt": "Heitor atirou a lança, mas ela bateu no grande escudo e voltou.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "threw",
+              "match": "threw",
+              "meaning": "atirou"
+            },
+            {
+              "id": "his-spear",
+              "match": "his spear",
+              "meaning": "a lança dele"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "it-bounced-off",
+              "match": "it bounced off",
+              "meaning": "ela bateu e voltou"
+            },
+            {
+              "id": "the-great-shield",
+              "match": "the great shield",
+              "meaning": "o grande escudo"
+            }
+          ]
+        },
+        {
+          "id": "he-turned-to-ask-his",
+          "en": "He turned to ask his brother for another one, but there was nobody there.",
+          "pt": "Ele se virou para pedir outra ao irmão, mas não havia ninguém ali.",
+          "words": [
+            {
+              "id": "he-turned",
+              "match": "He turned",
+              "meaning": "ele se virou"
+            },
+            {
+              "id": "to-ask-his-brother",
+              "match": "to ask his brother",
+              "meaning": "para pedir ao irmão"
+            },
+            {
+              "id": "for-another-one",
+              "match": "for another one",
+              "meaning": "outra"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "there-was-nobody",
+              "match": "there was nobody",
+              "meaning": "não havia ninguém"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "ali",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "it-had-been-athena-all",
+          "en": "It had been Athena all along, and he understood that he had been tricked.",
+          "pt": "O tempo todo tinha sido Atena, e ele entendeu que tinha sido enganado.",
+          "words": [
+            {
+              "id": "it-had-been",
+              "match": "It had been",
+              "meaning": "tinha sido"
+            },
+            {
+              "id": "athena",
+              "match": "Athena",
+              "meaning": "Atena"
+            },
+            {
+              "id": "all-along",
+              "match": "all along",
+              "meaning": "o tempo todo"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-understood",
+              "match": "he understood",
+              "meaning": "ele entendeu"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "he-had-been-tricked",
+              "match": "he had been tricked",
+              "meaning": "ele tinha sido enganado"
+            }
+          ]
+        },
+        {
+          "id": "then-at-least-i-will",
+          "en": "“Then at least I will not give up without a fight,” he said, and he drew his sword.",
+          "pt": "“Então, pelo menos, não vou me entregar sem lutar”, disse ele, e sacou a espada.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "at-least",
+              "match": "at least",
+              "meaning": "pelo menos"
+            },
+            {
+              "id": "i-will-not-give-up",
+              "match": "I will not give up",
+              "meaning": "não vou desistir"
+            },
+            {
+              "id": "without-a-fight",
+              "match": "without a fight",
+              "meaning": "sem lutar"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-drew",
+              "match": "he drew",
+              "meaning": "ele puxou"
+            },
+            {
+              "id": "his-sword",
+              "match": "his sword",
+              "meaning": "a espada dele"
+            }
+          ]
+        },
+        {
+          "id": "hector-fought-bravely-but-achilles",
+          "en": "Hector fought bravely, but Achilles was stronger, and Hector fell.",
+          "pt": "Heitor lutou com coragem, mas Aquiles era mais forte, e Heitor caiu.",
+          "words": [
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor",
+              "occurrence": 1
+            },
+            {
+              "id": "fought",
+              "match": "fought",
+              "meaning": "lutou"
+            },
+            {
+              "id": "bravely",
+              "match": "bravely",
+              "meaning": "com coragem"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "was-stronger",
+              "match": "was stronger",
+              "meaning": "era mais forte"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "hector-2",
+              "match": "Hector",
+              "meaning": "Heitor",
+              "occurrence": 2
+            },
+            {
+              "id": "fell",
+              "match": "fell",
+              "meaning": "caiu"
+            }
+          ]
+        },
+        {
+          "id": "still-full-of-rage-achilles",
+          "en": "Still full of rage, Achilles tied the body to his chariot and dragged it back to the ships.",
+          "pt": "Ainda cheio de ódio, Aquiles amarrou o corpo ao carro de guerra e o arrastou até os navios.",
+          "words": [
+            {
+              "id": "still",
+              "match": "Still",
+              "meaning": "ainda"
+            },
+            {
+              "id": "full-of-rage",
+              "match": "full of rage",
+              "meaning": "cheio de ódio"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "tied",
+              "match": "tied",
+              "meaning": "amarrou"
+            },
+            {
+              "id": "the-body",
+              "match": "the body",
+              "meaning": "o corpo"
+            },
+            {
+              "id": "to-his-chariot",
+              "match": "to his chariot",
+              "meaning": "ao carro de guerra (carro puxado por cavalos)"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "dragged-it-back",
+              "match": "dragged it back",
+              "meaning": "o arrastou de volta"
+            },
+            {
+              "id": "to-the-ships",
+              "match": "to the ships",
+              "meaning": "até os navios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-old-king",
+      "title": "The Old King",
+      "titlePt": "O velho rei",
+      "image": "the-old-king",
+      "sentences": [
+        {
+          "id": "for-twelve-days-achilles-would",
+          "en": "For twelve days, Achilles would not give Hector’s body back.",
+          "pt": "Durante doze dias, Aquiles não quis devolver o corpo de Heitor.",
+          "words": [
+            {
+              "id": "for-twelve-days",
+              "match": "For twelve days",
+              "meaning": "durante doze dias"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "would-not-give",
+              "match": "would not give",
+              "meaning": "não queria devolver (junto com back)"
+            },
+            {
+              "id": "hectors-body",
+              "match": "Hector’s body",
+              "meaning": "o corpo de Heitor"
+            },
+            {
+              "id": "back",
+              "match": "back",
+              "meaning": "de volta"
+            }
+          ]
+        },
+        {
+          "id": "the-gods-took-care-of",
+          "en": "The gods took care of the body, so that no harm came to it.",
+          "pt": "Os deuses cuidaram do corpo, para que nada de mal lhe acontecesse.",
+          "words": [
+            {
+              "id": "the-gods",
+              "match": "The gods",
+              "meaning": "os deuses"
+            },
+            {
+              "id": "took-care-of",
+              "match": "took care of",
+              "meaning": "cuidaram de"
+            },
+            {
+              "id": "the-body",
+              "match": "the body",
+              "meaning": "o corpo"
+            },
+            {
+              "id": "so-that",
+              "match": "so that",
+              "meaning": "para que"
+            },
+            {
+              "id": "no-harm",
+              "match": "no harm",
+              "meaning": "nenhum mal"
+            },
+            {
+              "id": "came-to-it",
+              "match": "came to it",
+              "meaning": "lhe acontecesse"
+            }
+          ]
+        },
+        {
+          "id": "winning-had-not-made-achilles",
+          "en": "Winning had not made Achilles feel better, and he could not sleep.",
+          "pt": "Vencer não fez Aquiles se sentir melhor, e ele não conseguia dormir.",
+          "words": [
+            {
+              "id": "winning",
+              "match": "Winning",
+              "meaning": "vencer"
+            },
+            {
+              "id": "had-not-made",
+              "match": "had not made",
+              "meaning": "não tinha feito"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "feel-better",
+              "match": "feel better",
+              "meaning": "se sentir melhor"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "he-could-not-sleep",
+              "match": "he could not sleep",
+              "meaning": "ele não conseguia dormir"
+            }
+          ]
+        },
+        {
+          "id": "then-one-night-king-priam",
+          "en": "Then, one night, King Priam filled a wagon with rich gifts and left the city.",
+          "pt": "Então, certa noite, o rei Príamo encheu uma carroça com presentes valiosos e saiu da cidade.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "one-night",
+              "match": "one night",
+              "meaning": "certa noite"
+            },
+            {
+              "id": "king-priam",
+              "match": "King Priam",
+              "meaning": "o rei Príamo"
+            },
+            {
+              "id": "filled",
+              "match": "filled",
+              "meaning": "encheu"
+            },
+            {
+              "id": "a-wagon",
+              "match": "a wagon",
+              "meaning": "uma carroça"
+            },
+            {
+              "id": "with-rich-gifts",
+              "match": "with rich gifts",
+              "meaning": "com presentes valiosos"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "left-the-city",
+              "match": "left the city",
+              "meaning": "saiu da cidade"
+            }
+          ]
+        },
+        {
+          "id": "with-the-help-of-the",
+          "en": "With the help of the god Hermes, he passed the guards without being seen.",
+          "pt": "Com a ajuda do deus Hermes, passou pelos guardas sem ser visto.",
+          "words": [
+            {
+              "id": "with-the-help",
+              "match": "With the help",
+              "meaning": "com a ajuda"
+            },
+            {
+              "id": "of-the-god-hermes",
+              "match": "of the god Hermes",
+              "meaning": "do deus Hermes"
+            },
+            {
+              "id": "he-passed",
+              "match": "he passed",
+              "meaning": "ele passou por"
+            },
+            {
+              "id": "the-guards",
+              "match": "the guards",
+              "meaning": "os guardas"
+            },
+            {
+              "id": "without-being-seen",
+              "match": "without being seen",
+              "meaning": "sem ser visto"
+            }
+          ]
+        },
+        {
+          "id": "he-walked-into-the-tent",
+          "en": "He walked into the tent, knelt down, and kissed the hands that had killed his son.",
+          "pt": "Ele entrou na tenda, ajoelhou-se e beijou as mãos que tinham matado seu filho.",
+          "words": [
+            {
+              "id": "he-walked-into",
+              "match": "He walked into",
+              "meaning": "ele entrou em"
+            },
+            {
+              "id": "the-tent",
+              "match": "the tent",
+              "meaning": "a tenda"
+            },
+            {
+              "id": "knelt-down",
+              "match": "knelt down",
+              "meaning": "se ajoelhou"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "kissed",
+              "match": "kissed",
+              "meaning": "beijou"
+            },
+            {
+              "id": "the-hands",
+              "match": "the hands",
+              "meaning": "as mãos"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "que"
+            },
+            {
+              "id": "had-killed",
+              "match": "had killed",
+              "meaning": "tinham matado"
+            },
+            {
+              "id": "his-son",
+              "match": "his son",
+              "meaning": "o filho dele"
+            }
+          ]
+        },
+        {
+          "id": "have-mercy-on-me-and",
+          "en": "“Have mercy on me, and think of your own father,” he said.",
+          "pt": "“Tenha piedade de mim e pense no seu próprio pai”, ele disse.",
+          "words": [
+            {
+              "id": "have-mercy-on-me",
+              "match": "Have mercy on me",
+              "meaning": "tenha piedade de mim"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "think-of",
+              "match": "think of",
+              "meaning": "pense em"
+            },
+            {
+              "id": "your-own-father",
+              "match": "your own father",
+              "meaning": "o seu próprio pai"
+            },
+            {
+              "id": "he-said",
+              "match": "he said",
+              "meaning": "ele disse"
+            }
+          ]
+        },
+        {
+          "id": "he-is-old-like-me",
+          "en": "“He is old like me, but he still hopes that you will come home.”",
+          "pt": "“Ele é velho como eu, mas ainda tem a esperança de que você volte para casa.”",
+          "words": [
+            {
+              "id": "he-is",
+              "match": "He is",
+              "meaning": "ele é"
+            },
+            {
+              "id": "old",
+              "match": "old",
+              "meaning": "velho"
+            },
+            {
+              "id": "like-me",
+              "match": "like me",
+              "meaning": "como eu"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "he-still-hopes",
+              "match": "he still hopes",
+              "meaning": "ele ainda tem esperança"
+            },
+            {
+              "id": "that",
+              "match": "that",
+              "meaning": "de que"
+            },
+            {
+              "id": "you-will-come-home",
+              "match": "you will come home",
+              "meaning": "você vai voltar para casa"
+            }
+          ]
+        },
+        {
+          "id": "my-son-will-never-come",
+          "en": "“My son will never come back. All I ask is to take him home.”",
+          "pt": "“Meu filho nunca mais vai voltar. Só peço para levá-lo para casa.”",
+          "words": [
+            {
+              "id": "my-son",
+              "match": "My son",
+              "meaning": "meu filho"
+            },
+            {
+              "id": "will-never-come-back",
+              "match": "will never come back",
+              "meaning": "nunca vai voltar"
+            },
+            {
+              "id": "all-i-ask",
+              "match": "All I ask",
+              "meaning": "tudo o que peço"
+            },
+            {
+              "id": "is",
+              "match": "is",
+              "meaning": "é"
+            },
+            {
+              "id": "to-take-him-home",
+              "match": "to take him home",
+              "meaning": "levá-lo para casa"
+            }
+          ]
+        },
+        {
+          "id": "achilles-thought-of-his-father",
+          "en": "Achilles thought of his father, who would soon lose a son too.",
+          "pt": "Aquiles pensou no pai, que em breve também perderia um filho.",
+          "words": [
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "thought-of",
+              "match": "thought of",
+              "meaning": "pensou em"
+            },
+            {
+              "id": "his-father",
+              "match": "his father",
+              "meaning": "o pai dele"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "would-soon-lose",
+              "match": "would soon lose",
+              "meaning": "em breve perderia"
+            },
+            {
+              "id": "a-son",
+              "match": "a son",
+              "meaning": "um filho"
+            },
+            {
+              "id": "too",
+              "match": "too",
+              "meaning": "também"
+            }
+          ]
+        },
+        {
+          "id": "his-eyes-filled-with-tears",
+          "en": "His eyes filled with tears, and the two men cried together.",
+          "pt": "Os olhos dele se encheram de lágrimas, e os dois homens choraram juntos.",
+          "words": [
+            {
+              "id": "his-eyes",
+              "match": "His eyes",
+              "meaning": "os olhos dele"
+            },
+            {
+              "id": "filled-with-tears",
+              "match": "filled with tears",
+              "meaning": "se encheram de lágrimas"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-two-men",
+              "match": "the two men",
+              "meaning": "os dois homens"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "choraram"
+            },
+            {
+              "id": "together",
+              "match": "together",
+              "meaning": "juntos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eleven-quiet-days",
+      "title": "Eleven Quiet Days",
+      "titlePt": "Onze dias de paz",
+      "image": "eleven-quiet-days",
+      "sentences": [
+        {
+          "id": "gently-achilles-took-the-old",
+          "en": "Gently, Achilles took the old man by the hand and helped him to stand.",
+          "pt": "Com delicadeza, Aquiles pegou o velho pela mão e o ajudou a se levantar.",
+          "words": [
+            {
+              "id": "gently",
+              "match": "Gently",
+              "meaning": "com delicadeza"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "took",
+              "match": "took",
+              "meaning": "pegou"
+            },
+            {
+              "id": "the-old-man",
+              "match": "the old man",
+              "meaning": "o velho"
+            },
+            {
+              "id": "by-the-hand",
+              "match": "by the hand",
+              "meaning": "pela mão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "helped-him",
+              "match": "helped him",
+              "meaning": "o ajudou"
+            },
+            {
+              "id": "to-stand",
+              "match": "to stand",
+              "meaning": "a ficar de pé"
+            }
+          ]
+        },
+        {
+          "id": "his-anger-was-gone-at",
+          "en": "His anger was gone at last.",
+          "pt": "A raiva dele tinha finalmente passado.",
+          "words": [
+            {
+              "id": "his-anger",
+              "match": "His anger",
+              "meaning": "a raiva dele"
+            },
+            {
+              "id": "was-gone",
+              "match": "was gone",
+              "meaning": "tinha ido embora"
+            },
+            {
+              "id": "at-last",
+              "match": "at last",
+              "meaning": "finalmente"
+            }
+          ]
+        },
+        {
+          "id": "he-shared-bread-and-meat",
+          "en": "He shared bread and meat with Priam and gave him a place to sleep.",
+          "pt": "Ele dividiu pão e carne com Príamo e lhe deu um lugar para dormir.",
+          "words": [
+            {
+              "id": "he-shared",
+              "match": "He shared",
+              "meaning": "ele dividiu"
+            },
+            {
+              "id": "bread",
+              "match": "bread",
+              "meaning": "pão"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 1
+            },
+            {
+              "id": "meat",
+              "match": "meat",
+              "meaning": "carne"
+            },
+            {
+              "id": "with-priam",
+              "match": "with Priam",
+              "meaning": "com Príamo"
+            },
+            {
+              "id": "and-2",
+              "match": "and",
+              "meaning": "e",
+              "occurrence": 2
+            },
+            {
+              "id": "gave-him",
+              "match": "gave him",
+              "meaning": "deu a ele"
+            },
+            {
+              "id": "a-place-to-sleep",
+              "match": "a place to sleep",
+              "meaning": "um lugar para dormir"
+            }
+          ]
+        },
+        {
+          "id": "how-many-days-do-you",
+          "en": "“How many days do you need to say goodbye to your son?” he asked.",
+          "pt": "“De quantos dias você precisa para se despedir do seu filho?”, ele perguntou.",
+          "words": [
+            {
+              "id": "how-many-days",
+              "match": "How many days",
+              "meaning": "quantos dias"
+            },
+            {
+              "id": "do-you-need",
+              "match": "do you need",
+              "meaning": "você precisa"
+            },
+            {
+              "id": "to-say-goodbye",
+              "match": "to say goodbye",
+              "meaning": "para se despedir"
+            },
+            {
+              "id": "to-your-son",
+              "match": "to your son",
+              "meaning": "do seu filho"
+            },
+            {
+              "id": "he-asked",
+              "match": "he asked",
+              "meaning": "ele perguntou"
+            }
+          ]
+        },
+        {
+          "id": "eleven-said-priam",
+          "en": "“Eleven,” said Priam.",
+          "pt": "“Onze”, disse Príamo.",
+          "words": [
+            {
+              "id": "eleven",
+              "match": "Eleven",
+              "meaning": "onze"
+            },
+            {
+              "id": "said",
+              "match": "said",
+              "meaning": "disse"
+            },
+            {
+              "id": "priam",
+              "match": "Priam",
+              "meaning": "Príamo"
+            }
+          ]
+        },
+        {
+          "id": "then-we-will-have-a",
+          "en": "“Then we will have a truce for eleven days,” Achilles promised.",
+          "pt": "“Então teremos uma trégua de onze dias”, prometeu Aquiles.",
+          "words": [
+            {
+              "id": "then",
+              "match": "Then",
+              "meaning": "então"
+            },
+            {
+              "id": "we-will-have",
+              "match": "we will have",
+              "meaning": "nós vamos ter"
+            },
+            {
+              "id": "a-truce",
+              "match": "a truce",
+              "meaning": "uma trégua (pausa na guerra)"
+            },
+            {
+              "id": "for-eleven-days",
+              "match": "for eleven days",
+              "meaning": "por onze dias"
+            },
+            {
+              "id": "achilles",
+              "match": "Achilles",
+              "meaning": "Aquiles"
+            },
+            {
+              "id": "promised",
+              "match": "promised",
+              "meaning": "prometeu"
+            }
+          ]
+        },
+        {
+          "id": "at-dawn-priam-drove-home",
+          "en": "At dawn, Priam drove home with his son, and the whole city came out to meet them.",
+          "pt": "Ao amanhecer, Príamo voltou para casa com o filho, e a cidade inteira saiu para recebê-los.",
+          "words": [
+            {
+              "id": "at-dawn",
+              "match": "At dawn",
+              "meaning": "ao amanhecer"
+            },
+            {
+              "id": "priam",
+              "match": "Priam",
+              "meaning": "Príamo"
+            },
+            {
+              "id": "drove-home",
+              "match": "drove home",
+              "meaning": "voltou para casa conduzindo a carroça"
+            },
+            {
+              "id": "with-his-son",
+              "match": "with his son",
+              "meaning": "com o filho"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "the-whole-city",
+              "match": "the whole city",
+              "meaning": "a cidade inteira"
+            },
+            {
+              "id": "came-out",
+              "match": "came out",
+              "meaning": "saiu"
+            },
+            {
+              "id": "to-meet-them",
+              "match": "to meet them",
+              "meaning": "para recebê-los"
+            }
+          ]
+        },
+        {
+          "id": "andromache-held-her-baby-close",
+          "en": "Andromache held her baby close and remembered her husband’s smile.",
+          "pt": "Andrômaca abraçou o bebê bem junto de si e se lembrou do sorriso do marido.",
+          "words": [
+            {
+              "id": "andromache",
+              "match": "Andromache",
+              "meaning": "Andrômaca"
+            },
+            {
+              "id": "held-her-baby-close",
+              "match": "held her baby close",
+              "meaning": "apertou o bebê junto de si"
+            },
+            {
+              "id": "and",
+              "match": "and",
+              "meaning": "e"
+            },
+            {
+              "id": "remembered",
+              "match": "remembered",
+              "meaning": "se lembrou de"
+            },
+            {
+              "id": "her-husbands-smile",
+              "match": "her husband’s smile",
+              "meaning": "o sorriso do marido"
+            }
+          ]
+        },
+        {
+          "id": "even-helen-cried-because-hector",
+          "en": "Even Helen cried, because Hector had never said an unkind word to her.",
+          "pt": "Até Helena chorou, porque Heitor nunca tinha lhe dito uma palavra dura.",
+          "words": [
+            {
+              "id": "even",
+              "match": "Even",
+              "meaning": "até mesmo"
+            },
+            {
+              "id": "helen",
+              "match": "Helen",
+              "meaning": "Helena"
+            },
+            {
+              "id": "cried",
+              "match": "cried",
+              "meaning": "chorou"
+            },
+            {
+              "id": "because",
+              "match": "because",
+              "meaning": "porque"
+            },
+            {
+              "id": "hector",
+              "match": "Hector",
+              "meaning": "Heitor"
+            },
+            {
+              "id": "had-never-said",
+              "match": "had never said",
+              "meaning": "nunca tinha dito"
+            },
+            {
+              "id": "an-unkind-word",
+              "match": "an unkind word",
+              "meaning": "uma palavra dura"
+            },
+            {
+              "id": "to-her",
+              "match": "to her",
+              "meaning": "a ela"
+            }
+          ]
+        },
+        {
+          "id": "the-war-was-not-over",
+          "en": "The war was not over, but for eleven days, the walls of Troy were quiet.",
+          "pt": "A guerra não tinha acabado, mas, durante onze dias, as muralhas de Troia ficaram em silêncio.",
+          "words": [
+            {
+              "id": "the-war",
+              "match": "The war",
+              "meaning": "a guerra"
+            },
+            {
+              "id": "was-not-over",
+              "match": "was not over",
+              "meaning": "não tinha acabado"
+            },
+            {
+              "id": "but",
+              "match": "but",
+              "meaning": "mas"
+            },
+            {
+              "id": "for-eleven-days",
+              "match": "for eleven days",
+              "meaning": "por onze dias"
+            },
+            {
+              "id": "the-walls",
+              "match": "the walls",
+              "meaning": "as muralhas"
+            },
+            {
+              "id": "of-troy",
+              "match": "of Troy",
+              "meaning": "de Troia"
+            },
+            {
+              "id": "were-quiet",
+              "match": "were quiet",
+              "meaning": "ficaram em silêncio"
+            }
+          ]
+        },
+        {
+          "id": "and-there-with-two-enemies",
+          "en": "And there, with two enemies who had wept together, the story of Achilles’ anger ends.",
+          "pt": "E ali, com dois inimigos que tinham chorado juntos, termina a história da raiva de Aquiles.",
+          "words": [
+            {
+              "id": "and",
+              "match": "And",
+              "meaning": "e"
+            },
+            {
+              "id": "there",
+              "match": "there",
+              "meaning": "ali"
+            },
+            {
+              "id": "with-two-enemies",
+              "match": "with two enemies",
+              "meaning": "com dois inimigos"
+            },
+            {
+              "id": "who",
+              "match": "who",
+              "meaning": "que"
+            },
+            {
+              "id": "had-wept-together",
+              "match": "had wept together",
+              "meaning": "tinham chorado juntos"
+            },
+            {
+              "id": "the-story",
+              "match": "the story",
+              "meaning": "a história"
+            },
+            {
+              "id": "of-achilles-anger",
+              "match": "of Achilles’ anger",
+              "meaning": "da raiva de Aquiles"
+            },
+            {
+              "id": "ends",
+              "match": "ends",
+              "meaning": "termina"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
