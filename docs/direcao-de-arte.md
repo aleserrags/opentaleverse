@@ -21,7 +21,7 @@ Use primeiro plano, plano intermediário e fundo para conduzir o olhar. Reserve 
 
 ## Ritmo e continuidade
 
-A primeira cena apresenta o protagonista, o lugar e a situação de partida. A última mostra o conflito resolvido e como ficaram os personagens. Se clímax e desfecho dividirem a página, ilustre o desfecho ou dê a ele uma página própria.
+A primeira cena apresenta o protagonista, o lugar e a situação de partida. A última ilustração mostra o conflito central resolvido e como ficou o protagonista. Se a última página reunir vários momentos, ilustre o que encerra o conflito, não uma consequência secundária. Se clímax e desfecho dividirem a página, ilustre o desfecho ou dê a ele uma página própria.
 
 Para cada cena, escolha **um instante**. Traduza a emoção em sinais observáveis: para susto, olhos abertos e recuo; para tristeza, ombros baixos e olhar caído. Varie a distância, a altura da câmera e a posição dos personagens conforme o que a criança precisa descobrir. Se duas páginas consecutivas parecem iguais, identifique o que a repetição ajuda a contar.
 
@@ -50,7 +50,7 @@ Cada arquivo em `prompts/` contém um cabeçalho de produção (ID, anexos em or
 1. Selecione um dos modelos abaixo e preencha os campos entre colchetes. Ao [estilo comum](#identidade-da-coleção), acrescente paleta, luz e materiais deste livro.
 2. Identifique cada anexo por número e função. Especifique o que copiar de cada referência e o que deve variar. Use apenas as versões aceitas para orientar outras imagens. Numa correção, anexe também o próprio PNG a corrigir.
 3. Descreva os personagens presentes, a disposição do lugar, o instante, a emoção, a pose e os cuidados anatômicos relevantes. Elimine instruções que não se apliquem.
-4. Peça um PNG estático, com proporção, dimensões e nome do arquivo. Use os valores de `images.json` para imagens publicadas. Referências iniciais: **capa vertical 4:5, 1200 × 1500 px**; **cena ou cenário horizontal 4:3, 1440 × 1080 px**. Resoluções maiores na mesma proporção são bem-vindas. Preserve margem para rostos, gestos e objetos importantes.
+4. Peça um PNG estático, com proporção, dimensões e nome do arquivo. Use os valores de `images.json` para imagens publicadas. Referências iniciais: **capa vertical 4:5, 800 × 1000 px**; **cena ou cenário horizontal 4:3, 1152 × 864 px**. Resoluções maiores na mesma proporção são bem-vindas. Preserve margem para rostos, gestos e objetos importantes.
 
 ### Modelos de pedido
 
@@ -145,7 +145,7 @@ clearly separate and naturally attached. The rail partly covers her legs.
 Show one brass key beneath the clear water, bright against a dark flat
 stone. A small ring of ripples marks where it fell. Keep both her face
 and the key easy to see. Output one landscape 4:3 static PNG, at least
-1440 × 1080 pixels, named lost-key.png.
+1152 × 864 pixels, named lost-key.png.
 ```
 
 Gere uma imagem por pedido, seguindo as [dependências e a numeração](conteudo.md#ilustrações). Faça a [revisão de arte](revisao-de-arte.md) antes de importar ou reutilizar o resultado.
