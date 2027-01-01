@@ -1,0 +1,121 @@
+{
+  "cover": {
+    "prompt": "prompts/01-cover.md",
+    "original": "cover.png",
+    "width": 800,
+    "height": 1000,
+    "alt": "Odisseu, de pé na proa do navio, segura uma corda diante de uma onda enorme, com uma pequena luz de casa no horizonte."
+  },
+  "a-house-that-waits": {
+    "prompt": "prompts/02-a-house-that-waits.md",
+    "original": "a-house-that-waits.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "À noite, à luz de uma lamparina, Penélope desfaz os fios do tecido no tear, com o mar escuro na janela."
+  },
+  "the-wooden-horse": {
+    "prompt": "prompts/03-the-wooden-horse.md",
+    "original": "the-wooden-horse.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Dentro do cavalo de madeira, Odisseu leva um dedo aos lábios, e guerreiros gregos se escondem em silêncio."
+  },
+  "my-name-is-nobody": {
+    "prompt": "prompts/04-my-name-is-nobody.md",
+    "original": "my-name-is-nobody.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Na caverna, Odisseu oferece vinho a um gigante de um olho só, enquanto dois de seus homens observam ao fundo."
+  },
+  "under-the-sheep": {
+    "prompt": "prompts/05-under-the-sheep.md",
+    "original": "under-the-sheep.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Odisseu e um marinheiro escapam agarrados embaixo de ovelhas, enquanto o gigante, de olho fechado, apalpa as costas de um carneiro."
+  },
+  "the-bag-of-winds": {
+    "prompt": "prompts/06-the-bag-of-winds.md",
+    "original": "the-bag-of-winds.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "No convés, os ventos escapam do saco aberto, os marinheiros se assustam e Odisseu estende a mão, já perto de terra."
+  },
+  "circe": {
+    "prompt": "prompts/07-circe.md",
+    "original": "circe.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Circe ergue a varinha no pátio, cercada de porcos de olhos tristes, enquanto um marinheiro espia atrás de uma coluna."
+  },
+  "the-song-of-the-sirens": {
+    "prompt": "prompts/08-the-song-of-the-sirens.md",
+    "original": "the-song-of-the-sirens.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Amarrado ao mastro, Odisseu se estica na direção das sereias, meio mulher e meio pássaro, enquanto um marinheiro aperta a corda e os outros remam."
+  },
+  "scylla-and-charybdis": {
+    "prompt": "prompts/09-scylla-and-charybdis.md",
+    "original": "scylla-and-charybdis.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "O navio passa entre um redemoinho gigante e um monstro de seis pescoços que sai de uma caverna."
+  },
+  "the-cattle-of-the-sun": {
+    "prompt": "prompts/10-the-cattle-of-the-sun.md",
+    "original": "the-cattle-of-the-sun.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Odisseu corre assustado ao ver os marinheiros assando carne na praia, perto do gado do deus Sol."
+  },
+  "calypsos-island": {
+    "prompt": "prompts/11-calypsos-island.md",
+    "original": "calypsos-island.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Sentado numa pedra, Odisseu chora olhando o mar, e Calipso o observa com tristeza."
+  },
+  "the-princess-on-the-beach": {
+    "prompt": "prompts/12-the-princess-on-the-beach.md",
+    "original": "the-princess-on-the-beach.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Na foz de um rio, Odisseu, de roupa rasgada, pede ajuda à princesa Nausícaa, que segura uma bola."
+  },
+  "father-and-son": {
+    "prompt": "prompts/13-father-and-son.md",
+    "original": "father-and-son.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Na cabana, Odisseu e Telêmaco se abraçam emocionados, com o manto de mendigo no chão."
+  },
+  "old-argos": {
+    "prompt": "prompts/14-old-argos.md",
+    "original": "old-argos.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "O velho cão Argos, magro e de focinho grisalho, ergue a cabeça para o mendigo, que enxuga uma lágrima."
+  },
+  "the-challenge-of-the-bow": {
+    "prompt": "prompts/15-the-challenge-of-the-bow.md",
+    "original": "the-challenge-of-the-bow.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "O mendigo puxa o grande arco diante de uma fila de machados, e os pretendentes olham espantados."
+  },
+  "the-master-of-the-house": {
+    "prompt": "prompts/16-the-master-of-the-house.md",
+    "original": "the-master-of-the-house.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Na soleira da porta, Odisseu segura o arco abaixado, e os pretendentes recuam assustados."
+  },
+  "the-olive-tree-bed": {
+    "prompt": "prompts/17-the-olive-tree-bed.md",
+    "original": "the-olive-tree-bed.png",
+    "width": 1152,
+    "height": 864,
+    "alt": "Penélope e Odisseu se abraçam ao lado da cama construída em torno de uma oliveira viva."
+  }
+}
