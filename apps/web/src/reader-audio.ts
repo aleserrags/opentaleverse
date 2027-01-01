@@ -2,10 +2,31 @@ import { onBeforeUnmount, ref } from 'vue'
 import type { PackedAudio } from './content.generated'
 
 export type AudioMode = 'narration' | 'sentence' | 'word'
+export type AudioSpeed = 'normal' | 'slow'
+const slowRate = 0.6
+const slowSkipSeconds = 0.25
 const maxWordPacks = 3
+
+// Testa a velocidade antes de oferecer o botão, sem carregar nenhuma mídia.
+function supportsSlowPlayback(player: HTMLAudioElement & { webkitPreservesPitch?: boolean; mozPreservesPitch?: boolean }) {
+  const keys = ['preservesPitch', 'webkitPreservesPitch', 'mozPreservesPitch'] as const
+  const pitch = keys.find(key => key in player)
+  if (!pitch || !('playbackRate' in player)) return false
+  try {
+    player[pitch] = true
+    player.playbackRate = slowRate
+    const supported = player[pitch] && Math.abs(player.playbackRate - slowRate) < 0.001
+    player.playbackRate = 1
+    return supported
+  } catch {
+    return false
+  }
+}
 
 export function useReaderAudio() {
   const player = new Audio()
+  const canSlow = supportsSlowPlayback(player)
+  const clipSpeed = ref<AudioSpeed>('normal')
   const mode = ref<AudioMode>()
   const playing = ref(false)
   const pending = ref(false)
@@ -90,8 +111,14 @@ export function useReaderAudio() {
     return blob.slice(startByte, endByte, 'audio/mpeg')
   }
 
-  async function play(source: string | PackedAudio, kind: AudioMode, start = 0, end?: number) {
+  async function play(
+    source: string | PackedAudio,
+    kind: AudioMode,
+    { start = 0, end, speed = 'normal' }: { start?: number; end?: number; speed?: AudioSpeed } = {},
+  ) {
     stop()
+    const slow = canSlow && kind !== 'narration' && speed === 'slow'
+    clipSpeed.value = slow ? 'slow' : 'normal'
     const current = new AbortController()
     request = current
     message.value = ''
@@ -114,8 +141,12 @@ export function useReaderAudio() {
       }
       if (player.src !== url) player.src = url
       mode.value = kind
+      // A frase e a página compartilham o MP3: restaure 1× mesmo sem troca de mídia.
+      if (canSlow) player.playbackRate = slow ? slowRate : 1
       endpoint = end
-      player.currentTime = start
+      // Pule só o silêncio inicial do Kokoro. O fim da frase continua no tempo original.
+      const slowStart = start + slowSkipSeconds
+      player.currentTime = slow && (end === undefined || slowStart < end) ? slowStart : start
       await player.play()
     } catch (error) {
       if (!current.signal.aborted) {
@@ -170,5 +201,8 @@ export function useReaderAudio() {
   }
 
   onBeforeUnmount(reset)
-  return { mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset }
+  return {
+    mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset,
+    canSlow, clipSpeed,
+  }
 }

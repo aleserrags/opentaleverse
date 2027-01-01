@@ -20,6 +20,7 @@ Mantenha a página em `?pagina=N`, omitindo o parâmetro na primeira. Ao virar a
 - **Vocabulário:** ao tocar em uma palavra ou expressão, mostre o significado daquela ocorrência e **Ouvir trecho**. Em **Frase inteira**, mostre o original completo, a tradução abaixo e **Ouvir frase**. Ofereça copiar o texto em inglês nos balões de título, trecho e frase. Abrir a ajuda preserva a disposição do texto; fechá-la preserva o ponto de leitura.
 - **Traduzir página** (**Traduzir** em telas pequenas): mostre a tradução de cada título de cena e frase abaixo do respectivo original. Durante a narração, destaque o par de frases em reprodução.
 - **Áudio:** carregue e toque somente por ação do leitor. **Ouvir página** narra as frases; os títulos têm seus próprios controles. Preserve a leitura se faltar uma imagem ou áudio. Veja a [distribuição das mídias](conteudo.md#decisões-de-arquitetura).
+- **Devagar:** nos balões de palavras, expressões, frases e títulos, ofereça **Ouvir** (1×) e **Devagar** (0,60×) nos navegadores que mantêm o tom da voz. Só **Devagar** pula os primeiros 250 ms de silêncio do clipe ou da frase. Use o mesmo MP3 e preserve a marca final da frase. A narração da página sempre toca em velocidade normal, sem esse avanço.
 
 ## Acessibilidade e privacidade
 

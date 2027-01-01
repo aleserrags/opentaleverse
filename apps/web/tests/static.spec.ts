@@ -823,7 +823,7 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   await expect(help.getByText(sentence.pt, { exact: true })).toBeVisible()
   expect(await english.textContent()).toBe(sentence.en)
   if (wordUrl) {
-    await help.getByRole('button', { name: 'Ouvir trecho' }).click()
+    await help.getByRole('button', { name: 'Ouvir trecho', exact: true }).click()
     await expect.poll(() => audioRequests).toEqual([wordUrl])
   }
   await page.keyboard.press('Escape')
@@ -847,7 +847,7 @@ test('leitura, tradução, áudio sob demanda e busca sem HTTP Range', async ({ 
   await expect(help).toBeVisible()
   await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
   if (word) await help.getByRole('button', { name: 'Frase inteira' }).click()
-  await help.getByRole('button', { name: 'Ouvir frase' }).click()
+  await help.getByRole('button', { name: 'Ouvir frase', exact: true }).click()
   await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', sentence.id)
   await expect(page.locator('.is-spoken [lang="pt-BR"]')).toHaveText(sentence.pt)
   await expect(page.getByRole('button', { name: 'Ouvir página' })).toBeVisible()
@@ -896,7 +896,8 @@ test.describe('balões com cópia', () => {
       expect(audioRequests).toHaveLength(before)
       await help.getByRole('button', { name: 'Copiar título em inglês' }).click()
       await expect.poll(clipboard).toBe(text)
-      await help.getByRole('button', { name: 'Ouvir título' }).click()
+      await expect(help.getByRole('button', { name: 'Ouvir título devagar' })).toBeVisible()
+      await help.getByRole('button', { name: 'Ouvir título', exact: true }).click()
       await expect(help.getByRole('button', { name: 'Parar título' })).toBeVisible()
       expect(audioRequests.at(-1)).toBe(url(clip))
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
@@ -997,7 +998,7 @@ test('carregar, ouvir e parar mantêm o foco, o tamanho dos botões e a posiçã
   await help.getByRole('button', { name: 'Frase inteira' }).click()
   for (const [label, url] of [['trecho', '**/media/*.bin'], ['frase', '**/media/*.mp3']] as const) {
     const release = await holdRequest(page, url)
-    const button = help.getByRole('button', { name: `Ouvir ${label}` })
+    const button = help.getByRole('button', { name: `Ouvir ${label}`, exact: true })
     const stop = help.getByRole('button', { name: `Parar ${label}` })
     try {
       await button.focus()
@@ -1041,8 +1042,8 @@ test('o destaque acompanha o áudio do balão e some ao terminar, sem alterar a 
   await sentence.getByRole('button', { name: 'can', exact: true }).click()
   const help = page.getByRole('dialog')
   await help.getByRole('button', { name: 'Frase inteira' }).click()
-  const wordButton = help.locator('.help-meaning .help-audio')
-  const sentenceButton = help.locator('.help-sentence .help-audio')
+  const wordButton = help.getByRole('button', { name: /^(Ouvir|Parar) trecho$/ })
+  const sentenceButton = help.getByRole('button', { name: /^(Ouvir|Parar) frase$/ })
   await sentenceButton.click()
   await expect(sentenceButton).toHaveAccessibleName('Parar frase')
   await expect(sentence).toHaveClass(/is-spoken/)
@@ -1059,6 +1060,95 @@ test('o destaque acompanha o áudio do balão e some ao terminar, sem alterar a 
   await expect(slider).toHaveValue(position)
 })
 
+// O leitor usa new Audio() fora do DOM. Observe o elemento real sem simular a reprodução.
+async function observeAudio(page: Page) {
+  await page.addInitScript(() => {
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      Object.assign(window, { readerAudio: this, readerStart: this.currentTime })
+      return play.call(this)
+    }
+  })
+  return () => page.evaluate(() => {
+    const { readerAudio: audio, readerStart: start } = window as unknown as { readerAudio: HTMLAudioElement; readerStart: number }
+    return { start, rate: audio.playbackRate, pitch: audio.preservesPitch, time: audio.currentTime, paused: audio.paused }
+  })
+}
+
+test('Devagar nos balões usa o mesmo áudio, respeita o fim da frase e preserva a narração', async ({ page }) => {
+  test.skip(process.env.OTV_FIXTURE !== 'yes', 'Usa as marcas de tempo da fixture editorial')
+  const audio = await observeAudio(page)
+  const media: string[] = []
+  page.on('request', req => {
+    if (/\.(mp3|bin)$/.test(req.url())) media.push(req.url())
+  })
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.goto(bookPath('yellow-door'))
+  const help = page.getByRole('dialog')
+  const slider = page.getByRole('slider')
+  await slider.press('End')
+  const position = await slider.inputValue()
+  const sentence = page.locator('[data-sentence="ability"]')
+  await sentence.getByRole('button', { name: 'can', exact: true }).click()
+  await help.getByRole('button', { name: 'Frase inteira' }).click()
+  for (const label of ['trecho', 'frase']) {
+    const normal = help.getByRole('button', { name: `Ouvir ${label}`, exact: true })
+    const slow = help.getByRole('button', { name: `Ouvir ${label} devagar` })
+    const left = (await normal.boundingBox())!
+    const right = (await slow.boundingBox())!
+    expect(left.y).toBe(right.y)
+    expect(left.x + left.width).toBeLessThan(right.x)
+    expect(right.height).toBeGreaterThanOrEqual(44)
+    await normal.click()
+    await expect(help.getByRole('button', { name: `Parar ${label}` })).toBeVisible()
+    expect(await audio()).toMatchObject({ rate: 1, start: 0 })
+    await slow.press('Enter')
+    await expect(help.getByRole('button', { name: `Parar áudio lento: ${label}` })).toBeFocused()
+    await expect(normal).toBeVisible()
+    const playback = await audio()
+    expect(playback.rate).toBeCloseTo(0.6)
+    expect(playback.start).toBeCloseTo(0.25)
+    expect(playback.pitch).toBe(true)
+  }
+  await expect(sentence).toHaveClass(/is-spoken/)
+  await expect(sentence).not.toHaveClass(/is-spoken/, { timeout: 8000 })
+  const end = await audio()
+  expect(end.paused).toBe(true)
+  expect(end.time).toBeGreaterThanOrEqual(2.6)
+  expect(end.time).toBeLessThan(3)
+  await expect(slider).toHaveValue(position)
+  // A segunda frase começa aos 3 s: o avanço é relativo à marca de cada frase.
+  await page.keyboard.press('Escape')
+  await page.locator('[data-sentence="object"]').getByRole('button', { name: 'can', exact: true }).click()
+  await help.getByRole('button', { name: 'Frase inteira' }).click()
+  await help.getByRole('button', { name: 'Ouvir frase devagar' }).click()
+  await expect(page.locator('.is-spoken')).toHaveAttribute('data-sentence', 'object')
+  expect((await audio()).start).toBeCloseTo(3.25)
+  await help.getByRole('button', { name: 'Ouvir frase', exact: true }).click()
+  await expect(help.getByRole('button', { name: 'Parar frase' })).toBeVisible()
+  expect(await audio()).toMatchObject({ rate: 1, start: 3 })
+  await expect(slider).toHaveValue(position)
+  expect(media).toHaveLength(2)
+})
+
+test('sem suporte à velocidade lenta, o áudio normal continua disponível', async ({ page, request }) => {
+  const { pagePath } = await firstStory(request)
+  await page.addInitScript(() => {
+    Object.defineProperty(HTMLMediaElement.prototype, 'playbackRate', {
+      get: () => 1,
+      set: () => { throw new DOMException('Velocidade fixa', 'NotSupportedError') },
+    })
+  })
+  await page.goto(pagePath)
+  await page.getByRole('button', { name: 'Ouvir página' }).click()
+  await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
+  await page.locator('.english .word[id*="--entry-"]').first().click()
+  await page.getByRole('button', { name: 'Frase inteira' }).click()
+  await expect(page.getByRole('button', { name: /devagar/i })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Ouvir frase' }).click()
+  await expect(page.getByRole('button', { name: 'Parar frase' })).toBeVisible()
+})
+
 test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, request }) => {
   const { story, pagePath } = await firstStory(request)
   await page.route('**/media/*', route => route.fulfill({ status: 404, body: 'Ausente' }))
@@ -1073,6 +1163,34 @@ test('falha de imagem ou áudio mantém a leitura disponível', async ({ page, r
 
 test.describe('leitor com tela sensível ao toque', () => {
   test.use({ hasTouch: true, isMobile: true })
+
+  test('Devagar funciona nos títulos e na frase sem mudar a velocidade da página', async ({ page, request }) => {
+    const { pagePath } = await firstStory(request)
+    const audio = await observeAudio(page)
+    await page.setViewportSize({ width: 320, height: 800 })
+    await page.goto(pagePath)
+    for (const level of [1, 2]) {
+      await page.getByRole('heading', { level }).getByRole('button').tap()
+      await page.getByRole('button', { name: 'Ouvir título devagar' }).tap()
+      await expect(page.getByRole('button', { name: 'Parar áudio lento: título' })).toBeVisible()
+      expect((await audio()).rate).toBeCloseTo(0.6)
+      expect((await audio()).start).toBeCloseTo(0.25)
+      await page.getByRole('button', { name: 'Ouvir título', exact: true }).tap()
+      await expect(page.getByRole('button', { name: 'Parar título' })).toBeVisible()
+      expect(await audio()).toMatchObject({ rate: 1, start: 0 })
+      await page.getByRole('button', { name: 'Fechar ajuda' }).tap()
+    }
+    await page.locator('.english .word[id*="--entry-"]').first().tap()
+    await page.getByRole('button', { name: 'Frase inteira' }).tap()
+    await page.getByRole('button', { name: 'Ouvir frase devagar' }).tap()
+    await expect(page.getByRole('button', { name: 'Parar áudio lento: frase' })).toBeVisible()
+    expect((await audio()).rate).toBeCloseTo(0.6)
+    await page.getByRole('button', { name: 'Fechar ajuda' }).tap()
+    await expect(page.getByRole('button', { name: /devagar/i })).toHaveCount(0)
+    await page.getByRole('button', { name: 'Ouvir página' }).tap()
+    await expect(page.getByRole('button', { name: 'Pausar narração' })).toBeVisible()
+    expect(await audio()).toMatchObject({ rate: 1, start: 0 })
+  })
 
   test('só a dica e a tradução aberta realçam a palavra, mesmo durante o toque que fecha o balão', async ({ page, request }) => {
     const { pagePath } = await firstStory(request)

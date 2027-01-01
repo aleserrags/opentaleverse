@@ -6,7 +6,7 @@ import ContactDialog from './ContactDialog.vue'
 import Icon from './Icon.vue'
 import ReadingHelp from './ReadingHelp.vue'
 import TitleButton from './TitleButton.vue'
-import { useReaderAudio } from './reader-audio'
+import { useReaderAudio, type AudioSpeed } from './reader-audio'
 import { readingParts } from './reading-parts'
 
 interface LookupTarget {
@@ -42,7 +42,10 @@ const tipText = matchMedia('(pointer: coarse)').matches
   ? 'Toque numa palavra para traduzir.'
   : 'Clique numa palavra para traduzir'
 let tipObserver: ResizeObserver | undefined
-const { mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset } = useReaderAudio()
+const {
+  mode, playing, pending, loading, position, spokenTime, message, play, pause, stop, seek, reset,
+  canSlow, clipSpeed,
+} = useReaderAudio()
 
 const prose = computed(() => (scene.value?.sentences ?? []).map(sentence => ({ sentence, parts: readingParts(sentence) })))
 const wordKeys = computed(() => prose.value.flatMap(({ parts }) => parts.flatMap(part => part.lookup ? [part.lookup.id] : [])))
@@ -191,23 +194,23 @@ function toggleNarration() {
   dismissTip()
   audioHelpId.value = undefined
   if (narrating.value) pause()
-  else void play(scene.value.narration.url, 'narration', position.value)
+  else void play(scene.value.narration.url, 'narration', { start: position.value })
 }
 
-function pronounce() {
+function pronounce(speed: AudioSpeed) {
   const current = lookup.value
   const clip = current?.word?.audio ?? current?.title?.audio
   if (!current || !clip) return
   audioHelpId.value = current.id
-  void play(clip, 'word')
+  void play(clip, 'word', { speed })
 }
 
-function playSentence() {
+function playSentence(speed: AudioSpeed) {
   const current = lookup.value
   const cue = current?.sentence?.cue
   if (!current || !cue || !scene.value?.narration) return
   audioHelpId.value = current.id
-  void play(scene.value.narration.url, 'sentence', cue.startMs / 1000, cue.endMs / 1000)
+  void play(scene.value.narration.url, 'sentence', { start: cue.startMs / 1000, end: cue.endMs / 1000, speed })
 }
 
 function skip(event: Event) {
@@ -330,6 +333,8 @@ function clock(seconds: number) {
           :pronunciation="Boolean(lookup.word?.audio ?? lookup.title?.audio)"
           :sentence="lookup.sentence"
           :sentence-audio="Boolean(lookup.sentence?.cue && scene.narration)"
+          :can-slow="canSlow"
+          :clip-speed="clipSpeed"
           :pending="pending"
           :loading="isLookupStatus ? loading : undefined"
           :playing="isLookupStatus && playing ? mode : undefined"

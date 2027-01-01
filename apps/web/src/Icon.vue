@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'spinner' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' | 'copy' | 'check' | 'flag' | 'github' }>()
+defineProps<{ name: 'book' | 'shelf' | 'sound' | 'turtle' | 'play' | 'pause' | 'stop' | 'spinner' | 'left' | 'right' | 'up' | 'down' | 'translate' | 'close' | 'leaf' | 'theme' | 'moon' | 'sun' | 'search' | 'copy' | 'check' | 'flag' | 'github' }>()
 </script>
 
 <template>
@@ -15,6 +15,11 @@ defineProps<{ name: 'book' | 'shelf' | 'sound' | 'play' | 'pause' | 'stop' | 'sp
       </g>
     </g>
     <path v-else-if="name === 'sound'" d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2.7-8.7a8 8 0 0 1 0 11.4" />
+    <g v-else-if="name === 'turtle'" stroke-width="1.6">
+      <path d="M2.5 14a7.5 7.5 0 0 1 15 0Zm1.5 0-.8 3.2a1 1 0 0 0 1 1.3H6l2-3h4l2 3h2a1 1 0 0 0 1-1.3l-.8-3.2" />
+      <path d="m7 7.2 1.5 3h3l1.5-3m-4.5 3L6 14m5.5-3.8L14 14m3.4-1 .5-2.9A2.5 2.5 0 1 1 20.4 13H19l-2.4 2.5" />
+      <circle cx="20.4" cy="10" r=".8" fill="currentColor" stroke="none" />
+    </g>
     <path v-else-if="name === 'play'" d="m9 5 11 7-11 7z" fill="currentColor" />
     <path v-else-if="name === 'pause'" d="M9 5v14m6-14v14" stroke-width="3" />
     <rect v-else-if="name === 'stop'" x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none" />

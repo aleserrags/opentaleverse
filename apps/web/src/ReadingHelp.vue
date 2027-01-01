@@ -2,9 +2,9 @@
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { Sentence } from './content.generated'
 import CopyButton from './CopyButton.vue'
-import HelpAudioButton from './HelpAudioButton.vue'
+import HelpAudioButtons from './HelpAudioButtons.vue'
 import Icon from './Icon.vue'
-import type { AudioMode } from './reader-audio'
+import type { AudioMode, AudioSpeed } from './reader-audio'
 
 const props = defineProps<{
   anchor: HTMLElement
@@ -16,6 +16,8 @@ const props = defineProps<{
   pronunciation?: boolean
   sentence?: Pick<Sentence, 'en' | 'pt'>
   sentenceAudio: boolean
+  canSlow: boolean
+  clipSpeed: AudioSpeed
   pending: boolean
   loading?: AudioMode
   playing?: AudioMode
@@ -23,8 +25,8 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{
   close: [restoreFocus: boolean]
-  pronounce: []
-  listen: []
+  pronounce: [speed: AudioSpeed]
+  listen: [speed: AudioSpeed]
   stop: []
 }>()
 const popover = ref<HTMLElement>()
@@ -124,13 +126,15 @@ onBeforeUnmount(() => {
       </header>
       <div v-if="meaning || pronunciation" class="help-meaning">
         <p v-if="meaning">{{ meaning }}</p>
-        <HelpAudioButton
+        <HelpAudioButtons
           v-if="pronunciation"
           :label="label"
+          :can-slow="canSlow"
+          :speed="clipSpeed"
           :pending="pending"
           :loading="loading === 'word'"
           :playing="playing === 'word'"
-          @play="emit('pronounce')"
+          @play="emit('pronounce', $event)"
           @stop="emit('stop')"
         />
       </div>
@@ -145,13 +149,15 @@ onBeforeUnmount(() => {
         <p lang="en-US">{{ sentence.en }}</p>
         <p class="help-caption">Frase em português</p>
         <p lang="pt-BR">{{ sentence.pt }}</p>
-        <HelpAudioButton
+        <HelpAudioButtons
           v-if="sentenceAudio"
           label="frase"
+          :can-slow="canSlow"
+          :speed="clipSpeed"
           :pending="pending"
           :loading="loading === 'sentence'"
           :playing="playing === 'sentence'"
-          @play="emit('listen')"
+          @play="emit('listen', $event)"
           @stop="emit('stop')"
         />
       </div>
