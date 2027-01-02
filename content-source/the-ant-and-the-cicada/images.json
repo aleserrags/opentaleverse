@@ -1,0 +1,9 @@
+{
+  "cover": {"prompt": "prompts/01-cover.md", "original": "cover.png", "width": 800, "height": 1000, "alt": "Uma cigarra verde canta com um violãozinho, sentada num galho baixo. Embaixo, uma formiga carrega uma semente grande perto da sua portinha, ao pé da árvore."},
+  "a-summer-song": {"prompt": "prompts/02-a-summer-song.md", "original": "a-summer-song.png", "width": 1152, "height": 864, "alt": "No verão ensolarado, a cigarra toca violão e canta sentada num galho. Embaixo, a formiga leva uma semente grande para casa."},
+  "come-and-sing": {"prompt": "prompts/03-come-and-sing.md", "original": "come-and-sing.png", "width": 1152, "height": 864, "alt": "Do galho, a cigarra sorri e estende a mão, chamando a formiga. Segurando uma cesta de sementes, a formiga responde séria."},
+  "the-leaves-fall": {"prompt": "prompts/04-the-leaves-fall.md", "original": "the-leaves-fall.png", "width": 1152, "height": 864, "alt": "Folhas alaranjadas caem. A formiga guarda sementes na casa já cheia, enquanto a cigarra dança e toca violão."},
+  "a-cold-winter": {"prompt": "prompts/05-a-cold-winter.md", "original": "a-cold-winter.png", "width": 1152, "height": 864, "alt": "Na neve, junto à árvore sem folhas, a cigarra de cachecol vermelho treme de frio e põe a mão na barriga."},
+  "at-the-door": {"prompt": "prompts/06-at-the-door.md", "original": "at-the-door.png", "width": 1152, "height": 864, "alt": "Na porta aberta de sua casa quentinha, a formiga, séria, olha para a cigarra, que pede comida de mãos juntas, na neve."},
+  "next-summer": {"prompt": "prompts/07-next-summer.md", "original": "next-summer.png", "width": 1152, "height": 864, "alt": "Na neve, a cigarra olha para um brotinho verde num galho, pensativa e esperançosa. Atrás dela, a janela da formiga brilha com luz quente."}
+}

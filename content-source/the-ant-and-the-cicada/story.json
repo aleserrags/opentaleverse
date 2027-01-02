@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "the-ant-and-the-cicada",
+  "title": "The Ant and the Cicada",
+  "titlePt": "A Cigarra e a Formiga",
+  "level": "A1",
+  "description": "A cigarra passa o verão cantando, e a formiga junta sementes. O que vai acontecer quando o inverno chegar?",
+  "sources": [
+    {
+      "title": "La Cigale et la Fourmi — Jean de La Fontaine, Fables, livro I (edição Bernardin-Béchet, 1874), Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine/%C3%A9dition_1874/La_Cigale_et_la_Fourmi",
+      "license": "Fábula de Jean de La Fontaine (1621–1695), em domínio público, a partir da tradição atribuída a Esopo; consultada como referência de enredo. Texto, diálogos e traduções desta adaptação são próprios, sem reaproveitamento das ilustrações da edição."
+    },
+    {
+      "title": "The Ants and the Grasshopper — The Æsop for Children (1919), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/19994",
+      "license": "Edição histórica em domínio público, consultada como referência da moral sobre o tempo de trabalhar e o de brincar. Nenhum trecho ou ilustração foi reaproveitado."
+    },
+    {
+      "title": "Kokoro-82M v1.0 — narration and vocabulary audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "Narração e clipes de vocabulário sintetizados para o OpenTaleVerse com a voz af_heart, sob CC BY 4.0. Pesos do modelo sob Apache-2.0."
+    }
+  ],
+  "license": "CC BY 4.0",
+  "cover": "cover",
+  "scenes": [
+    {
+      "id": "a-summer-song",
+      "title": "A Summer Song",
+      "titlePt": "Uma canção de verão",
+      "image": "a-summer-song",
+      "sentences": [
+        {
+          "id": "it-is-summer", "en": "It is summer.", "pt": "É verão.",
+          "words": [
+            {"id": "it-is", "match": "It is", "meaning": "é"},
+            {"id": "summer", "match": "summer", "meaning": "verão"}
+          ]
+        },
+        {
+          "id": "the-sun-is-hot", "en": "The sun is hot.", "pt": "O sol está quente.",
+          "words": [
+            {"id": "the-sun", "match": "The sun", "meaning": "o sol"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "hot", "match": "hot", "meaning": "quente"}
+          ]
+        },
+        {
+          "id": "in-a-tree", "en": "The cicada sits in a tree.", "pt": "A cigarra está sentada numa árvore.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "sits", "match": "sits", "meaning": "está sentada"},
+            {"id": "in-a-tree", "match": "in a tree", "meaning": "numa árvore"}
+          ]
+        },
+        {
+          "id": "sings-all-day", "en": "She sings all day.", "pt": "Ela canta o dia inteiro.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a cigarra)"},
+            {"id": "sings", "match": "sings", "meaning": "canta"},
+            {"id": "all-day", "match": "all day", "meaning": "o dia inteiro"}
+          ]
+        },
+        {
+          "id": "the-ant-works", "en": "The ant works.", "pt": "A formiga trabalha.",
+          "words": [
+            {"id": "the-ant", "match": "The ant", "meaning": "a formiga"},
+            {"id": "works", "match": "works", "meaning": "trabalha"}
+          ]
+        },
+        {
+          "id": "a-big-seed", "en": "She carries a big seed.", "pt": "Ela carrega uma semente grande.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a formiga)"},
+            {"id": "carries", "match": "carries", "meaning": "carrega"},
+            {"id": "a-big-seed", "match": "a big seed", "meaning": "uma semente grande"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "come-and-sing",
+      "title": "Come and Sing!",
+      "titlePt": "Venha cantar!",
+      "image": "come-and-sing",
+      "sentences": [
+        {
+          "id": "sing-with-me", "en": "“Come and sing with me!” says the cicada.", "pt": "“Venha cantar comigo!”, diz a cigarra.",
+          "words": [
+            {"id": "come", "match": "Come", "meaning": "venha"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "sing", "match": "sing", "meaning": "cantar"},
+            {"id": "with-me", "match": "with me", "meaning": "comigo"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-cicada", "match": "the cicada", "meaning": "a cigarra"}
+          ]
+        },
+        {
+          "id": "i-cant", "en": "“I can't. I am working,” says the ant.", "pt": "“Não posso. Estou trabalhando”, diz a formiga.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu", "occurrence": 1},
+            {"id": "cant", "match": "can't", "meaning": "não posso"},
+            {"id": "i-2", "match": "I", "meaning": "eu", "occurrence": 2},
+            {"id": "am-working", "match": "am working", "meaning": "estou trabalhando"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-ant", "match": "the ant", "meaning": "a formiga"}
+          ]
+        },
+        {
+          "id": "winter-is-coming", "en": "“Winter is coming, and I need food.”", "pt": "“O inverno está chegando, e eu preciso de comida.”",
+          "words": [
+            {"id": "winter", "match": "Winter", "meaning": "o inverno"},
+            {"id": "is-coming", "match": "is coming", "meaning": "está chegando"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "need", "match": "need", "meaning": "preciso de"},
+            {"id": "food", "match": "food", "meaning": "comida"}
+          ]
+        },
+        {
+          "id": "the-cicada-laughs", "en": "The cicada laughs.", "pt": "A cigarra ri.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "laughs", "match": "laughs", "meaning": "ri; dá risada"}
+          ]
+        },
+        {
+          "id": "far-away", "en": "“Winter is far away!” she says.", "pt": "“O inverno está muito longe!”, diz ela.",
+          "words": [
+            {"id": "winter", "match": "Winter", "meaning": "o inverno"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "far-away", "match": "far away", "meaning": "muito longe"},
+            {"id": "she", "match": "she", "meaning": "ela (a cigarra)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-leaves-fall",
+      "title": "The Leaves Fall",
+      "titlePt": "As folhas caem",
+      "image": "the-leaves-fall",
+      "sentences": [
+        {
+          "id": "now-it-is-fall", "en": "Now it is fall.", "pt": "Agora é outono.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "it-is", "match": "it is", "meaning": "é"},
+            {"id": "fall", "match": "fall", "meaning": "outono"}
+          ]
+        },
+        {
+          "id": "leaves-fall-down", "en": "The leaves fall down.", "pt": "As folhas caem.",
+          "words": [
+            {"id": "the-leaves", "match": "The leaves", "meaning": "as folhas"},
+            {"id": "fall-down", "match": "fall down", "meaning": "caem"}
+          ]
+        },
+        {
+          "id": "many-seeds", "en": "The ant has many seeds.", "pt": "A formiga tem muitas sementes.",
+          "words": [
+            {"id": "the-ant", "match": "The ant", "meaning": "a formiga"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "many-seeds", "match": "many seeds", "meaning": "muitas sementes"}
+          ]
+        },
+        {
+          "id": "the-house-is-full", "en": "Her little house is full.", "pt": "A casinha dela está cheia.",
+          "words": [
+            {"id": "her", "match": "Her", "meaning": "dela (da formiga)"},
+            {"id": "little-house", "match": "little house", "meaning": "casinha"},
+            {"id": "is", "match": "is", "meaning": "está"},
+            {"id": "full", "match": "full", "meaning": "cheia"}
+          ]
+        },
+        {
+          "id": "sings-and-dances", "en": "The cicada sings and dances.", "pt": "A cigarra canta e dança.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "sings", "match": "sings", "meaning": "canta"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "dances", "match": "dances", "meaning": "dança"}
+          ]
+        },
+        {
+          "id": "does-not-save", "en": "She does not save any food.", "pt": "Ela não guarda nenhuma comida.",
+          "words": [
+            {"id": "she", "match": "She", "meaning": "ela (a cigarra)"},
+            {"id": "does-not-save", "match": "does not save", "meaning": "não guarda"},
+            {"id": "any-food", "match": "any food", "meaning": "nenhuma comida"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-cold-winter",
+      "title": "A Cold Winter",
+      "titlePt": "Um inverno frio",
+      "image": "a-cold-winter",
+      "sentences": [
+        {
+          "id": "winter-is-here", "en": "Winter is here.", "pt": "O inverno chegou.",
+          "words": [
+            {"id": "winter", "match": "Winter", "meaning": "o inverno"},
+            {"id": "is-here", "match": "is here", "meaning": "chegou (está aqui)"}
+          ]
+        },
+        {
+          "id": "very-cold", "en": "It is very cold.", "pt": "Faz muito frio.",
+          "words": [
+            {"id": "it-is", "match": "It is", "meaning": "faz"},
+            {"id": "very-cold", "match": "very cold", "meaning": "muito frio"}
+          ]
+        },
+        {
+          "id": "snow-everywhere", "en": "There is snow everywhere.", "pt": "Há neve por toda parte.",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "há"},
+            {"id": "snow", "match": "snow", "meaning": "neve"},
+            {"id": "everywhere", "match": "everywhere", "meaning": "por toda parte"}
+          ]
+        },
+        {
+          "id": "nothing-to-eat", "en": "The cicada has nothing to eat.", "pt": "A cigarra não tem nada para comer.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "has", "match": "has", "meaning": "tem"},
+            {"id": "nothing", "match": "nothing", "meaning": "nada"},
+            {"id": "to-eat", "match": "to eat", "meaning": "para comer"}
+          ]
+        },
+        {
+          "id": "so-hungry", "en": "“I am so hungry!” she says.", "pt": "“Estou com tanta fome!”, diz ela.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "am", "match": "am", "meaning": "estou"},
+            {"id": "so-hungry", "match": "so hungry", "meaning": "com tanta fome"},
+            {"id": "she", "match": "she", "meaning": "ela (a cigarra)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-the-door",
+      "title": "At the Door",
+      "titlePt": "Na porta",
+      "image": "at-the-door",
+      "sentences": [
+        {
+          "id": "knocks-at-the-door", "en": "The cicada knocks at the ant's door.", "pt": "A cigarra bate à porta da formiga.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "knocks", "match": "knocks", "meaning": "bate (na porta)"},
+            {"id": "at-the-ants-door", "match": "at the ant's door", "meaning": "à porta da formiga"}
+          ]
+        },
+        {
+          "id": "can-i-have-food", "en": "“Can I have some food, please?” she asks.", "pt": "“Pode me dar um pouco de comida, por favor?”, ela pergunta.",
+          "words": [
+            {"id": "can-i-have", "match": "Can I have", "meaning": "pode me dar (ao pé da letra: posso ter)"},
+            {"id": "some-food", "match": "some food", "meaning": "um pouco de comida"},
+            {"id": "please", "match": "please", "meaning": "por favor"},
+            {"id": "she", "match": "she", "meaning": "ela (a cigarra)"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"}
+          ]
+        },
+        {
+          "id": "all-summer", "en": "“What did you do all summer?” asks the ant.", "pt": "“O que você fez o verão todo?”, pergunta a formiga.",
+          "words": [
+            {"id": "what", "match": "What", "meaning": "o que"},
+            {"id": "did-you-do", "match": "did you do", "meaning": "você fez"},
+            {"id": "all-summer", "match": "all summer", "meaning": "o verão todo"},
+            {"id": "asks", "match": "asks", "meaning": "pergunta"},
+            {"id": "the-ant", "match": "the ant", "meaning": "a formiga"}
+          ]
+        },
+        {
+          "id": "i-sang", "en": "“I sang,” says the cicada.", "pt": "“Eu cantei”, diz a cigarra.",
+          "words": [
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "sang", "match": "sang", "meaning": "cantei"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-cicada", "match": "the cicada", "meaning": "a cigarra"}
+          ]
+        },
+        {
+          "id": "now-dance", "en": "“You sang? Now dance!” says the ant.", "pt": "“Você cantou? Então agora dance!”, diz a formiga.",
+          "words": [
+            {"id": "you", "match": "You", "meaning": "você"},
+            {"id": "sang", "match": "sang", "meaning": "cantou"},
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "dance", "match": "dance", "meaning": "dance"},
+            {"id": "says", "match": "says", "meaning": "diz"},
+            {"id": "the-ant", "match": "the ant", "meaning": "a formiga"}
+          ]
+        },
+        {
+          "id": "shuts-the-door", "en": "And she shuts the door.", "pt": "E ela fecha a porta.",
+          "words": [
+            {"id": "and", "match": "And", "meaning": "e"},
+            {"id": "she", "match": "she", "meaning": "ela (a formiga)"},
+            {"id": "shuts", "match": "shuts", "meaning": "fecha"},
+            {"id": "the-door", "match": "the door", "meaning": "a porta"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-summer",
+      "title": "Next Summer",
+      "titlePt": "No próximo verão",
+      "image": "next-summer",
+      "sentences": [
+        {
+          "id": "walks-in-the-snow", "en": "The cicada walks in the snow.", "pt": "A cigarra caminha na neve.",
+          "words": [
+            {"id": "the-cicada", "match": "The cicada", "meaning": "a cigarra"},
+            {"id": "walks", "match": "walks", "meaning": "caminha"},
+            {"id": "in-the-snow", "match": "in the snow", "meaning": "na neve"}
+          ]
+        },
+        {
+          "id": "now-she-understands", "en": "Now she understands.", "pt": "Agora ela entende.",
+          "words": [
+            {"id": "now", "match": "Now", "meaning": "agora"},
+            {"id": "she", "match": "she", "meaning": "ela (a cigarra)"},
+            {"id": "understands", "match": "understands", "meaning": "entende"}
+          ]
+        },
+        {
+          "id": "the-ant-worked", "en": "“The ant worked, and I only sang,” she says.", "pt": "“A formiga trabalhou, e eu só cantei”, diz ela.",
+          "words": [
+            {"id": "the-ant", "match": "The ant", "meaning": "a formiga"},
+            {"id": "worked", "match": "worked", "meaning": "trabalhou"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "i", "match": "I", "meaning": "eu"},
+            {"id": "only", "match": "only", "meaning": "só"},
+            {"id": "sang", "match": "sang", "meaning": "cantei"},
+            {"id": "she", "match": "she", "meaning": "ela (a cigarra)"},
+            {"id": "says", "match": "says", "meaning": "diz"}
+          ]
+        },
+        {
+          "id": "next-summer-i-will", "en": "“Next summer, I will sing and work!”", "pt": "“No próximo verão, vou cantar e trabalhar!”",
+          "words": [
+            {"id": "next-summer", "match": "Next summer", "meaning": "no próximo verão"},
+            {"id": "i-will", "match": "I will", "meaning": "eu vou"},
+            {"id": "sing", "match": "sing", "meaning": "cantar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "work", "match": "work", "meaning": "trabalhar"}
+          ]
+        },
+        {
+          "id": "a-time-to-work", "en": "There is a time to work and a time to play.", "pt": "Há tempo de trabalhar e tempo de brincar.",
+          "words": [
+            {"id": "there-is", "match": "There is", "meaning": "há"},
+            {"id": "a-time", "match": "a time", "meaning": "um tempo", "occurrence": 1},
+            {"id": "to-work", "match": "to work", "meaning": "de trabalhar"},
+            {"id": "and", "match": "and", "meaning": "e"},
+            {"id": "a-time-2", "match": "a time", "meaning": "um tempo", "occurrence": 2},
+            {"id": "to-play", "match": "to play", "meaning": "de brincar"}
+          ]
+        }
+      ]
+    }
+  ]
+}
